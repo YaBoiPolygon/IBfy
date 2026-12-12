@@ -1,71 +1,71 @@
-JONAH: Welcome to the final episode of the induction playlist. Exam clinic time.
+LUCAS: Welcome to the final episode of the induction playlist. Exam clinic time.
 
-MAYA: We'll do one big multi-part problem together, then go through the traps and the data booklet.
+SOFIA: We'll do one big multi-part problem together, then go through the traps and the data booklet.
 
-JONAH: Here's the problem. A square coil of fifty turns, with sides of four centimetres, moves at a constant speed of zero point two metres per second. It moves from a region with no field, into a region of uniform magnetic field of zero point six tesla, directed perpendicular to the plane of the coil. The field region is much wider than the coil. Eventually the coil comes out the other side.
+LUCAS: Here's the problem. A square coil of fifty turns, with sides of four centimetres, moves at a constant speed of zero point two metres per second. It moves from a region with no field, into a region of uniform magnetic field of zero point six tesla, directed perpendicular to the plane of the coil. The field region is much wider than the coil. Eventually the coil comes out the other side.
 
-MAYA: Part a. Calculate the emf induced while the coil is entering the field.
+SOFIA: Part a. Calculate the emf induced while the coil is entering the field.
 
-JONAH: As the coil enters, only its leading edge is inside the field, cutting through the field lines. That edge is a conductor of length four centimetres moving at zero point two metres per second.
+LUCAS: As the coil enters, only its leading edge is inside the field, cutting through the field lines. That edge is a conductor of length four centimetres moving at zero point two metres per second.
 
-MAYA: So for one turn, epsilon equals B v L. With fifty turns, N B v L. Fifty times zero point six times zero point two times zero point zero four.
+SOFIA: So for one turn, epsilon equals B v L. With fifty turns, N B v L. Fifty times zero point six times zero point two times zero point zero four.
 
-JONAH: Fifty times zero point six is thirty. Times zero point two is six. Times zero point zero four is zero point two four volts.
+LUCAS: Fifty times zero point six is thirty. Times zero point two is six. Times zero point zero four is zero point two four volts.
 
-MAYA: And you can check with flux. Each second, the area of coil inside the field grows by v times L. So the flux linkage grows at N B v L per second. Same answer.
+SOFIA: And you can check with flux. Each second, the area of coil inside the field grows by v times L. So the flux linkage grows at N B v L per second. Same answer.
 
-JONAH: Part b. How long does the coil take to fully enter the field?
+LUCAS: Part b. How long does the coil take to fully enter the field?
 
-MAYA: It has to move its own width, four centimetres, at zero point two metres per second. That's zero point two seconds.
+SOFIA: It has to move its own width, four centimetres, at zero point two metres per second. That's zero point two seconds.
 
-JONAH: Part c. What's the emf while the coil is completely inside the field?
+LUCAS: Part c. What's the emf while the coil is completely inside the field?
 
-MAYA: Zero. This is the trap. Even though the coil is moving through a strong field, the flux through it isn't changing. The field is uniform, the coil is fully inside, so the flux linkage is constant.
+SOFIA: Zero. This is the trap. Even though the coil is moving through a strong field, the flux through it isn't changing. The field is uniform, the coil is fully inside, so the flux linkage is constant.
 
-JONAH: Or, in the cutting picture, both the leading and trailing edges cut field lines and produce equal emfs, which cancel around the loop.
+LUCAS: Or, in the cutting picture, both the leading and trailing edges cut field lines and produce equal emfs, which cancel around the loop.
 
-MAYA: Part d. Sketch the emf against time for the whole journey.
+SOFIA: Part d. Sketch the emf against time for the whole journey.
 
-JONAH: Zero while outside. Then a flat block at zero point two four volts for zero point two seconds while entering. Then zero while fully inside, for however long that takes. Then a flat block of minus zero point two four volts for zero point two seconds while leaving.
+LUCAS: Zero while outside. Then a flat block at zero point two four volts for zero point two seconds while entering. Then zero while fully inside, for however long that takes. Then a flat block of minus zero point two four volts for zero point two seconds while leaving.
 
-MAYA: Why the minus?
+SOFIA: Why the minus?
 
-JONAH: Because on entry, flux linkage is increasing. On exit, it's decreasing. Opposite sign of change, opposite sign of emf.
+LUCAS: Because on entry, flux linkage is increasing. On exit, it's decreasing. Opposite sign of change, opposite sign of emf.
 
-MAYA: Part e. If the coil has a resistance of zero point four ohms, how much charge flows round it while it enters the field?
+SOFIA: Part e. If the coil has a resistance of zero point four ohms, how much charge flows round it while it enters the field?
 
-JONAH: Current is zero point two four over zero point four, which is zero point six amps. Charge is current times time, zero point six times zero point two, which is zero point one two coulombs.
+LUCAS: Current is zero point two four over zero point four, which is zero point six amps. Charge is current times time, zero point six times zero point two, which is zero point one two coulombs.
 
-MAYA: And here's a lovely bonus insight. The charge equals the change in flux linkage divided by resistance. Change in flux linkage on entry is fifty times zero point six times zero point zero four squared, which is zero point zero four eight weber-turns. Divided by zero point four ohms gives zero point one two coulombs. Same answer, and it doesn't depend on the speed!
+SOFIA: And here's a lovely bonus insight. The charge equals the change in flux linkage divided by resistance. Change in flux linkage on entry is fifty times zero point six times zero point zero four squared, which is zero point zero four eight weber-turns. Divided by zero point four ohms gives zero point one two coulombs. Same answer, and it doesn't depend on the speed!
 
-JONAH: Push the coil in twice as fast, double the current for half the time. Same charge.
+LUCAS: Push the coil in twice as fast, double the current for half the time. Same charge.
 
-MAYA: Part f. Explain why a force is needed to keep the coil moving at constant speed while it enters the field.
+SOFIA: Part f. Explain why a force is needed to keep the coil moving at constant speed while it enters the field.
 
-JONAH: While entering, a current flows. The leading edge carries this current in the field, so it feels a force B I L for each turn. By Lenz's law this force opposes the motion. So an external force must balance it to keep the speed constant. While fully inside, there's no current, so no force needed.
+LUCAS: While entering, a current flows. The leading edge carries this current in the field, so it feels a force B I L for each turn. By Lenz's law this force opposes the motion. So an external force must balance it to keep the speed constant. While fully inside, there's no current, so no force needed.
 
-MAYA: Brilliant. That's a full exam question. Now the traps.
+SOFIA: Brilliant. That's a full exam question. Now the traps.
 
-JONAH: Trap one, the angle in flux. Phi equals B A cos theta, theta between the field and the normal. Not the plane.
+LUCAS: Trap one, the angle in flux. Phi equals B A cos theta, theta between the field and the normal. Not the plane.
 
-MAYA: Trap two, forgetting N. In flux linkage and in Faraday's law.
+SOFIA: Trap two, forgetting N. In flux linkage and in Faraday's law.
 
-JONAH: Trap three, thinking uniform motion in a uniform field always induces emf. Only if the flux linkage is changing.
+LUCAS: Trap three, thinking uniform motion in a uniform field always induces emf. Only if the flux linkage is changing.
 
-MAYA: Trap four, area units. Four centimetres squared is sixteen times ten to the minus four square metres. Not sixteen times ten to the minus two.
+SOFIA: Trap four, area units. Four centimetres squared is sixteen times ten to the minus four square metres. Not sixteen times ten to the minus two.
 
-JONAH: Trap five, generator graphs. Doubling rotation speed doubles both the peak emf and the frequency.
+LUCAS: Trap five, generator graphs. Doubling rotation speed doubles both the peak emf and the frequency.
 
-MAYA: Trap six, Lenz's law wording. The induced current opposes the change in flux, not the flux itself.
+SOFIA: Trap six, Lenz's law wording. The induced current opposes the change in flux, not the flux itself.
 
-JONAH: Data booklet check. In the induction section you'll find phi equals B A cos theta, epsilon equals minus N delta phi over delta t, epsilon equals B v L, and epsilon equals N B v L. You'll also need F equals B I L sine theta from the motion in fields section, and Ohm's law.
+LUCAS: Data booklet check. In the induction section you'll find phi equals B A cos theta, epsilon equals minus N delta phi over delta t, epsilon equals B v L, and epsilon equals N B v L. You'll also need F equals B I L sine theta from the motion in fields section, and Ohm's law.
 
-MAYA: Command terms. "Explain why an emf is induced" wants the chain: the flux linkage through the coil changes, and by Faraday's law a changing flux linkage induces an emf. "Explain the direction" wants Lenz's law with a clear statement of what's being opposed. "Sketch" wants correct shape, sign, and relative sizes, but not precise values unless asked.
+SOFIA: Command terms. "Explain why an emf is induced" wants the chain: the flux linkage through the coil changes, and by Faraday's law a changing flux linkage induces an emf. "Explain the direction" wants Lenz's law with a clear statement of what's being opposed. "Sketch" wants correct shape, sign, and relative sizes, but not precise values unless asked.
 
-JONAH: And significant figures. Most induction data comes in two or three significant figures. Match it.
+LUCAS: And significant figures. Most induction data comes in two or three significant figures. Match it.
 
-MAYA: Final playlist recap. Flux measures field through an area. Changing flux linkage induces an emf, at a rate given by Faraday's law. Lenz's law gives the direction and guarantees energy is conserved. A moving rod gives B v L. A rotating coil gives alternating emf, with peak and frequency both proportional to rotation speed.
+SOFIA: Final playlist recap. Flux measures field through an area. Changing flux linkage induces an emf, at a rate given by Faraday's law. Lenz's law gives the direction and guarantees energy is conserved. A moving rod gives B v L. A rotating coil gives alternating emf, with peak and frequency both proportional to rotation speed.
 
-JONAH: If you can do that coil-entering-a-field problem on your own, you're ready for almost anything Paper 2 can throw at you on induction.
+LUCAS: If you can do that coil-entering-a-field problem on your own, you're ready for almost anything Paper 2 can throw at you on induction.
 
-MAYA: Now go hit the question bank. Thanks for listening.
+SOFIA: Now go hit the question bank. Thanks for listening.

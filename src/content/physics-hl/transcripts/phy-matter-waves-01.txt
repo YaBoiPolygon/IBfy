@@ -1,57 +1,57 @@
-MAYA: Welcome to IBfy. Last playlist, we saw light behaving like a stream of particles. Today we flip it round. Can particles behave like waves?
+SOFIA: Welcome to IBfy. Last playlist, we saw light behaving like a stream of particles. Today we flip it round. Can particles behave like waves?
 
-JONAH: In nineteen twenty four, a French PhD student called Louis de Broglie asked exactly that. His thinking was almost poetic. Nature likes symmetry. If light, which we thought was a wave, can act like particles, then maybe matter, which we think of as particles, can act like waves.
+LUCAS: In nineteen twenty four, a French PhD student called Louis de Broglie asked exactly that. His thinking was almost poetic. Nature likes symmetry. If light, which we thought was a wave, can act like particles, then maybe matter, which we think of as particles, can act like waves.
 
-MAYA: And he proposed a formula. Every moving particle has a wavelength, lambda equals h over p. Planck's constant divided by the particle's momentum.
+SOFIA: And he proposed a formula. Every moving particle has a wavelength, lambda equals h over p. Planck's constant divided by the particle's momentum.
 
-JONAH: That's the de Broglie wavelength. And it's in the data booklet. Lambda equals h over p, where p is momentum, which is m v for everyday speeds.
+LUCAS: That's the de Broglie wavelength. And it's in the data booklet. Lambda equals h over p, where p is momentum, which is m v for everyday speeds.
 
-MAYA: Notice the relationship. Bigger momentum, shorter wavelength. A heavy, fast particle has a tiny wavelength. A light, slow one has a longer wavelength.
+SOFIA: Notice the relationship. Bigger momentum, shorter wavelength. A heavy, fast particle has a tiny wavelength. A light, slow one has a longer wavelength.
 
-JONAH: Let's try it on something big. A cricket ball, a hundred and fifty grams, bowled at forty metres per second.
+LUCAS: Let's try it on something big. A cricket ball, a hundred and fifty grams, bowled at forty metres per second.
 
-MAYA: Momentum is zero point one five times forty, which is six kilogram metres per second. Lambda equals six point six three times ten to the minus thirty four, divided by six. About one point one times ten to the minus thirty four metres.
+SOFIA: Momentum is zero point one five times forty, which is six kilogram metres per second. Lambda equals six point six three times ten to the minus thirty four, divided by six. About one point one times ten to the minus thirty four metres.
 
-JONAH: That's absurdly tiny. A proton is about ten to the minus fifteen metres across. This wavelength is about ten to the nineteen times smaller than a proton. Unimaginably small.
+LUCAS: That's absurdly tiny. A proton is about ten to the minus fifteen metres across. This wavelength is about ten to the nineteen times smaller than a proton. Unimaginably small.
 
-MAYA: And here's why that matters. To see wave behaviour, like diffraction, you need a gap or obstacle about the same size as the wavelength. Nothing in the universe is that small. So a cricket ball's wave nature is completely undetectable. It just behaves like a particle.
+SOFIA: And here's why that matters. To see wave behaviour, like diffraction, you need a gap or obstacle about the same size as the wavelength. Nothing in the universe is that small. So a cricket ball's wave nature is completely undetectable. It just behaves like a particle.
 
-JONAH: Which is why, in everyday life, we never notice matter waves. But now try an electron.
+LUCAS: Which is why, in everyday life, we never notice matter waves. But now try an electron.
 
-MAYA: Electrons are incredibly light, about nine times ten to the minus thirty one kilograms. Let's accelerate one through a hundred volts. It gains one hundred electronvolts of kinetic energy.
+SOFIA: Electrons are incredibly light, about nine times ten to the minus thirty one kilograms. Let's accelerate one through a hundred volts. It gains one hundred electronvolts of kinetic energy.
 
-JONAH: To find the momentum, there's a neat trick. Kinetic energy equals p squared over two m. So p equals the square root of two m times the kinetic energy.
+LUCAS: To find the momentum, there's a neat trick. Kinetic energy equals p squared over two m. So p equals the square root of two m times the kinetic energy.
 
-MAYA: The kinetic energy is one hundred times one point six times ten to the minus nineteen, which is one point six times ten to the minus seventeen joules.
+SOFIA: The kinetic energy is one hundred times one point six times ten to the minus nineteen, which is one point six times ten to the minus seventeen joules.
 
-JONAH: So p is the square root of two, times nine point one one times ten to the minus thirty one, times one point six times ten to the minus seventeen. Inside the root, that's about two point nine times ten to the minus forty seven. Square root, about five point four times ten to the minus twenty four kilogram metres per second.
+LUCAS: So p is the square root of two, times nine point one one times ten to the minus thirty one, times one point six times ten to the minus seventeen. Inside the root, that's about two point nine times ten to the minus forty seven. Square root, about five point four times ten to the minus twenty four kilogram metres per second.
 
-MAYA: Lambda equals h over p. Six point six three times ten to the minus thirty four over five point four times ten to the minus twenty four. About one point two times ten to the minus ten metres.
+SOFIA: Lambda equals h over p. Six point six three times ten to the minus thirty four over five point four times ten to the minus twenty four. About one point two times ten to the minus ten metres.
 
-JONAH: And that's the magic number. One point two times ten to the minus ten metres is roughly the spacing between atoms in a crystal.
+LUCAS: And that's the magic number. One point two times ten to the minus ten metres is roughly the spacing between atoms in a crystal.
 
-MAYA: So a crystal should act like a diffraction grating for electrons! And in nineteen twenty seven, that's exactly what Clinton Davisson and Lester Germer found. They fired electrons at a nickel crystal and saw them scattered strongly at particular angles, a diffraction pattern, just like X-rays.
+SOFIA: So a crystal should act like a diffraction grating for electrons! And in nineteen twenty seven, that's exactly what Clinton Davisson and Lester Germer found. They fired electrons at a nickel crystal and saw them scattered strongly at particular angles, a diffraction pattern, just like X-rays.
 
-JONAH: Around the same time, George Paget Thomson fired electrons through thin metal films and got diffraction rings. Fun fact, his father, J J Thomson, had won a Nobel Prize for showing the electron is a particle. The son won one for showing it's a wave.
+LUCAS: Around the same time, George Paget Thomson fired electrons through thin metal films and got diffraction rings. Fun fact, his father, J J Thomson, had won a Nobel Prize for showing the electron is a particle. The son won one for showing it's a wave.
 
-MAYA: Best family dinner argument ever.
+SOFIA: Best family dinner argument ever.
 
-JONAH: So the conclusion is wave-particle duality. Light and matter both show wave properties and particle properties. Which one you see depends on the experiment. Diffraction and interference reveal the wave side. Collisions and the photoelectric effect reveal the particle side.
+LUCAS: So the conclusion is wave-particle duality. Light and matter both show wave properties and particle properties. Which one you see depends on the experiment. Diffraction and interference reveal the wave side. Collisions and the photoelectric effect reveal the particle side.
 
-MAYA: Now, a really practical consequence. Electron microscopes. A normal light microscope can't resolve details much smaller than the wavelength of light, a few hundred nanometres. But electrons can have wavelengths thousands of times shorter. So electron microscopes can see individual molecules, viruses, even arrangements of atoms.
+SOFIA: Now, a really practical consequence. Electron microscopes. A normal light microscope can't resolve details much smaller than the wavelength of light, a few hundred nanometres. But electrons can have wavelengths thousands of times shorter. So electron microscopes can see individual molecules, viruses, even arrangements of atoms.
 
-JONAH: And to get an even shorter wavelength, you just accelerate the electrons through a higher voltage. More momentum, shorter wavelength, finer detail.
+LUCAS: And to get an even shorter wavelength, you just accelerate the electrons through a higher voltage. More momentum, shorter wavelength, finer detail.
 
-MAYA: Misconceptions. One: thinking the electron wiggles side to side as it moves, tracing out a wave. No. The wave describes the probability of finding the electron. It's not a physical wiggly path.
+SOFIA: Misconceptions. One: thinking the electron wiggles side to side as it moves, tracing out a wave. No. The wave describes the probability of finding the electron. It's not a physical wiggly path.
 
-JONAH: Two: using lambda equals h over p with the wrong mass. If it's an electron, use the electron mass. A proton, the proton mass. A proton and an electron with the same speed have very different wavelengths.
+LUCAS: Two: using lambda equals h over p with the wrong mass. If it's an electron, use the electron mass. A proton, the proton mass. A proton and an electron with the same speed have very different wavelengths.
 
-MAYA: Three: thinking only tiny things have de Broglie wavelengths. Everything moving does. It's just that for large objects the wavelength is too small to ever detect.
+SOFIA: Three: thinking only tiny things have de Broglie wavelengths. Everything moving does. It's just that for large objects the wavelength is too small to ever detect.
 
-JONAH: Four: mixing up wavelength and the speed of the wave. The de Broglie wavelength is linked to momentum, not to c. Don't use c equals f lambda for electrons.
+LUCAS: Four: mixing up wavelength and the speed of the wave. The de Broglie wavelength is linked to momentum, not to c. Don't use c equals f lambda for electrons.
 
-MAYA: Exam tip. When an electron is accelerated through a voltage V, remember the chain: kinetic energy equals e V, momentum equals the square root of two m e V, wavelength equals h divided by that. Write those three lines in order and you'll rarely go wrong.
+SOFIA: Exam tip. When an electron is accelerated through a voltage V, remember the chain: kinetic energy equals e V, momentum equals the square root of two m e V, wavelength equals h divided by that. Write those three lines in order and you'll rarely go wrong.
 
-JONAH: Recap. De Broglie: every moving particle has a wavelength, lambda equals h over p. Large objects have unimaginably small wavelengths. Electrons can have wavelengths similar to atomic spacings, so they diffract off crystals. That diffraction is the evidence for matter waves.
+LUCAS: Recap. De Broglie: every moving particle has a wavelength, lambda equals h over p. Large objects have unimaginably small wavelengths. Electrons can have wavelengths similar to atomic spacings, so they diffract off crystals. That diffraction is the evidence for matter waves.
 
-MAYA: Next episode, the electron diffraction experiment in detail.
+SOFIA: Next episode, the electron diffraction experiment in detail.

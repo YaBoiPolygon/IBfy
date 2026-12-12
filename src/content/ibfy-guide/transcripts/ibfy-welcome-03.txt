@@ -1,41 +1,41 @@
-MAYA: Final episode of the tour. This one is about making IBfy yours.
+SOFIA: Final episode of the tour. This one is about making IBfy yours.
 
-JONAH: Let's start with transcripts, because that's the big one. Lots of the episodes are marked coming soon. You can fill them in yourself.
+LUCAS: Let's start with transcripts, because that's the big one. Lots of the episodes are marked coming soon. You can fill them in yourself.
 
-MAYA: Say you make a podcast in NotebookLM about, let's say, integration by parts. You copy the transcript, or download the audio.
+SOFIA: Say you make a podcast in NotebookLM about, let's say, integration by parts. You copy the transcript, or download the audio.
 
-JONAH: Then open that episode in IBfy, click the three dots, and choose import transcript or audio for this episode. Or go to the Import page from the top bar.
+LUCAS: Then open that episode in IBfy, click the three dots, and choose import transcript or audio for this episode. Or go to the Import page from the top bar.
 
-MAYA: Paste the text, or drop in the file. IBfy works out the format by itself. It understands two host podcast transcripts, where each line starts with a name and a colon. It also understands plain lecture text, and timed subtitle files like SRT, VTT and LRC.
+SOFIA: Paste the text, or drop in the file. IBfy works out the format by itself. It understands two host podcast transcripts, where each line starts with a name and a colon. It also understands plain lecture text, and timed subtitle files like SRT, VTT and LRC.
 
-JONAH: Below the box it tells you what it detected, how many lines, which speakers, and roughly how long it will take to read aloud. And it shows a little lyrics preview.
+LUCAS: Below the box it tells you what it detected, how many lines, which speakers, and roughly how long it will take to read aloud. And it shows a little lyrics preview.
 
-MAYA: If you add the audio file as well, IBfy plays your audio and moves the lyrics along with it. With a timed file like SRT, the lyrics line up exactly.
+SOFIA: If you add the audio file as well, IBfy plays your audio and moves the lyrics along with it. With a timed file like SRT, the lyrics line up exactly.
 
-JONAH: You can also make a completely new episode instead of filling an existing one. It goes into one of your own playlists.
+LUCAS: You can also make a completely new episode instead of filling an existing one. It goes into one of your own playlists.
 
-MAYA: Speaking of which, your own playlists. Press the plus at the top of Your Library to make one. Then right click any episode and choose add to playlist.
+SOFIA: Speaking of which, your own playlists. Press the plus at the top of Your Library to make one. Then right click any episode and choose add to playlist.
 
-JONAH: That's great for mixing topics. A playlist called things I always forget, or Paper 2 the night before.
+LUCAS: That's great for mixing topics. A playlist called things I always forget, or Paper 2 the night before.
 
-MAYA: Next, past papers. Each subject has a past papers page, with every exam session listed by year, newest first, split into papers and time zones.
+SOFIA: Next, past papers. Each subject has a past papers page, with every exam session listed by year, newest first, split into papers and time zones.
 
-JONAH: If you have papers as PDFs, just drag them onto that page. Single files, a whole folder, or a zip all work. IBfy reads the file names, works out the subject, year, session, paper, time zone, and whether it's the markscheme, and files each one in the right place.
+LUCAS: If you have papers as PDFs, just drag them onto that page. Single files, a whole folder, or a zip all work. IBfy reads the file names, works out the subject, year, session, paper, time zone, and whether it's the markscheme, and files each one in the right place.
 
-MAYA: Then click paper or markscheme and it opens inside IBfy, with a tab to flip between the two. Anything it can't place goes under other files at the bottom.
+SOFIA: Then click paper or markscheme and it opens inside IBfy, with a tab to flip between the two. Anything it can't place goes under other files at the bottom.
 
-JONAH: And if your school gives you links instead of files, click add link on a paper, or paste a whole list at once with paste links.
+LUCAS: And if your school gives you links instead of files, click add link on a paper, or paste a whole list at once with paste links.
 
-JONAH: You can import whole question banks too, on the question banks tab of the Import page. JSON, YAML or a spreadsheet saved as CSV all work, and maths written in LaTeX shows up properly.
+LUCAS: You can import whole question banks too, on the question banks tab of the Import page. JSON, YAML or a spreadsheet saved as CSV all work, and maths written in LaTeX shows up properly.
 
-MAYA: Everything you import is saved in this browser on this device. Nothing gets uploaded anywhere.
+SOFIA: Everything you import is saved in this browser on this device. Nothing gets uploaded anywhere.
 
-JONAH: Which means, if you switch devices, use export backup in Settings to carry your likes, playlists and progress across.
+LUCAS: Which means, if you switch devices, use export backup in Settings to carry your likes, playlists and progress across.
 
-MAYA: Last thing. Subjects. If you only take some of these, open Settings or Manage subjects and hide the rest. The other IB subjects are there as empty folders, ready for content later.
+SOFIA: Last thing. Subjects. If you only take some of these, open Settings or Manage subjects and hide the rest. The other IB subjects are there as empty folders, ready for content later.
 
-JONAH: And that's it. You've finished the tour.
+LUCAS: And that's it. You've finished the tour.
 
-MAYA: Go pick a playlist for whatever you're doing in class this week, press play, and open the lyrics.
+SOFIA: Go pick a playlist for whatever you're doing in class this week, press play, and open the lyrics.
 
-JONAH: Good luck. See you in the next episode, whatever you choose.
+LUCAS: Good luck. See you in the next episode, whatever you choose.

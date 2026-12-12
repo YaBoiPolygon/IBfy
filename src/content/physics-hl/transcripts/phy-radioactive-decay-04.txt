@@ -1,0 +1,37 @@
+LUCAS: Imagine staring at a single unstable carbon-14 nucleus. Can you predict whether it will decay in the next five seconds, next week, or five thousand years from now?
+
+SOFIA: Completely impossible! Two words define nuclear decay at the quantum level, and IB examiners look for both of them: SPONTANEOUS and RANDOM.
+
+LUCAS: Let's define each precisely so you never mix them up! SPONTANEOUS means the decay is triggered purely from inside the nucleus—it CANNOT be sped up, slowed down, or stopped by heating it, cooling it, crushing it under pressure, or changing chemical bonds! Whether uranium is in solid metal or dissolved in acid, its decay rate is unchanged.
+
+SOFIA: RANDOM means it is impossible to predict WHICH specific nucleus will decay next, or EXACTLY WHEN a given nucleus will decay. Each undecayed nucleus simply has a fixed, constant probability of decaying per unit time!
+
+LUCAS: Wait—if individual nuclei decay completely randomly, like rolling dice, how can physicists say carbon-14 has a crisp, exact half-life of five thousand seven hundred and thirty years?
+
+SOFIA: Two marks on Paper 2 right here! Even though any ONE atom is unpredictable, even a microscopic speck of dust contains an ENORMOUS number of nuclei—typically more than ten to the fifteen or ten to the twenty atoms! By the law of large numbers, when you roll ten to the twenty dice at once, the fraction that decays in any second is rock-steady and statistically completely predictable!
+
+LUCAS: Notice that's also why radioactive decay curves only look smooth when N is huge—at the very tail end with only a handful of atoms left, fluctuations get bumpy!
+
+SOFIA: Let's define half-life, T one-half, in both ways accepted on IB markschemes. Definition one: the time taken for HALF of the undecayed radioactive nuclei in a sample to decay. Definition two: the time taken for the ACTIVITY (or background-corrected count rate) of a sample to fall to half its original value!
+
+LUCAS: Activity A is measured in becquerels, symbol B q—where one becquerel literally means one nuclear decay per second! Because activity is directly proportional to how many undecayed nuclei N are still left, BOTH N and corrected activity follow the exact same halving clock!
+
+SOFIA: Let's practise whole-number half-life arithmetic cleanly. A sample has a half-life of six hours. What fraction of original nuclei remains undecayed after eighteen hours?
+
+LUCAS: Step one: find the number of half-lives n equals total time divided by T one-half: eighteen hours divided by six hours equals THREE half-lives! Step two: remaining fraction equals one half raised to the power n! One half cubed equals one over two cubed, which is ONE EIGHTH! Common Paper 1 trap: dividing six by eighteen to get one third—never divide, always count halvings as powers of one half!
+
+SOFIA: Wait: what if they ask what fraction HAS DECAYED instead of remaining undecayed? If one eighth remains, then seven eighths have decayed! Always read "remains" versus "has decayed" twice!
+
+LUCAS: Now let's read a data table like Q7 in our bank—including a sneaky halfway check! Suppose background-corrected activity starts at eight hundred becquerels at t equals zero, drops to five hundred and sixty six after one day, four hundred after two days, two hundred and eighty three after three days, two hundred after four days, and one hundred after six days.
+
+SOFIA: Check the halvings straight off the table: eight hundred to four hundred takes TWO days! Four hundred to two hundred takes TWO more days (day two to day four)! Two hundred to one hundred takes TWO more days (day four to day six)! Every single halving takes two point zero days—so half-life T one-half is two point zero days!
+
+LUCAS: And look why day one reads five hundred and sixty six and day three reads two hundred and eighty three: one day is HALF a half-life, and eight hundred divided by the square root of two is eight hundred times zero point seven zero seven, which equals five hundred and sixty six! Everything on an exponential curve scales cleanly!
+
+SOFIA: Follow-up: how long from t equals zero until the activity drops all the way down to twenty five becquerels?
+
+LUCAS: Just count the arrows carefully! Start at eight hundred. One arrow: four hundred. Two: two hundred. Three: one hundred. Four: fifty. Five: twenty five! That's FIVE half-lives—five times two point zero days equals TEN days! And don't ever extrapolate an uncorrected count rate curve without remembering that raw count rates level off at the background value instead of decaying all the way to zero!
+
+SOFIA: Quick graph check: on a plot of activity against time, you can measure half-life from ANY starting value—not just t equals zero! Check time from A naught to A naught over two, then check time from A naught over two to A naught over four. If those intervals are equal, it's genuine single-isotope exponential decay!
+
+LUCAS: Recap: nuclear decay is spontaneous and random, predictable only because samples hold huge numbers of nuclei. Half-life is time for N or corrected activity to halve; fraction left after n half-lives is one half to the n. Next episode: the N–Z stability graph!

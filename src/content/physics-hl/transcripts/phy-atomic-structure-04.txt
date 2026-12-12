@@ -1,0 +1,37 @@
+LUCAS: Why does an element only emit or absorb razor-sharp wavelengths instead of all colours? Because inside an atom, electrons can't just sit at any arbitrary energy. They're restricted to fixed, discrete energy levels.
+
+SOFIA: Think of a staircase rather than a smooth ramp. An electron can stand on step one or step two, but never in mid-air between them.
+
+LUCAS: Notice how energy levels are always numbered and labelled on IB diagrams. The lowest energy level, closest to the nucleus, is called the ground state—n equals one. Levels above it—n equals two, three, four and so on—are excited states.
+
+SOFIA: Wait: why are all those bound energy numbers written as NEGATIVE values, like minus thirteen point six electronvolts for hydrogen's ground state, minus three point four zero for n equals two, and minus one point five one for n equals three?
+
+LUCAS: Great check! Zero energy is defined as a completely free electron, infinitely far from the nucleus, just barely escaped—the ionisation limit. Because an orbiting electron is bound to the positive nucleus, you have to PUT energy IN to pull it up to zero. So bound states sit below zero—they're negative! The bigger the negative number, the more tightly bound the electron is.
+
+SOFIA: Now what happens when an electron jumps between two energy levels? To jump UP from a lower level E one to a higher level E two, the atom must absorb a photon whose energy EXACTLY matches the gap: delta E equals E two minus E one.
+
+LUCAS: Not roughly equal—EXACTLY equal! If a photon comes along with too little or too much energy, it won't cause that bound-to-bound jump.
+
+SOFIA: And when an excited electron drops DOWN from a higher level E two to a lower level E one, it emits a single photon carrying away the exact energy difference: delta E equals h f, which also equals h c over lambda.
+
+LUCAS: Pause on that inverse relationship between energy gap and wavelength! Larger energy jump delta E means higher photon frequency f, which means SHORTER wavelength lambda. Smaller energy gap means smaller frequency, which means LONGER wavelength. Examiners test that constantly!
+
+SOFIA: Let's work through a full Paper 2 calculation step by step. An electron in hydrogen drops from minus three point four zero electronvolts down to the ground state at minus thirteen point six electronvolts. Find the photon energy in joules, its wavelength, and which part of the electromagnetic spectrum it's in.
+
+LUCAS: Step one: find delta E in electronvolts. Subtract upper minus lower: minus three point four zero minus negative thirteen point six equals ten point two electronvolts. Never drop the double minus sign!
+
+SOFIA: Step two: convert electronvolts to joules by multiplying by the elementary charge, one point six zero times ten to the minus nineteen joules per eV. Ten point two times one point six zero times ten to the minus nineteen gives one point six three times ten to the minus eighteen joules.
+
+LUCAS: Step three: wavelength lambda equals h c over delta E. Planck's constant h is six point six three times ten to the minus thirty four, c is three point zero zero times ten to the eight—their product h c is roughly one point nine nine times ten to the minus twenty five. Divide by one point six three times ten to the minus eighteen, and we get one point two two times ten to the minus seven metres, or one hundred and twenty two nanometres.
+
+SOFIA: Quick spectrum check: visible light runs roughly from four hundred nanometres at violet to seven hundred nanometres at red. Since one hundred and twenty two nanometres is shorter than four hundred nanometres—higher energy—this photon is in the ultraviolet region!
+
+LUCAS: One more hugely useful formula links photon energy to beam power. Suppose a sodium street lamp emits two point zero watts of light at wavelength five hundred and eighty nine nanometres. How many photons shoot out every second?
+
+SOFIA: First, find the energy of ONE photon: E equals h c over lambda. One point nine nine times ten to the minus twenty five divided by five hundred and eighty nine times ten to the minus nine gives three point three eight times ten to the minus nineteen joules—about two point one electronvolts.
+
+LUCAS: Now use total power! Power is total energy per second, which equals number of photons per second n times energy per photon E. So n equals P over E: two point zero watts divided by three point three eight times ten to the minus nineteen joules per photon equals five point nine times ten to the eighteen photons every single second!
+
+SOFIA: Recap: electrons occupy discrete negative energy levels with zero at ionisation. Jumping down emits one photon of energy delta E equals h f equals h c over lambda; bigger gap means shorter wavelength. Power divided by single-photon energy gives photons per second.
+
+LUCAS: In our final episode of Atomic Structure, we put all the exam traps together—counting every possible spectral line, converting eV cleanly, and structuring the gold foil marks.

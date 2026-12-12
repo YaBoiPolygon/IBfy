@@ -1,0 +1,37 @@
+SOFIA: Welcome to the exam clinic for Motion of Charged Particles in Fields. Everything from this playlist shows up in multi-step Paper 2 problems, so today we're walking through the exact patterns and traps that separate a five from a seven.
+
+LUCAS: Let's start with a sneaky one-mark or two-mark question that trips up loads of students: what happens if a charged particle enters a uniform magnetic field at an angle that isn't zero and isn't ninety degrees? Say an electron enters at sixty degrees to the field lines.
+
+SOFIA: Always break the velocity into two components: one parallel to the magnetic field, v cosine sixty, and one perpendicular to the magnetic field, v sine sixty.
+
+LUCAS: Look at the parallel component first. Because it's along the field lines, the magnetic force on that part is zero! So the electron keeps drifting steadily along the field direction at constant speed v cos sixty.
+
+SOFIA: Meanwhile, the perpendicular component, v sine sixty, is at ninety degrees to B, so it feels a constant-magnitude magnetic force pulling it into circular motion! Put steady forward drift together with steady circular looping, and what shape do you trace in 3D?
+
+LUCAS: A helix—a smooth spiral wrapping along the magnetic field lines like a corkscrew. The axis of the helix points directly along B, with radius r equals m v sine theta over q B, and constant pitch because the parallel speed v cos theta never changes.
+
+SOFIA: Next classic Paper 2 combo: electric acceleration followed by magnetic bending. Let's walk through an electron problem like Q7 in our bank. Electrons start from rest, accelerate through one hundred and fifty volts, and then enter a uniform magnetic field at right angles, bending into a circle of radius four point zero centimetres. Find their speed, find B, and prove the period doesn't depend on speed.
+
+LUCAS: Stage one is pure energy conservation in the electric field: e V equals one half m e v squared. Solving for v gives square root of two e V over m e. Plugging in two times one point six zero times ten to the minus nineteen times one hundred and fifty, divided by nine point one one times ten to the minus thirty one.
+
+SOFIA: Inside the root, the top is four point eight zero times ten to the minus seventeen. Divide by nine point one one times ten to the minus thirty one to get five point two seven times ten to the thirteen, and take the square root: seven point three times ten to the six metres per second.
+
+LUCAS: Stage two, magnetic bending: r equals m e v over e B, so B equals m e v over e r. Watch out for units—radius is four point zero centimetres, which MUST become zero point zero four zero metres!
+
+SOFIA: Put in nine point one one times ten to the minus thirty one times seven point two six times ten to the six, divided by one point six zero times ten to the minus nineteen times zero point zero four zero. That gives one point zero times ten to the minus three tesla—one millitesla.
+
+LUCAS: Stage three: show that the period doesn't depend on speed. Just write T equals two pi r over v, substitute r equals m e v over e B, cancel the v's, and conclude T equals two pi m e over e B. Because the expression contains no v, speed doesn't affect the period. Adding one sentence explaining physically why—faster electrons travel in a proportionally larger circle so the extra circumference cancels their extra speed—nails every explanation mark.
+
+SOFIA: Let's double-check direction questions on 2D and 3D diagrams. Remember IB notation: dots mean field lines coming straight out of the page towards you, like arrow tips; crosses mean field lines going straight into the page away from you, like arrow feathers.
+
+LUCAS: If you have an electron moving upwards and it curves to the right in a uniform magnetic field, which way does B point? Test with positive charge first: moving up, curved right, thumb right, second finger up—first finger points out of the page. Since our particle is an electron, flip that: B must point into the page, crosses! Always double-check by testing back with negative charge direction.
+
+SOFIA: Finally, let's check electric field projectile problems so you keep your forces straight. If an electron moves horizontally at three point zero times ten to the seven metres per second between six point zero centimetre parallel plates with a vertical electric field of two point zero times ten to the four volts per metre directed upwards: first, which way is the force on the electron?
+
+LUCAS: Downwards! Opposite to the field because electrons are negative. Second, horizontal time t equals zero point zero six zero divided by three point zero times ten to the seven, which is two point zero times ten to the minus nine seconds.
+
+SOFIA: Third, vertical acceleration a equals e E over m e, giving three point five one times ten to the fifteen metres per second squared. And fourth, vertical deflection y equals one half a t squared, giving seven point zero millimetres downwards. And remember: never add gravitational acceleration g—it's about ten to the fourteen times smaller!
+
+LUCAS: Let's run a final checklist for all of D.3 motion in fields. Uniform electric field: constant force q E, straight acceleration or parabola, energy gained is q V. Uniform magnetic field: force q v B sin theta does zero work, circle of radius m v over q B, period two pi m over q B, helix at an oblique angle. Crossed fields: v equals E over B undeflected.
+
+SOFIA: Check units, convert centimetres to metres, and always check the sign of the charge before drawing your curve. You're ready for the D.3 question bank—see you in the next topic!

@@ -1,0 +1,31 @@
+LUCAS: Today we look at the real-world numbers behind nuclear power—efficiency, fuel consumption per day and per year, and why spent nuclear fuel remains dangerously radioactive for thousands of years.
+
+SOFIA: Let's start with a classic Paper 2 power plant calculation—just like Q3 and Q6 in our bank! Notice immediately: nuclear power plants are heat engines, so their OVERALL EFFICIENCY is typically around thirty three percent—meaning only one-third of the thermal power released in the core turns into electrical power out on the grid!
+
+LUCAS: Careful with that ratio right at step one! Suppose a nuclear station outputs ONE THOUSAND megawatts of ELECTRICAL power with an overall efficiency of thirty three percent. What is the THERMAL power produced inside the reactor core?
+
+SOFIA: Never multiply one thousand by zero point three three—thermal input is ALWAYS BIGGER than electrical output! Since efficiency equals useful electrical power divided by total thermal power, thermal power P th equals electrical power divided by efficiency: one thousand megawatts divided by zero point three three gives THREE THOUSAND megawatts—three point zero gigawatts of heat!
+
+LUCAS: Let's calculate how much uranium-235 that three-gigawatt core burns in ONE YEAR, assuming two hundred MeV released per fission! And let's also check a one-gigawatt thermal core per day so you see both timescales cleanly!
+
+SOFIA: First, convert energy per fission from MeV to joules! Remember one eV is one point six zero times ten to the minus nineteen joules, so one MeV is one point six zero times ten to the minus thirteen joules. Two hundred MeV times one point six zero times ten to the minus thirteen equals THREE POINT TWO times ten to the minus eleven joules per fission!
+
+LUCAS: For a one point zero gigawatt thermal core—one point zero times ten to the nine joules every second—divide power by energy per fission to find fissions per second: one point zero times ten to the nine divided by three point two times ten to the minus eleven equals THREE POINT ONE times ten to the nineteen fissions per second!
+
+SOFIA: How much uranium-235 mass is that in ONE DAY—eighty six thousand four hundred seconds? Total fissions in a day: three point one two five times ten to the nineteen times eighty six thousand four hundred equals two point seven zero times ten to the twenty four fissions!
+
+LUCAS: Each U-235 atom has mass roughly two hundred and thirty five atomic mass units—two hundred and thirty five times one point six six one times ten to the minus twenty seven kilograms. Multiply by two point seven zero times ten to the twenty four: ONLY ONE POINT ZERO FIVE—about ONE POINT ONE KILOGRAMS per day!
+
+SOFIA: Scale up to our three point zero gigawatt thermal core over one full year—three point one six times ten to the seven seconds! Energy per year: three point zero three times ten to the nine watts times three point one six times ten to the seven seconds equals nine point five eight times ten to the sixteen joules. Divide by three point two times ten to the minus eleven joules per fission: two point nine nine times ten to the twenty seven fissions, which uses only about ONE THOUSAND TWO HUNDRED kilograms of uranium-235 for an ENTIRE CITY'S electricity for a year! Compare that to millions of tonnes of coal!
+
+LUCAS: Now the massive flip side: spent nuclear fuel and radioactive waste! Once fuel rods accumulate fission fragments that start absorbing neutrons, the rods must be removed—and they are intensely hot and dangerously radioactive. Why are fission products so radioactive—like Q6d asks?
+
+SOFIA: Remember the N–Z stability graph from E.3! Very heavy nuclei like uranium-235 sit way up near the top with a high neutron-to-proton ratio—about one point five four neutrons per proton! Medium-mass stable nuclei like barium and krypton only want about one point three neutrons per proton!
+
+LUCAS: So when uranium splits into medium-mass fragments—say barium-141 or krypton-92—those daughter nuclei inherit WAY TOO MANY NEUTRONS for their size! They are born high ABOVE the stability band, hugely neutron-rich!
+
+SOFIA: Consequently, spent fuel undergoes rapid cascades of BETA-MINUS decay (turning neutrons into protons), often accompanied by penetrating GAMMA emission—and because many have SHORT half-lives, their initial activity is extraordinarily high, generating intense decay heat!
+
+LUCAS: Meanwhile, longer-lived fission fragments and actinides (from U-238 capturing neutrons to form plutonium-239) stay hazardous for thousands of years, requiring cooling ponds and deep geological storage—whereas fission's huge advantage is zero greenhouse gas emissions during operation and unmatched energy density!
+
+SOFIA: Recap: thermal power equals electrical power divided by efficiency; 200 MeV per fission equals 3.2 times ten to the minus eleven joules; and spent fuel is fiercely radioactive because medium-mass fission fragments sit neutron-rich above the N–Z stability band and undergo short-half-life beta-minus and gamma decays. Last episode: Fission Exam Clinic!

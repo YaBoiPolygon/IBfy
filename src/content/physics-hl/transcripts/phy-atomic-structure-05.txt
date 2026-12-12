@@ -1,0 +1,33 @@
+SOFIA: Welcome to the exam clinic for Structure of the Atom. Let's sharpen the exact skills that earn full marks in Paper 1 and Paper 2 on E.1.
+
+LUCAS: Trap number one: counting how many distinct photon energies or emission lines can be produced from a set of energy levels. Suppose an atom diagram shows four energy levels—say minus zero point eight five, minus one point five one, minus three point four zero and minus thirteen point six electronvolts—and a sample of atoms is excited up to all of them. How many different spectral lines can be emitted?
+
+SOFIA: Don't just count steps between neighbours—count EVERY possible downward jump between ANY pair of levels!
+
+LUCAS: Let's count systematically from top to bottom. From level four: it can drop to level three, level two, or level one—that's three lines. From level three: it can drop to level two, or level one—two more lines. From level two: it can drop to level one—one more line. Total: three plus two plus one equals six distinct photon energies!
+
+SOFIA: Even faster formula check if there are N levels: N choose two equals N times N minus one, all divided by two. For four levels, four times three over two equals six. For five levels, five times four over two equals ten! Always sketch the downward arrows on the diagram too so you don't accidentally count upward arrows or skip a jump.
+
+LUCAS: Now using those same four levels—minus zero point eight five, minus one point five one, minus three point four zero and minus thirteen point six eV—suppose a question asks: calculate the LONGEST wavelength emitted, and identify its EM region.
+
+SOFIA: Remember: lambda equals h c over delta E, so LONGEST wavelength comes from the SMALLEST energy gap! Let's check the adjacent gaps near the top of the diagram, because levels pack closer together near zero.
+
+LUCAS: Between minus zero point eight five and minus one point five one eV, delta E is only zero point six six electronvolts! Compare that to minus three point four zero down to minus thirteen point six, which is ten point two eV. Clearly zero point six six eV is the smallest gap.
+
+SOFIA: Convert zero point six six eV to joules: zero point six six times one point six zero times ten to the minus nineteen equals one point zero six times ten to the minus nineteen joules. Then lambda equals h c over delta E: one point nine nine times ten to the minus twenty five divided by one point zero six times ten to the minus nineteen gives one point nine times ten to the minus six metres—nineteen hundred nanometres!
+
+LUCAS: Compare to visible light, four hundred to seven hundred nanometres. Nineteen hundred nanometres is longer than red light—lower energy—so it sits in the infrared region! Notice the contrast: shortest wavelength comes from the biggest jump, down to minus thirteen point six eV, giving ultraviolet.
+
+SOFIA: Trap number two: unit juggling between joules and electronvolts. If an energy is given in eV and you're using h equals six point six three times ten to the minus thirty four joule seconds, you MUST multiply by one point six zero times ten to the minus nineteen to put delta E into joules first! If you're dividing energy by h to get frequency or dividing h c by energy to get wavelength, never mix eV and SI joules in the same equation.
+
+LUCAS: Trap number three: writing gold-foil experiment explanations cleanly on Paper 2. Whenever a question asks you to outline the apparatus, describe observations and explain conclusions, answer in paired points:
+
+SOFIA: Apparatus: evacuated chamber so air molecules don't scatter or stop alpha particles, since alphas only travel a few centimetres in air; and a very thin gold foil so each alpha particle interacts with at most ONE gold nucleus rather than bouncing multiple times.
+
+LUCAS: Observation-conclusion pairs: one, most alphas pass straight through undeflected, meaning the atom is mostly empty space. Two, a few deflect through large angles and roughly one in eight thousand bounce back more than ninety degrees, meaning a strong repulsive force from a tiny, dense, positively charged nucleus containing almost all the atom's mass.
+
+SOFIA: And remember NOT to claim Rutherford's experiment discovered neutrons or electron orbits—it discovered the nuclear model, period.
+
+LUCAS: Trap number four: spectra descriptions. If cool gas sits in front of a continuous white-light source, write: atoms absorb specific photon energies matching energy-level transitions, then re-emit those wavelengths in ALL directions, reducing intensity along the viewing beam so dark lines appear on a continuous background.
+
+SOFIA: Quick E.1 review: nuclear notation A over Z gives N equals A minus Z; bound levels are negative; N choose two transitions; longest wavelength means smallest delta E; and always convert eV to joules before finding wavelength or frequency. Next topic: the photoelectric effect!

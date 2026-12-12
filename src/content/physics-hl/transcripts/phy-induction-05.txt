@@ -1,67 +1,67 @@
-MAYA: Welcome back to IBfy. Today, the moment it all comes together. Generators.
+SOFIA: Welcome back to IBfy. Today, the moment it all comes together. Generators.
 
-JONAH: A coil spinning in a magnetic field. The device that lights up the world.
+LUCAS: A coil spinning in a magnetic field. The device that lights up the world.
 
-MAYA: Picture a flat rectangular coil between the poles of a magnet, mounted on an axle so it can rotate. Something turns the axle, steam turbine, wind, falling water, a bicycle wheel.
+SOFIA: Picture a flat rectangular coil between the poles of a magnet, mounted on an axle so it can rotate. Something turns the axle, steam turbine, wind, falling water, a bicycle wheel.
 
-JONAH: As it rotates, the angle between the field and the normal to the coil keeps changing. So the flux through the coil keeps changing. And changing flux means an induced emf.
+LUCAS: As it rotates, the angle between the field and the normal to the coil keeps changing. So the flux through the coil keeps changing. And changing flux means an induced emf.
 
-MAYA: Let's follow one rotation. Start with the coil facing the magnet, its plane perpendicular to the field. The field goes straight through. Flux is at its maximum.
+SOFIA: Let's follow one rotation. Start with the coil facing the magnet, its plane perpendicular to the field. The field goes straight through. Flux is at its maximum.
 
-JONAH: But at that instant, how fast is the flux changing?
+LUCAS: But at that instant, how fast is the flux changing?
 
-MAYA: Not at all, momentarily. It's at a peak, like a ball at the top of its throw. So the emf is zero.
+SOFIA: Not at all, momentarily. It's at a peak, like a ball at the top of its throw. So the emf is zero.
 
-JONAH: Now rotate a quarter turn. The coil is edge-on to the field. Flux is zero. But the flux is changing fastest here, it's dropping through zero as steeply as it ever does.
+LUCAS: Now rotate a quarter turn. The coil is edge-on to the field. Flux is zero. But the flux is changing fastest here, it's dropping through zero as steeply as it ever does.
 
-MAYA: So the emf is at its maximum. Another way to see it: at this position, the two long sides of the coil are moving straight across the field lines, perpendicular to them, cutting flux as fast as possible.
+SOFIA: So the emf is at its maximum. Another way to see it: at this position, the two long sides of the coil are moving straight across the field lines, perpendicular to them, cutting flux as fast as possible.
 
-JONAH: Whereas when the coil faces the field, those sides are moving parallel to the field lines. Not cutting anything.
+LUCAS: Whereas when the coil faces the field, those sides are moving parallel to the field lines. Not cutting anything.
 
-MAYA: Rotate another quarter. Facing the field again, but flipped. Maximum flux in the opposite sense, emf zero. Another quarter, edge-on again, maximum emf but now in the opposite direction.
+SOFIA: Rotate another quarter. Facing the field again, but flipped. Maximum flux in the opposite sense, emf zero. Another quarter, edge-on again, maximum emf but now in the opposite direction.
 
-JONAH: So the emf goes positive, zero, negative, zero, positive. It's a sine wave. An alternating emf. And if the coil is connected to a circuit through slip rings, we get alternating current.
+LUCAS: So the emf goes positive, zero, negative, zero, positive. It's a sine wave. An alternating emf. And if the coil is connected to a circuit through slip rings, we get alternating current.
 
-MAYA: Here's the key graph relationship. Flux against time is a cosine curve. Emf is minus the gradient of flux linkage. So emf against time is a sine curve, a quarter cycle out of step with the flux.
+SOFIA: Here's the key graph relationship. Flux against time is a cosine curve. Emf is minus the gradient of flux linkage. So emf against time is a sine curve, a quarter cycle out of step with the flux.
 
-JONAH: Flux maximum where emf is zero. Flux zero where emf is maximum. If you remember one thing from today, remember that.
+LUCAS: Flux maximum where emf is zero. Flux zero where emf is maximum. If you remember one thing from today, remember that.
 
-MAYA: Now, the big exam question. What happens if you spin the coil faster? Say you double the rotation frequency.
+SOFIA: Now, the big exam question. What happens if you spin the coil faster? Say you double the rotation frequency.
 
-JONAH: Two things change, and students often only spot one.
+LUCAS: Two things change, and students often only spot one.
 
-MAYA: First, the frequency of the alternating emf doubles. One rotation gives one full cycle of emf. Twice as many rotations per second, twice as many cycles per second.
+SOFIA: First, the frequency of the alternating emf doubles. One rotation gives one full cycle of emf. Twice as many rotations per second, twice as many cycles per second.
 
-JONAH: Second, the peak emf doubles too. Because the flux goes through the same changes, but in half the time. Rate of change doubles, emf doubles.
+LUCAS: Second, the peak emf doubles too. Because the flux goes through the same changes, but in half the time. Rate of change doubles, emf doubles.
 
-MAYA: So on the graph, the new sine wave is twice as tall and squeezed to half the period. If an exam asks you to sketch the new emf on the same axes, both of those need to be visible.
+SOFIA: So on the graph, the new sine wave is twice as tall and squeezed to half the period. If an exam asks you to sketch the new emf on the same axes, both of those need to be visible.
 
-JONAH: That's why the lights on an old bicycle dynamo get brighter the faster you pedal.
+LUCAS: That's why the lights on an old bicycle dynamo get brighter the faster you pedal.
 
-MAYA: For those who like an equation: the emf from a coil rotating at angular speed omega can be written as N B A omega times sine omega t. So the peak is N B A omega. You won't necessarily be given that in the data booklet, but you can see it contains omega, which is why faster spinning means a taller peak.
+SOFIA: For those who like an equation: the emf from a coil rotating at angular speed omega can be written as N B A omega times sine omega t. So the peak is N B A omega. You won't necessarily be given that in the data booklet, but you can see it contains omega, which is why faster spinning means a taller peak.
 
-JONAH: Let's put numbers in for interest. A coil with one hundred turns, area zero point zero one square metres, in a field of zero point two tesla, spinning fifty times a second.
+LUCAS: Let's put numbers in for interest. A coil with one hundred turns, area zero point zero one square metres, in a field of zero point two tesla, spinning fifty times a second.
 
-MAYA: Omega is two pi times fifty, about three hundred and fourteen radians per second. N B A is one hundred times zero point two times zero point zero one, which is zero point two webers. Times three hundred and fourteen gives a peak emf of about sixty three volts.
+SOFIA: Omega is two pi times fifty, about three hundred and fourteen radians per second. N B A is one hundred times zero point two times zero point zero one, which is zero point two webers. Times three hundred and fourteen gives a peak emf of about sixty three volts.
 
-JONAH: How else could you increase the peak emf? More turns, a stronger magnet, a bigger coil. All of these increase the flux linkage that's being changed.
+LUCAS: How else could you increase the peak emf? More turns, a stronger magnet, a bigger coil. All of these increase the flux linkage that's being changed.
 
-MAYA: But notice, only spinning faster changes the frequency. More turns or a stronger magnet make the wave taller, but leave the period alone.
+SOFIA: But notice, only spinning faster changes the frequency. More turns or a stronger magnet make the wave taller, but leave the period alone.
 
-JONAH: Let's talk energy. When the generator is connected to a load and current flows, the current-carrying coil in the field experiences forces. By Lenz's law, these forces oppose the rotation.
+LUCAS: Let's talk energy. When the generator is connected to a load and current flows, the current-carrying coil in the field experiences forces. By Lenz's law, these forces oppose the rotation.
 
-MAYA: So the more current you draw, the harder it is to turn. You can feel this with a hand-cranked generator. Disconnect the bulb and it spins easily. Connect it and it suddenly fights you.
+SOFIA: So the more current you draw, the harder it is to turn. You can feel this with a hand-cranked generator. Disconnect the bulb and it spins easily. Connect it and it suddenly fights you.
 
-JONAH: That's why power stations burn more fuel when demand is high. More current means more opposing torque, means more steam needed to keep the turbines turning at the same rate.
+LUCAS: That's why power stations burn more fuel when demand is high. More current means more opposing torque, means more steam needed to keep the turbines turning at the same rate.
 
-MAYA: Misconceptions. Number one: "the emf is biggest when the coil faces the field because that's where the flux is biggest". No. The emf depends on the rate of change of flux, and that's zero there.
+SOFIA: Misconceptions. Number one: "the emf is biggest when the coil faces the field because that's where the flux is biggest". No. The emf depends on the rate of change of flux, and that's zero there.
 
-JONAH: Number two: "doubling the speed doubles the frequency but the peak stays the same". No, the peak doubles too.
+LUCAS: Number two: "doubling the speed doubles the frequency but the peak stays the same". No, the peak doubles too.
 
-MAYA: Number three: confusing the angle. When the plane of the coil is parallel to the field, the flux is zero and the emf is maximum.
+SOFIA: Number three: confusing the angle. When the plane of the coil is parallel to the field, the flux is zero and the emf is maximum.
 
-JONAH: Exam tip. For graph questions, draw flux and emf with a clear quarter-cycle shift. Label where the coil is perpendicular to the field and where it's parallel. And if you're asked to explain the shape of the emf graph, explicitly say "the emf is proportional to the rate of change of flux linkage, which is the gradient of the flux-time graph".
+LUCAS: Exam tip. For graph questions, draw flux and emf with a clear quarter-cycle shift. Label where the coil is perpendicular to the field and where it's parallel. And if you're asked to explain the shape of the emf graph, explicitly say "the emf is proportional to the rate of change of flux linkage, which is the gradient of the flux-time graph".
 
-MAYA: Recap. A rotating coil in a field gives a sinusoidal alternating emf. Emf is maximum when the coil's plane is parallel to the field, zero when perpendicular. Doubling the rotation speed doubles both the peak emf and the frequency. And drawing current makes the generator harder to turn, thanks to Lenz.
+SOFIA: Recap. A rotating coil in a field gives a sinusoidal alternating emf. Emf is maximum when the coil's plane is parallel to the field, zero when perpendicular. Doubling the rotation speed doubles both the peak emf and the frequency. And drawing current makes the generator harder to turn, thanks to Lenz.
 
-JONAH: Next time, our induction exam clinic.
+LUCAS: Next time, our induction exam clinic.

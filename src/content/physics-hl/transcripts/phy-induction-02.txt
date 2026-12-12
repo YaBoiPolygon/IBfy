@@ -1,59 +1,59 @@
-JONAH: Welcome back to IBfy. Last time, flux. Today, the law that turns flux into electricity. Faraday's law.
+LUCAS: Welcome back to IBfy. Last time, flux. Today, the law that turns flux into electricity. Faraday's law.
 
-MAYA: And there's a great story behind it. In the early eighteen hundreds, people knew that electric currents create magnetic fields. So Michael Faraday asked the obvious reverse question. Can a magnetic field create a current?
+SOFIA: And there's a great story behind it. In the early eighteen hundreds, people knew that electric currents create magnetic fields. So Michael Faraday asked the obvious reverse question. Can a magnetic field create a current?
 
-JONAH: And for years, the answer seemed to be no. He'd put a strong magnet next to a coil connected to a meter, and nothing happened.
+LUCAS: And for years, the answer seemed to be no. He'd put a strong magnet next to a coil connected to a meter, and nothing happened.
 
-MAYA: Until he noticed that the meter flicked at the exact moment he switched an electromagnet on or off. Not while it was on. Only while things were changing.
+SOFIA: Until he noticed that the meter flicked at the exact moment he switched an electromagnet on or off. Not while it was on. Only while things were changing.
 
-JONAH: That's the whole idea in one sentence. An emf is induced when the magnetic flux linked with a circuit changes. Steady flux, no emf. Changing flux, emf.
+LUCAS: That's the whole idea in one sentence. An emf is induced when the magnetic flux linked with a circuit changes. Steady flux, no emf. Changing flux, emf.
 
-MAYA: You can try this in a lab. Push a bar magnet into a coil connected to a sensitive ammeter. The needle flicks one way. Hold the magnet still inside the coil, needle sits at zero. Pull it out, needle flicks the other way.
+SOFIA: You can try this in a lab. Push a bar magnet into a coil connected to a sensitive ammeter. The needle flicks one way. Hold the magnet still inside the coil, needle sits at zero. Pull it out, needle flicks the other way.
 
-JONAH: And push it in faster, the needle flicks further. So the size of the emf depends on how fast the flux changes.
+LUCAS: And push it in faster, the needle flicks further. So the size of the emf depends on how fast the flux changes.
 
-MAYA: Which gives Faraday's law. The induced emf equals the rate of change of flux linkage. In the data booklet, it's written as epsilon equals minus N times delta phi over delta t.
+SOFIA: Which gives Faraday's law. The induced emf equals the rate of change of flux linkage. In the data booklet, it's written as epsilon equals minus N times delta phi over delta t.
 
-JONAH: Epsilon is the emf in volts. N is the number of turns. Delta phi over delta t is how fast the flux through one turn is changing, in webers per second.
+LUCAS: Epsilon is the emf in volts. N is the number of turns. Delta phi over delta t is how fast the flux through one turn is changing, in webers per second.
 
-MAYA: The minus sign is Lenz's law, which gets its own episode next time. For now, focus on the magnitude.
+SOFIA: The minus sign is Lenz's law, which gets its own episode next time. For now, focus on the magnitude.
 
-JONAH: Actually, here's a nice unit check. Webers per second. A weber is a tesla square metre. Work it through and webers per second come out as volts. So a flux changing at one weber per second induces one volt per turn.
+LUCAS: Actually, here's a nice unit check. Webers per second. A weber is a tesla square metre. Work it through and webers per second come out as volts. So a flux changing at one weber per second induces one volt per turn.
 
-MAYA: Let's think about what makes the emf big. More turns, since each turn contributes its own emf and they add up in series. A bigger change in flux, so a stronger magnet or a bigger coil. And a shorter time, so faster movement.
+SOFIA: Let's think about what makes the emf big. More turns, since each turn contributes its own emf and they add up in series. A bigger change in flux, so a stronger magnet or a bigger coil. And a shorter time, so faster movement.
 
-JONAH: It's a bit like the difference between walking and sprinting up a hill. Same height gained, but the sprint has a much bigger rate. Emf is about the rate.
+LUCAS: It's a bit like the difference between walking and sprinting up a hill. Same height gained, but the sprint has a much bigger rate. Emf is about the rate.
 
-MAYA: Worked example. A coil of two hundred turns, area zero point zero zero two five square metres, sits with its plane perpendicular to a magnetic field of zero point four zero tesla. The field is switched off, falling steadily to zero in fifty milliseconds. Find the average induced emf.
+SOFIA: Worked example. A coil of two hundred turns, area zero point zero zero two five square metres, sits with its plane perpendicular to a magnetic field of zero point four zero tesla. The field is switched off, falling steadily to zero in fifty milliseconds. Find the average induced emf.
 
-JONAH: Initial flux per turn is B times A, zero point four zero times zero point zero zero two five, which is one times ten to the minus three webers. Final flux is zero. So the change in flux per turn has magnitude one times ten to the minus three webers.
+LUCAS: Initial flux per turn is B times A, zero point four zero times zero point zero zero two five, which is one times ten to the minus three webers. Final flux is zero. So the change in flux per turn has magnitude one times ten to the minus three webers.
 
-MAYA: Time is fifty milliseconds, zero point zero five zero seconds.
+SOFIA: Time is fifty milliseconds, zero point zero five zero seconds.
 
-JONAH: So emf equals N delta phi over delta t, two hundred times one times ten to the minus three, divided by zero point zero five.
+LUCAS: So emf equals N delta phi over delta t, two hundred times one times ten to the minus three, divided by zero point zero five.
 
-MAYA: Two hundred times ten to the minus three is zero point two. Divided by zero point zero five is four. So four volts.
+SOFIA: Two hundred times ten to the minus three is zero point two. Divided by zero point zero five is four. So four volts.
 
-JONAH: And if the coil were part of a circuit with total resistance eight ohms, the induced current would be four over eight, half an amp, while the field is changing.
+LUCAS: And if the coil were part of a circuit with total resistance eight ohms, the induced current would be four over eight, half an amp, while the field is changing.
 
-MAYA: Now, a really important skill: graphs. If you're given a graph of flux linkage against time, the emf is the gradient. Steep gradient, big emf. Flat section, zero emf. Gradient going up, emf one sign. Gradient going down, emf the other sign.
+SOFIA: Now, a really important skill: graphs. If you're given a graph of flux linkage against time, the emf is the gradient. Steep gradient, big emf. Flat section, zero emf. Gradient going up, emf one sign. Gradient going down, emf the other sign.
 
-JONAH: So if flux rises steadily, stays constant, then falls back quickly, the emf graph is a block of one sign, then zero, then a taller block of the opposite sign.
+LUCAS: So if flux rises steadily, stays constant, then falls back quickly, the emf graph is a block of one sign, then zero, then a taller block of the opposite sign.
 
-MAYA: Taller, because falling quickly means a steeper gradient.
+SOFIA: Taller, because falling quickly means a steeper gradient.
 
-JONAH: And there's a subtle thing about the areas. The area under the emf-time graph equals the total change in flux linkage. So if the flux goes up and comes back down to where it started, the positive and negative areas are equal.
+LUCAS: And there's a subtle thing about the areas. The area under the emf-time graph equals the total change in flux linkage. So if the flux goes up and comes back down to where it started, the positive and negative areas are equal.
 
-MAYA: A misconception check. Lots of students think that if the flux is zero, the emf must be zero. Not true! The flux could be zero for an instant but changing very fast at that moment. Think of a rotating coil passing through the edge-on position. Flux zero, but emf at its maximum.
+SOFIA: A misconception check. Lots of students think that if the flux is zero, the emf must be zero. Not true! The flux could be zero for an instant but changing very fast at that moment. Think of a rotating coil passing through the edge-on position. Flux zero, but emf at its maximum.
 
-JONAH: And the reverse. When flux is at its maximum in a rotating coil, it's momentarily not changing, so the emf is zero. Peak flux, zero emf. That's the same relationship as displacement and velocity in simple harmonic motion.
+LUCAS: And the reverse. When flux is at its maximum in a rotating coil, it's momentarily not changing, so the emf is zero. Peak flux, zero emf. That's the same relationship as displacement and velocity in simple harmonic motion.
 
-MAYA: Another misconception: induction needs a complete circuit. It doesn't. An emf is induced even in an open coil or a lone rod. You only need a complete circuit for a current to flow.
+SOFIA: Another misconception: induction needs a complete circuit. It doesn't. An emf is induced even in an open coil or a lone rod. You only need a complete circuit for a current to flow.
 
-JONAH: Exam tip. In calculations, always find the change in flux first, as a separate line, with units. Then divide by time and multiply by N. Examiners award marks for the change in flux even if you slip up later.
+LUCAS: Exam tip. In calculations, always find the change in flux first, as a separate line, with units. Then divide by time and multiply by N. Examiners award marks for the change in flux even if you slip up later.
 
-MAYA: And read carefully whether the area is given for the whole coil or one turn, and whether the number of turns is mentioned. Forgetting N is probably the most common error on these questions.
+SOFIA: And read carefully whether the area is given for the whole coil or one turn, and whether the number of turns is mentioned. Forgetting N is probably the most common error on these questions.
 
-JONAH: Recap. Emf is induced when flux linkage changes. Epsilon equals minus N delta phi over delta t. Bigger and faster change, more turns, bigger emf. On a flux-time graph, emf is the gradient.
+LUCAS: Recap. Emf is induced when flux linkage changes. Epsilon equals minus N delta phi over delta t. Bigger and faster change, more turns, bigger emf. On a flux-time graph, emf is the gradient.
 
-MAYA: Next time, that mysterious minus sign. Lenz's law, and why nature always pushes back.
+SOFIA: Next time, that mysterious minus sign. Lenz's law, and why nature always pushes back.

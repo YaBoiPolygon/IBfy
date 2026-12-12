@@ -1,0 +1,34 @@
+LUCAS: Welcome to the Radioactivity Exam Clinic! Today we put every skill from E.3 through the exact Paper 2 problems examiners set—especially decay chains, continuous spectra explanations, and background-corrected half-life calculations.
+
+SOFIA: Let's kick off with the classic decay chain puzzle—like Q6 in our bank! Uranium-238, with A equals two hundred and thirty eight and Z equals ninety two, decays through a series of alpha and beta-minus decays all the way down to stable lead-206, A equals two hundred and six and Z equals eighty two. How many alpha decays and how many beta-minus decays happen along the way?
+
+LUCAS: Notice the golden rule for solving decay chains in ten seconds: solve ALPHA decays FIRST using nucleon number A! Why? Because beta-minus and beta-plus decays NEVER change A—ONLY alpha decay changes A, reducing it by four each time!
+
+SOFIA: Let's subtract A: two hundred and thirty eight minus two hundred and six equals thirty two! Divide thirty two by four per alpha: EIGHT alpha decays! Every single time, delta A divided by four nails the exact number of alphas!
+
+LUCAS: Now find the beta-minus count using proton number Z! Those eight alpha decays EACH carry away two protons, reducing Z by eight times two equals sixteen! Starting from ninety two, subtracting sixteen would leave Z equals ninety two minus sixteen, which equals seventy six!
+
+SOFIA: Check where we actually ended up: lead has Z equals eighty two! How did Z climb from seventy six up to eighty two? Each beta-minus decay increases Z by ONE without changing A! Eighty two minus seventy six equals SIX beta-minus decays!
+
+LUCAS: Double-check the totals backwards before moving on: A equals two hundred and thirty eight minus eight times four equals two hundred and six. Check! Z equals ninety two minus eight times two plus six times one equals eighty two. Check! Clean, fast, zero guesswork!
+
+SOFIA: Now let's check a follow-up question in that exact chain: thorium-234, with A equals two thirty four and Z equals ninety, decays to protactinium-234, A equals two thirty four and Z equals ninety one. Identify the decay and explain why the emitted electrons don't all have one fixed energy!
+
+LUCAS: A stays two thirty four, Z goes up by one from ninety to ninety one—clearly beta-minus decay! And for full marks on the continuous electron spectrum: write that although the total decay energy released is fixed, beta-minus is a three-body decay! That energy is shared in varying proportions between the electron, the electron antineutrino, and the tiny recoiling nucleus—so the electron can carry any kinetic energy from nearly zero up to a fixed maximum!
+
+SOFIA: Next up: half-life with background radiation! Suppose a Geiger counter near a sample records four hundred and eighty counts per minute at the start, and background count rate is measured separately as thirty counts per minute. Twelve hours later, the counter reads eighty six counts per minute. Determine the half-life!
+
+LUCAS: Step one: subtract thirty from BOTH readings! Start corrected rate: four hundred and eighty minus thirty equals four hundred and fifty counts per minute. Twelve hours later: eighty six minus thirty equals fifty six counts per minute.
+
+SOFIA: Step two: find the ratio! Fifty six divided by four hundred and fifty is roughly zero point one two four—almost exact one eighth! Since one half cubed equals one eighth, twelve hours equals THREE half-lives! Divide twelve hours by three: half-life T one-half equals four point zero hours!
+
+LUCAS: Wait—watch how deadly the common mistake is if you forget step one: eighty six over four hundred and eighty gives about zero point one eight, misleading you completely! Anytime the word "background" appears anywhere in a question, circle it immediately and subtract it from EVERY count rate in the table before doing anything else!
+
+SOFIA: Let's run one last rapid-fire wording check across Paper 1 and Paper 2 marks in E.3:
+- Alpha decay: helium-4 nucleus, A drops by four, Z drops by two, strongly ionising, stopped by paper or a few centimetres of air.
+- Beta-minus: neutron to proton inside the nucleus, emits electron plus antineutrino, Z increases by one, A unchanged, stopped by a few millimetres of aluminium.
+- Beta-plus: proton to neutron, emits positron plus neutrino, Z decreases by one.
+- Gamma: photon from nuclear de-excitation, zero change to A or Z, weakly ionising, exponentially attenuated by thick lead or concrete.
+- Half-life predictability: each nucleus has a constant decay probability per unit time; random individually, predictable statistically because a sample contains huge numbers of nuclei (over ten to the fifteen).
+
+LUCAS: Nail those equations, check background, and count alpha hops before beta hops—you're completely ready for the radioactive decay question bank! Next topic: Nuclear Fission and Reactors!

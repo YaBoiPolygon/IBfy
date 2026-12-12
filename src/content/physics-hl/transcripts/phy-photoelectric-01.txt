@@ -1,59 +1,59 @@
-JONAH: Welcome to IBfy. Today, the experiment that won Albert Einstein his Nobel Prize. Not relativity, by the way. This one. The photoelectric effect.
+LUCAS: Welcome to IBfy. Today, the experiment that won Albert Einstein his Nobel Prize. Not relativity, by the way. This one. The photoelectric effect.
 
-MAYA: The basic observation is simple. Shine light on a clean metal surface, and sometimes electrons get knocked out. Light goes in, electrons come out. Those electrons are called photoelectrons.
+SOFIA: The basic observation is simple. Shine light on a clean metal surface, and sometimes electrons get knocked out. Light goes in, electrons come out. Those electrons are called photoelectrons.
 
-JONAH: You can see it with a classic demo. Take a negatively charged zinc plate on top of a gold-leaf electroscope. The gold leaf sticks out, because it's charged. Now shine ultraviolet light on the zinc.
+LUCAS: You can see it with a classic demo. Take a negatively charged zinc plate on top of a gold-leaf electroscope. The gold leaf sticks out, because it's charged. Now shine ultraviolet light on the zinc.
 
-MAYA: The leaf collapses. The UV light knocks electrons off the zinc, so it loses its negative charge.
+SOFIA: The leaf collapses. The UV light knocks electrons off the zinc, so it loses its negative charge.
 
-JONAH: Now here's the strange part. Swap the UV lamp for a really bright visible lamp. A powerful one. Much more energy hitting the plate every second.
+LUCAS: Now here's the strange part. Swap the UV lamp for a really bright visible lamp. A powerful one. Much more energy hitting the plate every second.
 
-MAYA: Nothing happens. The leaf stays up. No electrons are emitted. No matter how bright the visible light, no matter how long you wait.
+SOFIA: Nothing happens. The leaf stays up. No electrons are emitted. No matter how bright the visible light, no matter how long you wait.
 
-JONAH: That should feel weird. A brighter lamp delivers more energy. Why can't it do what a dim UV lamp can?
+LUCAS: That should feel weird. A brighter lamp delivers more energy. Why can't it do what a dim UV lamp can?
 
-MAYA: Let's lay out all the experimental observations, because they're each a clue. Observation one: there's a threshold frequency. Below a certain frequency of light, no electrons are emitted at all, however intense the light. The threshold depends on the metal.
+SOFIA: Let's lay out all the experimental observations, because they're each a clue. Observation one: there's a threshold frequency. Below a certain frequency of light, no electrons are emitted at all, however intense the light. The threshold depends on the metal.
 
-JONAH: Observation two: above the threshold, electrons come out with a range of kinetic energies, up to a maximum. And that maximum kinetic energy depends on the frequency of the light, not its intensity. Higher frequency, faster electrons.
+LUCAS: Observation two: above the threshold, electrons come out with a range of kinetic energies, up to a maximum. And that maximum kinetic energy depends on the frequency of the light, not its intensity. Higher frequency, faster electrons.
 
-MAYA: Observation three: making the light more intense, above the threshold, increases the number of electrons emitted per second, but doesn't make them any faster.
+SOFIA: Observation three: making the light more intense, above the threshold, increases the number of electrons emitted per second, but doesn't make them any faster.
 
-JONAH: Observation four: emission is instantaneous. Even with very dim light, as long as it's above the threshold frequency, electrons start coming out with no measurable delay.
+LUCAS: Observation four: emission is instantaneous. Even with very dim light, as long as it's above the threshold frequency, electrons start coming out with no measurable delay.
 
-MAYA: Now, why did these break physics in nineteen hundred? Because at the time, light was firmly understood as a wave. And the wave model makes clear predictions.
+SOFIA: Now, why did these break physics in nineteen hundred? Because at the time, light was firmly understood as a wave. And the wave model makes clear predictions.
 
-JONAH: Wave prediction one: energy in a wave depends on its intensity, its amplitude. So brighter light should give electrons more energy, and make them faster. Wrong. Experiment says brightness doesn't change the maximum speed.
+LUCAS: Wave prediction one: energy in a wave depends on its intensity, its amplitude. So brighter light should give electrons more energy, and make them faster. Wrong. Experiment says brightness doesn't change the maximum speed.
 
-MAYA: Wave prediction two: any frequency should work, if the light is bright enough or you wait long enough. The electrons would just gradually soak up energy until they had enough to escape. Wrong. Below the threshold, nothing ever happens.
+SOFIA: Wave prediction two: any frequency should work, if the light is bright enough or you wait long enough. The electrons would just gradually soak up energy until they had enough to escape. Wrong. Below the threshold, nothing ever happens.
 
-JONAH: Wave prediction three: with very dim light, it should take time for an electron to build up enough energy. Calculations suggested minutes or even longer. Wrong. Emission is instant.
+LUCAS: Wave prediction three: with very dim light, it should take time for an electron to build up enough energy. Calculations suggested minutes or even longer. Wrong. Emission is instant.
 
-MAYA: So the wave model fails on every count. In nineteen oh five, Einstein proposed something radical. Light comes in packets. Little bundles of energy, which we now call photons.
+SOFIA: So the wave model fails on every count. In nineteen oh five, Einstein proposed something radical. Light comes in packets. Little bundles of energy, which we now call photons.
 
-JONAH: And each photon has energy E equals h f. Planck's constant times the frequency. Planck's constant is six point six three times ten to the minus thirty four joule seconds.
+LUCAS: And each photon has energy E equals h f. Planck's constant times the frequency. Planck's constant is six point six three times ten to the minus thirty four joule seconds.
 
-MAYA: The key idea is that each photon interacts with one electron, and gives it all its energy, in one go. One photon, one electron, all or nothing.
+SOFIA: The key idea is that each photon interacts with one electron, and gives it all its energy, in one go. One photon, one electron, all or nothing.
 
-JONAH: I like the coconut shy analogy. Imagine the electrons are coconuts sitting on posts, and you need to hit them hard enough to knock them off. Throwing ping pong balls is like low-frequency light. Each ball doesn't have enough energy. Throw a million ping pong balls a second and you still won't knock a single coconut off.
+LUCAS: I like the coconut shy analogy. Imagine the electrons are coconuts sitting on posts, and you need to hit them hard enough to knock them off. Throwing ping pong balls is like low-frequency light. Each ball doesn't have enough energy. Throw a million ping pong balls a second and you still won't knock a single coconut off.
 
-MAYA: But throw one cricket ball, high frequency, and off goes a coconut straight away. That's the threshold.
+SOFIA: But throw one cricket ball, high frequency, and off goes a coconut straight away. That's the threshold.
 
-JONAH: And throwing more cricket balls per second, higher intensity, knocks off more coconuts per second. But each coconut flies off at about the same speed, because each was hit by the same kind of ball.
+LUCAS: And throwing more cricket balls per second, higher intensity, knocks off more coconuts per second. But each coconut flies off at about the same speed, because each was hit by the same kind of ball.
 
-MAYA: Which explains every observation. Threshold frequency: one photon must have enough energy to free one electron. Max kinetic energy depends on frequency: because photon energy is h f. Intensity changes the number of electrons: more photons, more collisions. And no delay: each electron gets its energy in a single, instant hit.
+SOFIA: Which explains every observation. Threshold frequency: one photon must have enough energy to free one electron. Max kinetic energy depends on frequency: because photon energy is h f. Intensity changes the number of electrons: more photons, more collisions. And no delay: each electron gets its energy in a single, instant hit.
 
-JONAH: The minimum energy needed to free an electron from the surface is called the work function, written with the Greek letter phi. Different metals have different work functions, a few electronvolts typically.
+LUCAS: The minimum energy needed to free an electron from the surface is called the work function, written with the Greek letter phi. Different metals have different work functions, a few electronvolts typically.
 
-MAYA: Quick worked example. Caesium has a work function of about two point one electronvolts. Will red light of wavelength seven hundred nanometres eject electrons?
+SOFIA: Quick worked example. Caesium has a work function of about two point one electronvolts. Will red light of wavelength seven hundred nanometres eject electrons?
 
-JONAH: Photon energy is h c over lambda. Six point six three times ten to the minus thirty four times three times ten to the eight, divided by seven hundred times ten to the minus nine. That's about two point eight four times ten to the minus nineteen joules.
+LUCAS: Photon energy is h c over lambda. Six point six three times ten to the minus thirty four times three times ten to the eight, divided by seven hundred times ten to the minus nine. That's about two point eight four times ten to the minus nineteen joules.
 
-MAYA: Divide by one point six times ten to the minus nineteen to get electronvolts. About one point seven eight electronvolts. Less than two point one. So no, red light won't work, however bright it is.
+SOFIA: Divide by one point six times ten to the minus nineteen to get electronvolts. About one point seven eight electronvolts. Less than two point one. So no, red light won't work, however bright it is.
 
-JONAH: Misconceptions. One: thinking brighter light gives faster electrons. It gives more electrons, not faster ones. Two: thinking low-frequency light will work eventually. It won't, ever. Three: thinking one photon can share its energy among several electrons, or several photons can combine on one electron. In this model, it's one to one.
+LUCAS: Misconceptions. One: thinking brighter light gives faster electrons. It gives more electrons, not faster ones. Two: thinking low-frequency light will work eventually. It won't, ever. Three: thinking one photon can share its energy among several electrons, or several photons can combine on one electron. In this model, it's one to one.
 
-MAYA: Exam tip. When asked to explain why the photoelectric effect supports the photon model, pick one observation, say what the wave model predicts, and say what actually happens and how photons explain it. Prediction, observation, explanation. That three-step structure is exactly what markschemes reward.
+SOFIA: Exam tip. When asked to explain why the photoelectric effect supports the photon model, pick one observation, say what the wave model predicts, and say what actually happens and how photons explain it. Prediction, observation, explanation. That three-step structure is exactly what markschemes reward.
 
-JONAH: Recap. Light can eject electrons from metals. There's a threshold frequency, max kinetic energy depends on frequency, intensity changes the number of electrons, and there's no delay. Waves can't explain this. Photons with E equals h f, interacting one to one with electrons, can.
+LUCAS: Recap. Light can eject electrons from metals. There's a threshold frequency, max kinetic energy depends on frequency, intensity changes the number of electrons, and there's no delay. Waves can't explain this. Photons with E equals h f, interacting one to one with electrons, can.
 
-MAYA: Next episode, Einstein's equation, and putting numbers on all of this.
+SOFIA: Next episode, Einstein's equation, and putting numbers on all of this.

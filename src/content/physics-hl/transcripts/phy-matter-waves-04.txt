@@ -1,0 +1,37 @@
+SOFIA: Welcome to the exam workout for Matter Waves and Compton Scattering! Today we tie E.2 wave-particle duality together by comparing speeds, voltages, and particle masses across the exact multi-part calculations you'll face on Paper 2.
+
+LUCAS: Let's tackle the classic comparison trap first, because Paper 1 and Paper 2 love swapping protons and electrons! Suppose electrons accelerated through three point zero kilovolts give a diffraction pattern, and then we replace the beam with PROTONS that have the EXACT SAME KINETIC ENERGY as those electrons. What is the ratio lambda of electron divided by lambda of proton?
+
+SOFIA: Stop and resist the instinct to just use proton mass over electron mass! Let's write out the exact dependence when kinetic energy E K is fixed! Remember momentum p equals square root of two m E K!
+
+LUCAS: Plug p equals root two m E K into de Broglie's formula lambda equals h over p: lambda equals h over root two m E K! When E K is the SAME for both particles, wavelength lambda is proportional to one over the SQUARE ROOT of mass—not one over m!
+
+SOFIA: Careful with the fraction upside down too! Since lambda is proportional to one over root m, lambda electron divided by lambda proton equals the SQUARE ROOT of m proton divided by m electron!
+
+LUCAS: Let's calculate it! Proton mass is one point six seven three times ten to the minus twenty seven kilograms; electron mass is nine point one one times ten to the minus thirty one kilograms. Divide them: the proton is about one thousand eight hundred and thirty six times heavier than the electron.
+
+SOFIA: Now take the square root of one thousand eight hundred and thirty six! What do we get? About FORTY THREE! So at the same kinetic energy, the electron's wavelength is about forty three times LONGER than the proton's wavelength!
+
+LUCAS: Now contrast that! What if the question instead said: an electron and a proton travel at the EXACT SAME SPEED v?
+
+SOFIA: At equal speed, p equals m v, so lambda equals h over m v is inversely proportional to m itself—no square root! Then lambda electron over lambda proton would equal m proton over m electron, roughly one thousand eight hundred and thirty six! Always check whether a problem fixes speed, momentum, kinetic energy, or accelerating voltage before comparing two particles!
+
+LUCAS: Speaking of fixed accelerating voltage V: suppose an electron and an alpha particle are both accelerated from rest through the same potential difference V. Now kinetic energy equals q V—remember an alpha has charge two e AND mass around four u, roughly seven thousand three hundred electron masses! So for voltage comparisons, always write p equals root two m q V and check BOTH m and q inside the root!
+
+SOFIA: Let's test another quick non-relativistic speed scaling check: suppose a beam electron's speed is DOUBLED. What happens to its de Broglie wavelength? Doubling v doubles momentum p equals m v, so lambda equals h over p HALVES! What if instead its kinetic energy E K is QUADRUPLED?
+
+LUCAS: Kinetic energy goes as v squared, so quadrupling kinetic energy only DOUBLES speed and momentum—meaning lambda again HALVES! Keep p equals root two m E K right at the top of your working page and scaling questions become effortless!
+
+SOFIA: Next, let's check our Compton scattering versus Photoelectric versus Electron Diffraction summary table, because Paper 1 loves "which phenomenon demonstrates which property?" questions!
+
+LUCAS: Phenomenon one: Photoelectric effect—instant emission above a threshold frequency, E max equals h f minus phi. Proves the PARTICLE (photon) nature of light, specifically discrete energy packets E equals h f.
+
+SOFIA: Phenomenon two: Compton scattering—X-rays increasing in wavelength when bouncing off electrons, delta lambda equals h over m e c times one minus cos theta. Proves the PARTICLE nature of light AND specifically that photons carry MOMENTUM p equals h over lambda, obeying energy and momentum conservation in collisions!
+
+LUCAS: Phenomenon three: Electron diffraction through thin graphite—concentric interference rings satisfying lambda equals d sin theta, shrinking when accelerating voltage rises. Proves the WAVE nature of matter, matching de Broglie's lambda equals h over p!
+
+SOFIA: Phenomenon four: Line emission and absorption spectra—discrete wavelengths from electron jumps. Shows atomic energy levels are QUANTISED and links photon energy delta E equals h f!
+
+LUCAS: Quick calculation habit check before ending E.2: check units on h (six point six three times ten to the minus thirty four joule seconds), electron mass (nine point one one times ten to the minus thirty one kg), proton mass (one point six seven three times ten to the minus twenty seven kg), and always convert kilovolts to volts and megaelectronvolts or eV to joules BEFORE taking square roots!
+
+SOFIA: Review: p equals root two m E K equals root two m q V, at fixed kinetic energy lambda goes as one over root m so electron to proton ratio is forty three, Compton scattering proves photon momentum, and graphite rings prove matter waves. Next stop: Radioactive Decay in E.3!

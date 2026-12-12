@@ -1,0 +1,49 @@
+SOFIA: Welcome back. We just saw that a charge moving perpendicular to a uniform magnetic field curves into a circle at constant speed. Now let's do the maths of that circle.
+
+LUCAS: Whenever something moves in uniform circular motion, the net force towards the centre equals m v squared over r. Here, the magnetic force q v B is that centripetal force.
+
+SOFIA: So set them equal: q v B equals m v squared over r. Notice there's a v on both sides. Cancel one v, rearrange for the radius r, and we get one of the most useful equations in particle physics: r equals m v over q B.
+
+LUCAS: Let's pause and read what r equals m v over q B is telling us physically, because examiners love "explain why the radius changes" questions.
+
+SOFIA: First, momentum m v is on top. Higher mass or higher speed means more inertia, harder to turn, so a larger circle. Second, q and B are on the bottom. Stronger magnetic field or larger charge means a stronger inward force, pulling it into a tighter, smaller circle.
+
+LUCAS: Let's finish the proton calculation from the last episode. Our proton moved at two point zero times ten to the six metres per second perpendicular to a zero point five zero tesla field. What's the radius of its circle?
+
+SOFIA: r equals m v over q B. Proton mass is one point six seven three times ten to the minus twenty seven kilograms. Times two point zero times ten to the six gives three point three five times ten to the minus twenty one. Divide by q B, which is one point six zero times ten to the minus nineteen times zero point five zero, or eight point zero times ten to the minus twenty.
+
+LUCAS: Three point three five times ten to the minus twenty one divided by eight point zero times ten to the minus twenty works out to zero point zero four two metres—just over four centimetres.
+
+SOFIA: Now watch what happens when we calculate the period T, the time for one complete circle. Period is circumference divided by speed: T equals two pi r over v.
+
+LUCAS: Substitute our formula for r, m v over q B, right into two pi r over v. The v in the numerator and the v in the denominator cancel completely! We're left with T equals two pi m over q B.
+
+SOFIA: Look at what disappeared: speed v and radius r are both gone! Faster particles travel in bigger circles, and the extra distance around the bigger circle exactly cancels their higher speed.
+
+LUCAS: So every proton in the same uniform magnetic field takes the exact same time to complete one loop, regardless of how fast it's moving! For our proton in zero point five zero tesla, two pi times one point six seven three times ten to the minus twenty seven divided by eight point zero times ten to the minus twenty gives one point three times ten to the minus seven seconds. And frequency f equals q B over two pi m—that's the cyclotron frequency.
+
+SOFIA: Now let's connect this to how a mass spectrometer sorts atoms and isotopes by mass. First, ions of charge q and mass m are accelerated from rest through a known electric potential difference V.
+
+LUCAS: From episode one, the kinetic energy gained equals q V. So one half m v squared equals q V, which gives speed v equals the square root of two q V over m.
+
+SOFIA: Watch what happens when we plug that speed into r equals m v over q B. Bring m inside the square root as m squared, bring q inside as q squared, cancel one m and one q, and we get: r equals one over B times the square root of two m V over q.
+
+LUCAS: Notice that's a classic "show that" derivation in Paper 2! You don't even have to memorise it—just write two lines: q V equals one half m v squared, and q v B equals m v squared over r, then combine them.
+
+SOFIA: And look at what that result lets us do. Suppose singly charged neon-20 and neon-22 ions are both accelerated through two point zero kilovolts and then enter a zero point two five tesla field. Both have the same charge plus e, the same V, and the same B. Only mass differs!
+
+LUCAS: Let's run the numbers. For neon-20, mass is twenty atomic mass units: twenty times one point six six one times ten to the minus twenty seven, which is three point three two times ten to the minus twenty six kilograms. Plugging into v equals root two q V over m gives about one point three nine times ten to the five metres per second.
+
+SOFIA: And then radius r for neon-20 is m v over q B, or using our combined formula, zero point one one five three metres—about eleven point five centimetres. For neon-22, everything else is identical, so r just scales by the square root of twenty two over twenty, giving zero point one two zero nine metres.
+
+LUCAS: Now here's the classic Paper 2 trap! If the ions travel through a semicircle and hit a flat photographic plate or detector, how far apart are the two spots on the detector?
+
+SOFIA: Careful! Each ion enters at one edge and exits one full diameter away—that's two r, not one r! So the separation on the detector isn't r twenty two minus r twenty. It's two times r twenty two minus two times r twenty!
+
+LUCAS: Two times zero point one two zero nine minus zero point one one five three is two times zero point zero zero five six, which is zero point zero one one metres—eleven millimetres, not five point six millimetres! Always check whether the question asks for radius difference or detector spot separation after a semicircle.
+
+SOFIA: Exam tip: whenever an ion runs through an accelerating voltage V then enters a magnetic field B, write out q V equals one half m v squared and q v B equals m v squared over r explicitly before substituting numbers—those two lines usually grab the first three or four marks even before touching your calculator.
+
+LUCAS: Recap: r equals m v over q B, period T equals two pi m over q B independent of speed, and after accelerating through voltage V, radius is one over B root two m V over q—and remember a semicircle lands at two r!
+
+SOFIA: Next episode: combining electric and magnetic fields at the same time to build a velocity selector.

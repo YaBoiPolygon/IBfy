@@ -1,0 +1,31 @@
+LUCAS: Last episode, one neutron split one uranium-235 nucleus, releasing about two hundred MeV—plus two or three fresh neutrons! Today we see how that turns into a self-sustaining chain reaction.
+
+SOFIA: Think about those two or three neutrons flying out of a fission reaction. Suppose every time a uranium-235 nucleus splits, it produces two point five neutrons on average, and at least ONE of them goes on to hit another uranium-235 nucleus and trigger another fission!
+
+LUCAS: Wait—why wouldn't ALL two or three neutrons hit another uranium nucleus? Two big obstacles! Obstacle one: a free neutron can shoot straight out through the surface of the uranium block and escape into the surrounding room without hitting anything!
+
+SOFIA: Obstacle two: natural uranium is over ninety nine percent uranium-238, and only zero point seven percent uranium-235! Uranium-238 loves absorbing fast neutrons WITHOUT splitting! So neutrons can get swallowed up by uranium-238 or impurities instead of causing fission.
+
+LUCAS: Let's trace what happens depending on the average number of NEXT-generation fissions triggered per fission—often called the reproduction factor, k!
+
+SOFIA: If on average FEWER than one neutron per fission triggers another fission, k is less than one: the reaction is SUBCRITICAL and quickly fizzles out.
+
+LUCAS: If EXACTLY ONE neutron per fission goes on to cause one more fission, k equals one: the reaction is CRITICAL, steady, and controlled! Power output stays constant—that's the exact goal inside every nuclear power station!
+
+SOFIA: And if MORE than one neutron per fission triggers another fission, k is greater than one: the reaction is SUPERCRITICAL, growing exponentially—two, four, eight, sixteen, a billion fissions in microseconds! Left unchecked, that's a nuclear explosion.
+
+LUCAS: That brings us straight to a huge exam definition: CRITICAL MASS! What is the critical mass of a fissile material?
+
+SOFIA: Critical mass is the MINIMUM mass of fissile material required to sustain a self-sustaining chain reaction! Why does size and mass matter so much?
+
+LUCAS: Geometry! Surface area versus volume! Fissions happen throughout the VOLUME of the uranium sphere (proportional to radius cubed), while neutrons escape out through the SURFACE AREA (proportional to radius squared).
+
+SOFIA: Make the lump of uranium too small, and its surface-area-to-volume ratio is HUGE—almost every neutron leaks out the surface before meeting another uranium-235 nucleus! Grow the lump larger, and volume grows faster than surface area—fewer neutrons escape per fission, until you hit critical mass where at least one neutron per fission stays inside to keep the chain going!
+
+LUCAS: Notice how shape affects critical mass too! Flatten the same mass of uranium into a thin pancake, and its huge surface area lets neutrons leak out—subcritical! Crush it into a tight sphere, minimum surface area for that volume, and suddenly it goes critical! Wrapping the core in a neutron reflector like beryllium or steel bounces escaping neutrons back inside, lowering critical mass even further!
+
+SOFIA: Why can't a nuclear power plant explode like an atomic bomb? Two crystal-clear reasons examiners love: fuel enrichment and geometry! Reactor fuel is typically enriched to only about three to five percent uranium-235—most of it is uranium-238, whereas weapons-grade uranium is over ninety percent U-235! Also, reactor fuel sits in spaced rods mixed with moderator and control rods, never compressed together in a tight prompt-critical sphere.
+
+LUCAS: Common IB check: how does a reactor hold steady power? Insert or withdraw neutron-absorbing control rods just enough so that on average, EXACTLY ONE neutron per fission causes another fission!
+
+SOFIA: Recap: fission releases ~2.5 neutrons; sustained steady power needs exactly one neutron per fission causing the next; and critical mass is the minimum mass (set by surface-area-to-volume neutron leakage) needed for a self-sustaining chain reaction. Next up: inside the reactor—moderator, control rods, coolant, and shielding!

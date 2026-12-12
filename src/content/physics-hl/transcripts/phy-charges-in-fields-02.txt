@@ -1,0 +1,53 @@
+LUCAS: Last episode, a uniform electric field pushed a charge with a constant force in one fixed direction. That gave us straight lines and parabolas. Now we switch on a magnetic field, and the rules change completely.
+
+SOFIA: Because the magnetic force on a moving charge doesn't push along the field. It pushes sideways, perpendicular to both the field and the velocity.
+
+LUCAS: Here is the formula straight from the data booklet: F equals q v B sin theta. q is the magnitude of the charge in coulombs, v is the speed in metres per second, B is the magnetic flux density in tesla, and theta is the angle between the velocity vector and the magnetic field lines.
+
+SOFIA: Let's check the special angles right away, because multiple choice questions love them. What happens if an electron is fired straight along the magnetic field lines, parallel to B?
+
+LUCAS: Theta is zero degrees. Sin zero is zero. So the magnetic force is zero. The electron doesn't bend, doesn't speed up, doesn't slow down. It just cruises straight along at constant velocity.
+
+SOFIA: Same if it moves directly opposite to the field lines, theta equals one hundred and eighty degrees. Sin one eighty is also zero, so still zero force. Zero force also if the charge is stationary, because v is zero. A magnetic field ignores charges that aren't moving.
+
+LUCAS: Now turn the particle perpendicular to the field, so theta is ninety degrees. Sin ninety is one, giving the maximum magnetic force, F equals q v B.
+
+SOFIA: And here's the crucial insight that unlocks almost every conceptual question in this topic. At every single instant, the magnetic force is at ninety degrees to the particle's velocity.
+
+LUCAS: Wait—think about what a force perpendicular to velocity does. Does it change the particle's speed?
+
+SOFIA: Not at all! Work done is force times distance moved in the direction of the force, F s cos ninety, which is zero. The magnetic force does zero work on the charge.
+
+LUCAS: Zero work means no change in kinetic energy, so the speed stays completely constant. All the force does is pull the velocity vector sideways, curving the path.
+
+SOFIA: And a force of constant magnitude that is always perpendicular to velocity and constant speed—that's the exact condition for uniform circular motion!
+
+LUCAS: Exactly. Unlike an electric field, which speeds particles up and sends them along parabolas, a uniform magnetic field at right angles to the motion bends them into a circle at constant speed.
+
+SOFIA: Now let's nail the direction rule, because losing a mark on left versus right is painful. For current in a wire or a moving positive charge, we use Fleming's left-hand rule, or your preferred right-hand palm rule—whichever you never muddle up.
+
+LUCAS: With Fleming's left-hand rule: first finger points along the magnetic field B, from North to South. Second finger points along conventional current I, which is the direction a positive charge moves. Then your thumb shows the direction of the magnetic force F.
+
+SOFIA: Now the number one IB trap. What if the particle is an electron, or any negative charge?
+
+LUCAS: Conventional current is the flow of positive charge. An electron moving to the right is equivalent to positive charge flowing to the left. So point your second finger opposite to the electron's velocity, or do the rule with the velocity direction and flip your final answer to the opposite direction. Either way, negative charges curve the exact opposite way to positive charges!
+
+SOFIA: Let's practise one out loud. Suppose a uniform magnetic field points into the page, shown by crosses. A proton enters from the left, moving to the right. Which way is the force at the moment it enters?
+
+LUCAS: First finger into the page. Second finger to the right, because a proton is positive. Your thumb points straight up the page. So the proton curves upwards into an anticlockwise circle.
+
+SOFIA: Now shoot an electron in from the left, also moving to the right, into that same into-the-page field.
+
+LUCAS: Point second finger to the left, opposite to the electron's motion, while first finger stays into the page. Thumb points down the page. The electron curves downwards into a clockwise circle.
+
+SOFIA: Let's run a quick calculation so the numbers feel concrete. Take a proton moving at two point zero times ten to the six metres per second at right angles to a zero point five zero tesla magnetic field. What's the force on it?
+
+LUCAS: F equals q v B. Charge on a proton is one point six zero times ten to the minus nineteen coulombs. Multiply by two point zero times ten to the six, then by zero point five zero. Two times a half is one, so we simply get one point six times ten to the minus thirteen newtons.
+
+SOFIA: Tiny in everyday terms, massive compared to the proton's tiny mass of one point six seven times ten to the minus twenty seven kilograms. That gives an acceleration near ten to the fourteen metres per second squared—once again, gravity is completely negligible.
+
+LUCAS: Quick misconceptions check. One: thinking the magnetic field speeds the particle up. Never—magnetic force does zero work and keeps speed and kinetic energy constant. Two: forgetting theta in F equals q v B sin theta when the motion isn't perpendicular to the field. Three: using the proton direction for an electron. Always check the sign of the charge before pointing your fingers.
+
+SOFIA: Recap: F equals q v B sin theta, perpendicular to both v and B. Parallel motion gives zero force. Perpendicular motion makes the force do zero work, keeping speed constant and curving the charge into a circle. Always flip the direction for negative charges.
+
+LUCAS: Next up, we put circular motion and q v B together to calculate the radius, the orbit period, and how mass spectrometers weigh individual atoms.

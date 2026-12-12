@@ -1,0 +1,33 @@
+SOFIA: Welcome back to Radioactive Decay. Today we take our alpha, beta and gamma emissions into the lab to see how far they travel, how we shield against them, and how to handle background radiation on every Geiger counter question.
+
+LUCAS: Let's tie ionising power directly to penetration, because once you grasp that link you never have to memorise the table blindly. Every time a nuclear particle rips an electron off an air or plastic molecule—ionising it—it pays a tiny bit of its kinetic energy!
+
+SOFIA: Start with ALPHA particles—helium-4 nuclei. Massive (four nucleons), slow-moving, and carrying a double positive charge, plus two e! As an alpha ploughs through air or paper, its electric field grabs electrons from virtually EVERY atom it passes!
+
+LUCAS: Result: alpha is STRONGLY ionising—tens of thousands of ion pairs per centimetre—so it dumps ALL its energy over a tiny distance! That's why alpha is the LEAST penetrating: stopped completely by a single sheet of paper, dead skin, or just three to five centimetres of air!
+
+SOFIA: Next, BETA particles—fast electrons or positrons. Roughly seven thousand times lighter than an alpha, much faster, and only singly charged (magnitude one e). They weave past far more atoms between collisions, so they are MODERATELY ionising and moderately penetrating: paper lets them right through, and it takes a few millimetres of aluminium (about three to five mm) to stop them!
+
+LUCAS: Wait—quick safety note on beta-plus! Once a positron slows down and meets an ordinary electron, they annihilate each other, turning their mass into two five hundred and eleven kiloelectronvolt gamma photons shooting off in opposite directions!
+
+SOFIA: Finally, GAMMA rays—high-energy, uncharged photons travelling at the speed of light. Because they have ZERO charge and zero mass, they rarely interact with atoms directly. They are WEAKLY ionising and HIGHLY penetrating!
+
+LUCAS: Notice carefully: unlike alpha and beta, which have a definite maximum stopping range, gamma intensity drops exponentially—so even thick lead or metres of concrete only REDUCE gamma radiation, never strictly stopping every single photon to exact zero! On Paper 1 absorber tests: stopped by paper means alpha; passes through paper and stopped by a few millimetres of aluminium means beta; passes right through aluminium and only reduced by thick lead means gamma!
+
+SOFIA: Wait: how do examiners ask about biological hazard? Remember inside versus outside the body! Outside the body, an alpha source held a few centimetres away or behind skin can't penetrate your outer dead layer of skin—gamma is much harder to shield outside!
+
+LUCAS: Flip it: swallow or breathe in an alpha emitter like polonium or radon gas, and there's NO skin barrier! Because alpha is super-strongly ionising, it dumps ALL of its megaelectronvolts into one tiny cluster of living cells, shredding DNA and making alpha the MOST dangerous inside the body!
+
+SOFIA: Now let's move to the Geiger-Müller tube—the clicking detector you use in practicals and Paper 2 questions—and the number one measurement rule: ALWAYS subtract background radiation!
+
+LUCAS: Why is a Geiger counter clicking around twenty or thirty times a minute even with NO radioactive sample on the table? Because we live in a naturally slightly radioactive world! Cosmic rays from space, radon gas seeping from rocks and soil, radioactive potassium-40 and carbon-14 inside living tissue, building materials like granite, plus tiny traces from medical and industrial sources!
+
+SOFIA: Suppose a Geiger counter placed near a radioactive source reads four hundred and eighty counts per minute at the start, and thirty counts per minute when the source is removed across the room—that thirty counts per minute is the background count rate!
+
+LUCAS: Wait: how do we use that? NEVER apply half-life halving directly to the raw total count rate of four hundred and eighty! Background radiation doesn't decay away with your sample—it stays constant at thirty counts per minute!
+
+SOFIA: Always compute the CORRECTED count rate FIRST by subtracting background! Initially: four hundred and eighty minus thirty equals four hundred and fifty counts per minute from the sample itself. Twelve hours later, suppose the counter reads eighty six counts per minute. Corrected count rate: eighty six minus thirty equals fifty six counts per minute!
+
+LUCAS: Now compare fifty six with four hundred and fifty! Four hundred and fifty halved once is two hundred and twenty five; halved twice is one hundred and twelve point five; halved three times is fifty six point two five! Notice that without subtracting background, dividing eighty six into four hundred and eighty gave five point six—not an integer power of two, throwing off your half-life completely!
+
+SOFIA: Recap: alpha is strongly ionising and stopped by paper; beta is moderate and stopped by a few mm of aluminium; gamma is weakly ionising and reduced by thick lead or concrete. And ALWAYS subtract background count rate before comparing or graphing decays! Next episode: mastering half-life and decay curves!

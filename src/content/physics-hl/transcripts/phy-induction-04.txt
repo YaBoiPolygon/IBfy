@@ -1,65 +1,65 @@
-JONAH: Welcome back to IBfy. Today in our induction series, the moving conductor. A rod sliding through a magnetic field.
+LUCAS: Welcome back to IBfy. Today in our induction series, the moving conductor. A rod sliding through a magnetic field.
 
-MAYA: This one is beautiful because you can explain it two completely different ways, and they give the same answer.
+SOFIA: This one is beautiful because you can explain it two completely different ways, and they give the same answer.
 
-JONAH: Picture a metal rod of length L, moving at speed v, perpendicular to a uniform magnetic field B. Like a straight wire swept sideways between the poles of a big magnet.
+LUCAS: Picture a metal rod of length L, moving at speed v, perpendicular to a uniform magnetic field B. Like a straight wire swept sideways between the poles of a big magnet.
 
-MAYA: Explanation number one, from forces on charges. The rod is full of free electrons. They're moving along with the rod, so they're charges moving through a magnetic field. They feel a magnetic force, q v B.
+SOFIA: Explanation number one, from forces on charges. The rod is full of free electrons. They're moving along with the rod, so they're charges moving through a magnetic field. They feel a magnetic force, q v B.
 
-JONAH: And that force points along the length of the rod. So the electrons get shoved towards one end. One end becomes negative, the other end, left short of electrons, becomes positive.
+LUCAS: And that force points along the length of the rod. So the electrons get shoved towards one end. One end becomes negative, the other end, left short of electrons, becomes positive.
 
-MAYA: The rod becomes a little battery. That separation keeps going until the electric field from the separated charges balances the magnetic force. At that point, the potential difference between the ends is the induced emf.
+SOFIA: The rod becomes a little battery. That separation keeps going until the electric field from the separated charges balances the magnetic force. At that point, the potential difference between the ends is the induced emf.
 
-JONAH: Balance means e E equals e v B, so the electric field is v B. And the potential difference across a length L in a uniform field is E times L. So the emf equals B v L.
+LUCAS: Balance means e E equals e v B, so the electric field is v B. And the potential difference across a length L in a uniform field is E times L. So the emf equals B v L.
 
-MAYA: Explanation number two, from Faraday's law. In one second, the rod sweeps out an area of v times L, the distance moved times its length. So the flux it cuts per second is B times v times L. Rate of change of flux, B v L. Same answer.
+SOFIA: Explanation number two, from Faraday's law. In one second, the rod sweeps out an area of v times L, the distance moved times its length. So the flux it cuts per second is B times v times L. Rate of change of flux, B v L. Same answer.
 
-JONAH: The data booklet has it as epsilon equals B v L. And for a coil of N turns where each side moves through the field, epsilon equals N B v L.
+LUCAS: The data booklet has it as epsilon equals B v L. And for a coil of N turns where each side moves through the field, epsilon equals N B v L.
 
-MAYA: Let's do the classic setup. Two parallel metal rails, connected at one end by a resistor. A rod lies across the rails and slides along them. There's a uniform field pointing straight down through the whole arrangement.
+SOFIA: Let's do the classic setup. Two parallel metal rails, connected at one end by a resistor. A rod lies across the rails and slides along them. There's a uniform field pointing straight down through the whole arrangement.
 
-JONAH: The rod is zero point three zero metres long. It slides at two point zero metres per second. The field is zero point five zero tesla. And the resistor is one point five ohms. Let's find the emf, the current, and the force needed to keep it moving.
+LUCAS: The rod is zero point three zero metres long. It slides at two point zero metres per second. The field is zero point five zero tesla. And the resistor is one point five ohms. Let's find the emf, the current, and the force needed to keep it moving.
 
-MAYA: Emf equals B v L. Zero point five times two times zero point three. That's zero point three volts.
+SOFIA: Emf equals B v L. Zero point five times two times zero point three. That's zero point three volts.
 
-JONAH: Current, from Ohm's law, ignoring the resistance of the rod and rails. Zero point three over one point five is zero point two amps.
+LUCAS: Current, from Ohm's law, ignoring the resistance of the rod and rails. Zero point three over one point five is zero point two amps.
 
-MAYA: Now, here's the bit people forget. The rod is now carrying a current in a magnetic field. So it feels a force. F equals B I L.
+SOFIA: Now, here's the bit people forget. The rod is now carrying a current in a magnetic field. So it feels a force. F equals B I L.
 
-JONAH: And by Lenz's law, that force opposes the motion. It's a magnetic drag force.
+LUCAS: And by Lenz's law, that force opposes the motion. It's a magnetic drag force.
 
-MAYA: Zero point five times zero point two times zero point three is zero point zero three newtons.
+SOFIA: Zero point five times zero point two times zero point three is zero point zero three newtons.
 
-JONAH: So to keep the rod moving at a constant two metres per second, someone has to push with zero point zero three newtons forwards, to balance the drag.
+LUCAS: So to keep the rod moving at a constant two metres per second, someone has to push with zero point zero three newtons forwards, to balance the drag.
 
-MAYA: And now let's check energy conservation, because this is a gorgeous little proof. The mechanical power you supply is force times velocity. Zero point zero three times two, which is zero point zero six watts.
+SOFIA: And now let's check energy conservation, because this is a gorgeous little proof. The mechanical power you supply is force times velocity. Zero point zero three times two, which is zero point zero six watts.
 
-JONAH: The electrical power dissipated in the resistor is emf times current. Zero point three times zero point two. Also zero point zero six watts.
+LUCAS: The electrical power dissipated in the resistor is emf times current. Zero point three times zero point two. Also zero point zero six watts.
 
-MAYA: Perfect match. Every joule of work you do pushing the rod turns into thermal energy in the resistor. That's Lenz's law and energy conservation shaking hands.
+SOFIA: Perfect match. Every joule of work you do pushing the rod turns into thermal energy in the resistor. That's Lenz's law and energy conservation shaking hands.
 
-JONAH: What if you stop pushing?
+LUCAS: What if you stop pushing?
 
-MAYA: The drag force is still there as long as the rod moves, so the rod decelerates. And as it slows, the emf drops, the current drops, the drag drops. So it slows down more and more gently, gradually coming to rest.
+SOFIA: The drag force is still there as long as the rod moves, so the rod decelerates. And as it slows, the emf drops, the current drops, the drag drops. So it slows down more and more gently, gradually coming to rest.
 
-JONAH: And what if instead you push with a constant force from rest? It speeds up, but the drag grows with speed. Eventually drag equals your push and it reaches a terminal velocity. That's a favourite hard exam question.
+LUCAS: And what if instead you push with a constant force from rest? It speeds up, but the drag grows with speed. Eventually drag equals your push and it reaches a terminal velocity. That's a favourite hard exam question.
 
-MAYA: Directions. For the direction of the induced current in the rod, you can use Lenz, the current must create a force opposing the motion. Or use Fleming's right-hand rule, the generator rule: thumb is motion, first finger is field, second finger is current.
+SOFIA: Directions. For the direction of the induced current in the rod, you can use Lenz, the current must create a force opposing the motion. Or use Fleming's right-hand rule, the generator rule: thumb is motion, first finger is field, second finger is current.
 
-JONAH: Real-world example. An aeroplane flying through Earth's magnetic field. The wings are a long metal conductor moving through the vertical component of Earth's field. So there's an emf between the wingtips.
+LUCAS: Real-world example. An aeroplane flying through Earth's magnetic field. The wings are a long metal conductor moving through the vertical component of Earth's field. So there's an emf between the wingtips.
 
-MAYA: But it's small, because Earth's field is only tens of microtesla. A wingspan of tens of metres at a couple of hundred metres per second gives a fraction of a volt.
+SOFIA: But it's small, because Earth's field is only tens of microtesla. A wingspan of tens of metres at a couple of hundred metres per second gives a fraction of a volt.
 
-JONAH: And you can't use it to power anything, because any wire you run across the plane to collect it is also moving through the field and has the same emf induced in it, cancelling out.
+LUCAS: And you can't use it to power anything, because any wire you run across the plane to collect it is also moving through the field and has the same emf induced in it, cancelling out.
 
-MAYA: Misconceptions. First, using the total field instead of the component perpendicular to the motion and the rod. B v L assumes all three are mutually perpendicular. For the aeroplane, only the vertical component of Earth's field matters for horizontal flight.
+SOFIA: Misconceptions. First, using the total field instead of the component perpendicular to the motion and the rod. B v L assumes all three are mutually perpendicular. For the aeroplane, only the vertical component of Earth's field matters for horizontal flight.
 
-JONAH: Second, thinking a rod moving parallel to the field lines has an emf. It doesn't, it cuts no flux.
+LUCAS: Second, thinking a rod moving parallel to the field lines has an emf. It doesn't, it cuts no flux.
 
-MAYA: Third, forgetting the drag force exists. Many students correctly find the current, then forget that a current-carrying wire in a field feels a force.
+SOFIA: Third, forgetting the drag force exists. Many students correctly find the current, then forget that a current-carrying wire in a field feels a force.
 
-JONAH: Exam tip. If a question asks about energy in a moving-rod circuit, always show that mechanical power F v equals electrical power epsilon I. It's a strong, mark-earning link.
+LUCAS: Exam tip. If a question asks about energy in a moving-rod circuit, always show that mechanical power F v equals electrical power epsilon I. It's a strong, mark-earning link.
 
-MAYA: Recap. A conductor moving through a field has an emf, epsilon equals B v L. Derive it from forces on charges or from rate of flux cutting. A current creates an opposing force B I L, and the work done against it becomes electrical energy.
+SOFIA: Recap. A conductor moving through a field has an emf, epsilon equals B v L. Derive it from forces on charges or from rate of flux cutting. A current creates an opposing force B I L, and the work done against it becomes electrical energy.
 
-JONAH: Next time, spinning coils, generators, and alternating current.
+LUCAS: Next time, spinning coils, generators, and alternating current.

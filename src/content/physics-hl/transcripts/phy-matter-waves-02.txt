@@ -1,0 +1,37 @@
+LUCAS: Last episode, Louis de Broglie claimed every moving particle has a wavelength lambda equals h over p, and we saw why an electron accelerated through one hundred volts has a wavelength around one point two times ten to the minus ten metres—roughly the spacing between atoms in a crystal.
+
+SOFIA: Today we look at the actual experiment that proves it in the lab: electron diffraction through thin polycrystalline graphite!
+
+LUCAS: Picture an evacuated glass tube. At the back, an electron gun heats a cathode and accelerates electrons through a high positive voltage V—typically a few kilovolts—towards a paper-thin slice of graphite. At the front of the tube is a glowing phosphor screen.
+
+SOFIA: If electrons were purely tiny billiard balls shooting through random graphite crystals, what would you expect on the screen? Either a single bright central spot or a blurry smear.
+
+LUCAS: Instead, what lights up on the screen? A bright central dot surrounded by crisp concentric bright and dark RINGS—an unmistakable wave interference and diffraction pattern, virtually identical to X-ray diffraction rings!
+
+SOFIA: Wait: why rings instead of a line of dots like a school diffraction grating? Because a thin foil of graphite isn't one giant single crystal—it's polycrystalline! It's packed with millions of microscopic crystal grains oriented at every random angle around the beam axis. Each plane of carbon atoms acts like a tiny diffraction grating tilted at its own angle, smearing the constructive interference maxima all the way round into circles!
+
+LUCAS: And look at the geometry Equation examiners sometimes give you—like Q7 in our bank! When electrons with de Broglie wavelength lambda pass through atomic planes spaced distance d apart, the first-order ring satisfies d sin theta equals lambda—or lambda equals d sin theta—where theta is the angle of deviation of the ring!
+
+SOFIA: Wait—check why graphite works! The spacing between planes of carbon atoms in graphite is around two point one three times ten to the minus ten metres—roughly zero point two nanometres. Let's plug in numbers! Accelerate electrons from rest through three point zero kilovolts, and see what ring angle theta we get.
+
+LUCAS: Step one: kinetic energy equals e V. Step two: momentum p equals square root of two m e times e V. Notice how fast that makes de Broglie wavelength: lambda equals h divided by square root of two m e e V.
+
+SOFIA: Let's plug in the numbers cleanly: h is six point six three times ten to the minus thirty four. Underneath the root: two times nine point one one times ten to the minus thirty one, times one point six zero times ten to the minus nineteen, times three thousand volts.
+
+LUCAS: That gives momentum around three point zero times ten to the minus twenty three, and dividing into h gives de Broglie wavelength lambda equals two point two times ten to the minus eleven metres—about zero point zero two two nanometres.
+
+SOFIA: Step three: find the ring angle theta using sin theta equals lambda over d! Two point two four times ten to the minus eleven divided by two point one three times ten to the minus ten gives zero point one zero five. Take inverse sine: theta equals six point zero degrees!
+
+LUCAS: Now here's the classic Paper 2 prediction question they ALWAYS ask right next to that calculation: what happens to the concentric rings on the screen when you TURN UP the accelerating voltage V?
+
+SOFIA: Trace the exact three-step causal chain examiners reward! Step one: increasing accelerating voltage V increases the electrons' kinetic energy and therefore increases their momentum p.
+
+LUCAS: Step two: since lambda equals h over p, larger momentum means SHORTER de Broglie wavelength lambda!
+
+SOFIA: Step three: since sin theta equals lambda over d, a shorter wavelength produces a SMALLER diffraction angle theta—so the bright rings SHRINK inward towards the centre spot! Turn the voltage down, wavelength lengthens, and the rings expand outward!
+
+LUCAS: Notice the exact analogy to optical gratings with light! Switching from red light to shorter-wavelength violet light shrinks a grating's diffraction angles inward too!
+
+SOFIA: Common exam check: if a Paper 1 multiple-choice question asks "Which observation provides direct evidence for the wave nature of electrons?"—it's diffraction rings through a thin graphite film! Magnetic deflection proves charge; the photoelectric effect proves light acts as photons; line spectra prove quantised energy levels!
+
+LUCAS: Recap: polycrystalline graphite diffracts fast electrons into concentric rings because atomic spacing d around ten to the minus ten metres matches electron wavelengths. Increasing voltage increases momentum, shrinks lambda, and pulls the rings inward. Next time: Compton scattering, where photons behave like colliding billiard balls!

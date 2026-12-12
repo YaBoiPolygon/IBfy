@@ -1,0 +1,31 @@
+SOFIA: Welcome to the Fission Exam Clinic! Let's drill the exact calculations, nuclear equation tricks, and short-answer markscheme phrases that appear across E.4 Paper 1 and Paper 2.
+
+LUCAS: Check number one: balancing fission equations without dropping the incoming neutron or trailing neutrons! Look at a classic Paper 1 check: uranium-235 plus ONE neutron yields barium-144 plus krypton-89 plus x neutrons. What is x?
+
+SOFIA: Remember: ONE neutron on the LEFT! Total nucleon number on the left is two hundred and thirty five plus ONE, which equals two hundred and thirty six! Never forget that incoming neutron or you'll miss by one!
+
+LUCAS: Right side nucleon sum: one hundred and forty four plus eighty nine equals two hundred and thirty three. Two hundred and thirty six minus two hundred and thirty three equals THREE! So x equals three neutrons! Double-check proton number Z too: left is ninety two plus zero; right is fifty six plus thirty six, which equals ninety two! Always verify BOTH top and bottom sums!
+
+SOFIA: Check number two: calculating EXACT energy released in MeV from an atomic mass table—just like Q5! Suppose uranium-235 plus one neutron splits into barium-141, krypton-92 and THREE neutrons, and the table gives atomic masses: U-235 is two three five point zero four three nine u; Ba-141 is one four zero point nine one four four u; Kr-92 is nine one point nine two six two u; neutron is one point zero zero eight seven u.
+
+LUCAS: Step one: sum reactant masses carefully! Keep ALL four decimal places—rounding early destroys mass defect accuracy! Two three five point zero four three nine plus one point zero zero eight seven equals two three six point zero five two six u!
+
+SOFIA: Step two: sum product masses—don't forget ALL THREE neutrons! One four zero point nine one four four plus nine one point nine two six two plus three times one point zero zero eight seven—three times one point zero zero eight seven is three point zero two six one—giving two three five point eight six six seven u!
+
+LUCAS: Step three: subtract products from reactants to get the mass defect delta m! Two three six point zero five two six minus two three five point eight six six seven equals ZERO POINT ONE EIGHT FIVE NINE atomic mass units!
+
+SOFIA: Step four: convert u directly to MeV using the data booklet factor nine hundred and thirty one point five MeV per u! Zero point one eight five nine times nine three one point five equals ONE HUNDRED AND SEVENTY THREE MeV!
+
+LUCAS: Wait—pause for a quick bonus check students sometimes ask: the table gave ATOMIC masses (which include electron masses), NOT bare nuclear masses! Why didn't we have to subtract ninety two electrons?!
+
+SOFIA: Because total proton number Z is conserved! Left side has ninety two protons (so ninety two electrons in neutral U-235); right side has fifty six plus thirty six equals ninety two protons (ninety two electrons in Ba plus Kr)! All ninety two electron masses cancel out completely when subtracting reactants minus products! Only in BETA-PLUS decay do electron masses fail to cancel!
+
+SOFIA: Check number three: Paper 1 and Paper 2 wording checklist across ALL of E.4:
+- Why use a neutron to induce fission? Uncharged, experiences no electrostatic repulsion, can enter U-235 even at low thermal speeds.
+- Role of moderator? Water or graphite slows fast two-MeV neutrons down to thermal energies (~0.025 eV) by elastic collisions so U-235 captures them more readily; hydrogen/water transfers more energy per head-on hit because proton mass matches neutron mass.
+- Role of control rods? Boron or cadmium absorbs neutrons; insert further to lower reaction rate/power, withdraw to raise it, keeping k equals one.
+- Role of coolant & heat exchanger? Coolant removes thermal energy from core; heat exchanger transfers heat to a separate steam circuit driving turbines so radioactive primary water never leaves containment.
+- Role of shielding? Thick concrete and steel absorbs neutrons and gamma rays to protect staff.
+- Why fission products are radioactive? Neutron-rich fragments lie above the stability band, undergoing rapid beta-minus and gamma decay.
+
+LUCAS: Nail those equations, keep every decimal place in delta m, and keep moderator versus control rods crystal clear—you are completely ready for the E.4 question bank!

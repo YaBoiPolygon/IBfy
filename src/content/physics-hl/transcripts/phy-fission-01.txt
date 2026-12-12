@@ -1,61 +1,61 @@
-MAYA: Welcome to IBfy. Today, nuclear fission. Splitting heavy nuclei to release energy.
+SOFIA: Welcome to IBfy. Today, nuclear fission. Splitting heavy nuclei to release energy.
 
-JONAH: This is the physics behind every nuclear power station on Earth, and about ten percent of the world's electricity. So let's figure out how it actually works.
+LUCAS: This is the physics behind every nuclear power station on Earth, and about ten percent of the world's electricity. So let's figure out how it actually works.
 
-MAYA: Fission means splitting. A heavy nucleus, like uranium-235, splits into two smaller nuclei of roughly similar size, called fission fragments, plus a few free neutrons. And a lot of energy is released.
+SOFIA: Fission means splitting. A heavy nucleus, like uranium-235, splits into two smaller nuclei of roughly similar size, called fission fragments, plus a few free neutrons. And a lot of energy is released.
 
-JONAH: Fission can happen in two ways. Spontaneous fission, where a very heavy nucleus just splits on its own, randomly. That's quite rare for most isotopes. And neutron-induced fission, which is the one that powers reactors.
+LUCAS: Fission can happen in two ways. Spontaneous fission, where a very heavy nucleus just splits on its own, randomly. That's quite rare for most isotopes. And neutron-induced fission, which is the one that powers reactors.
 
-MAYA: In neutron-induced fission, a neutron is absorbed by a uranium-235 nucleus. That turns it into uranium-236, which is highly unstable. It's like adding one extra drop of water to an already wobbling water balloon.
+SOFIA: In neutron-induced fission, a neutron is absorbed by a uranium-235 nucleus. That turns it into uranium-236, which is highly unstable. It's like adding one extra drop of water to an already wobbling water balloon.
 
-JONAH: I love the liquid drop picture. The nucleus starts to oscillate and stretch, wobbling into a peanut shape. The strong nuclear force only acts over very short distances, so as the two ends pull apart, the strong force between them weakens. But the electric repulsion between all those protons is long-range. It keeps pushing.
+LUCAS: I love the liquid drop picture. The nucleus starts to oscillate and stretch, wobbling into a peanut shape. The strong nuclear force only acts over very short distances, so as the two ends pull apart, the strong force between them weakens. But the electric repulsion between all those protons is long-range. It keeps pushing.
 
-MAYA: Eventually the repulsion wins, the neck snaps, and the two halves fly apart at enormous speed. That kinetic energy of the fragments is most of the energy released.
+SOFIA: Eventually the repulsion wins, the neck snaps, and the two halves fly apart at enormous speed. That kinetic energy of the fragments is most of the energy released.
 
-JONAH: Why use a neutron to trigger it? Because a neutron has no charge. It isn't repelled by the nucleus, so it can wander right in, even moving slowly. A proton or alpha particle would be pushed away.
+LUCAS: Why use a neutron to trigger it? Because a neutron has no charge. It isn't repelled by the nucleus, so it can wander right in, even moving slowly. A proton or alpha particle would be pushed away.
 
-MAYA: A typical example. Uranium-235 plus a neutron gives barium-141, krypton-92, and three neutrons. Let's check it balances.
+SOFIA: A typical example. Uranium-235 plus a neutron gives barium-141, krypton-92, and three neutrons. Let's check it balances.
 
-JONAH: Nucleon numbers. Left: two hundred and thirty five plus one, two hundred and thirty six. Right: one hundred and forty one plus ninety two plus three, which is two hundred and thirty six. Good.
+LUCAS: Nucleon numbers. Left: two hundred and thirty five plus one, two hundred and thirty six. Right: one hundred and forty one plus ninety two plus three, which is two hundred and thirty six. Good.
 
-MAYA: Proton numbers. Left: ninety two plus zero. Right: fifty six for barium, thirty six for krypton, zero for neutrons. Ninety two. Balanced.
+SOFIA: Proton numbers. Left: ninety two plus zero. Right: fifty six for barium, thirty six for krypton, zero for neutrons. Ninety two. Balanced.
 
-JONAH: Now, uranium doesn't always split the same way. There are lots of possible pairs of fragments. Barium and krypton is just one common outcome. On average about two and a half neutrons are released per fission.
+LUCAS: Now, uranium doesn't always split the same way. There are lots of possible pairs of fragments. Barium and krypton is just one common outcome. On average about two and a half neutrons are released per fission.
 
-MAYA: So where does the energy come from? Two equivalent ways to see it.
+SOFIA: So where does the energy come from? Two equivalent ways to see it.
 
-JONAH: Way one, mass. If you add up the masses of the products, they're slightly less than the masses of the reactants. The missing mass has become energy, E equals m c squared.
+LUCAS: Way one, mass. If you add up the masses of the products, they're slightly less than the masses of the reactants. The missing mass has become energy, E equals m c squared.
 
-MAYA: Way two, binding energy. Uranium has a binding energy per nucleon of about seven point six MeV. The medium-sized fragments, like barium and krypton, are closer to the peak of the binding energy curve, around eight point four or eight point five MeV per nucleon. They're more tightly bound.
+SOFIA: Way two, binding energy. Uranium has a binding energy per nucleon of about seven point six MeV. The medium-sized fragments, like barium and krypton, are closer to the peak of the binding energy curve, around eight point four or eight point five MeV per nucleon. They're more tightly bound.
 
-JONAH: So each of the roughly two hundred and thirty five nucleons ends up about zero point eight or zero point nine MeV more tightly bound. Two hundred and thirty five times about zero point eight five gives around two hundred MeV.
+LUCAS: So each of the roughly two hundred and thirty five nucleons ends up about zero point eight or zero point nine MeV more tightly bound. Two hundred and thirty five times about zero point eight five gives around two hundred MeV.
 
-MAYA: Which is the number to remember. About two hundred MeV per fission. Compare that to a chemical reaction, like burning carbon, which releases a few electronvolts per molecule. Fission releases tens of millions of times more energy per reaction.
+SOFIA: Which is the number to remember. About two hundred MeV per fission. Compare that to a chemical reaction, like burning carbon, which releases a few electronvolts per molecule. Fission releases tens of millions of times more energy per reaction.
 
-JONAH: Let's see how that scales up. Worked example. How much energy is released if one kilogram of uranium-235 undergoes fission, at two hundred MeV per fission?
+LUCAS: Let's see how that scales up. Worked example. How much energy is released if one kilogram of uranium-235 undergoes fission, at two hundred MeV per fission?
 
-MAYA: First, the number of nuclei in a kilogram. Uranium-235 has a molar mass of two hundred and thirty five grams per mole. So one kilogram is one thousand over two hundred and thirty five, about four point two six moles.
+SOFIA: First, the number of nuclei in a kilogram. Uranium-235 has a molar mass of two hundred and thirty five grams per mole. So one kilogram is one thousand over two hundred and thirty five, about four point two six moles.
 
-JONAH: Times Avogadro's number, six point zero two times ten to the twenty three. That's about two point five six times ten to the twenty four nuclei.
+LUCAS: Times Avogadro's number, six point zero two times ten to the twenty three. That's about two point five six times ten to the twenty four nuclei.
 
-MAYA: Energy per fission in joules: two hundred MeV, times one point six times ten to the minus thirteen joules per MeV. That's three point two times ten to the minus eleven joules.
+SOFIA: Energy per fission in joules: two hundred MeV, times one point six times ten to the minus thirteen joules per MeV. That's three point two times ten to the minus eleven joules.
 
-JONAH: Multiply: two point five six times ten to the twenty four, times three point two times ten to the minus eleven. About eight point two times ten to the thirteen joules.
+LUCAS: Multiply: two point five six times ten to the twenty four, times three point two times ten to the minus eleven. About eight point two times ten to the thirteen joules.
 
-MAYA: Eighty two trillion joules, from one kilogram. Burning a kilogram of coal gives about thirty million joules. So uranium fission is a couple of million times more energy-dense than coal.
+SOFIA: Eighty two trillion joules, from one kilogram. Burning a kilogram of coal gives about thirty million joules. So uranium fission is a couple of million times more energy-dense than coal.
 
-JONAH: That's why a reactor can run for a year or more on a few tonnes of fuel, while a coal plant needs trainloads every day.
+LUCAS: That's why a reactor can run for a year or more on a few tonnes of fuel, while a coal plant needs trainloads every day.
 
-MAYA: And the neutrons released are the key to everything that follows. Each fission releases two or three neutrons, which can go on to cause more fissions. That's the chain reaction, next episode.
+SOFIA: And the neutrons released are the key to everything that follows. Each fission releases two or three neutrons, which can go on to cause more fissions. That's the chain reaction, next episode.
 
-JONAH: Misconceptions. One: saying the nucleus splits into lots of tiny pieces. It splits into two medium-sized nuclei, plus a few neutrons. Two: saying fission products are stable. They're usually very radioactive, because they have too many neutrons.
+LUCAS: Misconceptions. One: saying the nucleus splits into lots of tiny pieces. It splits into two medium-sized nuclei, plus a few neutrons. Two: saying fission products are stable. They're usually very radioactive, because they have too many neutrons.
 
-MAYA: Three: saying energy is released because bonds are broken. In nuclear physics, energy is released because the products are more tightly bound. Higher binding energy per nucleon.
+SOFIA: Three: saying energy is released because bonds are broken. In nuclear physics, energy is released because the products are more tightly bound. Higher binding energy per nucleon.
 
-JONAH: Four: forgetting the incoming neutron when balancing equations. It's on the left-hand side.
+LUCAS: Four: forgetting the incoming neutron when balancing equations. It's on the left-hand side.
 
-MAYA: Exam tip. When balancing fission equations, write the nucleon numbers and proton numbers as two separate sums, left and right, and solve for the unknown. And remember the neutron's symbol: one over zero n.
+SOFIA: Exam tip. When balancing fission equations, write the nucleon numbers and proton numbers as two separate sums, left and right, and solve for the unknown. And remember the neutron's symbol: one over zero n.
 
-JONAH: Recap. Fission is the splitting of a heavy nucleus into two medium nuclei plus neutrons. It's usually triggered by absorbing a neutron. About two hundred MeV is released per fission, because the products have a higher binding energy per nucleon. And the extra neutrons make chain reactions possible.
+LUCAS: Recap. Fission is the splitting of a heavy nucleus into two medium nuclei plus neutrons. It's usually triggered by absorbing a neutron. About two hundred MeV is released per fission, because the products have a higher binding energy per nucleon. And the extra neutrons make chain reactions possible.
 
-MAYA: Next time, chain reactions and critical mass.
+SOFIA: Next time, chain reactions and critical mass.

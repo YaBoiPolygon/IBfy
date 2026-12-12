@@ -1,65 +1,65 @@
-MAYA: Welcome back to IBfy. Today, the minus sign in Faraday's law. Lenz's law.
+SOFIA: Welcome back to IBfy. Today, the minus sign in Faraday's law. Lenz's law.
 
-JONAH: Which I think of as the universe being a bit stubborn. Whatever you try to change, it pushes back.
+LUCAS: Which I think of as the universe being a bit stubborn. Whatever you try to change, it pushes back.
 
-MAYA: Here's the statement. The induced emf is in such a direction that any current it drives produces effects that oppose the change that caused it.
+SOFIA: Here's the statement. The induced emf is in such a direction that any current it drives produces effects that oppose the change that caused it.
 
-JONAH: Not oppose the flux. Oppose the change in flux. That distinction is everything.
+LUCAS: Not oppose the flux. Oppose the change in flux. That distinction is everything.
 
-MAYA: Let's make it concrete. Push the north pole of a bar magnet towards a coil. The flux through the coil, pointing away from the magnet, is increasing.
+SOFIA: Let's make it concrete. Push the north pole of a bar magnet towards a coil. The flux through the coil, pointing away from the magnet, is increasing.
 
-JONAH: The induced current flows in a direction that makes the face of the coil nearest the magnet become a north pole too.
+LUCAS: The induced current flows in a direction that makes the face of the coil nearest the magnet become a north pole too.
 
-MAYA: North facing north. They repel. So the coil pushes back against the magnet you're pushing in. It opposes the motion.
+SOFIA: North facing north. They repel. So the coil pushes back against the magnet you're pushing in. It opposes the motion.
 
-JONAH: Now pull the magnet back out. The flux is decreasing. So the induced current reverses, the near face becomes a south pole, and it attracts the retreating north pole. Again, it opposes the motion. It's like the coil is saying "no, stay here".
+LUCAS: Now pull the magnet back out. The flux is decreasing. So the induced current reverses, the near face becomes a south pole, and it attracts the retreating north pole. Again, it opposes the motion. It's like the coil is saying "no, stay here".
 
-MAYA: So whatever you do, you feel resistance. And that's why Lenz's law is really just conservation of energy in disguise.
+SOFIA: So whatever you do, you feel resistance. And that's why Lenz's law is really just conservation of energy in disguise.
 
-JONAH: Let's play the "what if" game. Imagine Lenz's law were the other way round. You push a magnet in, the coil attracts it, pulling it in faster, which increases the flux change, which makes a bigger current, which pulls harder...
+LUCAS: Let's play the "what if" game. Imagine Lenz's law were the other way round. You push a magnet in, the coil attracts it, pulling it in faster, which increases the flux change, which makes a bigger current, which pulls harder...
 
-MAYA: A runaway. You'd get electrical energy and kinetic energy from nothing. A perpetual motion machine. That can't happen.
+SOFIA: A runaway. You'd get electrical energy and kinetic energy from nothing. A perpetual motion machine. That can't happen.
 
-JONAH: So the induced current must oppose the change. That means you have to do work pushing the magnet against the opposing force, and that work is exactly the electrical energy that appears in the circuit.
+LUCAS: So the induced current must oppose the change. That means you have to do work pushing the magnet against the opposing force, and that work is exactly the electrical energy that appears in the circuit.
 
-MAYA: That's a great point to make in an "explain" question. Lenz's law is a consequence of energy conservation.
+SOFIA: That's a great point to make in an "explain" question. Lenz's law is a consequence of energy conservation.
 
-JONAH: Let's do some directions. For coils, the trick is the right-hand grip rule. Curl the fingers of your right hand in the direction of the current around the coil, and your thumb points to the north pole end.
+LUCAS: Let's do some directions. For coils, the trick is the right-hand grip rule. Curl the fingers of your right hand in the direction of the current around the coil, and your thumb points to the north pole end.
 
-MAYA: So the method is: one, decide whether the flux is increasing or decreasing. Two, decide what kind of pole the coil needs to make to oppose that. Three, use the grip rule to find the current direction.
+SOFIA: So the method is: one, decide whether the flux is increasing or decreasing. Two, decide what kind of pole the coil needs to make to oppose that. Three, use the grip rule to find the current direction.
 
-JONAH: Example. You look at a coil end-on and drop a magnet south pole first towards you, through the coil. Hmm, let me make that simpler. A magnet's south pole approaches the face of the coil that's facing you.
+LUCAS: Example. You look at a coil end-on and drop a magnet south pole first towards you, through the coil. Hmm, let me make that simpler. A magnet's south pole approaches the face of the coil that's facing you.
 
-MAYA: To oppose the approach, the coil's near face must be a south pole as well. Looking at a south pole face-on, the current flows clockwise. That's the old trick: for a south pole, draw an S with arrows on its ends pointing clockwise. For a north pole, an N with arrows going anticlockwise.
+SOFIA: To oppose the approach, the coil's near face must be a south pole as well. Looking at a south pole face-on, the current flows clockwise. That's the old trick: for a south pole, draw an S with arrows on its ends pointing clockwise. For a north pole, an N with arrows going anticlockwise.
 
-JONAH: Love that. Clockwise current seen from the outside means south. Anticlockwise means north.
+LUCAS: Love that. Clockwise current seen from the outside means south. Anticlockwise means north.
 
-MAYA: Now some lovely real-world examples. First, magnetic braking. Drop a strong magnet down a copper tube.
+SOFIA: Now some lovely real-world examples. First, magnetic braking. Drop a strong magnet down a copper tube.
 
-JONAH: This is one of the best demos in physics. It falls really slowly, like it's moving through honey.
+LUCAS: This is one of the best demos in physics. It falls really slowly, like it's moving through honey.
 
-MAYA: As the magnet falls, the flux through each ring of the tube below it is increasing, and above it is decreasing. Currents swirl around the tube, eddy currents, and by Lenz's law they create magnetic fields that oppose the motion. They push up on the magnet from below and pull up on it from above.
+SOFIA: As the magnet falls, the flux through each ring of the tube below it is increasing, and above it is decreasing. Currents swirl around the tube, eddy currents, and by Lenz's law they create magnetic fields that oppose the motion. They push up on the magnet from below and pull up on it from above.
 
-JONAH: The magnet quickly reaches a terminal speed where the magnetic drag balances its weight. Its gravitational potential energy goes into heating the copper rather than into kinetic energy.
+LUCAS: The magnet quickly reaches a terminal speed where the magnetic drag balances its weight. Its gravitational potential energy goes into heating the copper rather than into kinetic energy.
 
-MAYA: And drop a plastic tube with the same magnet? Falls normally. No conductor, no eddy currents.
+SOFIA: And drop a plastic tube with the same magnet? Falls normally. No conductor, no eddy currents.
 
-JONAH: And drop a non-magnetic piece of metal down the copper tube? Also falls normally. You need a changing flux, so you need the magnet.
+LUCAS: And drop a non-magnetic piece of metal down the copper tube? Also falls normally. You need a changing flux, so you need the magnet.
 
-MAYA: That's a common multiple-choice question, by the way. Copper isn't magnetic, so the slowing has nothing to do with attraction. It's induction.
+SOFIA: That's a common multiple-choice question, by the way. Copper isn't magnetic, so the slowing has nothing to do with attraction. It's induction.
 
-JONAH: Second example, induction braking on trains and roller coasters. Strong magnets near metal fins create eddy currents that slow the vehicle, with no contact, no wear.
+LUCAS: Second example, induction braking on trains and roller coasters. Strong magnets near metal fins create eddy currents that slow the vehicle, with no contact, no wear.
 
-MAYA: Third example, a swinging metal plate between magnet poles. A solid plate stops swinging quickly. Cut slots in it, and the eddy currents are broken up, so it swings much longer. That's why transformer cores are laminated, to reduce eddy current losses.
+SOFIA: Third example, a swinging metal plate between magnet poles. A solid plate stops swinging quickly. Cut slots in it, and the eddy currents are broken up, so it swings much longer. That's why transformer cores are laminated, to reduce eddy current losses.
 
-JONAH: Misconceptions. Number one, "the induced current always opposes the magnetic field". No, it opposes the change. If the field is decreasing, the induced current actually tries to keep it going, so it reinforces the field.
+LUCAS: Misconceptions. Number one, "the induced current always opposes the magnetic field". No, it opposes the change. If the field is decreasing, the induced current actually tries to keep it going, so it reinforces the field.
 
-MAYA: Number two, "Lenz's law means the magnet stops". No, it just experiences an opposing force. Push hard enough and it still moves. It only means you must do work.
+SOFIA: Number two, "Lenz's law means the magnet stops". No, it just experiences an opposing force. Push hard enough and it still moves. It only means you must do work.
 
-JONAH: Number three, forgetting that there's no current if the circuit is open. An open coil has an induced emf, but no current, so no opposing force. A magnet would fall through an open coil, or a split ring, essentially normally.
+LUCAS: Number three, forgetting that there's no current if the circuit is open. An open coil has an induced emf, but no current, so no opposing force. A magnet would fall through an open coil, or a split ring, essentially normally.
 
-MAYA: Exam tip. When asked to explain the direction of an induced current, always write three steps. The flux is changing in a certain way. By Lenz's law the induced current must oppose this change. Therefore, the coil's field must point in a particular direction, giving a current in a particular direction. Each step usually earns a mark.
+SOFIA: Exam tip. When asked to explain the direction of an induced current, always write three steps. The flux is changing in a certain way. By Lenz's law the induced current must oppose this change. Therefore, the coil's field must point in a particular direction, giving a current in a particular direction. Each step usually earns a mark.
 
-JONAH: Recap. Lenz's law: the induced emf drives a current that opposes the change causing it. It's energy conservation. Use poles and the right-hand grip rule for directions. And eddy currents make magnetic braking work.
+LUCAS: Recap. Lenz's law: the induced emf drives a current that opposes the change causing it. It's energy conservation. Use poles and the right-hand grip rule for directions. And eddy currents make magnetic braking work.
 
-MAYA: Next episode, the moving conductor, and the neat little formula epsilon equals B v L.
+SOFIA: Next episode, the moving conductor, and the neat little formula epsilon equals B v L.

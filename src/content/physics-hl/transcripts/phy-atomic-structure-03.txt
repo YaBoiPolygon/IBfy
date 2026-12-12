@@ -1,0 +1,39 @@
+SOFIA: Welcome back. Today we're talking about spectra—specifically, how a beam of light through a prism lets us read the exact chemical recipe of a gas tube in the lab or a star ten billion light years away.
+
+LUCAS: Let's distinguish the three kinds of spectra you must know cold for the IB: continuous, emission line and absorption line spectra.
+
+SOFIA: Type one: a continuous spectrum. Pass white light from an incandescent bulb, or the hot glowing core of a star, through a prism or diffraction grating. You see an unbroken rainbow from red through violet, with every wavelength present and no gaps.
+
+LUCAS: Type two: an emission line spectrum. Take a low-pressure gas—say hydrogen or sodium vapour in a glass discharge tube—and pass a high voltage through it so the gas glows. Send that glow through a diffraction grating.
+
+SOFIA: What do you see? Not a rainbow! You see mostly pitch black, interrupted by just a few razor-sharp bright coloured lines at very specific wavelengths. For hydrogen in the visible range, you see a crisp red line, a cyan-blue line, and a couple of violet lines.
+
+LUCAS: Every single element has its own completely unique pattern of emission lines, like a luminous fingerprint. Neon lights glow orange-red because neon's brightest lines sit in the red-orange part of the spectrum. Helium was actually discovered on the Sun using its spectral lines before anyone ever isolated a bottle of it on Earth!
+
+SOFIA: Now type three, and pay special attention here because Paper 2 loves asking how it forms: an absorption line spectrum.
+
+LUCAS: Shine white light—a continuous spectrum containing every wavelength—through a cool, low-pressure gas, and then look at the transmitted light through a prism.
+
+SOFIA: Instead of bright lines on black, you see the full bright rainbow background with razor-sharp dark black lines missing at specific wavelengths!
+
+LUCAS: And if you line up the absorption spectrum of cool hydrogen right next to the emission spectrum of hot hydrogen, the dark missing lines sit at the EXACT same wavelengths as the bright emission lines!
+
+SOFIA: Wait—why does that happen? Let's trace the physics step by step, because this exact explanation is worth three marks on Paper 2—like Q7c in our bank on sunlight and sodium!
+
+LUCAS: Take sunlight. Deep inside the Sun, the dense hot gas emits a smooth continuous spectrum covering all wavelengths. To reach Earth, that white light has to pass through the Sun's cooler outer gas layers—its atmosphere—which contain elements like hydrogen and sodium.
+
+SOFIA: For example, sodium atoms have electrons that can jump between two levels separated by the exact energy of yellow light at five hundred and eighty nine nanometres. When continuous sunlight passes through that cool sodium vapour, photons with that exact wavelength of five hundred and eighty nine nanometres get absorbed by the sodium atoms, kicking their electrons up to a higher energy level.
+
+LUCAS: Wait—don't those excited electrons just fall right back down and re-emit the exact same five hundred and eighty nine nanometre photons a fraction of a second later? Why doesn't that fill the dark line back in?
+
+SOFIA: Genius question, and this is the exact marking point examiners check for! Yes, the sodium atoms quickly de-excite and re-emit those five hundred and eighty nine nanometre photons—but they emit them in ALL random directions, completely isotropically!
+
+LUCAS: Aha! The original beam was heading straight towards Earth. Only a tiny fraction of the re-emitted photons happen to go forward towards our telescope; almost all of them scatter sideways or back into the Sun. Meanwhile, all the neighbouring wavelengths weren't absorbed at all, so they stream straight through undimmed.
+
+SOFIA: So compared to the bright neighbouring rainbow wavelengths, that specific five hundred and eighty nine nanometre wavelength looks dramatically dimmer—creating a sharp dark absorption line right in the yellow part of the Sun's spectrum! That is literally how astronomers know the Sun's outer layers contain sodium, hydrogen and helium.
+
+LUCAS: Quick comparison recap so you never mix them up on a Paper 1 multiple choice question: hot dense solid or core gives a continuous rainbow. Hot low-pressure gas gives bright coloured lines on a dark background—an emission spectrum. White light shining through cool low-pressure gas gives dark lines on a continuous rainbow—an absorption spectrum.
+
+SOFIA: Misconception alert: thinking the absorbed photons vanish forever. Energy isn't destroyed—the photons ARE re-emitted, just scattered in all directions instead of continuing cleanly along the line of sight!
+
+LUCAS: Next episode, we connect those mysterious sharp lines directly to electron energy levels inside the atom using E equals h f.

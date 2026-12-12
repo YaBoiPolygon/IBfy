@@ -1,0 +1,37 @@
+SOFIA: Last time we saw why the classical wave model of light collapsed on the photoelectric effect, and how Einstein rescued physics with photons of energy E equals h f. Today we put Einstein's photoelectric equation to work with real numbers.
+
+LUCAS: Here is the equation straight from the data booklet: E max equals h f minus phi. Look at what each piece actually says—it's just conservation of energy for a single collision.
+
+SOFIA: One photon arrives carrying energy h f, and hands ALL of it to one electron. To simply break free from the metal surface, the electron has to pay a minimum escape tax called the work function, phi.
+
+LUCAS: Anything left over becomes the electron's kinetic energy as it flies away: E max equals h f minus phi! Notice why it's called E MAX, not E equal to! Why don't all electrons come out with the exact same maximum energy?
+
+SOFIA: Because phi is the minimum energy needed for an electron sitting right at the surface. Deeper electrons bump into ions on their way out and lose extra energy, so photoelectrons actually leave with a whole range of kinetic energies from zero right up to E max.
+
+LUCAS: And notice what happens right at the cutoff where E max just hits zero: the photon has barely enough energy to pay the escape fee phi, with zero energy left over for speed. That cutoff frequency is the threshold frequency, f naught!
+
+SOFIA: Set E max equal to zero: zero equals h f naught minus phi, so h f naught equals phi, or f naught equals phi over h. Above f naught, emission happens immediately; below f naught, NO electrons can escape, no matter how intense the beam!
+
+LUCAS: Let's run a classic Paper 1 calculation right here, because there's an infamous eV trap waiting in it. A metal has a work function of two point three electronvolts. What is its threshold frequency?
+
+SOFIA: Tempting mistake number one: dividing two point three straight by Planck's constant, six point six three times ten to the minus thirty four. If you do that, you get three point five times ten to the thirty three hertz—an absurd number, and examiners put it right there as choice D!
+
+LUCAS: Always convert electronvolts to joules FIRST! Two point three eV times one point six zero times ten to the minus nineteen joules per eV equals three point six eight times ten to the minus nineteen joules.
+
+SOFIA: Now divide by h: three point six eight times ten to the minus nineteen divided by six point six three times ten to the minus thirty four gives five point six times ten to the fourteen hertz. Right in the visible spectrum!
+
+LUCAS: You can also express that cutoff as a threshold wavelength, lambda naught. Since c equals f naught lambda naught, and h c over lambda naught equals phi, lambda naught equals h c over phi. Wait—careful with the direction of the inequality!
+
+SOFIA: Frequency must be GREATER than f naught to eject electrons, so wavelength must be SHORTER than lambda naught! Longer wavelengths have lower photon energy and can't free electrons.
+
+LUCAS: Let's work a complete numerical example end to end. Ultraviolet light of wavelength two hundred and fifty nanometres shines on zinc, whose work function is four point three electronvolts. Find the incident photon energy in eV, the maximum kinetic energy in eV, and the maximum speed of the emitted electrons.
+
+SOFIA: Step one: photon energy. E equals h c over lambda. Six point six three times ten to the minus thirty four times three point zero zero times ten to the eight, divided by two hundred and fifty times ten to the minus nine metres, gives seven point nine six times ten to the minus nineteen joules. Divide by one point six zero times ten to the minus nineteen: four point nine seven—about five point zero electronvolts!
+
+LUCAS: Step two: Einstein's equation! Since both photon energy and work function are now in eV, we can subtract directly: E max equals four point nine seven minus four point three, which is zero point six seven electronvolts.
+
+SOFIA: Step three: find the maximum speed from E max equals one half m e v squared. Stop and convert back to SI joules! Zero point six seven times one point six zero times ten to the minus nineteen gives one point zero eight times ten to the minus nineteen joules.
+
+LUCAS: Rearrange: v equals square root of two E max over m e. Square root of two times one point zero eight times ten to the minus nineteen, divided by electron mass nine point one one times ten to the minus thirty one. Inside the root is about two point three seven times ten to the eleven; square root is four point nine times ten to the five metres per second!
+
+SOFIA: Recap: E max equals h f minus phi, threshold frequency f naught equals phi over h, threshold wavelength lambda naught equals h c over phi (only shorter wavelengths eject electrons), and convert eV to joules whenever using h or m e. Next time: stopping potential and graphs!

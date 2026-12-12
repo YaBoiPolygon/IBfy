@@ -1,0 +1,37 @@
+LUCAS: In the last episode we saw how fast the quickest photoelectrons leave the metal. But in the lab, how do you actually measure E max without chasing tiny individual electrons with a stopwatch?
+
+SOFIA: With a retarding voltage called the stopping potential, V s! Let's picture the evacuated glass phototube. You shine light onto the metal emitter plate, electrons pop out, and normally they fly across the gap to a collector plate, creating a small measurable photocurrent in an ammeter.
+
+LUCAS: Now reverse the battery! Make the collector plate negative relative to the emitter. Now as an electron flies towards the collector, it's pushed BACK by a repulsive electric field. It has to climb an electrostatic hill of energy e times V!
+
+SOFIA: Slower electrons turn back halfway and fall back to the emitter, so the current drops. Keep cranking up that negative voltage until the ammeter reads EXACTLY zero—even the single fastest electron with E max just barely stalls right in front of the collector and turns around!
+
+LUCAS: That exact cutoff voltage is the stopping potential, V s! By conservation of energy, all of that electron's maximum kinetic energy turned into electric potential energy: e times V s equals E max!
+
+SOFIA: Watch how delightfully simple the units are when E max is in electronvolts! Say E max from our zinc example was zero point six seven eV. Since e V s equals zero point six seven eV, just cancel the e's—the stopping potential V s is literally zero point six seven VOLTS! That's why electronvolts were invented!
+
+LUCAS: Now let's check BOTH graphs examiners test constantly in this topic! First, the current-voltage—or I-V—graph for the phototube. On the horizontal axis, collector voltage V; on the vertical axis, photocurrent I.
+
+SOFIA: When the collector is positive, all emitted electrons get swept across, so current hits a flat horizontal plateau called the saturation current. Make the light brighter—higher intensity, same frequency—and more photons arrive per second, so more electrons escape per second, and that flat saturation plateau jumps higher!
+
+LUCAS: Now follow both curves to the left, into negative stopping voltage. Do BOTH the dim curve and the bright curve hit zero current at the EXACT SAME negative stopping potential minus V s?
+
+SOFIA: YES! Because intensity changes the NUMBER of photons per second, NOT the energy per photon! Each electron's max kinetic energy is still h f minus phi, so stopping potential V s depends ONLY on frequency and the metal, never on brightness! If instead you increase the light's FREQUENCY, then V s moves further negative to a larger magnitude!
+
+LUCAS: Now graph number two—the single most tested straight line in quantum physics: plotting E max on the y-axis against incident light frequency f on the x-axis!
+
+SOFIA: Compare Einstein's equation E max equals h f minus phi directly to y equals m x plus c! It's a straight line! Look closely at three features of that line:
+
+LUCAS: One: the gradient is h, Planck's constant! Notice every single metal—caesium, zinc, sodium, copper—gives parallel lines with the EXACT same slope h, because Planck's constant is universal!
+
+SOFIA: Two: the x-intercept—where E max equals zero—is the threshold frequency f naught for that metal. Three: extrapolate the line backwards past f naught down to f equals zero, and the y-intercept is minus phi, the negative of the work function!
+
+LUCAS: And wait—watch out for the sneaky variant in Paper 1 and Paper 2 where they plot stopping potential V s on the y-axis instead of E max!
+
+SOFIA: Easy! Just divide E max equals h f minus phi through by e: V s equals h over e times f, minus phi over e! Now the gradient isn't h—it's h divided by e! And the y-intercept is minus phi over e (which in volts numerically equals minus the work function in eV!). The x-intercept is STILL f naught!
+
+LUCAS: Classic IB multiple-choice trap: checking whether the vertical axis is E max in joules or V s in volts before picking gradient equals h versus gradient equals h over e!
+
+SOFIA: Quick recap: stopping potential stops the fastest photoelectrons, so e V s equals E max. Brighter light raises saturation current but leaves V s unchanged; higher frequency increases V s. On an E max versus f graph, gradient is h and y-intercept is minus phi; on a V s versus f graph, gradient is h over e and y-intercept is minus phi over e!
+
+LUCAS: Next episode, we nail down the full Paper 2 argument for why waves fail completely—plus how to turn beam power and efficiency into exact photocurrent!

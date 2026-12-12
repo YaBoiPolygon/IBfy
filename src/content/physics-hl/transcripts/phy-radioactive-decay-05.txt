@@ -1,0 +1,35 @@
+SOFIA: Why do some unstable nuclei shoot out an alpha particle while others emit a beta-minus electron or a beta-plus positron? Today we look at the nuclear map that explains all three at a glance: the N versus Z stability graph!
+
+LUCAS: Imagine plotting every known nucleus on a grid—proton number Z along the horizontal axis from zero up to around one hundred, and neutron number N along the vertical axis up to around one hundred and sixty.
+
+SOFIA: First draw the straight forty-five degree diagonal line N equals Z, where nuclei have equal numbers of protons and neutrons. For small, light nuclei—helium-4, carbon-12, nitrogen-14, oxygen-16—the stable isotopes sit RIGHT ON that N equals Z line!
+
+LUCAS: Wait—as Z gets bigger past around twenty, say calcium or iron up to lead and uranium, do stable nuclei stay on the N equals Z line?
+
+SOFIA: No! They curve UPWARD above the N equals Z line! Heavy stable nuclei ALWAYS need MORE neutrons than protons—by lead-208, Z is eighty two while N is one hundred and twenty six, roughly one point five neutrons for every proton!
+
+LUCAS: WHY do heavier nuclei need extra neutrons to stay stable? Think of the two competing forces inside every nucleus! Protons repel every other proton via the LONG-RANGE electrostatic Coulomb force! Meanwhile, EVERY nucleon—proton or neutron—attracts ONLY its immediate neighbours via the SHORT-RANGE strong nuclear force!
+
+SOFIA: As a nucleus gets bigger, each proton feels electric repulsion from ALL eighty-plus other protons across the entire nucleus, while the strong nuclear force only grabs the few nucleons touching it! Adding extra neutral neutrons acts like extra nuclear glue: they add strong-force attraction without adding any electrostatic repulsion!
+
+LUCAS: Look closely at that narrow curved strip of stable nuclei—it's called the band of stability (or valley of stability). Any nucleus sitting OUTSIDE that band is radioactive, and its position tells us immediately how it decays to jump back ONTO the stability band!
+
+SOFIA: Case one: nuclei sitting ABOVE and to the left of the stability band. What do they have too many of? Moving straight up means higher N—they are NEUTRON-RICH! Take carbon-14, six protons and eight neutrons, or fission fragments like barium-141!
+
+LUCAS: How does a neutron-rich nucleus move down and right towards the band? Turn a neutron into a proton! That's BETA-MINUS decay: n goes to p plus electron plus antineutrino! N drops by one, Z goes UP by one—so on the N–Z plot, the nucleus hops one step DOWN and one step RIGHT, landing right closer to stability!
+
+SOFIA: Case two: nuclei sitting BELOW and to the right of the stability band. Too low on N, too high on Z—they are PROTON-RICH! Take carbon-11, six protons and five neutrons!
+
+LUCAS: Turn a proton into a neutron! That's BETA-PLUS decay: p goes to n plus positron plus neutrino! Z drops by one, N goes UP by one—so the nucleus hops one step UP and one step LEFT right back onto the stability band!
+
+SOFIA: Case three: giant nuclei way up at the heavy top-right end of the map, past Z equals eighty two (like uranium-238 or radium-226)! Above eighty two protons, even extra neutrons aren't enough—the nucleus is simply too huge for the short-range strong force to hold back electrostatic repulsion across the whole drop!
+
+LUCAS: So heavy nuclei shed mass and charge fast via ALPHA decay! Losing two protons and two neutrons moves N down by two and Z down by two—hopping diagonally two left and two down down the stability band! Sometimes one alpha hop puts a heavy nucleus slightly too far ABOVE the curved band (neutron-rich), which triggers a couple of beta-minus hops back right, creating a whole radioactive decay chain!
+
+SOFIA: Check that classic Paper 1 intuition right now: if a question shows a nucleus X sitting just ABOVE the stability curve at medium mass—say Z equals fifty—which decay mode does it undergo? Neutron-rich → beta-minus! Below the curve → beta-plus! Top right above Z equals eighty two → alpha!
+
+LUCAS: And remember why fission products from splitting uranium-235 are so intensely radioactive in nuclear waste! Uranium sits around one point five four neutrons per proton, whereas medium-mass nuclei are only stable around one point three neutrons per proton—so the two medium fragments are born way ABOVE the stability band, hugely neutron-rich, and rapidly fire off cascades of beta-minus decays and gamma rays!
+
+SOFIA: Recap: light stable nuclei obey N equals Z; heavy nuclei curve up above N equals Z because extra neutrons supply short-range strong force glue against long-range proton repulsion. Above the band → beta-minus; below → beta-plus; very heavy → alpha.
+
+LUCAS: Final episode of E.3 coming up: our Radioactive Decay Exam Clinic covering uranium-to-lead decay chains, half-life traps, and Paper 2 wording!

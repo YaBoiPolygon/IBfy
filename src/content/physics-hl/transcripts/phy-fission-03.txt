@@ -1,0 +1,29 @@
+SOFIA: Welcome back to Nuclear Fission. Today we walk inside a nuclear power plant and inspect every key component you have to label and explain on Paper 1 and Paper 2: the moderator, the control rods, the coolant and heat exchanger, and the shielding!
+
+LUCAS: Examiners love swapping these roles as distractors in multiple choice questions, so let's keep each component's job razor-sharp! First, let's solve a surprise puzzle about the neutrons shooting out of uranium-235 fission.
+
+SOFIA: When uranium splits, the freshly released neutrons fly out FAST—at around two megaelectronvolts of kinetic energy, roughly twenty thousand kilometres per second! Wait: wouldn't fast neutrons be BEST at splitting the next uranium-235 nucleus?!
+
+LUCAS: Actually, NO—the exact opposite! Fast two-MeV neutrons zip past uranium-235 too quickly to get captured reliably, AND uranium-238 tends to swallow intermediate-speed neutrons! Uranium-235 has a MUCH higher probability of capturing SLOW neutrons—called THERMAL neutrons—moving at room-temperature kinetic energy around zero point zero two five electronvolts!
+
+SOFIA: Enter component number one: THE MODERATOR! What is the sole job of the moderator? To SLOW DOWN fast fission neutrons to thermal speeds via elastic collisions, so they are much more likely to trigger further fission in uranium-235!
+
+LUCAS: Notice what the moderator does NOT do: it does NOT absorb neutrons to control power—that's control rods! What materials make good moderators? Ordinary water, heavy water, or graphite (carbon-12)! And there's a gorgeous physics proof explaining WHY light nuclei like hydrogen and carbon beat heavy nuclei like lead!
+
+SOFIA: Picture a head-on elastic collision—just like Q7 in our bank! When a neutron of mass m hits a stationary moderator nucleus of mass M head-on, the fraction of kinetic energy the neutron KEEPS after bouncing off is M minus m over M plus m, ALL SQUARED!
+
+LUCAS: Let's test carbon-12 first: M equals twelve, m equals one! Twelve minus one over twelve plus one is eleven thirteenths. Square eleven thirteenths: one hundred and twenty one over one hundred and sixty nine, which is ZERO POINT SEVEN TWO! So after one head-on hit with carbon-12, the neutron STILL keeps seventy two percent of its energy—dropping only twenty eight percent!
+
+SOFIA: How many head-on collisions with carbon-12 does it take to slow a two point zero MeV neutron all the way down to zero point zero two five eV? Set two point zero times ten to the six times zero point seven one six to the power n equal to zero point zero two five! Taking logs: zero point seven one six to the n equals one point two five times ten to the minus eight, so n equals ln of one point two five times ten to the minus eight divided by ln of zero point seven one six—giving about FIFTY FIVE collisions minimum (over a hundred in 3D, since most hits are glancing!).
+
+LUCAS: Now swap carbon-12 for ordinary WATER, which is packed with hydrogen-1 protons! What is M? ONE—practically equal to the neutron mass m! Plug M equals m into M minus m over M plus m squared: zero over two m squared equals ZERO! Like one snooker ball hitting an identical stationary snooker ball dead-on, the neutron stops cold and transfers virtually ALL its kinetic energy in ONE collision! So ordinary water slows neutrons in far fewer collisions than graphite!
+
+SOFIA: Now component number two: THE CONTROL RODS! Made from boron or cadmium, which are strong neutron absorbers. Their job? To ABSORB excess neutrons so the rate of fission is controlled!
+
+LUCAS: Watch the exam logic: if the reactor's power starts rising above target, what do operators do? INSERT the control rods FURTHER into the core so MORE neutrons are absorbed, bringing average fissions per fission back down to one! To raise power, withdraw them slightly so fewer neutrons are absorbed! Never confuse moderator (slows neutrons, doesn't absorb them) with control rods (absorbs neutrons, doesn't slow them)!
+
+SOFIA: Component number three: THE COOLANT AND HEAT EXCHANGER! Pressurised water, gas, or liquid sodium flows through the reactor core, absorbing thermal energy from the hot fuel rods—keeping the core from melting AND carrying heat away. That hot coolant passes through a HEAT EXCHANGER, boiling water in a SEPARATE secondary circuit into high-pressure steam to spin the turbines and generators! Why keep two separate loops? To keep radioactive primary coolant safely inside containment and completely out of the turbines!
+
+LUCAS: Component number four: RADIATION SHIELDING! A thick steel pressure vessel surrounded by metres of reinforced concrete encases the reactor core to absorb escaping neutrons and gamma rays, protecting workers and the environment!
+
+SOFIA: Quick Paper 1 sanity check: moderator slows neutrons; control rods absorb neutrons; coolant/heat exchanger transfers thermal energy to steam turbines; shielding absorbs escaping radiation. Next episode: energy density, reactor power calculations, and radioactive waste!

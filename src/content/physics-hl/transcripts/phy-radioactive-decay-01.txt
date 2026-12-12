@@ -1,59 +1,59 @@
-MAYA: Welcome to IBfy. Today, radioactivity. Nuclei that spontaneously fall apart.
+SOFIA: Welcome to IBfy. Today, radioactivity. Nuclei that spontaneously fall apart.
 
-JONAH: And let's start with the big question. Why would a nucleus decay at all? Most of the nuclei around us, in the air, in water, in you, are perfectly stable. They'll last forever.
+LUCAS: And let's start with the big question. Why would a nucleus decay at all? Most of the nuclei around us, in the air, in water, in you, are perfectly stable. They'll last forever.
 
-MAYA: But some nuclei have the wrong mix of protons and neutrons, or are simply too big. They're unstable. And an unstable nucleus can become more stable by emitting radiation. That's radioactive decay.
+SOFIA: But some nuclei have the wrong mix of protons and neutrons, or are simply too big. They're unstable. And an unstable nucleus can become more stable by emitting radiation. That's radioactive decay.
 
-JONAH: Think of it like a pile of books stacked a bit too high. It's going to topple at some point, it's just a question of when. And when it does, it releases energy and ends up in a more stable arrangement.
+LUCAS: Think of it like a pile of books stacked a bit too high. It's going to topple at some point, it's just a question of when. And when it does, it releases energy and ends up in a more stable arrangement.
 
-MAYA: There are three main types of radiation you need to know. Alpha, beta and gamma. And beta comes in two flavours, beta minus and beta plus.
+SOFIA: There are three main types of radiation you need to know. Alpha, beta and gamma. And beta comes in two flavours, beta minus and beta plus.
 
-JONAH: Let's start with alpha. An alpha particle is a helium-4 nucleus. Two protons and two neutrons, bound tightly together. It's what very heavy nuclei like uranium, radium and polonium tend to emit.
+LUCAS: Let's start with alpha. An alpha particle is a helium-4 nucleus. Two protons and two neutrons, bound tightly together. It's what very heavy nuclei like uranium, radium and polonium tend to emit.
 
-MAYA: When a nucleus emits an alpha particle, it loses four from its nucleon number and two from its proton number. So it becomes a different element, two places back in the periodic table.
+SOFIA: When a nucleus emits an alpha particle, it loses four from its nucleon number and two from its proton number. So it becomes a different element, two places back in the periodic table.
 
-JONAH: Example. Radium-226, proton number eighty eight, emits an alpha particle. Nucleon number becomes two hundred and twenty two. Proton number becomes eighty six. That's radon-222, a radioactive gas.
+LUCAS: Example. Radium-226, proton number eighty eight, emits an alpha particle. Nucleon number becomes two hundred and twenty two. Proton number becomes eighty six. That's radon-222, a radioactive gas.
 
-MAYA: Next, beta minus. In beta minus decay, a neutron inside the nucleus turns into a proton. And in the process, it spits out an electron and an electron antineutrino.
+SOFIA: Next, beta minus. In beta minus decay, a neutron inside the nucleus turns into a proton. And in the process, it spits out an electron and an electron antineutrino.
 
-JONAH: Wait, an electron from the nucleus? There aren't any electrons in the nucleus!
+LUCAS: Wait, an electron from the nucleus? There aren't any electrons in the nucleus!
 
-MAYA: Exactly. The electron is created at the moment of the decay. It wasn't sitting there beforehand. The beta particle is that newly created, fast-moving electron.
+SOFIA: Exactly. The electron is created at the moment of the decay. It wasn't sitting there beforehand. The beta particle is that newly created, fast-moving electron.
 
-JONAH: So in beta minus decay, the nucleon number stays the same, because a neutron became a proton, and the total count of nucleons didn't change. But the proton number goes up by one. The element moves one place forward in the periodic table.
+LUCAS: So in beta minus decay, the nucleon number stays the same, because a neutron became a proton, and the total count of nucleons didn't change. But the proton number goes up by one. The element moves one place forward in the periodic table.
 
-MAYA: Carbon-14 is the famous example. It beta minus decays to nitrogen-14. That's the basis of radiocarbon dating.
+SOFIA: Carbon-14 is the famous example. It beta minus decays to nitrogen-14. That's the basis of radiocarbon dating.
 
-JONAH: Then beta plus. The mirror image. A proton turns into a neutron, emitting a positron, the antimatter version of the electron, and an electron neutrino. The nucleon number stays the same, and the proton number goes down by one.
+LUCAS: Then beta plus. The mirror image. A proton turns into a neutron, emitting a positron, the antimatter version of the electron, and an electron neutrino. The nucleon number stays the same, and the proton number goes down by one.
 
-MAYA: Beta plus emitters are used in PET scans in hospitals. The positron meets an electron in the body, they annihilate, and the gamma rays they produce are detected to build up an image.
+SOFIA: Beta plus emitters are used in PET scans in hospitals. The positron meets an electron in the body, they annihilate, and the gamma rays they produce are detected to build up an image.
 
-JONAH: And finally gamma. Gamma rays are high-energy electromagnetic radiation. Photons. They're emitted when a nucleus is left in an excited state, often right after an alpha or beta decay, and drops down to a lower energy level.
+LUCAS: And finally gamma. Gamma rays are high-energy electromagnetic radiation. Photons. They're emitted when a nucleus is left in an excited state, often right after an alpha or beta decay, and drops down to a lower energy level.
 
-MAYA: Just like an electron dropping between energy levels in an atom emits a photon. Except nuclear energy levels are about a million times further apart, so the photons are gamma rays rather than visible light.
+SOFIA: Just like an electron dropping between energy levels in an atom emits a photon. Except nuclear energy levels are about a million times further apart, so the photons are gamma rays rather than visible light.
 
-JONAH: Gamma emission doesn't change A or Z at all. Same nucleus, just with less energy.
+LUCAS: Gamma emission doesn't change A or Z at all. Same nucleus, just with less energy.
 
-MAYA: Now let's compare their properties, because that's a classic table question. Alpha particles are heavy, slow-ish, and doubly charged. They smash into lots of atoms, ionising them strongly. Because they lose energy so quickly, they don't get far. A few centimetres of air or a sheet of paper stops them.
+SOFIA: Now let's compare their properties, because that's a classic table question. Alpha particles are heavy, slow-ish, and doubly charged. They smash into lots of atoms, ionising them strongly. Because they lose energy so quickly, they don't get far. A few centimetres of air or a sheet of paper stops them.
 
-JONAH: Beta particles are much lighter and singly charged. They ionise less strongly, so they travel further. A few millimetres of aluminium stops them.
+LUCAS: Beta particles are much lighter and singly charged. They ionise less strongly, so they travel further. A few millimetres of aluminium stops them.
 
-MAYA: Gamma rays are uncharged photons. They're weakly ionising and very penetrating. You need several centimetres of lead or a metre of concrete to significantly reduce them. And they're never completely stopped, just reduced.
+SOFIA: Gamma rays are uncharged photons. They're weakly ionising and very penetrating. You need several centimetres of lead or a metre of concrete to significantly reduce them. And they're never completely stopped, just reduced.
 
-JONAH: There's a nice pattern there. The more strongly ionising, the less penetrating. Because each ionisation costs energy. Spend it fast, you don't go far.
+LUCAS: There's a nice pattern there. The more strongly ionising, the less penetrating. Because each ionisation costs energy. Spend it fast, you don't go far.
 
-MAYA: Worked example on decay equations. Polonium-210, proton number eighty four, decays by alpha emission. What's the product?
+SOFIA: Worked example on decay equations. Polonium-210, proton number eighty four, decays by alpha emission. What's the product?
 
-JONAH: Nucleon number: two hundred and ten minus four, two hundred and six. Proton number: eighty four minus two, eighty two. Element eighty two is lead. Lead-206.
+LUCAS: Nucleon number: two hundred and ten minus four, two hundred and six. Proton number: eighty four minus two, eighty two. Element eighty two is lead. Lead-206.
 
-MAYA: And both sides balance. Two hundred and ten equals two hundred and six plus four. Eighty four equals eighty two plus two. Always check that.
+SOFIA: And both sides balance. Two hundred and ten equals two hundred and six plus four. Eighty four equals eighty two plus two. Always check that.
 
-JONAH: Misconceptions. One: saying beta particles come from the electron shells. They come from the nucleus. Two: forgetting the neutrino or antineutrino in beta decay equations. Beta minus gets an antineutrino, beta plus gets a neutrino.
+LUCAS: Misconceptions. One: saying beta particles come from the electron shells. They come from the nucleus. Two: forgetting the neutrino or antineutrino in beta decay equations. Beta minus gets an antineutrino, beta plus gets a neutrino.
 
-MAYA: Three: saying gamma radiation changes the element. It doesn't. Four: saying alpha is the most dangerous because it's most ionising. Outside the body, it's the least dangerous, because your skin stops it. Inside the body, if swallowed or breathed in, it's the most dangerous.
+SOFIA: Three: saying gamma radiation changes the element. It doesn't. Four: saying alpha is the most dangerous because it's most ionising. Outside the body, it's the least dangerous, because your skin stops it. Inside the body, if swallowed or breathed in, it's the most dangerous.
 
-JONAH: Exam tip. In decay equations, write the proton numbers and nucleon numbers explicitly for every particle, including the electron as zero over minus one, and the positron as zero over plus one. Then check both totals balance. Examiners award marks for the correct particle symbols as well as the product.
+LUCAS: Exam tip. In decay equations, write the proton numbers and nucleon numbers explicitly for every particle, including the electron as zero over minus one, and the positron as zero over plus one. Then check both totals balance. Examiners award marks for the correct particle symbols as well as the product.
 
-MAYA: Recap. Unstable nuclei decay to become more stable. Alpha: helium nucleus, A down four, Z down two. Beta minus: neutron to proton, electron and antineutrino emitted, Z up one. Beta plus: proton to neutron, positron and neutrino, Z down one. Gamma: a photon, no change to A or Z. Ionising power and penetration go in opposite orders.
+SOFIA: Recap. Unstable nuclei decay to become more stable. Alpha: helium nucleus, A down four, Z down two. Beta minus: neutron to proton, electron and antineutrino emitted, Z up one. Beta plus: proton to neutron, positron and neutrino, Z down one. Gamma: a photon, no change to A or Z. Ionising power and penetration go in opposite orders.
 
-JONAH: Next time, decay equations and the strange story of the neutrino.
+LUCAS: Next time, decay equations and the strange story of the neutrino.

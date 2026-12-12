@@ -1,0 +1,39 @@
+SOFIA: In the photoelectric effect, Einstein showed that a photon transfers all its energy h f and disappears completely. In nineteen twenty three, Arthur Holly Compton went one step further and proved that photons carry real MOMENTUM too!
+
+LUCAS: Wait—how can a photon have momentum if it has ZERO rest mass?! Careful: p equals m v only works for slow, massive particles. A photon's momentum is given by p equals h over lambda—the exact same link between wavelength and momentum that de Broglie flipped the other way!
+
+SOFIA: Let's picture Compton's experiment. Shoot high-energy X-ray photons of wavelength lambda at stationary, loosely bound free electrons inside a block of graphite or carbon, and put a detector at scattering angle theta to measure the wavelength lambda prime of the scattered X-rays!
+
+LUCAS: What does a classical electromagnetic wave predict? Think of a light wave rattling an electron up and down—that shaken electron radiates a new wave at the EXACT SAME frequency and wavelength as the incoming wave, regardless of angle!
+
+SOFIA: That is NOT what Compton saw! The scattered X-rays came out with a LONGER wavelength lambda prime—bigger than the incoming lambda! Even weirder, the wavelength shift delta lambda depended cleanly on the scattering angle theta!
+
+LUCAS: Why did the scattered photon have a LONGER wavelength? Because this wasn't a continuous wave washing over an electron—it was an elastic billiard-ball collision between ONE photon and ONE electron!
+
+SOFIA: Let's follow the energy and momentum! In the collision, the photon knocks the stationary electron sideways, giving the electron recoil kinetic energy E K and recoil momentum!
+
+LUCAS: By conservation of energy, the photon MUST lose that exact amount of energy: final photon energy h c over lambda prime is smaller than initial photon energy h c over lambda. Lower energy means lower frequency, which means a LONGER wavelength lambda prime!
+
+SOFIA: And by conserving BOTH relativistic energy AND vector momentum in 2D, Compton derived the famous Compton scattering formula straight in your data booklet: delta lambda equals lambda prime minus lambda, which equals h over m e c, times one minus cos theta!
+
+LUCAS: Look closely at that constant out front: h divided by m e c. That's called the Compton wavelength of an electron! Plug in h equals six point six three times ten to the minus thirty four, electron mass nine point one one times ten to the minus thirty one, and c equals three point zero zero times ten to the eight: h over m e c equals two point four three times ten to the minus twelve metres!
+
+SOFIA: Let's check the key angles theta, because examiners love testing them in Paper 1 and Paper 2! Angle one: straight ahead, theta equals zero degrees. Cos zero is one, one minus one is zero, so delta lambda is zero—no hit, no wavelength shift!
+
+LUCAS: Angle two: ninety degrees, scattered sideways! Cos ninety is zero, one minus zero is one, so delta lambda equals h over m e c, or two point four three times ten to the minus twelve metres!
+
+SOFIA: Angle three: maximum possible shift! Look at one minus cos theta: when is it biggest? When cos theta is minus one, which happens at theta equals ONE HUNDRED AND EIGHTY degrees—direct head-on back-scattering straight back towards the X-ray source!
+
+LUCAS: At theta equals one hundred and eighty degrees, one minus negative one equals TWO! So delta lambda max equals two h over m e c: two times two point four three times ten to the minus twelve, which is four point eight five—about four point nine times ten to the minus twelve metres! Notice a sneaky Paper 1 distractor is two point four times ten to the minus twelve, the ninety-degree shift instead of one eighty!
+
+SOFIA: Wait: notice something cool about delta lambda! It NEVER depends on the initial wavelength lambda! Whether you shoot X-rays or visible light, the shift at ninety degrees is always two point four three picometres. That's why we only notice Compton scattering with short-wavelength X-rays and gamma rays—a two point four picometre shift on a fifty picometre X-ray is huge, whereas on a five hundred nanometre visible photon it's less than one part in a hundred thousand!
+
+LUCAS: Now let's finish a full Paper 2 energy calculation—like Q6! Suppose X-rays of wavelength seven point one zero times ten to the minus eleven metres scatter off free electrons at ninety degrees. Find the new wavelength, and find the kinetic energy gained by the recoiling electron in eV!
+
+SOFIA: Step one: delta lambda at ninety degrees is two point four three times ten to the minus twelve metres—which is zero point two four three times ten to the minus eleven metres. Add to seven point one zero times ten to the minus eleven: scattered wavelength lambda prime equals seven point three four times ten to the minus eleven metres!
+
+LUCAS: Step two: conservation of energy! Recoil kinetic energy of the electron equals energy lost by the photon: E K equals h c times bracket one over lambda minus one over lambda prime!
+
+SOFIA: Plug in h c equals one point nine nine times ten to the minus twenty five, bracket one over seven point one zero times ten to the minus eleven minus one over seven point three four times ten to the minus eleven. That gives nine point three times ten to the minus seventeen joules. Divide by one point six zero times ten to the minus nineteen: about five hundred and eighty electronvolts!
+
+LUCAS: Recap: Compton scattering proves photons carry momentum h over lambda; elastic collisions shift wavelength by delta lambda equals h over m e c times one minus cos theta, peaking at four point nine times ten to the minus twelve metres for one eighty degree back-scattering! Next up: our wave-particle duality exam workout!

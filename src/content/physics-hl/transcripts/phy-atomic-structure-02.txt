@@ -1,0 +1,37 @@
+LUCAS: Last time, Geiger, Marsden and Rutherford proved that every atom hides almost all its mass and positive charge inside a tiny nucleus. Today we learn the exact shorthand physicists use to label every nucleus.
+
+SOFIA: It's called AZX notation—or nuclear notation—and it only takes three numbers: A, Z and N. Let's define each one precisely, because definitions pick up easy marks in Paper 2.
+
+LUCAS: First up is Z, the proton number, also called the atomic number. Z tells you how many protons live in the nucleus. More importantly, Z decides what chemical element the atom is! Change Z from six to seven, and carbon turns into nitrogen.
+
+SOFIA: Every neutral atom also has Z electrons orbiting around the outside, since protons have charge plus e and electrons have charge minus e. Notice that Z is written as the bottom-left subscript next to the chemical symbol X.
+
+LUCAS: Next is A, the nucleon number—sometimes called the mass number. Remember what a nucleon is: any particle living inside the nucleus, meaning either a proton or a neutron. So A equals the total number of protons plus neutrons. A sits in the top-left superscript position.
+
+SOFIA: And third is N, the neutron number. Since A is protons plus neutrons and Z is just protons, finding N is simply N equals A minus Z.
+
+LUCAS: Let's test this on a classic exam favourite: iron-56, written with fifty six at the top left, twenty six at the bottom left, and the symbol Fe. How many protons, nucleons and neutrons does it have?
+
+SOFIA: Bottom left is Z equals twenty six, so twenty six protons. Top left is A equals fifty six, so fifty six nucleons in total. Subtract them: N equals fifty six minus twenty six, which gives thirty neutrons. Careless arithmetic—especially adding them to get eighty two instead of subtracting—is the classic multiple choice distractor, so always subtract A minus Z!
+
+LUCAS: Now, what if two atoms have the same Z, so they're the exact same element, but different values of A?
+
+SOFIA: Same number of protons, different number of neutrons—those are isotopes! Take carbon-12, carbon-13 and carbon-14. Every carbon nucleus has six protons, Z equals six. Carbon-12 has six neutrons, carbon-13 has seven neutrons, and carbon-14 has eight neutrons.
+
+LUCAS: Notice why chemistry of isotopes is virtually identical. Chemical bonding depends on electrons, and a neutral atom's electrons are set by its proton number Z. Extra neutrons barely touch chemistry at all—though they dramatically change nuclear mass, density and whether the nucleus is radioactive!
+
+SOFIA: One quick vocabulary word IB markschemes use: nuclide. A nuclide simply means one specific nuclear species with a particular combination of A and Z—for example, uranium-235 is one nuclide, and uranium-238 is a different nuclide.
+
+LUCAS: Wait—how big is a nucleon in mass and charge? A proton has mass roughly one point six seven three times ten to the minus twenty seven kilograms and charge plus one point six zero times ten to the minus nineteen coulombs. A neutron has almost the exact same mass—just a hair heavier, one point six seven five times ten to the minus twenty seven kilograms—and zero charge.
+
+SOFIA: That's why physicists invented the unified atomic mass unit, symbol u. One u is defined as one twelfth the mass of an unbound, neutral carbon-12 atom—about one point six six one times ten to the minus twenty seven kilograms. In these units, both protons and neutrons have masses very close to one u, so nucleon number A gives the approximate nuclear mass in u right away!
+
+LUCAS: Let's check one subtle ion notation trap before we wrap up. Suppose you see a magnesium two-plus ion, Mg two plus, with A equals twenty four and Z equals twelve. How many protons, neutrons and electrons does it have?
+
+SOFIA: Same nucleus! Twelve protons, twenty four minus twelve equals twelve neutrons. The two-plus charge only changed the outside electrons—it lost two, leaving ten electrons. Nuclear reactions touch the protons and neutrons; chemical ions only add or subtract electrons.
+
+LUCAS: Misconceptions check. One: writing A at the bottom and Z at the top—remember A goes above Z, top left. Two: adding A and Z to find neutrons instead of doing A minus Z. Three: thinking isotopes differ in proton or electron count—neutrons only!
+
+SOFIA: Recap: Z is proton number (sets the element), A is nucleon number (protons plus neutrons), N equals A minus Z is neutron number, isotopes share Z with different N, and nuclear notation puts A on top left and Z on bottom left.
+
+LUCAS: Next episode, we zoom back out to the electrons around the nucleus and see how light gives every element its own colour barcode.

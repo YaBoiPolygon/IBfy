@@ -1,0 +1,31 @@
+LUCAS: Welcome to the Photoelectric Exam Workout! Today we're solving the exact multi-part Paper 2 problems that show up again and again in E.2 HL—starting from experimental stopping potential data all the way to reading constants straight off a graph.
+
+SOFIA: Let's dive right into a classic data analysis question—like Q6 in our question bank. Suppose a student measures stopping potential V s at five frequencies, from six point zero to ten point zero times ten to the fourteen hertz. At six point zero times ten to the fourteen hertz, V s is zero point three eight volts. At ten point zero times ten to the fourteen hertz, V s is two point zero four volts.
+
+LUCAS: Part a asks: show that V s equals h over e times f minus phi over e. One easy mark! Just write: stopping potential stops the fastest photoelectrons, so e V s equals E max equals h f minus phi, then divide both sides by e to get V s equals h over e times f minus phi over e. Done!
+
+SOFIA: Part b: use the data to find Planck's constant h! From our equation, V s against f is a straight line with gradient equal to h over e. Let's compute the gradient cleanly between the endpoints—or on paper draw the line of best fit through all five points and pick two widely separated points ON the line, never just two close table points!
+
+LUCAS: Gradient equals change in V s over change in f: two point zero four minus zero point three eight, which is one point six six volts, divided by ten point zero minus six point zero times ten to the fourteen, which is four point zero times ten to the fourteen hertz.
+
+SOFIA: One point six six divided by four point zero times ten to the fourteen equals four point one five times ten to the minus fifteen volt seconds. Careful—stop and ask yourself: IS that h yet?
+
+LUCAS: NO! Gradient equals h over e! To recover Planck's constant h, multiply that gradient by elementary charge e: one point six zero times ten to the minus nineteen times four point one five times ten to the minus fifteen gives six point six times ten to the minus thirty four joule seconds! Always verify your value lands right near six point six three times ten to the minus thirty four!
+
+SOFIA: Part c: find the work function in electronvolts AND the threshold frequency f naught! Since our straight line obeys V s equals gradient times f plus y-intercept, let's plug in one point on the line—say f equals six point zero times ten to the fourteen, V s equals zero point three eight—to find the y-intercept c:
+
+LUCAS: c equals zero point three eight minus four point one five times ten to the minus fifteen times six point zero times ten to the fourteen. Wait: four point one five times six is twenty four point nine, and ten to the minus fifteen times ten to the fourteen is ten to the minus one, so that product is two point four nine volts! Zero point three eight minus two point four nine gives minus two point one one volts!
+
+SOFIA: Remember the y-intercept IS minus phi over e! So if minus phi over e equals minus two point one one volts, what is the work function phi in electronvolts? Literally two point one electronvolts! No extra arithmetic needed!
+
+LUCAS: And threshold frequency f naught is where stopping potential hits zero—either from the x-intercept or f naught equals phi over h: two point one one volts divided by our gradient four point one five times ten to the minus fifteen gives five point one times ten to the fourteen hertz!
+
+SOFIA: Let's run one more rapid-fire calculation—like Q5—so reverse problems feel automatic. Light of wavelength four hundred nanometres hits a metal, and the measured stopping potential is one point one zero volts. Find the work function in eV and the threshold wavelength lambda naught.
+
+LUCAS: Photon energy: E equals h c over lambda. One point nine nine times ten to the minus twenty five divided by four hundred times ten to the minus nine metres gives four point nine seven times ten to the minus nineteen joules. Divide by one point six zero times ten to the minus nineteen: three point one one electronvolts!
+
+SOFIA: Maximum kinetic energy E max equals e V s, which is one point one zero electronvolts. Therefore phi equals photon energy minus E max: three point one one minus one point one zero equals two point zero one—so two point zero eV!
+
+LUCAS: Now find threshold wavelength lambda naught equals h c over phi. Convert two point zero one eV back to joules first—times one point six zero times ten to the minus nineteen—and divide into one point nine nine times ten to the minus twenty five. You get six point two times ten to the minus seven metres, or six hundred and twenty nanometres! Any light longer than six hundred and twenty nanometres won't emit a single electron.
+
+SOFIA: Final checklist for E.2 photoelectric exams: remember e V s equals h f minus phi; check whether graphs plot E max or V s; never skip eV-to-joule conversions; and double check that longer wavelength means lower frequency and lower energy. You're ready to crush the photoelectric question bank!

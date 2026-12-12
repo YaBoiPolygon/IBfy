@@ -1,59 +1,59 @@
-MAYA: Welcome to IBfy. Today we're throwing charged particles into electric fields and watching what happens.
+SOFIA: Welcome to IBfy. Today we're throwing charged particles into electric fields and watching what happens.
 
-JONAH: And the great news is, you already know how to do this. Because a charged particle in a uniform electric field behaves exactly like a ball thrown in a uniform gravitational field. It's projectile motion again.
+LUCAS: And the great news is, you already know how to do this. Because a charged particle in a uniform electric field behaves exactly like a ball thrown in a uniform gravitational field. It's projectile motion again.
 
-MAYA: Let's set the scene. Two parallel metal plates, one above the other, connected to a power supply. Between them, the electric field is uniform. Same strength, same direction, everywhere in the gap, apart from near the edges.
+SOFIA: Let's set the scene. Two parallel metal plates, one above the other, connected to a power supply. Between them, the electric field is uniform. Same strength, same direction, everywhere in the gap, apart from near the edges.
 
-JONAH: The field strength is E equals V over d. The potential difference divided by the plate separation.
+LUCAS: The field strength is E equals V over d. The potential difference divided by the plate separation.
 
-MAYA: Now put a charge q in there. It feels a force F equals q E. Since E is the same everywhere, the force is constant. Constant force means constant acceleration, a equals q E over m.
+SOFIA: Now put a charge q in there. It feels a force F equals q E. Since E is the same everywhere, the force is constant. Constant force means constant acceleration, a equals q E over m.
 
-JONAH: Exactly like gravity near the Earth's surface. Constant force, constant acceleration. Just with q E instead of m g.
+LUCAS: Exactly like gravity near the Earth's surface. Constant force, constant acceleration. Just with q E instead of m g.
 
-MAYA: First scenario. A charged particle starts from rest and is released. It just accelerates in a straight line along the field. A positive charge accelerates in the direction of the field, from the positive plate towards the negative plate. A negative charge, like an electron, goes the opposite way.
+SOFIA: First scenario. A charged particle starts from rest and is released. It just accelerates in a straight line along the field. A positive charge accelerates in the direction of the field, from the positive plate towards the negative plate. A negative charge, like an electron, goes the opposite way.
 
-JONAH: And we can find its speed when it hits the other plate using energy. The work done by the field is q times V. That all becomes kinetic energy. So one half m v squared equals q V.
+LUCAS: And we can find its speed when it hits the other plate using energy. The work done by the field is q times V. That all becomes kinetic energy. So one half m v squared equals q V.
 
-MAYA: Second scenario, the more interesting one. An electron is fired horizontally into the gap between two horizontal plates, moving parallel to them.
+SOFIA: Second scenario, the more interesting one. An electron is fired horizontally into the gap between two horizontal plates, moving parallel to them.
 
-JONAH: Like a ball rolled off the edge of a table. The horizontal velocity stays constant, because there's no horizontal force. But there's a constant vertical force, so it accelerates vertically.
+LUCAS: Like a ball rolled off the edge of a table. The horizontal velocity stays constant, because there's no horizontal force. But there's a constant vertical force, so it accelerates vertically.
 
-MAYA: Result: a parabolic path. The electron curves towards the positive plate.
+SOFIA: Result: a parabolic path. The electron curves towards the positive plate.
 
-JONAH: Let's work through a full example. An electron enters the space between two horizontal plates moving horizontally at two times ten to the seven metres per second. The plates are five centimetres long. The field between them is ten thousand volts per metre, pointing upwards. Find how far the electron is deflected when it leaves the plates.
+LUCAS: Let's work through a full example. An electron enters the space between two horizontal plates moving horizontally at two times ten to the seven metres per second. The plates are five centimetres long. The field between them is ten thousand volts per metre, pointing upwards. Find how far the electron is deflected when it leaves the plates.
 
-MAYA: Step one: direction. The field points up. The electron is negative, so the force is opposite to the field. Down.
+SOFIA: Step one: direction. The field points up. The electron is negative, so the force is opposite to the field. Down.
 
-JONAH: Step two: time between the plates. Horizontal velocity is constant, so time equals distance over speed. Zero point zero five metres divided by two times ten to the seven. That's two point five times ten to the minus nine seconds. Two and a half nanoseconds.
+LUCAS: Step two: time between the plates. Horizontal velocity is constant, so time equals distance over speed. Zero point zero five metres divided by two times ten to the seven. That's two point five times ten to the minus nine seconds. Two and a half nanoseconds.
 
-MAYA: Step three: vertical acceleration. a equals e E over m. One point six times ten to the minus nineteen, times ten to the four, divided by nine point one one times ten to the minus thirty one.
+SOFIA: Step three: vertical acceleration. a equals e E over m. One point six times ten to the minus nineteen, times ten to the four, divided by nine point one one times ten to the minus thirty one.
 
-JONAH: Top line, one point six times ten to the minus fifteen. Divided by nine point one one times ten to the minus thirty one. That's about one point seven six times ten to the fifteen metres per second squared.
+LUCAS: Top line, one point six times ten to the minus fifteen. Divided by nine point one one times ten to the minus thirty one. That's about one point seven six times ten to the fifteen metres per second squared.
 
-MAYA: That's an absurd acceleration. About two hundred trillion times g.
+SOFIA: That's an absurd acceleration. About two hundred trillion times g.
 
-JONAH: Which is why we can completely ignore gravity for electrons in electric fields. Its effect is utterly negligible.
+LUCAS: Which is why we can completely ignore gravity for electrons in electric fields. Its effect is utterly negligible.
 
-MAYA: Step four: vertical displacement. The electron starts with no vertical velocity, so s equals one half a t squared.
+SOFIA: Step four: vertical displacement. The electron starts with no vertical velocity, so s equals one half a t squared.
 
-JONAH: One half, times one point seven six times ten to the fifteen, times two point five times ten to the minus nine squared. Two point five times ten to the minus nine squared is six point two five times ten to the minus eighteen.
+LUCAS: One half, times one point seven six times ten to the fifteen, times two point five times ten to the minus nine squared. Two point five times ten to the minus nine squared is six point two five times ten to the minus eighteen.
 
-MAYA: Multiply that by one point seven six times ten to the fifteen and halve it. About five point five times ten to the minus three metres. Five and a half millimetres downwards.
+SOFIA: Multiply that by one point seven six times ten to the fifteen and halve it. About five point five times ten to the minus three metres. Five and a half millimetres downwards.
 
-JONAH: And that's exactly how old cathode ray tube TVs and oscilloscopes steered their electron beams. Change the voltage on the plates, change the deflection.
+LUCAS: And that's exactly how old cathode ray tube TVs and oscilloscopes steered their electron beams. Change the voltage on the plates, change the deflection.
 
-MAYA: A follow-up they might ask: what's the angle the electron is travelling at when it leaves? You'd find the vertical velocity, a times t, and compare it with the horizontal velocity using tan theta equals v vertical over v horizontal.
+SOFIA: A follow-up they might ask: what's the angle the electron is travelling at when it leaves? You'd find the vertical velocity, a times t, and compare it with the horizontal velocity using tan theta equals v vertical over v horizontal.
 
-JONAH: Vertical velocity is one point seven six times ten to the fifteen times two point five times ten to the minus nine, about four point four times ten to the six metres per second. Divided by two times ten to the seven, that's zero point two two. The angle is about twelve degrees below the horizontal.
+LUCAS: Vertical velocity is one point seven six times ten to the fifteen times two point five times ten to the minus nine, about four point four times ten to the six metres per second. Divided by two times ten to the seven, that's zero point two two. The angle is about twelve degrees below the horizontal.
 
-MAYA: And after it leaves the plates, there's no more force, so it travels in a straight line at that angle.
+SOFIA: And after it leaves the plates, there's no more force, so it travels in a straight line at that angle.
 
-JONAH: Misconceptions. One: getting the direction wrong for electrons. Negative charges accelerate against the field direction. Two: thinking the horizontal velocity changes. It doesn't, the force is purely vertical. Three: including gravity for electrons or protons. Negligible. Four: assuming the electron follows a circle. That's magnetic fields. Electric fields give parabolas.
+LUCAS: Misconceptions. One: getting the direction wrong for electrons. Negative charges accelerate against the field direction. Two: thinking the horizontal velocity changes. It doesn't, the force is purely vertical. Three: including gravity for electrons or protons. Negligible. Four: assuming the electron follows a circle. That's magnetic fields. Electric fields give parabolas.
 
-MAYA: Five: confusing E, the field strength, with E for energy. Write them clearly. Many students use capital E for field and E k for kinetic energy to keep them separate.
+SOFIA: Five: confusing E, the field strength, with E for energy. Write them clearly. Many students use capital E for field and E k for kinetic energy to keep them separate.
 
-JONAH: Exam tip. Treat these exactly like projectile questions. Split into horizontal and vertical. Horizontal: constant velocity, use it to find the time. Vertical: constant acceleration q E over m, use suvat. Write those two headings on your page, and the marks follow.
+LUCAS: Exam tip. Treat these exactly like projectile questions. Split into horizontal and vertical. Horizontal: constant velocity, use it to find the time. Vertical: constant acceleration q E over m, use suvat. Write those two headings on your page, and the marks follow.
 
-MAYA: Recap. A uniform electric field gives a constant force q E, and constant acceleration q E over m. Released from rest: straight-line acceleration, with one half m v squared equals q V. Fired across the field: parabolic path, like a projectile. Negative charges go against the field. Gravity is negligible.
+SOFIA: Recap. A uniform electric field gives a constant force q E, and constant acceleration q E over m. Released from rest: straight-line acceleration, with one half m v squared equals q V. Fired across the field: parabolic path, like a projectile. Negative charges go against the field. Gravity is negligible.
 
-JONAH: Next episode, magnetic fields, and why they make charges go round in circles.
+LUCAS: Next episode, magnetic fields, and why they make charges go round in circles.

@@ -1,47 +1,47 @@
-MAYA: Hey, welcome to IBfy. I'm Maya.
+SOFIA: Hey, welcome to IBfy. I'm Sofia.
 
-JONAH: And I'm Jonah. If you're hearing this, you just pressed play on the very first episode, which means the app already works. Nice.
+LUCAS: And I'm Lucas. If you're hearing this, you just pressed play on the very first episode, which means the app already works. Nice.
 
-MAYA: So here's the idea in one sentence. IBfy is a music app, except every song is a short podcast episode that teaches you part of the IB.
+SOFIA: So here's the idea in one sentence. IBfy is a music app, except every song is a short podcast episode that teaches you part of the IB.
 
-JONAH: Your subjects are like artists. Each topic is like an album. And each playlist is one chunk of the syllabus, like the binomial theorem, projectile motion, or acids and bases.
+LUCAS: Your subjects are like artists. Each topic is like an album. And each playlist is one chunk of the syllabus, like the binomial theorem, projectile motion, or acids and bases.
 
-MAYA: Let's do the tour. Look at the left side of the screen. That panel is Your Library.
+SOFIA: Let's do the tour. Look at the left side of the screen. That panel is Your Library.
 
-JONAH: At the top you'll see Liked Episodes, which fills up whenever you tap the heart on an episode. Under that are your subjects, shown as folders.
+LUCAS: At the top you'll see Liked Episodes, which fills up whenever you tap the heart on an episode. Under that are your subjects, shown as folders.
 
-MAYA: Click a subject folder and it opens up into its topics. Click a topic and you see its playlists. There's a back arrow at the top of the panel to go up a level.
+SOFIA: Click a subject folder and it opens up into its topics. Click a topic and you see its playlists. There's a back arrow at the top of the panel to go up a level.
 
-JONAH: And inside every subject folder there are two extra items at the top: the question bank, and past papers. We'll come back to those.
+LUCAS: And inside every subject folder there are two extra items at the top: the question bank, and past papers. We'll come back to those.
 
-MAYA: If you want to hide a subject you don't take, or show one you do, right click it, or use the Manage subjects chip at the top of the library.
+SOFIA: If you want to hide a subject you don't take, or show one you do, right click it, or use the Manage subjects chip at the top of the library.
 
-JONAH: Now the middle of the screen. That's where pages open. Home is your starting point, with recently played playlists, episodes you haven't finished, and daily mixes made from your subjects.
+LUCAS: Now the middle of the screen. That's where pages open. Home is your starting point, with recently played playlists, episodes you haven't finished, and daily mixes made from your subjects.
 
-MAYA: The search bar at the top finds anything. Try typing a topic like induction, or even a syllabus code like one point nine. It searches episodes, playlists, topics and questions all at once.
+SOFIA: The search bar at the top finds anything. Try typing a topic like induction, or even a syllabus code like one point nine. It searches episodes, playlists, topics and questions all at once.
 
-JONAH: Open any playlist and you get the classic layout. Big cover, a description, the orange play button, shuffle, and a list of episodes.
+LUCAS: Open any playlist and you get the classic layout. Big cover, a description, the orange play button, shuffle, and a list of episodes.
 
-MAYA: Some episodes look greyed out and say coming soon. Those are planned episodes that don't have a transcript yet. You can fill them in yourself, which we'll explain in episode three.
+SOFIA: Some episodes look greyed out and say coming soon. Those are planned episodes that don't have a transcript yet. You can fill them in yourself, which we'll explain in episode three.
 
-JONAH: Now the bottom of the screen. That's the player. Play and pause in the middle, skip forward and back, shuffle, and repeat.
+LUCAS: Now the bottom of the screen. That's the player. Play and pause in the middle, skip forward and back, shuffle, and repeat.
 
-MAYA: On the right of the player there's a speed button. Lots of people like one point two five or one point five once they're used to our voices.
+SOFIA: On the right of the player there's a speed button. Lots of people like one point two five or one point five once they're used to our voices.
 
-JONAH: Then there's the little microphone. That's the lyrics button, and honestly it's the best part.
+LUCAS: Then there's the little microphone. That's the lyrics button, and honestly it's the best part.
 
-MAYA: Lyrics show the transcript of whatever is playing, line by line, highlighted as we speak. You can follow along, and you can click any line to jump straight to it.
+SOFIA: Lyrics show the transcript of whatever is playing, line by line, highlighted as we speak. You can follow along, and you can click any line to jump straight to it.
 
-JONAH: So if you zone out for a second, and everyone does, just scroll back and tap the sentence you missed.
+LUCAS: So if you zone out for a second, and everyone does, just scroll back and tap the sentence you missed.
 
-MAYA: Next to lyrics you'll find the queue, and the now playing panel. The now playing panel shows a preview of the lyrics, and a shortcut to practise questions on the playlist you're listening to.
+SOFIA: Next to lyrics you'll find the queue, and the now playing panel. The now playing panel shows a preview of the lyrics, and a shortcut to practise questions on the playlist you're listening to.
 
-JONAH: One quick thing about the voices. If an episode has a real audio file, IBfy plays that audio. If it only has a transcript, your browser reads it out loud for you, with a different voice for each host.
+LUCAS: One quick thing about the voices. If an episode has a real audio file, IBfy plays that audio. If it only has a transcript, your browser reads it out loud for you, with a different voice for each host.
 
-MAYA: You can pick those voices in Settings. Voices with Natural or Online in the name usually sound the best.
+SOFIA: You can pick those voices in Settings. Voices with Natural or Online in the name usually sound the best.
 
-JONAH: A few keyboard shortcuts while we're here. Space plays and pauses. L opens the lyrics. Q opens the queue. And control K jumps to search.
+LUCAS: A few keyboard shortcuts while we're here. Space plays and pauses. L opens the lyrics. Q opens the queue. And control K jumps to search.
 
-MAYA: That's the tour. In the next episode we'll talk about how to actually study with this, because listening alone isn't enough.
+SOFIA: That's the tour. In the next episode we'll talk about how to actually study with this, because listening alone isn't enough.
 
-JONAH: Hit next, or just let it play. See you there.
+LUCAS: Hit next, or just let it play. See you there.

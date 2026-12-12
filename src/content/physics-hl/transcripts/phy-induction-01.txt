@@ -1,67 +1,67 @@
-MAYA: Welcome to IBfy. I'm Maya.
+SOFIA: Welcome to IBfy. I'm Sofia.
 
-JONAH: I'm Jonah, and today we're starting the electromagnetic induction playlist. This is the physics behind almost every power station on the planet.
+LUCAS: I'm Lucas, and today we're starting the electromagnetic induction playlist. This is the physics behind almost every power station on the planet.
 
-MAYA: Seriously. Whether it's coal, gas, nuclear, wind or hydro, at the end of the chain there's a coil of wire and a magnetic field, and something is making them move relative to each other.
+SOFIA: Seriously. Whether it's coal, gas, nuclear, wind or hydro, at the end of the chain there's a coil of wire and a magnetic field, and something is making them move relative to each other.
 
-JONAH: Before we can talk about generating electricity, though, we need one new idea. Magnetic flux.
+LUCAS: Before we can talk about generating electricity, though, we need one new idea. Magnetic flux.
 
-MAYA: So, flux. Imagine you're holding a hula hoop outside in the rain. The amount of rain passing through the hoop each second depends on a few things.
+SOFIA: So, flux. Imagine you're holding a hula hoop outside in the rain. The amount of rain passing through the hoop each second depends on a few things.
 
-JONAH: How heavy the rain is.
+LUCAS: How heavy the rain is.
 
-MAYA: Right. How big the hoop is. And how you're holding it. If the hoop is horizontal, flat, facing the sky, it catches the most rain. If you tilt it so it's edge-on, vertical, almost no rain goes through.
+SOFIA: Right. How big the hoop is. And how you're holding it. If the hoop is horizontal, flat, facing the sky, it catches the most rain. If you tilt it so it's edge-on, vertical, almost no rain goes through.
 
-JONAH: Magnetic flux is exactly that idea, but with magnetic field lines instead of raindrops. It measures how much magnetic field passes through an area.
+LUCAS: Magnetic flux is exactly that idea, but with magnetic field lines instead of raindrops. It measures how much magnetic field passes through an area.
 
-MAYA: The data booklet gives it as capital phi equals B A cos theta. B is the magnetic flux density, the field strength, in tesla. A is the area of the loop in square metres. And theta is the angle between the magnetic field and the normal to the loop.
+SOFIA: The data booklet gives it as capital phi equals B A cos theta. B is the magnetic flux density, the field strength, in tesla. A is the area of the loop in square metres. And theta is the angle between the magnetic field and the normal to the loop.
 
-JONAH: And that word "normal" is the number one source of mistakes in this whole topic, so let's slow down.
+LUCAS: And that word "normal" is the number one source of mistakes in this whole topic, so let's slow down.
 
-MAYA: The normal is an imaginary line sticking straight out of the face of the loop, at ninety degrees to the surface. Like an arrow pointing out of the hula hoop's centre.
+SOFIA: The normal is an imaginary line sticking straight out of the face of the loop, at ninety degrees to the surface. Like an arrow pointing out of the hula hoop's centre.
 
-JONAH: When the field is parallel to that normal arrow, the field lines go straight through the loop. Theta is zero, cos theta is one, and the flux is just B times A. Maximum flux.
+LUCAS: When the field is parallel to that normal arrow, the field lines go straight through the loop. Theta is zero, cos theta is one, and the flux is just B times A. Maximum flux.
 
-MAYA: When the field is perpendicular to the normal, the field lines skim along the surface of the loop, edge-on. Theta is ninety degrees, cos theta is zero, and the flux is zero.
+SOFIA: When the field is perpendicular to the normal, the field lines skim along the surface of the loop, edge-on. Theta is ninety degrees, cos theta is zero, and the flux is zero.
 
-JONAH: So the trap is: exam questions often give you the angle between the field and the plane of the loop, not the normal. If they say the field makes thirty degrees with the plane, then the angle with the normal is sixty degrees. You'd use cos sixty, not cos thirty.
+LUCAS: So the trap is: exam questions often give you the angle between the field and the plane of the loop, not the normal. If they say the field makes thirty degrees with the plane, then the angle with the normal is sixty degrees. You'd use cos sixty, not cos thirty.
 
-MAYA: Units. Flux is measured in webers, symbol capital W, little b. One weber is one tesla times one square metre.
+SOFIA: Units. Flux is measured in webers, symbol capital W, little b. One weber is one tesla times one square metre.
 
-JONAH: In fact, that's why B is sometimes called the flux density. It's flux per unit area. Webers per square metre is the same as tesla.
+LUCAS: In fact, that's why B is sometimes called the flux density. It's flux per unit area. Webers per square metre is the same as tesla.
 
-MAYA: Okay, now let's add coils. A real generator doesn't have one loop, it has hundreds of turns of wire wound together. Each turn has the same flux through it.
+SOFIA: Okay, now let's add coils. A real generator doesn't have one loop, it has hundreds of turns of wire wound together. Each turn has the same flux through it.
 
-JONAH: So we define flux linkage, which is N times phi, the number of turns times the flux through one turn. Same unit, webers, though sometimes people say weber-turns.
+LUCAS: So we define flux linkage, which is N times phi, the number of turns times the flux through one turn. Same unit, webers, though sometimes people say weber-turns.
 
-MAYA: Let's do a worked example. A square coil has sides of five centimetres, and two hundred turns. It sits in a uniform magnetic field of zero point four zero tesla, with the field perpendicular to the plane of the coil.
+SOFIA: Let's do a worked example. A square coil has sides of five centimetres, and two hundred turns. It sits in a uniform magnetic field of zero point four zero tesla, with the field perpendicular to the plane of the coil.
 
-JONAH: First, the area. Five centimetres is zero point zero five metres, squared gives zero point zero zero two five square metres.
+LUCAS: First, the area. Five centimetres is zero point zero five metres, squared gives zero point zero zero two five square metres.
 
-MAYA: The field is perpendicular to the plane, which means parallel to the normal. So theta is zero, cos theta is one.
+SOFIA: The field is perpendicular to the plane, which means parallel to the normal. So theta is zero, cos theta is one.
 
-JONAH: Flux through one turn is zero point four zero times zero point zero zero two five, which is zero point zero zero one weber. One milliweber.
+LUCAS: Flux through one turn is zero point four zero times zero point zero zero two five, which is zero point zero zero one weber. One milliweber.
 
-MAYA: And the flux linkage, with two hundred turns, is two hundred times zero point zero zero one, so zero point two zero webers.
+SOFIA: And the flux linkage, with two hundred turns, is two hundred times zero point zero zero one, so zero point two zero webers.
 
-JONAH: Now rotate the coil so its normal makes sixty degrees with the field.
+LUCAS: Now rotate the coil so its normal makes sixty degrees with the field.
 
-MAYA: Cos sixty is a half. So the flux through each turn halves to zero point zero zero zero five webers, and the flux linkage halves to zero point one weber.
+SOFIA: Cos sixty is a half. So the flux through each turn halves to zero point zero zero zero five webers, and the flux linkage halves to zero point one weber.
 
-JONAH: And if we rotate it until the plane of the coil is parallel to the field?
+LUCAS: And if we rotate it until the plane of the coil is parallel to the field?
 
-MAYA: Then the normal is at ninety degrees, flux is zero. The field lines just skim past.
+SOFIA: Then the normal is at ninety degrees, flux is zero. The field lines just skim past.
 
-JONAH: Here's why this all matters, and this is the big teaser for the next episode. A steady flux does nothing interesting. But a changing flux induces an electromotive force, an emf, in the coil. And there are three ways to change flux.
+LUCAS: Here's why this all matters, and this is the big teaser for the next episode. A steady flux does nothing interesting. But a changing flux induces an electromotive force, an emf, in the coil. And there are three ways to change flux.
 
-MAYA: Change B, for example by moving a magnet closer. Change A, for example by sliding a rod along rails so the circuit gets bigger. Or change theta, by rotating the coil. And rotating is exactly what a generator does.
+SOFIA: Change B, for example by moving a magnet closer. Change A, for example by sliding a rod along rails so the circuit gets bigger. Or change theta, by rotating the coil. And rotating is exactly what a generator does.
 
-JONAH: Common misconceptions. First, thinking flux is a force or an energy. It's neither. It's a measure of field passing through an area. Second, thinking a big flux means a big emf. No, it's the rate of change of flux that matters. A huge steady flux gives zero emf.
+LUCAS: Common misconceptions. First, thinking flux is a force or an energy. It's neither. It's a measure of field passing through an area. Second, thinking a big flux means a big emf. No, it's the rate of change of flux that matters. A huge steady flux gives zero emf.
 
-MAYA: Third, forgetting to convert square centimetres. One square centimetre is ten to the minus four square metres, not ten to the minus two.
+SOFIA: Third, forgetting to convert square centimetres. One square centimetre is ten to the minus four square metres, not ten to the minus two.
 
-JONAH: Exam tip. Whenever you see an angle in a flux question, draw a quick sketch with the loop, the normal, and the field. Mark the angle between the field and the normal before you touch the calculator.
+LUCAS: Exam tip. Whenever you see an angle in a flux question, draw a quick sketch with the loop, the normal, and the field. Mark the angle between the field and the normal before you touch the calculator.
 
-MAYA: Recap. Flux phi equals B A cos theta, measured in webers. Theta is between the field and the normal. Flux linkage is N phi. And it's changing flux that will generate emf, which is where we're going next.
+SOFIA: Recap. Flux phi equals B A cos theta, measured in webers. Theta is between the field and the normal. Flux linkage is N phi. And it's changing flux that will generate emf, which is where we're going next.
 
-JONAH: See you in episode two.
+LUCAS: See you in episode two.

@@ -1,0 +1,43 @@
+LUCAS: Picture a beam of ions boiling out of an oven or an ion source. They've all got different speeds—some slow, some fast. If you want your mass spectrometer to give clean, sharp bands on the detector, you can't let a messy spread of speeds straight into the magnet.
+
+SOFIA: So you put a velocity selector right in front of it. And the design is remarkably simple: just overlap a uniform electric field and a uniform magnetic field at right angles to each other, and both at right angles to the incoming beam.
+
+LUCAS: These are called crossed fields. Let's sketch the geometry carefully so we can trace the forces on a positive charge q moving to the right at speed v.
+
+SOFIA: Say the parallel plates create a uniform electric field E pointing straight down the page—positive plate on top, negative plate on the bottom. Since q is positive, the electric force F E equals q E pushes straight down.
+
+LUCAS: Now we need a magnetic force pushing straight up to oppose it. Using Fleming's left-hand rule for a positive charge moving right with force pointing up: thumb up, second finger right—our first finger points into the page! So B goes into the page.
+
+SOFIA: Great. Now our particle feels two opposing vertical forces: electric force q E downward, and magnetic force q v B upward. Wait—do they depend on speed the same way?
+
+LUCAS: Not at all! The electric force q E doesn't care how fast the particle is moving. Whether it creeps in or blasts in, q E stays fixed. But the magnetic force q v B grows linearly with speed v.
+
+SOFIA: That means there is one exact speed where the two opposing forces are equal in magnitude and cancel out completely! Set q E equal to q v B. Notice q cancels from both sides.
+
+LUCAS: Wait—does mass m appear anywhere in that equation? Nope! Neither q nor m appears. All we're left with is v equals E over B.
+
+SOFIA: Let's pause on how extraordinary that is. Whether it's a singly charged lithium ion, a doubly charged helium ion, or a massive uranium ion—if its speed is E over B, the net force is zero and it sails straight through the exit slit undeflected. Even a negative electron!
+
+LUCAS: Hold on, let's check a negative charge! Suppose an electron moves to the right at speed v equals E over B in that exact same selector. Doesn't the electric force flip direction?
+
+SOFIA: Yes—the electron is negative, so E downward gives an upward electric force e E. And what happens to the magnetic force? Flipping the sign of the charge flips the magnetic force too, so instead of pointing up, the magnetic force points down with magnitude e v B!
+
+LUCAS: Both forces flip! So they still oppose each other, and at v equals E over B they still balance to zero! A velocity selector filters strictly by speed, completely independent of mass and sign or size of charge.
+
+SOFIA: Let's run a quick Paper 1 style number check. Suppose the electric field is three point zero times ten to the four volts per metre, and the magnetic field is zero point zero two zero tesla. What speed gets through undeflected?
+
+LUCAS: v equals E over B: three point zero times ten to the four divided by zero point zero two zero. Three divided by two is one point five, and ten to the four divided by ten to the minus two is ten to the six. So one point five times ten to the six metres per second. Clean mental maths, no calculator required.
+
+SOFIA: Now what happens to ions that enter too fast or too slow? For our positive ion moving right, with q E down and q v B up: if v is greater than E over B, which force wins?
+
+LUCAS: Higher speed makes q v B bigger than q E. So the magnetic force wins, pushing the ion upwards into the upper plate. And if v is slower than E over B, q v B is smaller than q E, so the electric force wins and pulls the ion downwards into the lower plate.
+
+SOFIA: Either way, they miss the tiny exit pinhole. Only ions with v equals E over B make it straight through into the mass spectrometer's deflection chamber. Notice too that if your electric field comes from plates separated by distance d with potential difference V, then E equals V over d, so v equals V over B d.
+
+LUCAS: J J Thomson famously used crossed fields in eighteen ninety seven to discover the electron and measure its charge-to-mass ratio, e over m. First he balanced E and B so the cathode ray beam stayed straight, giving v equals E over B. Then he switched off the electric field and measured how tight a circle the magnetic field bent the beam into, giving e over m equals v over B r.
+
+SOFIA: Exam misconceptions to watch for. One: thinking the velocity selector separates by mass or charge—it doesn't, both q and m cancel in q E equals q v B. Two: mixing up v equals E over B as B over E. Check units! Electric field is volts per metre, or newtons per coulomb. Force over q is N/C; magnetic field times speed is T times m/s, which gives N per C. Dimensional check confirms E over B gives metres per second!
+
+LUCAS: Recap: in perpendicular electric and magnetic fields, particles pass undeflected when q E equals q v B, giving v equals E over B, independent of mass and charge. Too fast, magnetic force wins; too slow, electric force wins.
+
+SOFIA: In the last episode of this playlist, we tackle the trickiest Paper 2 problems: helical trajectories when charges enter at odd angles, and multi-stage electric plus magnetic accelerators.

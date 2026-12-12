@@ -1,0 +1,35 @@
+SOFIA: Welcome back. Today we sharpen two things that pick up big Paper 2 marks in the photoelectric effect: the airtight argument against the classical wave model, and photocurrent calculations from beam power and intensity.
+
+LUCAS: Paper 2 frequently prints a statement like: "According to the wave model, energy spreads continuously over the surface, so dim light should take minutes to eject an electron. Explain why no delay is observed." Three marks! Let's make sure we hit every marking point cleanly.
+
+SOFIA: Never just write "because light is made of particles." Examiners want the exact three-link chain! Link one: in the photon model, light energy is quantised into discrete packets, photons, each with energy E equals h f.
+
+LUCAS: Link two: each photon interacts with ONE single electron in a one-to-one collision and transfers ALL of its energy instantaneously.
+
+SOFIA: Link three: if h f is greater than the work function phi, that single electron gets enough energy right away and escapes immediately with zero delay. Making the light dimmer only means fewer photons arrive per second—so fewer electrons come out per second—NOT less energy per photon, so no build-up time is ever needed!
+
+LUCAS: Let's review the other three failures of the wave model just as crisply so you're ready whichever one they ask:
+
+SOFIA: Failure two, threshold frequency: waves predict any frequency should work eventually if you wait or boost amplitude. Photons explain why nothing happens below f naught: one photon doesn't have enough energy phi, and two weak photons can't team up on one electron.
+
+LUCAS: Failure three, maximum kinetic energy depends on frequency, not intensity: waves predict brighter light shakes electrons harder, giving more speed. Photons explain why increasing intensity at constant frequency keeps each photon's h f fixed—so E max equals h f minus phi doesn't budge!
+
+SOFIA: Failure four, photocurrent IS proportional to intensity above threshold: doubling intensity at fixed frequency doubles the number of photons hitting the metal per second, which doubles the number of electrons ejected per second! Notice intensity never changes work function phi or threshold frequency f naught—those depend solely on the metal itself.
+
+LUCAS: Now let's turn photon counting into electrical current with a full Paper 2 problem—just like Q7 in the bank! Blue light of wavelength four hundred and fifty nanometres delivers a power of three point zero milliwatts to a photocathode. Only two point zero percent of the incident photons actually manage to eject an electron, and all emitted electrons are collected. Find the photons per second and the photocurrent!
+
+SOFIA: Step one: find the energy of ONE blue photon. E gamma equals h c over lambda. Six point six three times ten to the minus thirty four times three point zero zero times ten to the eight, divided by four hundred and fifty times ten to the minus nine metres. Top is one point nine nine times ten to the minus twenty five; divide by four point five times ten to the minus seven gives four point forty two times ten to the minus nineteen joules.
+
+LUCAS: Step two: how many photons hit the plate every second? Power P equals three point zero milliwatts, which is three point zero times ten to the minus three joules per second. Divide total power by energy per photon: n equals three point zero times ten to the minus three divided by four point forty two times ten to the minus nineteen, which is six point eight times ten to the fifteen photons per second.
+
+SOFIA: Step three: apply the two point zero percent quantum efficiency! Electrons emitted per second equals zero point zero two zero times six point eight times ten to the fifteen, giving one point three six times ten to the fourteen electrons every second.
+
+LUCAS: Step four: current I is charge per second! Each electron carries charge e, one point six zero times ten to the minus nineteen coulombs. Multiply electrons per second by e: I equals one point three six times ten to the fourteen times one point six zero times ten to the minus nineteen, which is two point two times ten to the minus five amps—twenty two microamps!
+
+SOFIA: Quick twist examiners ask: keep that three point zero milliwatts of POWER the same, but switch from blue light to shorter-wavelength ultraviolet light—still assuming two percent efficiency. Does the photocurrent go up, down, or stay the same?
+
+LUCAS: Careful! Same power P, higher photon energy h f means FEWER photons arrive per second to carry the same watts! Fewer photons per second means fewer electrons emitted per second—so the photocurrent actually DECREASES even though each electron flies off faster! Examiners LOVE testing fixed power versus fixed photon rate!
+
+SOFIA: Recap: always explain wave failures via quantised h f photons interacting one-to-one with single electrons; calculate photon rate via P over E gamma, multiply by efficiency, and multiply by e for current I!
+
+LUCAS: One more episode left in photoelectric: our exam workout covering data tables, graphical intercepts and mixed calculations!

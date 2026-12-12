@@ -1,0 +1,35 @@
+LUCAS: Last time we met alpha, beta and gamma radiation. Today we get strict about balancing nuclear decay equations—and uncovering the mystery particle that saved the law of conservation of energy.
+
+SOFIA: Let's review the conservation rules for EVERY nuclear equation. Two totals MUST stay identical on both sides of the arrow: total nucleon number A (top numbers) and total proton number or charge Z (bottom numbers).
+
+LUCAS: Take alpha decay first. Suppose polonium-210—nucleon number two hundred and ten, proton number eighty four—decays by emitting an alpha particle, helium-4 with A equals four and Z equals two. What's left behind?
+
+SOFIA: Subtract top: two hundred and ten minus four equals two hundred and six. Subtract bottom: eighty four minus two equals eighty two. Element eighty two is lead, so we get lead-206 plus helium-4! Notice we can write the alpha particle either as four over two alpha or four over two He—both mean the same helium nucleus.
+
+LUCAS: Next, beta-minus decay! Take carbon-14: A equals fourteen, Z equals six. Inside the nucleus, a neutron flips into a proton, emitting an electron—written zero at the top, minus one at the bottom—creating nitrogen-14, with A equals fourteen and Z equals seven.
+
+SOFIA: Let's check the top and bottom sums! Top: fourteen equals fourteen plus zero. Bottom: six equals seven plus minus one, which is six! Wait—is that the WHOLE equation, or is something missing?!
+
+LUCAS: Something HUGE is missing! When physicists first measured the electrons shooting out of carbon-14 and thorium-234 in the nineteen twenties, they expected every single electron to come out with the EXACT same fixed kinetic energy—just like alpha particles do!
+
+SOFIA: Instead, they saw a shock! The emitted beta electrons came out with a CONTINUOUS spectrum of energies—from almost zero all the way up to a fixed maximum energy! Some energy seemed to vanish into thin air!
+
+LUCAS: Wait—was energy conservation broken inside the nucleus?! Wolfgang Pauli refused to believe it. In nineteen thirty he proposed an invisible third particle—almost zero mass, zero electric charge—flying out alongside every beta electron! Enrico Fermi later named it the neutrino—little neutral one!
+
+SOFIA: Let's trace why that explains the continuous beta energy spectrum cleanly for two marks on Paper 2! Because beta decay is a THREE-BODY decay—daughter nucleus, beta particle, and neutrino—the fixed decay energy is SHARED between the electron and the antineutrino (plus a tiny bit to the recoiling nucleus) in varying proportions!
+
+LUCAS: Sometimes the electron keeps ninety percent of the energy and the antineutrino takes ten; next atom, the antineutrino steals eighty percent and leaves the electron slow! That's why beta electron kinetic energy forms a continuous curve up to a sharp cutoff, unlike discrete alpha energies!
+
+SOFIA: And notice the crucial difference between beta-minus and beta-plus equations for Paper 2! In BETA-MINUS decay—neutron turning into proton, Z going UP by one—you emit an electron (zero over minus one e) PLUS an ELECTRON ANTINEUTRINO, written nu-bar sub e!
+
+LUCAS: Check why: physicists assign a quantity called lepton number (+1 for electron or neutrino, -1 for positron or antineutrino). Start with zero leptons in the nucleus; if you create an electron (+1), you MUST create an antineutrino (-1) so total lepton number stays zero! Both top (0) and bottom (0) numbers of the antineutrino are zero, so A and Z already balanced—you MUST add nu-bar sub e by remembering lepton conservation!
+
+SOFIA: Now flip it for BETA-PLUS decay! Take carbon-11—A equals eleven, Z equals six. A proton turns into a neutron, emitting a POSITRON (zero at the top, PLUS one at the bottom). Now what are A and Z of the daughter nucleus, and which neutrino is emitted?
+
+LUCAS: Top stays eleven; bottom goes six minus one equals five, which is boron-11! And because a positron is an anti-lepton (-1), to keep lepton number at zero we emit an ordinary ELECTRON NEUTRINO, nu sub e—NO bar on top!
+
+SOFIA: Quick memory hook so you NEVER flip the bar on exam day: beta-MINUS gets the bar (antineutrino); beta-PLUS has NO bar (neutrino)! Or write out both nucleon reactions explicitly: n goes to p plus e-minus plus nu-bar-e; p goes to n plus e-plus plus nu-e!
+
+LUCAS: Misconceptions check: forgetting the antineutrino or neutrino when balancing beta equations costs easy marks—examiners specifically ask "identify particle X" at the end of a beta equation where A and Z already add up!
+
+SOFIA: Recap: conserve A, Z, and lepton number; beta-minus adds an electron antineutrino; beta-plus adds an electron neutrino; and three-body energy sharing explains why beta electron energies are continuous! Next episode: penetration, ionisation, and background radiation!
