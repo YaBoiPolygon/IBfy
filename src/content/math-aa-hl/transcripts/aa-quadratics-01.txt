@@ -1,55 +1,55 @@
-JONAH: Welcome back to IBfy. I'm Jonah.
+LUCAS: Welcome back to IBfy. I'm Lucas.
 
-MAYA: And I'm Maya. Today: quadratics. The parabola. The shape of a thrown ball, a fountain's arc, and a satellite dish.
+SOFIA: And I'm Sofia. Today: quadratics. The parabola. The shape of a thrown ball, a fountain's arc, and a satellite dish.
 
-JONAH: A quadratic function is anything where the highest power of x is two. And the big idea for today is that the same quadratic can be written in three different forms, and each form is like a different pair of glasses. Each one lets you see a different feature instantly.
+LUCAS: A quadratic function is anything where the highest power of x is two. And the big idea for today is that the same quadratic can be written in three different forms, and each form is like a different pair of glasses. Each one lets you see a different feature instantly.
 
-MAYA: Form one: standard form. f of x equals a x squared plus b x plus c.
+SOFIA: Form one: standard form. f of x equals a x squared plus b x plus c.
 
-JONAH: From this form you can see two things straight away. The y intercept is c, because when x is zero, everything else vanishes. And the sign of a tells you the shape.
+LUCAS: From this form you can see two things straight away. The y intercept is c, because when x is zero, everything else vanishes. And the sign of a tells you the shape.
 
-MAYA: If a is positive, the parabola opens upwards like a smile, or a valley. If a is negative, it opens downwards like a frown, or a hill.
+SOFIA: If a is positive, the parabola opens upwards like a smile, or a valley. If a is negative, it opens downwards like a frown, or a hill.
 
-JONAH: There's also a formula for the axis of symmetry from standard form: x equals negative b over two a. That's in the formula booklet, and it's super handy.
+LUCAS: There's also a formula for the axis of symmetry from standard form: x equals negative b over two a. That's in the formula booklet, and it's super handy.
 
-MAYA: Form two: factorised form, sometimes called intercept form. f of x equals a times x minus p, times x minus q.
+SOFIA: Form two: factorised form, sometimes called intercept form. f of x equals a times x minus p, times x minus q.
 
-JONAH: From this form you can see the x intercepts, the roots, immediately: x equals p and x equals q. Because if x is p, the first bracket is zero, and anything times zero is zero.
+LUCAS: From this form you can see the x intercepts, the roots, immediately: x equals p and x equals q. Because if x is p, the first bracket is zero, and anything times zero is zero.
 
-MAYA: And the axis of symmetry is exactly halfway between the roots, at x equals p plus q over two.
+SOFIA: And the axis of symmetry is exactly halfway between the roots, at x equals p plus q over two.
 
-JONAH: Form three: vertex form, also called turning point form or completed square form. f of x equals a times x minus h, squared, plus k.
+LUCAS: Form three: vertex form, also called turning point form or completed square form. f of x equals a times x minus h, squared, plus k.
 
-MAYA: From this form you can read the vertex directly: it's at h, k. And the axis of symmetry is x equals h.
+SOFIA: From this form you can read the vertex directly: it's at h, k. And the axis of symmetry is x equals h.
 
-JONAH: And a warning about signs. x minus h means the vertex is at positive h. So x minus three, squared, plus four has a vertex at three, four. And x plus three, squared, plus four has a vertex at negative three, four.
+LUCAS: And a warning about signs. x minus h means the vertex is at positive h. So x minus three, squared, plus four has a vertex at three, four. And x plus three, squared, plus four has a vertex at negative three, four.
 
-MAYA: Let's take one quadratic and look at it through all three pairs of glasses. Let's use f of x equals two x squared minus eight x minus ten.
+SOFIA: Let's take one quadratic and look at it through all three pairs of glasses. Let's use f of x equals two x squared minus eight x minus ten.
 
-JONAH: Standard form glasses. a is two, positive, so it's a smile shape. c is negative ten, so the y intercept is zero, negative ten. And the axis of symmetry is negative b over two a: negative negative eight, over four, which is two. So x equals two.
+LUCAS: Standard form glasses. a is two, positive, so it's a smile shape. c is negative ten, so the y intercept is zero, negative ten. And the axis of symmetry is negative b over two a: negative negative eight, over four, which is two. So x equals two.
 
-MAYA: Factorised form glasses. First take out the common factor of two: two times x squared minus four x minus five. Then factorise the bracket. We need two numbers that multiply to negative five and add to negative four. That's negative five and plus one.
+SOFIA: Factorised form glasses. First take out the common factor of two: two times x squared minus four x minus five. Then factorise the bracket. We need two numbers that multiply to negative five and add to negative four. That's negative five and plus one.
 
-JONAH: So f of x equals two times x minus five, times x plus one. The roots are x equals five and x equals negative one. And halfway between them is two, which matches our axis of symmetry. Good sign.
+LUCAS: So f of x equals two times x minus five, times x plus one. The roots are x equals five and x equals negative one. And halfway between them is two, which matches our axis of symmetry. Good sign.
 
-MAYA: Vertex form glasses. We know the axis is x equals two. So the vertex is at x equals two, and the y value is f of two. Two times four, minus sixteen, minus ten. Eight minus sixteen minus ten is negative eighteen.
+SOFIA: Vertex form glasses. We know the axis is x equals two. So the vertex is at x equals two, and the y value is f of two. Two times four, minus sixteen, minus ten. Eight minus sixteen minus ten is negative eighteen.
 
-JONAH: So the vertex is two, negative eighteen, and f of x equals two times x minus two, squared, minus eighteen.
+LUCAS: So the vertex is two, negative eighteen, and f of x equals two times x minus two, squared, minus eighteen.
 
-MAYA: Let's check that by expanding. x minus two squared is x squared minus four x plus four. Times two: two x squared minus eight x plus eight. Minus eighteen: two x squared minus eight x minus ten. Matches!
+SOFIA: Let's check that by expanding. x minus two squared is x squared minus four x plus four. Times two: two x squared minus eight x plus eight. Minus eighteen: two x squared minus eight x minus ten. Matches!
 
-JONAH: So now we have every key feature. It's a smile shape, crosses the y axis at negative ten, crosses the x axis at negative one and five, has its lowest point at two, negative eighteen, and is symmetric about x equals two. That's a complete sketch.
+LUCAS: So now we have every key feature. It's a smile shape, crosses the y axis at negative ten, crosses the x axis at negative one and five, has its lowest point at two, negative eighteen, and is symmetric about x equals two. That's a complete sketch.
 
-MAYA: The range is also easy from vertex form. For our example, the lowest point is negative eighteen and it's a smile, so the range is f of x greater than or equal to negative eighteen.
+SOFIA: The range is also easy from vertex form. For our example, the lowest point is negative eighteen and it's a smile, so the range is f of x greater than or equal to negative eighteen.
 
-JONAH: Common mistakes. First, the sign of h in vertex form, which we've covered. Second, forgetting the a when factorising. Two x squared minus eight x minus ten is not x minus five times x plus one. You need the two out front.
+LUCAS: Common mistakes. First, the sign of h in vertex form, which we've covered. Second, forgetting the a when factorising. Two x squared minus eight x minus ten is not x minus five times x plus one. You need the two out front.
 
-MAYA: Third, for the range, using the y intercept instead of the vertex. The y intercept is often not the minimum.
+SOFIA: Third, for the range, using the y intercept instead of the vertex. The y intercept is often not the minimum.
 
-JONAH: Exam tip. When a question says "write down", it means the answer should be readable straight from the form you've got, with no working needed. So if you've got vertex form and it says "write down the coordinates of the vertex", just write them. Don't waste time differentiating.
+LUCAS: Exam tip. When a question says "write down", it means the answer should be readable straight from the form you've got, with no working needed. So if you've got vertex form and it says "write down the coordinates of the vertex", just write them. Don't waste time differentiating.
 
-MAYA: Recap. Standard form a x squared plus b x plus c gives the y intercept and the axis x equals negative b over two a. Factorised form a times x minus p times x minus q gives the roots. Vertex form a times x minus h squared plus k gives the vertex h, k. The sign of a tells you smile or frown. Use whichever form shows the feature you need.
+SOFIA: Recap. Standard form a x squared plus b x plus c gives the y intercept and the axis x equals negative b over two a. Factorised form a times x minus p times x minus q gives the roots. Vertex form a times x minus h squared plus k gives the vertex h, k. The sign of a tells you smile or frown. Use whichever form shows the feature you need.
 
-JONAH: Next time, the algorithm for turning any quadratic into vertex form: completing the square.
+LUCAS: Next time, the algorithm for turning any quadratic into vertex form: completing the square.
 
-MAYA: See you there.
+SOFIA: See you there.

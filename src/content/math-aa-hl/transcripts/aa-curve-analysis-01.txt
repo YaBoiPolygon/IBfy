@@ -1,67 +1,67 @@
-MAYA: Welcome to IBfy. I'm Maya.
+SOFIA: Welcome to IBfy. I'm Sofia.
 
-JONAH: I'm Jonah. Today we're going one level deeper. We know the first derivative tells you the gradient. Now: what does the derivative of the derivative tell you?
+LUCAS: I'm Lucas. Today we're going one level deeper. We know the first derivative tells you the gradient. Now: what does the derivative of the derivative tell you?
 
-MAYA: The second derivative. Written f double dash of x, or d two y by d x squared.
+SOFIA: The second derivative. Written f double dash of x, or d two y by d x squared.
 
-JONAH: And the short answer is: it tells you how the gradient is changing. Is the slope getting steeper, or flattening out?
+LUCAS: And the short answer is: it tells you how the gradient is changing. Is the slope getting steeper, or flattening out?
 
-MAYA: Let me give you a picture. You're driving, and the first derivative of your position is your speed. The second derivative is your acceleration. It's not where you are or how fast you're going, it's whether you're pressing the accelerator or the brake.
+SOFIA: Let me give you a picture. You're driving, and the first derivative of your position is your speed. The second derivative is your acceleration. It's not where you are or how fast you're going, it's whether you're pressing the accelerator or the brake.
 
-JONAH: On a graph, the second derivative shows up as the shape of the curve. We call it concavity.
+LUCAS: On a graph, the second derivative shows up as the shape of the curve. We call it concavity.
 
-MAYA: If the second derivative is positive, the gradient is increasing. The curve bends upwards, like a smile, or a bowl that could hold water. We call that concave up.
+SOFIA: If the second derivative is positive, the gradient is increasing. The curve bends upwards, like a smile, or a bowl that could hold water. We call that concave up.
 
-JONAH: If the second derivative is negative, the gradient is decreasing. The curve bends downwards, like a frown, or an upside-down bowl. Concave down.
+LUCAS: If the second derivative is negative, the gradient is decreasing. The curve bends downwards, like a frown, or an upside-down bowl. Concave down.
 
-MAYA: My memory trick: positive is a happy face, negative is a sad face.
+SOFIA: My memory trick: positive is a happy face, negative is a sad face.
 
-JONAH: Let's check that with y equals x squared. The first derivative is two x, and the second derivative is two. Always positive. And yes, x squared is a bowl shape, concave up everywhere.
+LUCAS: Let's check that with y equals x squared. The first derivative is two x, and the second derivative is two. Always positive. And yes, x squared is a bowl shape, concave up everywhere.
 
-MAYA: Now y equals x cubed. First derivative three x squared, second derivative six x. For negative x, six x is negative, so concave down. For positive x, concave up. And at x equals zero, the curve switches from a frown to a smile.
+SOFIA: Now y equals x cubed. First derivative three x squared, second derivative six x. For negative x, six x is negative, so concave down. For positive x, concave up. And at x equals zero, the curve switches from a frown to a smile.
 
-JONAH: A point where the concavity changes is called a point of inflection. We'll go deep on those in a later episode.
+LUCAS: A point where the concavity changes is called a point of inflection. We'll go deep on those in a later episode.
 
-MAYA: So why do we care? The big use is classifying stationary points. A stationary point is where the first derivative is zero, so the curve is momentarily flat. It could be the top of a hill, the bottom of a valley, or something else.
+SOFIA: So why do we care? The big use is classifying stationary points. A stationary point is where the first derivative is zero, so the curve is momentarily flat. It could be the top of a hill, the bottom of a valley, or something else.
 
-JONAH: And the second derivative tells you which. If you're flat and concave up, you're at the bottom of a bowl: a local minimum. If you're flat and concave down, you're at the top of a hill: a local maximum.
+LUCAS: And the second derivative tells you which. If you're flat and concave up, you're at the bottom of a bowl: a local minimum. If you're flat and concave down, you're at the top of a hill: a local maximum.
 
-MAYA: Let's do a full worked example. f of x equals x cubed minus twelve x plus one. Find and classify the stationary points.
+SOFIA: Let's do a full worked example. f of x equals x cubed minus twelve x plus one. Find and classify the stationary points.
 
-JONAH: Step one: differentiate. f dash of x equals three x squared minus twelve.
+LUCAS: Step one: differentiate. f dash of x equals three x squared minus twelve.
 
-MAYA: Step two: set it to zero. Three x squared minus twelve equals zero, so x squared equals four, so x equals two or minus two.
+SOFIA: Step two: set it to zero. Three x squared minus twelve equals zero, so x squared equals four, so x equals two or minus two.
 
-JONAH: Step three: find the y coordinates by substituting into the original f. f of two is eight minus twenty four plus one, which is minus fifteen. f of minus two is minus eight plus twenty four plus one, which is seventeen.
+LUCAS: Step three: find the y coordinates by substituting into the original f. f of two is eight minus twenty four plus one, which is minus fifteen. f of minus two is minus eight plus twenty four plus one, which is seventeen.
 
-MAYA: So the stationary points are at two, minus fifteen, and minus two, seventeen.
+SOFIA: So the stationary points are at two, minus fifteen, and minus two, seventeen.
 
-JONAH: Step four: second derivative. f double dash of x equals six x.
+LUCAS: Step four: second derivative. f double dash of x equals six x.
 
-MAYA: At x equals two: six times two is twelve. Positive. Concave up. So two, minus fifteen is a local minimum.
+SOFIA: At x equals two: six times two is twelve. Positive. Concave up. So two, minus fifteen is a local minimum.
 
-JONAH: At x equals minus two: minus twelve. Negative. Concave down. So minus two, seventeen is a local maximum.
+LUCAS: At x equals minus two: minus twelve. Negative. Concave down. So minus two, seventeen is a local maximum.
 
-MAYA: And that makes sense for a positive cubic: it rises to a peak, falls to a valley, then rises again. Peak on the left, valley on the right.
+SOFIA: And that makes sense for a positive cubic: it rises to a peak, falls to a valley, then rises again. Peak on the left, valley on the right.
 
-JONAH: Now here's the catch, and it's a big one. What if the second derivative is zero at the stationary point?
+LUCAS: Now here's the catch, and it's a big one. What if the second derivative is zero at the stationary point?
 
-MAYA: Then the second derivative test tells you nothing. It's inconclusive. It could be a max, a min, or a point of inflection.
+SOFIA: Then the second derivative test tells you nothing. It's inconclusive. It could be a max, a min, or a point of inflection.
 
-JONAH: Classic example: y equals x to the fourth. At x equals zero, the first derivative four x cubed is zero, and the second derivative twelve x squared is also zero. But x to the fourth is clearly a minimum at zero, it's a flat-bottomed bowl.
+LUCAS: Classic example: y equals x to the fourth. At x equals zero, the first derivative four x cubed is zero, and the second derivative twelve x squared is also zero. But x to the fourth is clearly a minimum at zero, it's a flat-bottomed bowl.
 
-MAYA: Whereas x cubed at zero also has both derivatives zero, and it's a point of inflection, not a max or min.
+SOFIA: Whereas x cubed at zero also has both derivatives zero, and it's a point of inflection, not a max or min.
 
-JONAH: So when the second derivative is zero, you fall back on the first derivative test. Check the sign of f dash just to the left and just to the right. Negative then positive is a minimum. Positive then negative is a maximum. Same sign both sides is a stationary point of inflection.
+LUCAS: So when the second derivative is zero, you fall back on the first derivative test. Check the sign of f dash just to the left and just to the right. Negative then positive is a minimum. Positive then negative is a maximum. Same sign both sides is a stationary point of inflection.
 
-MAYA: Common mistakes. Number one: concluding "second derivative is zero, so it's a point of inflection". Not necessarily. Think of x to the fourth.
+SOFIA: Common mistakes. Number one: concluding "second derivative is zero, so it's a point of inflection". Not necessarily. Think of x to the fourth.
 
-JONAH: Number two: substituting x values into f double dash and then reporting that number as the y coordinate. The y coordinate always comes from the original function f.
+LUCAS: Number two: substituting x values into f double dash and then reporting that number as the y coordinate. The y coordinate always comes from the original function f.
 
-MAYA: Number three: forgetting to justify. "It's a maximum" earns nothing on its own. "f double dash of minus two equals minus twelve, which is negative, so it's a maximum" earns the mark.
+SOFIA: Number three: forgetting to justify. "It's a maximum" earns nothing on its own. "f double dash of minus two equals minus twelve, which is negative, so it's a maximum" earns the mark.
 
-JONAH: Exam tip. In IB markschemes, the classification is usually an R mark, for reasoning. You need to write the value or sign of the second derivative and the conclusion. One clear sentence is enough.
+LUCAS: Exam tip. In IB markschemes, the classification is usually an R mark, for reasoning. You need to write the value or sign of the second derivative and the conclusion. One clear sentence is enough.
 
-MAYA: Recap. The second derivative measures how the gradient is changing. Positive means concave up, a smile. Negative means concave down, a frown. At a stationary point, positive second derivative means minimum, negative means maximum, and zero means you need the first derivative test.
+SOFIA: Recap. The second derivative measures how the gradient is changing. Positive means concave up, a smile. Negative means concave down, a frown. At a stationary point, positive second derivative means minimum, negative means maximum, and zero means you need the first derivative test.
 
-JONAH: Next time: the first and second derivative tests head to head. See you there.
+LUCAS: Next time: the first and second derivative tests head to head. See you there.

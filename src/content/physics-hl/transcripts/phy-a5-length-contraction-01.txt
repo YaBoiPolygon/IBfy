@@ -1,61 +1,61 @@
-MAYA: Jonah, we've spent a whole playlist showing that moving clocks run slow. Today, the other half of the deal: moving objects are measured shorter.
+SOFIA: Lucas, we've spent a whole playlist showing that moving clocks run slow. Today, the other half of the deal: moving objects are measured shorter.
 
-JONAH: Length contraction. I always picture a spaceship getting squashed like a concertina.
+LUCAS: Length contraction. I always picture a spaceship getting squashed like a concertina.
 
-MAYA: That picture is half right and half dangerous. Let's get it fully right. The statement is this: an object moving relative to an observer is measured by that observer to be shorter along the direction of motion than it is in its own rest frame.
+SOFIA: That picture is half right and half dangerous. Let's get it fully right. The statement is this: an object moving relative to an observer is measured by that observer to be shorter along the direction of motion than it is in its own rest frame.
 
-JONAH: Its own rest frame meaning, the frame where it's sitting still.
+LUCAS: Its own rest frame meaning, the frame where it's sitting still.
 
-MAYA: Exactly. The length measured in that frame is called the proper length, L naught. It's the biggest length anyone will measure for that object. Any observer who sees it moving at speed v measures a contracted length L, equal to L naught divided by gamma.
+SOFIA: Exactly. The length measured in that frame is called the proper length, L naught. It's the biggest length anyone will measure for that object. Any observer who sees it moving at speed v measures a contracted length L, equal to L naught divided by gamma.
 
-JONAH: And since gamma is at least one, L is always less than or equal to L naught.
+LUCAS: And since gamma is at least one, L is always less than or equal to L naught.
 
-MAYA: Right. Now let me show you why it has to happen, using only time dilation. Ready?
+SOFIA: Right. Now let me show you why it has to happen, using only time dilation. Ready?
 
-JONAH: Go.
+LUCAS: Go.
 
-MAYA: Imagine a rod lying along a track, moving past you at speed v. You stand at one fixed point and time how long it takes the rod to pass you, from the front end reaching you to the back end leaving. Both events, front passes you and back passes you, happen right where you're standing, so you measure the proper time, delta t naught. And you'd say the rod's length is speed times time: L equals v times delta t naught.
+SOFIA: Imagine a rod lying along a track, moving past you at speed v. You stand at one fixed point and time how long it takes the rod to pass you, from the front end reaching you to the back end leaving. Both events, front passes you and back passes you, happen right where you're standing, so you measure the proper time, delta t naught. And you'd say the rod's length is speed times time: L equals v times delta t naught.
 
-JONAH: Okay.
+LUCAS: Okay.
 
-MAYA: Now ride along with the rod. In its frame, the rod is still and you're the one sliding past at speed v. You travel the rod's full proper length, L naught. But in this frame the two events happen at different places, at the front and the back of the rod, so the time between them is dilated: gamma times delta t naught. So L naught equals v times gamma delta t naught.
+SOFIA: Now ride along with the rod. In its frame, the rod is still and you're the one sliding past at speed v. You travel the rod's full proper length, L naught. But in this frame the two events happen at different places, at the front and the back of the rod, so the time between them is dilated: gamma times delta t naught. So L naught equals v times gamma delta t naught.
 
-JONAH: So L naught is gamma times L. Which means L equals L naught over gamma!
+LUCAS: So L naught is gamma times L. Which means L equals L naught over gamma!
 
-MAYA: There it is. Length contraction falls straight out of time dilation, plus the fact that both observers agree on their relative speed. They're two sides of the same coin.
+SOFIA: There it is. Length contraction falls straight out of time dilation, plus the fact that both observers agree on their relative speed. They're two sides of the same coin.
 
-JONAH: Elegant. Worked example?
+LUCAS: Elegant. Worked example?
 
-MAYA: A spaceship has a proper length of one hundred metres. It flies past a space station at zero point eight c. How long does the station crew measure it to be?
+SOFIA: A spaceship has a proper length of one hundred metres. It flies past a space station at zero point eight c. How long does the station crew measure it to be?
 
-JONAH: Gamma at zero point eight c. One minus zero point six four is zero point three six, square root zero point six, so gamma is one over zero point six, five thirds, about one point six seven.
+LUCAS: Gamma at zero point eight c. One minus zero point six four is zero point three six, square root zero point six, so gamma is one over zero point six, five thirds, about one point six seven.
 
-MAYA: And then?
+SOFIA: And then?
 
-JONAH: L equals L naught over gamma. One hundred divided by five thirds. That's one hundred times three fifths, sixty metres.
+LUCAS: L equals L naught over gamma. One hundred divided by five thirds. That's one hundred times three fifths, sixty metres.
 
-MAYA: Perfect. The station measures sixty metres. And the ship's crew, with their tape measure lying alongside the ship?
+SOFIA: Perfect. The station measures sixty metres. And the ship's crew, with their tape measure lying alongside the ship?
 
-JONAH: Still one hundred metres. They're at rest with the ship, so they measure the proper length.
+LUCAS: Still one hundred metres. They're at rest with the ship, so they measure the proper length.
 
-MAYA: Now, two crucial details. First: contraction only happens along the direction of motion. If the spaceship is twenty metres tall, it's still twenty metres tall for the station. A moving sphere is measured as a flattened ellipsoid, squashed only in the direction it travels.
+SOFIA: Now, two crucial details. First: contraction only happens along the direction of motion. If the spaceship is twenty metres tall, it's still twenty metres tall for the station. A moving sphere is measured as a flattened ellipsoid, squashed only in the direction it travels.
 
-JONAH: And second?
+LUCAS: And second?
 
-MAYA: It's symmetric. The station crew measure the ship as contracted. The ship's crew measure the station as contracted, because from their point of view the station is the one moving. Neither is "really" shorter. It helps to think about how you measure a length of something moving. You must mark where the front and the back are at the same instant. If you mark the front, wait, and then mark the back, the object has moved and your measurement is meaningless. So measuring a moving length depends on simultaneity, and simultaneity is relative. Different observers disagree about "the same instant", so they disagree about lengths.
+SOFIA: It's symmetric. The station crew measure the ship as contracted. The ship's crew measure the station as contracted, because from their point of view the station is the one moving. Neither is "really" shorter. It helps to think about how you measure a length of something moving. You must mark where the front and the back are at the same instant. If you mark the front, wait, and then mark the back, the object has moved and your measurement is meaningless. So measuring a moving length depends on simultaneity, and simultaneity is relative. Different observers disagree about "the same instant", so they disagree about lengths.
 
-JONAH: So the "concertina" picture is dangerous because...
+LUCAS: So the "concertina" picture is dangerous because...
 
-MAYA: Because nothing is physically squeezed. There's no stress in the material, and the crew feel nothing. It's a property of how space and time measurements relate between frames, just like time dilation isn't a broken clock.
+SOFIA: Because nothing is physically squeezed. There's no stress in the material, and the crew feel nothing. It's a property of how space and time measurements relate between frames, just like time dilation isn't a broken clock.
 
-JONAH: Common mistakes?
+LUCAS: Common mistakes?
 
-MAYA: One: multiplying by gamma instead of dividing. Your contracted length must be shorter. Two: contracting the wrong dimension, like the height of a spaceship moving horizontally. Three: mixing up who has the proper length. The proper length belongs to the observer at rest relative to the object, whoever that is.
+SOFIA: One: multiplying by gamma instead of dividing. Your contracted length must be shorter. Two: contracting the wrong dimension, like the height of a spaceship moving horizontally. Three: mixing up who has the proper length. The proper length belongs to the observer at rest relative to the object, whoever that is.
 
-JONAH: Exam tip?
+LUCAS: Exam tip?
 
-MAYA: Before calculating, write one line identifying the proper length: "the station is at rest relative to the station crew, so their measurement is the proper length." Then check your answer is smaller than the proper length. And in combined questions, remember that proper time and proper length usually belong to different observers.
+SOFIA: Before calculating, write one line identifying the proper length: "the station is at rest relative to the station crew, so their measurement is the proper length." Then check your answer is smaller than the proper length. And in combined questions, remember that proper time and proper length usually belong to different observers.
 
-JONAH: Recap. Proper length L naught is measured in the object's rest frame and is the longest possible measurement. A moving object is measured shorter, L equals L naught over gamma, but only along the direction of motion. It follows directly from time dilation. It's symmetric between observers, and it's not a physical squashing; it comes from the relativity of simultaneity.
+LUCAS: Recap. Proper length L naught is measured in the object's rest frame and is the longest possible measurement. A moving object is measured shorter, L equals L naught over gamma, but only along the direction of motion. It follows directly from time dilation. It's symmetric between observers, and it's not a physical squashing; it comes from the relativity of simultaneity.
 
-MAYA: Next time: proper length in more detail, and then the muon's own view of its trip through the atmosphere.
+SOFIA: Next time: proper length in more detail, and then the muon's own view of its trip through the atmosphere.

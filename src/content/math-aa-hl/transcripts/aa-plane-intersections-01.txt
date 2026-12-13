@@ -1,55 +1,55 @@
-MAYA: Welcome to the last stretch of the vectors unit. We've built lines, we've built planes, and today we smash them into each other. Jonah, where does a line meet a plane?
+SOFIA: Welcome to the last stretch of the vectors unit. We've built lines, we've built planes, and today we smash them into each other. Lucas, where does a line meet a plane?
 
-JONAH: I want to say at a point, but I have a feeling you're going to tell me "it depends".
+LUCAS: I want to say at a point, but I have a feeling you're going to tell me "it depends".
 
-MAYA: It depends, but only three ways. Picture a knitting needle and a sheet of cardboard. Usually the needle pokes straight through the cardboard at exactly one point. That's the normal case. But you could also hold the needle parallel to the cardboard, hovering above it, and then it never touches. Or you could lay the needle flat on the cardboard, and then every point of the needle is on the plane.
+SOFIA: It depends, but only three ways. Picture a knitting needle and a sheet of cardboard. Usually the needle pokes straight through the cardboard at exactly one point. That's the normal case. But you could also hold the needle parallel to the cardboard, hovering above it, and then it never touches. Or you could lay the needle flat on the cardboard, and then every point of the needle is on the plane.
 
-JONAH: So one point, no points, or infinitely many points.
+LUCAS: So one point, no points, or infinitely many points.
 
-MAYA: Exactly. And one method tells you which case you're in.
+SOFIA: Exactly. And one method tells you which case you're in.
 
-JONAH: Go on then.
+LUCAS: Go on then.
 
-MAYA: The line gives you every point in terms of one parameter. So you write the general point of the line as x, y and z in terms of t. Then you substitute those into the Cartesian equation of the plane. You get one equation in one unknown, t. Solve it, and put t back into the line.
+SOFIA: The line gives you every point in terms of one parameter. So you write the general point of the line as x, y and z in terms of t. Then you substitute those into the Cartesian equation of the plane. You get one equation in one unknown, t. Solve it, and put t back into the line.
 
-JONAH: Let's do an actual example.
+LUCAS: Let's do an actual example.
 
-MAYA: Take the line r equals one, two, minus one, plus t times two, minus one, three. And the plane x plus two y plus z equals ten.
+SOFIA: Take the line r equals one, two, minus one, plus t times two, minus one, three. And the plane x plus two y plus z equals ten.
 
-JONAH: So the general point. x is one plus two t. y is two minus t. z is minus one plus three t.
+LUCAS: So the general point. x is one plus two t. y is two minus t. z is minus one plus three t.
 
-MAYA: Now plug in. x plus two y plus z becomes one plus two t, plus two lots of two minus t, plus minus one plus three t. Expand the middle: four minus two t.
+SOFIA: Now plug in. x plus two y plus z becomes one plus two t, plus two lots of two minus t, plus minus one plus three t. Expand the middle: four minus two t.
 
-JONAH: Okay, collecting. The constants: one plus four minus one is four. The t terms: two t minus two t plus three t, that's three t. So four plus three t equals ten.
+LUCAS: Okay, collecting. The constants: one plus four minus one is four. The t terms: two t minus two t plus three t, that's three t. So four plus three t equals ten.
 
-MAYA: So three t equals six, t equals two. And now the step people forget: the question wants a point, not a t. Substitute t equals two into the line. x is one plus four, five. y is two minus two, zero. z is minus one plus six, five.
+SOFIA: So three t equals six, t equals two. And now the step people forget: the question wants a point, not a t. Substitute t equals two into the line. x is one plus four, five. y is two minus two, zero. z is minus one plus six, five.
 
-JONAH: So the line pierces the plane at five, zero, five. And I can check: five plus zero plus five is ten. Nice.
+LUCAS: So the line pierces the plane at five, zero, five. And I can check: five plus zero plus five is ten. Nice.
 
-MAYA: Always do that check. It takes three seconds. Now, what would the other two cases look like in this method?
+SOFIA: Always do that check. It takes three seconds. Now, what would the other two cases look like in this method?
 
-JONAH: Let me guess. If the line is parallel, the t's cancel out completely?
+LUCAS: Let me guess. If the line is parallel, the t's cancel out completely?
 
-MAYA: Spot on. The t terms vanish and you're left with something like one equals four, which is nonsense. A contradiction means no solution, so the line is parallel to the plane and never meets it. And if the t's cancel and you get something true, like four equals four, then every t works, so the whole line lies in the plane.
+SOFIA: Spot on. The t terms vanish and you're left with something like one equals four, which is nonsense. A contradiction means no solution, so the line is parallel to the plane and never meets it. And if the t's cancel and you get something true, like four equals four, then every t works, so the whole line lies in the plane.
 
-JONAH: Is there a quicker way to spot parallel?
+LUCAS: Is there a quicker way to spot parallel?
 
-MAYA: Yes. The line is parallel to the plane exactly when its direction is perpendicular to the plane's normal. So dot the direction with the normal. If you get zero, it's parallel, and then you test one point of the line to decide whether it's hovering above or lying in the plane.
+SOFIA: Yes. The line is parallel to the plane exactly when its direction is perpendicular to the plane's normal. So dot the direction with the normal. If you get zero, it's parallel, and then you test one point of the line to decide whether it's hovering above or lying in the plane.
 
-JONAH: Here's my danger moment though. I always mix that up with perpendicular. If the direction is a multiple of the normal...
+LUCAS: Here's my danger moment though. I always mix that up with perpendicular. If the direction is a multiple of the normal...
 
-MAYA: Then the line is perpendicular to the plane, like a flagpole standing straight up. Direction dotted with normal equals zero means parallel. Direction equals a multiple of the normal means perpendicular. That swap is probably the most common error in this whole topic.
+SOFIA: Then the line is perpendicular to the plane, like a flagpole standing straight up. Direction dotted with normal equals zero means parallel. Direction equals a multiple of the normal means perpendicular. That swap is probably the most common error in this whole topic.
 
-MAYA: Now a quick preview of the rest of this playlist, because it's all the same family. Two planes that aren't parallel meet in a line, like the two pages of an open book meeting at the spine. The direction of that spine is perpendicular to both normals, so it comes from a cross product of the two normals. Three planes can meet at a single point, along a line, or nowhere, and that is exactly the same as a system of three linear equations having one solution, infinitely many, or none.
+SOFIA: Now a quick preview of the rest of this playlist, because it's all the same family. Two planes that aren't parallel meet in a line, like the two pages of an open book meeting at the spine. The direction of that spine is perpendicular to both normals, so it comes from a cross product of the two normals. Three planes can meet at a single point, along a line, or nowhere, and that is exactly the same as a system of three linear equations having one solution, infinitely many, or none.
 
-JONAH: So the algebra from Topic 1 systems of equations comes back.
+LUCAS: So the algebra from Topic 1 systems of equations comes back.
 
-MAYA: It does, and your GDC can solve the unique case directly. And for angles, here's the headline. Between two planes, use the angle between their normals. Between a line and a plane, compute the angle between the line and the normal, and then take ninety degrees minus that. Which is why the formula has sine instead of cosine.
+SOFIA: It does, and your GDC can solve the unique case directly. And for angles, here's the headline. Between two planes, use the angle between their normals. Between a line and a plane, compute the angle between the line and the normal, and then take ninety degrees minus that. Which is why the formula has sine instead of cosine.
 
-JONAH: Exam tip?
+LUCAS: Exam tip?
 
-MAYA: These questions are long chains: find a normal, then a plane, then an intersection, then a distance. If you mess up an early part, keep going with your answer. Follow-through marks are real.
+SOFIA: These questions are long chains: find a normal, then a plane, then an intersection, then a distance. If you mess up an early part, keep going with your answer. Follow-through marks are real.
 
-JONAH: Let me recap. To intersect a line with a plane, write the general point of the line in terms of the parameter, substitute into the plane's Cartesian equation, solve for the parameter, and substitute back to get coordinates. If the parameter cancels and you get a contradiction, the line is parallel and misses the plane. If it cancels and you get a true statement, the line lies in the plane. Direction dotted with normal equals zero means parallel. Direction a multiple of the normal means perpendicular.
+LUCAS: Let me recap. To intersect a line with a plane, write the general point of the line in terms of the parameter, substitute into the plane's Cartesian equation, solve for the parameter, and substitute back to get coordinates. If the parameter cancels and you get a contradiction, the line is parallel and misses the plane. If it cancels and you get a true statement, the line lies in the plane. Direction dotted with normal equals zero means parallel. Direction a multiple of the normal means perpendicular.
 
-MAYA: Perfect. Next episode, two planes and the hinge between them.
+SOFIA: Perfect. Next episode, two planes and the hinge between them.

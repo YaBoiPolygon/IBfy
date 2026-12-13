@@ -1,57 +1,57 @@
-JONAH: Welcome to IBfy. Today we're heading into space. Orbits, and the three laws that Johannes Kepler figured out four hundred years ago.
+LUCAS: Welcome to IBfy. Today we're heading into space. Orbits, and the three laws that Johannes Kepler figured out four hundred years ago.
 
-MAYA: And what I love about Kepler's story is that he worked these out before anyone knew why they were true. He had no idea about Newton's gravity. He just had a huge pile of extremely careful observations of Mars, made by the astronomer Tycho Brahe.
+SOFIA: And what I love about Kepler's story is that he worked these out before anyone knew why they were true. He had no idea about Newton's gravity. He just had a huge pile of extremely careful observations of Mars, made by the astronomer Tycho Brahe.
 
-JONAH: And he spent years trying to fit them to circles, because everyone assumed orbits had to be perfect circles. And they just wouldn't fit. Off by a tiny bit.
+LUCAS: And he spent years trying to fit them to circles, because everyone assumed orbits had to be perfect circles. And they just wouldn't fit. Off by a tiny bit.
 
-MAYA: Eventually he tried an ellipse. And it fit perfectly. That's Kepler's first law.
+SOFIA: Eventually he tried an ellipse. And it fit perfectly. That's Kepler's first law.
 
-JONAH: Kepler's first law: planets move in elliptical orbits, with the Sun at one focus.
+LUCAS: Kepler's first law: planets move in elliptical orbits, with the Sun at one focus.
 
-MAYA: An ellipse is like a stretched circle. If you put two pins in a board, loop a string around them, and trace round with a pencil keeping the string tight, you draw an ellipse. Each pin is a focus. The Sun sits at one of them, not in the middle.
+SOFIA: An ellipse is like a stretched circle. If you put two pins in a board, loop a string around them, and trace round with a pencil keeping the string tight, you draw an ellipse. Each pin is a focus. The Sun sits at one of them, not in the middle.
 
-JONAH: For most planets, the ellipse is only very slightly stretched. Earth's orbit is almost a circle. Which is why, in IB calculations, we usually treat orbits as circular.
+LUCAS: For most planets, the ellipse is only very slightly stretched. Earth's orbit is almost a circle. Which is why, in IB calculations, we usually treat orbits as circular.
 
-MAYA: Kepler's second law: the line joining a planet to the Sun sweeps out equal areas in equal times.
+SOFIA: Kepler's second law: the line joining a planet to the Sun sweeps out equal areas in equal times.
 
-JONAH: Picture the planet attached to the Sun by an imaginary elastic line. As the planet moves, that line sweeps across space like the hand of a clock, painting a fan-shaped area. Kepler found that in any one month, the area painted is always the same.
+LUCAS: Picture the planet attached to the Sun by an imaginary elastic line. As the planet moves, that line sweeps across space like the hand of a clock, painting a fan-shaped area. Kepler found that in any one month, the area painted is always the same.
 
-MAYA: Now, when the planet is close to the Sun, the line is short. To paint the same area, the planet has to move a long way along its orbit. So it moves fast.
+SOFIA: Now, when the planet is close to the Sun, the line is short. To paint the same area, the planet has to move a long way along its orbit. So it moves fast.
 
-JONAH: When it's far from the Sun, the line is long, so a short arc paints the same area. It moves slowly.
+LUCAS: When it's far from the Sun, the line is long, so a short arc paints the same area. It moves slowly.
 
-MAYA: So planets speed up as they swing close to the Sun and slow down as they move away. Comets are the extreme example. They whip around the Sun incredibly fast, then crawl through the outer solar system for decades.
+SOFIA: So planets speed up as they swing close to the Sun and slow down as they move away. Comets are the extreme example. They whip around the Sun incredibly fast, then crawl through the outer solar system for decades.
 
-JONAH: It's like a figure skater pulling in their arms to spin faster. In fact, the deeper reason is conservation of angular momentum, but you don't need that for the exam.
+LUCAS: It's like a figure skater pulling in their arms to spin faster. In fact, the deeper reason is conservation of angular momentum, but you don't need that for the exam.
 
-MAYA: Kepler's third law: the square of the orbital period is proportional to the cube of the average orbital radius. T squared is proportional to r cubed.
+SOFIA: Kepler's third law: the square of the orbital period is proportional to the cube of the average orbital radius. T squared is proportional to r cubed.
 
-JONAH: That one took Kepler about ten years longer to find, by the way. It's a pattern linking all the planets together. Planets further out take much longer to go round. Not just because they have further to travel, but because they also move more slowly.
+LUCAS: That one took Kepler about ten years longer to find, by the way. It's a pattern linking all the planets together. Planets further out take much longer to go round. Not just because they have further to travel, but because they also move more slowly.
 
-MAYA: Let's use it. Say a planet orbits at four times the Earth's distance from the Sun. What's its year?
+SOFIA: Let's use it. Say a planet orbits at four times the Earth's distance from the Sun. What's its year?
 
-JONAH: T squared is proportional to r cubed. r goes up by four, so r cubed goes up by sixty four. T squared goes up by sixty four, so T goes up by the square root of sixty four, which is eight. Eight Earth years.
+LUCAS: T squared is proportional to r cubed. r goes up by four, so r cubed goes up by sixty four. T squared goes up by sixty four, so T goes up by the square root of sixty four, which is eight. Eight Earth years.
 
-MAYA: And there's a neat way to check that using real planets. Jupiter orbits about five point two times further out than Earth. Five point two cubed is about one hundred and forty. Square root of one hundred and forty is about eleven point eight. And Jupiter's year really is about eleven point nine Earth years.
+SOFIA: And there's a neat way to check that using real planets. Jupiter orbits about five point two times further out than Earth. Five point two cubed is about one hundred and forty. Square root of one hundred and forty is about eleven point eight. And Jupiter's year really is about eleven point nine Earth years.
 
-JONAH: That's so satisfying. A law found from staring at Mars works for Jupiter too.
+LUCAS: That's so satisfying. A law found from staring at Mars works for Jupiter too.
 
-MAYA: And for moons around planets, and satellites around Earth. But here's the important catch. The constant of proportionality depends on the central mass. So you can compare two planets around the Sun, or two moons around Jupiter. But you can't compare a moon of Jupiter with a planet around the Sun using the same constant.
+SOFIA: And for moons around planets, and satellites around Earth. But here's the important catch. The constant of proportionality depends on the central mass. So you can compare two planets around the Sun, or two moons around Jupiter. But you can't compare a moon of Jupiter with a planet around the Sun using the same constant.
 
-JONAH: Which is a lovely clue to what's coming. Newton later showed that the constant is four pi squared over G M, where M is the mass of the central body. So T squared equals four pi squared over G M, times r cubed.
+LUCAS: Which is a lovely clue to what's coming. Newton later showed that the constant is four pi squared over G M, where M is the mass of the central body. So T squared equals four pi squared over G M, times r cubed.
 
-MAYA: Which means if you can measure a moon's orbital radius and period, you can weigh the planet it orbits! That's how we know the masses of Jupiter, Saturn, and even the Sun.
+SOFIA: Which means if you can measure a moon's orbital radius and period, you can weigh the planet it orbits! That's how we know the masses of Jupiter, Saturn, and even the Sun.
 
-JONAH: We'll derive that in a later episode. For now, a quick worked example with the ratio form. Two satellites orbit the Earth. One has an orbital radius of seven thousand kilometres and a period of about ninety seven minutes. The other orbits at twenty eight thousand kilometres. Find its period.
+LUCAS: We'll derive that in a later episode. For now, a quick worked example with the ratio form. Two satellites orbit the Earth. One has an orbital radius of seven thousand kilometres and a period of about ninety seven minutes. The other orbits at twenty eight thousand kilometres. Find its period.
 
-MAYA: The radius is four times bigger. Four to the power of three halves is eight. So the period is eight times ninety seven minutes, about seven hundred and seventy six minutes. Roughly thirteen hours.
+SOFIA: The radius is four times bigger. Four to the power of three halves is eight. So the period is eight times ninety seven minutes, about seven hundred and seventy six minutes. Roughly thirteen hours.
 
-JONAH: Misconceptions. One: thinking the Sun is at the centre of the ellipse. It's at a focus. Two: thinking a planet moves at constant speed. It doesn't, it's fastest closest to the Sun. Three: comparing T squared over r cubed for objects orbiting different central bodies.
+LUCAS: Misconceptions. One: thinking the Sun is at the centre of the ellipse. It's at a focus. Two: thinking a planet moves at constant speed. It doesn't, it's fastest closest to the Sun. Three: comparing T squared over r cubed for objects orbiting different central bodies.
 
-MAYA: Four: thinking that heavier planets orbit differently. The orbit doesn't depend on the planet's own mass at all. A pebble and a planet at the same distance from the Sun would have the same period.
+SOFIA: Four: thinking that heavier planets orbit differently. The orbit doesn't depend on the planet's own mass at all. A pebble and a planet at the same distance from the Sun would have the same period.
 
-JONAH: Exam tip. For Kepler's third law questions, use ratios. Write T one squared over r one cubed equals T two squared over r two cubed, then solve. It's fast, and you don't need G or the central mass. Just keep units consistent on both sides.
+LUCAS: Exam tip. For Kepler's third law questions, use ratios. Write T one squared over r one cubed equals T two squared over r two cubed, then solve. It's fast, and you don't need G or the central mass. Just keep units consistent on both sides.
 
-MAYA: Recap. First law: elliptical orbits with the Sun at a focus. Second law: equal areas in equal times, so fastest when closest. Third law: T squared proportional to r cubed, with a constant that depends on the central mass.
+SOFIA: Recap. First law: elliptical orbits with the Sun at a focus. Second law: equal areas in equal times, so fastest when closest. Third law: T squared proportional to r cubed, with a constant that depends on the central mass.
 
-JONAH: Next episode, we bring in Newton and see why orbits happen at all.
+LUCAS: Next episode, we bring in Newton and see why orbits happen at all.

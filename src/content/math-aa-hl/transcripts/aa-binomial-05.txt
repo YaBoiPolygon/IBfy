@@ -1,51 +1,51 @@
-MAYA: Welcome back to IBfy. I'm Maya.
+SOFIA: Welcome back to IBfy. I'm Sofia.
 
-JONAH: And I'm Jonah. This is the HL episode of the binomial playlist. Today we ask: what happens when the power is negative, or a fraction?
+LUCAS: And I'm Lucas. This is the HL episode of the binomial playlist. Today we ask: what happens when the power is negative, or a fraction?
 
-MAYA: And straight away there's a problem. n choose r was defined as a counting idea. How many ways to choose r brackets out of n. You can't have negative one brackets.
+SOFIA: And straight away there's a problem. n choose r was defined as a counting idea. How many ways to choose r brackets out of n. You can't have negative one brackets.
 
-JONAH: Right. So we need a version of the coefficients that doesn't depend on counting. Here it is. Write n choose r as n times n minus one times n minus two, and so on, with r factors on top, all divided by r factorial.
+LUCAS: Right. So we need a version of the coefficients that doesn't depend on counting. Here it is. Write n choose r as n times n minus one times n minus two, and so on, with r factors on top, all divided by r factorial.
 
-MAYA: For whole numbers, that's the same thing. Five choose two is five times four over two factorial, which is ten. But this version makes sense for any n. You can plug in a half or negative three.
+SOFIA: For whole numbers, that's the same thing. Five choose two is five times four over two factorial, which is ten. But this version makes sense for any n. You can plug in a half or negative three.
 
-JONAH: So the extended binomial theorem says: one plus x, to the power n, equals one, plus n x, plus n times n minus one over two factorial times x squared, plus n times n minus one times n minus two over three factorial times x cubed, and so on.
+LUCAS: So the extended binomial theorem says: one plus x, to the power n, equals one, plus n x, plus n times n minus one over two factorial times x squared, plus n times n minus one times n minus two over three factorial times x cubed, and so on.
 
-MAYA: And here's the big difference. When n is a positive whole number, eventually one of the factors on top becomes zero, and all the terms after that vanish. The expansion stops.
+SOFIA: And here's the big difference. When n is a positive whole number, eventually one of the factors on top becomes zero, and all the terms after that vanish. The expansion stops.
 
-JONAH: But for negative or fractional n, no factor is ever zero. So the expansion goes on forever. It's an infinite series.
+LUCAS: But for negative or fractional n, no factor is ever zero. So the expansion goes on forever. It's an infinite series.
 
-MAYA: And infinite series come with a warning label. They only work, meaning they only add up to the right answer, when the absolute value of x is less than one.
+SOFIA: And infinite series come with a warning label. They only work, meaning they only add up to the right answer, when the absolute value of x is less than one.
 
-JONAH: Let's see why with the simplest one. One plus x, to the negative one. Using the formula: one, plus negative one times x, plus negative one times negative two over two times x squared, which is plus x squared. Then negative one times negative two times negative three over six, which is negative x cubed.
+LUCAS: Let's see why with the simplest one. One plus x, to the negative one. Using the formula: one, plus negative one times x, plus negative one times negative two over two times x squared, which is plus x squared. Then negative one times negative two times negative three over six, which is negative x cubed.
 
-MAYA: So one minus x plus x squared minus x cubed, and so on. And if you've done geometric series, you'll recognise that. It's a geometric series with first term one and common ratio negative x.
+SOFIA: So one minus x plus x squared minus x cubed, and so on. And if you've done geometric series, you'll recognise that. It's a geometric series with first term one and common ratio negative x.
 
-JONAH: Okay, worked example. Expand the square root of one plus x, up to the x cubed term.
+LUCAS: Okay, worked example. Expand the square root of one plus x, up to the x cubed term.
 
-MAYA: n is one half. First term, one. Second term, n x, which is a half x.
+SOFIA: n is one half. First term, one. Second term, n x, which is a half x.
 
-JONAH: Third term: n times n minus one over two. A half times negative a half is negative a quarter. Divided by two is negative an eighth. So negative an eighth x squared.
+LUCAS: Third term: n times n minus one over two. A half times negative a half is negative a quarter. Divided by two is negative an eighth. So negative an eighth x squared.
 
-MAYA: Fourth term: a half times negative a half times negative three halves. That's positive three eighths. Divided by three factorial, six, gives one sixteenth. So plus one sixteenth x cubed.
+SOFIA: Fourth term: a half times negative a half times negative three halves. That's positive three eighths. Divided by three factorial, six, gives one sixteenth. So plus one sixteenth x cubed.
 
-JONAH: So the square root of one plus x is approximately one plus a half x minus an eighth x squared plus a sixteenth x cubed, valid for x between negative one and one.
+LUCAS: So the square root of one plus x is approximately one plus a half x minus an eighth x squared plus a sixteenth x cubed, valid for x between negative one and one.
 
-MAYA: And now the nice application: approximation. The square root of one point zero two? That's x equals zero point zero two. One plus zero point zero one minus an eighth of zero point zero zero zero four, which is zero point zero zero zero zero five, plus a tiny bit.
+SOFIA: And now the nice application: approximation. The square root of one point zero two? That's x equals zero point zero two. One plus zero point zero one minus an eighth of zero point zero zero zero four, which is zero point zero zero zero zero five, plus a tiny bit.
 
-JONAH: About one point zero zero nine nine five. And the true value is one point zero zero nine nine five zero something. Excellent. The smaller x is, the faster the terms shrink, and the better the approximation.
+LUCAS: About one point zero zero nine nine five. And the true value is one point zero zero nine nine five zero something. Excellent. The smaller x is, the faster the terms shrink, and the better the approximation.
 
-MAYA: Now the twist that catches most people. What if the bracket doesn't start with one? Like the cube root of eight plus x.
+SOFIA: Now the twist that catches most people. What if the bracket doesn't start with one? Like the cube root of eight plus x.
 
-JONAH: The formula only works for one plus something. So you factor out the eight first. Eight plus x is eight times one plus x over eight. Then the cube root of that is the cube root of eight, which is two, times one plus x over eight, to the power one third.
+LUCAS: The formula only works for one plus something. So you factor out the eight first. Eight plus x is eight times one plus x over eight. Then the cube root of that is the cube root of eight, which is two, times one plus x over eight, to the power one third.
 
-MAYA: Then expand one plus u to the third, where u is x over eight. One plus a third u, then a third times negative two thirds over two, which is negative a ninth, times u squared.
+SOFIA: Then expand one plus u to the third, where u is x over eight. One plus a third u, then a third times negative two thirds over two, which is negative a ninth, times u squared.
 
-JONAH: Substitute u equals x over eight. One plus x over twenty four minus x squared over five hundred and seventy six. Then multiply everything by two.
+LUCAS: Substitute u equals x over eight. One plus x over twenty four minus x squared over five hundred and seventy six. Then multiply everything by two.
 
-MAYA: Two plus x over twelve minus x squared over two hundred and eighty eight.
+SOFIA: Two plus x over twelve minus x squared over two hundred and eighty eight.
 
-JONAH: And the validity condition is now on x over eight. The absolute value of x over eight is less than one, so the absolute value of x is less than eight. The range gets bigger because we divided by eight.
+LUCAS: And the validity condition is now on x over eight. The absolute value of x over eight is less than one, so the absolute value of x is less than eight. The range gets bigger because we divided by eight.
 
-MAYA: Exam tip. Whenever you expand with a non integer power, state the validity condition, even if the question doesn't explicitly ask. And if you're asked to approximate something, check that your chosen x is inside that interval. Examiners often ask you to justify why your substitution is allowed.
+SOFIA: Exam tip. Whenever you expand with a non integer power, state the validity condition, even if the question doesn't explicitly ask. And if you're asked to approximate something, check that your chosen x is inside that interval. Examiners often ask you to justify why your substitution is allowed.
 
-JONAH: Recap. For any rational n, one plus x to the n equals one plus n x plus n times n minus one over two factorial x squared, and so on. For negative or fractional n it's infinite and valid only when the absolute value of x is less than one. If the bracket starts with a number other than one, factor it out and raise it to the power n. And use the expansion to approximate roots by picking small x.
+LUCAS: Recap. For any rational n, one plus x to the n equals one plus n x plus n times n minus one over two factorial x squared, and so on. For negative or fractional n it's infinite and valid only when the absolute value of x is less than one. If the bracket starts with a number other than one, factor it out and raise it to the power n. And use the expansion to approximate roots by picking small x.

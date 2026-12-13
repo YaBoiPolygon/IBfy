@@ -1,0 +1,25 @@
+LUCAS: So far all our collisions happened along one straight line. Today we go two-dimensional—pucks glancing off each other at angles on an air table, pool balls, or a fireworks shell bursting sideways!
+
+SOFIA: Here's the entire secret to 2D momentum in one sentence: momentum is a VECTOR, so conserve its x-component and its y-component completely SEPARATELY!
+
+LUCAS: Never add speeds like scalar numbers across different angles! Set up a tidy x-y grid right at the collision point, break any angled velocity into v cos theta along x and v sine theta along y, and run two clean 1D equations:
+- Total p x before equals total p x after.
+- Total p y before equals total p y after.
+
+SOFIA: Let's walk straight through a classic Paper 2 problem—Q8 in our bank! On a frictionless air table, puck P (mass zero point two zero kg) glides along the plus x axis at three point zero metres per second and strikes stationary puck Q (mass zero point three zero kg). Afterward, P deflects at sixty degrees ABOVE the plus x axis at speed one point five metres per second. Find Q's velocity components, speed, angle, and whether the collision was elastic!
+
+LUCAS: Step one: x-axis equation! Before: puck P has zero point two zero times three point zero equals zero point six zero newton seconds; puck Q is stationary (zero). After: P's x-component is zero point two zero times one point five times cosine sixty degrees! Remember cos sixty equals zero point five, so P keeps zero point one five newton seconds along x!
+
+SOFIA: Subtract to find Q's x-momentum: zero point six zero minus zero point one five equals zero point four five newton seconds! Divide by Q's mass zero point three zero kg: v Q x equals one point five metres per second along plus x!
+
+LUCAS: Step two: y-axis equation! Before: puck P moved strictly along x, and Q was stationary, so total initial y-momentum is ZERO! After: P kicks UP with plus y-momentum zero point two zero times one point five times sine sixty degrees! Sine sixty is zero point eight six six, giving plus zero point two six zero newton seconds!
+
+SOFIA: To keep total y-momentum at zero, Q MUST kick DOWN with minus zero point two six zero newton seconds! Divide by Q's mass zero point three zero kg: v Q y equals minus zero point eight seven metres per second!
+
+LUCAS: Step three: recombine Q's components into speed and direction using Pythagoras and inverse tan! Speed v Q equals square root of one point five squared plus zero point eight six six squared—inside the root is two point two five plus zero point seven five, which is three point zero! Root three equals one point seven three metres per second!
+
+SOFIA: Angle below the plus x axis: inverse tan of zero point eight six six divided by one point five, which is inverse tan of zero point five seven seven—exactly THIRTY degrees below the plus x axis! Notice P went sixty degrees up, Q went thirty degrees down—ninety degrees apart!
+
+LUCAS: Step four: check if it's elastic! Kinetic energy before: one half times zero point two zero times three squared equals zero point nine zero joules. Kinetic energy after: P has one half times zero point two zero times one point five squared (zero point two two five J), plus Q has one half times zero point three zero times three point zero (zero point four five J). Sum: zero point six seven five joules! Kinetic energy dropped from zero point nine zero to zero point six eight joules—so it's INELASTIC!
+
+SOFIA: Quick exam reminder: kinetic energy is a scalar, so we do NOT split KE into x and y components—just sum one half m v squared for each object using its total speed v! Next episode: our Momentum Exam Lab with the famous ballistic pendulum!

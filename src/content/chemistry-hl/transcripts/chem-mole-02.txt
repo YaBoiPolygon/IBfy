@@ -1,61 +1,61 @@
-MAYA: Welcome back. Last time we said a mole of any substance has a mass in grams equal to its relative formula mass. Today, Jonah, we have to unpack what relative mass actually means.
+SOFIA: Welcome back. Last time we said a mole of any substance has a mass in grams equal to its relative formula mass. Today, Lucas, we have to unpack what relative mass actually means.
 
-JONAH: Yes. And the key word is relative. Atoms are ridiculously light. A single carbon atom has a mass of about two times ten to the minus twenty-three grams. Nobody wants to calculate with numbers like that all day.
+LUCAS: Yes. And the key word is relative. Atoms are ridiculously light. A single carbon atom has a mass of about two times ten to the minus twenty-three grams. Nobody wants to calculate with numbers like that all day.
 
-MAYA: So instead of using real masses, we compare every atom to a standard. Like measuring heights in "number of me" instead of in metres. Jonah is about one point one Mayas tall.
+SOFIA: So instead of using real masses, we compare every atom to a standard. Like measuring heights in "number of me" instead of in metres. Lucas is about one point one Mayas tall.
 
-JONAH: I'm going to accept that. In chemistry, the standard is the carbon twelve atom. We define one twelfth of the mass of a carbon twelve atom as one unit. Then every other atom's mass is expressed relative to that.
+LUCAS: I'm going to accept that. In chemistry, the standard is the carbon twelve atom. We define one twelfth of the mass of a carbon twelve atom as one unit. Then every other atom's mass is expressed relative to that.
 
-MAYA: So the definition of relative atomic mass, A r, is the weighted average mass of the atoms of an element, relative to one twelfth of the mass of an atom of carbon twelve.
+SOFIA: So the definition of relative atomic mass, A r, is the weighted average mass of the atoms of an element, relative to one twelfth of the mass of an atom of carbon twelve.
 
-JONAH: Two important words there. Weighted average. Why average?
+LUCAS: Two important words there. Weighted average. Why average?
 
-MAYA: Because of isotopes. Most elements are mixtures of isotopes, atoms with the same number of protons but different numbers of neutrons, and so different masses. Chlorine, for example, is roughly three quarters chlorine thirty-five and one quarter chlorine thirty-seven.
+SOFIA: Because of isotopes. Most elements are mixtures of isotopes, atoms with the same number of protons but different numbers of neutrons, and so different masses. Chlorine, for example, is roughly three quarters chlorine thirty-five and one quarter chlorine thirty-seven.
 
-JONAH: So the average mass of a chlorine atom isn't thirty-five or thirty-seven, it's somewhere in between, closer to thirty-five because there's more of that isotope. The data booklet gives thirty-five point four five.
+LUCAS: So the average mass of a chlorine atom isn't thirty-five or thirty-seven, it's somewhere in between, closer to thirty-five because there's more of that isotope. The data booklet gives thirty-five point four five.
 
-MAYA: And that's why relative atomic masses usually aren't whole numbers. It's not that a chlorine atom has half a neutron. No single chlorine atom has a mass of thirty-five point four five. It's an average over a huge population.
+SOFIA: And that's why relative atomic masses usually aren't whole numbers. It's not that a chlorine atom has half a neutron. No single chlorine atom has a mass of thirty-five point four five. It's an average over a huge population.
 
-JONAH: Like the average family having two point four children. No family actually has point four of a child.
+LUCAS: Like the average family having two point four children. No family actually has point four of a child.
 
-MAYA: Hopefully not. Now, the second big idea. Relative atomic mass has no units. It's a ratio, a mass divided by a mass, so the units cancel.
+SOFIA: Hopefully not. Now, the second big idea. Relative atomic mass has no units. It's a ratio, a mass divided by a mass, so the units cancel.
 
-JONAH: This is a really common exam slip. People write "the relative atomic mass of carbon is twelve point oh one grams". Wrong. It's just twelve point oh one. The molar mass, which we'll meet next episode, has units of grams per mole. The relative atomic mass has none.
+LUCAS: This is a really common exam slip. People write "the relative atomic mass of carbon is twelve point oh one grams". Wrong. It's just twelve point oh one. The molar mass, which we'll meet next episode, has units of grams per mole. The relative atomic mass has none.
 
-MAYA: Let's move from atoms to compounds. Relative formula mass, written M r, is the sum of the relative atomic masses of all the atoms in the formula.
+SOFIA: Let's move from atoms to compounds. Relative formula mass, written M r, is the sum of the relative atomic masses of all the atoms in the formula.
 
-JONAH: And we say formula mass rather than molecular mass because it works for ionic compounds too. Sodium chloride doesn't exist as molecules. It's a giant lattice. But the formula unit N a C l still has a relative formula mass.
+LUCAS: And we say formula mass rather than molecular mass because it works for ionic compounds too. Sodium chloride doesn't exist as molecules. It's a giant lattice. But the formula unit N a C l still has a relative formula mass.
 
-MAYA: Let's do a worked example. Calculate the relative formula mass of calcium nitrate, C a, open bracket, N O three, close bracket, two.
+SOFIA: Let's do a worked example. Calculate the relative formula mass of calcium nitrate, C a, open bracket, N O three, close bracket, two.
 
-JONAH: First, count the atoms carefully, because the bracket is where marks get lost. One calcium. The bracket with a subscript two means two nitrate groups, so two nitrogens and six oxygens.
+LUCAS: First, count the atoms carefully, because the bracket is where marks get lost. One calcium. The bracket with a subscript two means two nitrate groups, so two nitrogens and six oxygens.
 
-MAYA: Now use the data booklet values. Calcium is forty point oh eight. Nitrogen is fourteen point oh one. Oxygen is sixteen point oh oh.
+SOFIA: Now use the data booklet values. Calcium is forty point oh eight. Nitrogen is fourteen point oh one. Oxygen is sixteen point oh oh.
 
-JONAH: So forty point oh eight, plus two times fourteen point oh one, which is twenty-eight point oh two, plus six times sixteen point oh oh, which is ninety-six point oh oh.
+LUCAS: So forty point oh eight, plus two times fourteen point oh one, which is twenty-eight point oh two, plus six times sixteen point oh oh, which is ninety-six point oh oh.
 
-MAYA: Adding up: forty point oh eight plus twenty-eight point oh two is sixty-eight point one oh, plus ninety-six gives one hundred and sixty-four point one oh.
+SOFIA: Adding up: forty point oh eight plus twenty-eight point oh two is sixty-eight point one oh, plus ninety-six gives one hundred and sixty-four point one oh.
 
-JONAH: So the relative formula mass of calcium nitrate is one hundred and sixty-four point one oh. No units.
+LUCAS: So the relative formula mass of calcium nitrate is one hundred and sixty-four point one oh. No units.
 
-MAYA: Let's do one with water of crystallization. Magnesium sulfate heptahydrate. That's M g S O four, dot, seven H two O.
+SOFIA: Let's do one with water of crystallization. Magnesium sulfate heptahydrate. That's M g S O four, dot, seven H two O.
 
-JONAH: That dot isn't a multiplication sign. It means seven water molecules are built into the crystal for each magnesium sulfate unit. So you add the mass of seven waters.
+LUCAS: That dot isn't a multiplication sign. It means seven water molecules are built into the crystal for each magnesium sulfate unit. So you add the mass of seven waters.
 
-MAYA: Magnesium twenty-four point three one, sulfur thirty-two point oh seven, four oxygens sixty-four point oh oh. That's one hundred and twenty point three eight. Each water is eighteen point oh two, times seven is one hundred and twenty-six point one four.
+SOFIA: Magnesium twenty-four point three one, sulfur thirty-two point oh seven, four oxygens sixty-four point oh oh. That's one hundred and twenty point three eight. Each water is eighteen point oh two, times seven is one hundred and twenty-six point one four.
 
-JONAH: Total, two hundred and forty-six point five two. Notice the water makes up more than half the mass. If you forget it in a lab calculation, your answer is badly wrong.
+LUCAS: Total, two hundred and forty-six point five two. Notice the water makes up more than half the mass. If you forget it in a lab calculation, your answer is badly wrong.
 
-MAYA: Let's flag some misconceptions. One: the carbon twelve standard doesn't mean carbon's relative atomic mass is exactly twelve. Carbon twelve is exactly twelve by definition, but natural carbon contains a little carbon thirteen, so the element's A r is twelve point oh one.
+SOFIA: Let's flag some misconceptions. One: the carbon twelve standard doesn't mean carbon's relative atomic mass is exactly twelve. Carbon twelve is exactly twelve by definition, but natural carbon contains a little carbon thirteen, so the element's A r is twelve point oh one.
 
-JONAH: Two: using mass numbers instead of relative atomic masses. The mass number is a whole-number count of protons plus neutrons for one isotope. The relative atomic mass is the weighted average for the element. In calculations, always use the data booklet A r values.
+LUCAS: Two: using mass numbers instead of relative atomic masses. The mass number is a whole-number count of protons plus neutrons for one isotope. The relative atomic mass is the weighted average for the element. In calculations, always use the data booklet A r values.
 
-MAYA: Three: rounding too early. If you round every A r to a whole number, you can end up a few tenths out, and in a multistep question that error grows.
+SOFIA: Three: rounding too early. If you round every A r to a whole number, you can end up a few tenths out, and in a multistep question that error grows.
 
-JONAH: Exam tip. In the 2025 data booklet, relative atomic masses are given to two decimal places. Use them exactly as given. And when a question says "calculate the relative formula mass", give your answer to two decimal places without a unit.
+LUCAS: Exam tip. In the 2025 data booklet, relative atomic masses are given to two decimal places. Use them exactly as given. And when a question says "calculate the relative formula mass", give your answer to two decimal places without a unit.
 
-MAYA: Recap. Relative atomic mass is a weighted average of isotope masses compared with one twelfth of a carbon twelve atom. It has no units. Relative formula mass is the sum of the A r values in the formula, and that includes brackets and water of crystallization.
+SOFIA: Recap. Relative atomic mass is a weighted average of isotope masses compared with one twelfth of a carbon twelve atom. It has no units. Relative formula mass is the sum of the A r values in the formula, and that includes brackets and water of crystallization.
 
-JONAH: Next time we cross the bridge from relative mass to grams. Molar mass.
+LUCAS: Next time we cross the bridge from relative mass to grams. Molar mass.
 
-MAYA: See you then.
+SOFIA: See you then.

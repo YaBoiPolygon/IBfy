@@ -1,59 +1,59 @@
-MAYA: Welcome to IBfy. I'm Maya.
+SOFIA: Welcome to IBfy. I'm Sofia.
 
-JONAH: And I'm Jonah. Today we're entering three dimensions. Stereoisomerism, one of the HL-only topics in Structure Three.
+LUCAS: And I'm Lucas. Today we're entering three dimensions. Stereoisomerism, one of the HL-only topics in Structure Three.
 
-MAYA: And let me start with your hands. Hold them up in front of you, palms facing away. Your left hand and your right hand have exactly the same parts. Four fingers, a thumb, same joints, all connected in the same order.
+SOFIA: And let me start with your hands. Hold them up in front of you, palms facing away. Your left hand and your right hand have exactly the same parts. Four fingers, a thumb, same joints, all connected in the same order.
 
-JONAH: But try to put a left glove on your right hand. It doesn't fit. They're mirror images, but you can't lay one perfectly on top of the other.
+LUCAS: But try to put a left glove on your right hand. It doesn't fit. They're mirror images, but you can't lay one perfectly on top of the other.
 
-MAYA: That, in one image, is the heart of today's episode. Molecules can have the same atoms, bonded in the same order, but arranged differently in space. And those differences can matter enormously.
+SOFIA: That, in one image, is the heart of today's episode. Molecules can have the same atoms, bonded in the same order, but arranged differently in space. And those differences can matter enormously.
 
-JONAH: Let's set up the vocabulary carefully. Isomers are compounds with the same molecular formula but different arrangements of atoms. There are two big categories.
+LUCAS: Let's set up the vocabulary carefully. Isomers are compounds with the same molecular formula but different arrangements of atoms. There are two big categories.
 
-MAYA: Structural isomers have the atoms connected in a different order. Butane and two-methylpropane, for example. Different skeletons, different connectivity.
+SOFIA: Structural isomers have the atoms connected in a different order. Butane and two-methylpropane, for example. Different skeletons, different connectivity.
 
-JONAH: Stereoisomers have the same connectivity. Every atom is bonded to exactly the same neighbours. The only difference is the three-dimensional arrangement of those atoms in space.
+LUCAS: Stereoisomers have the same connectivity. Every atom is bonded to exactly the same neighbours. The only difference is the three-dimensional arrangement of those atoms in space.
 
-MAYA: So if you wrote out a list of "what is bonded to what" for two stereoisomers, the lists would be identical. You'd only see the difference in a 3D model.
+SOFIA: So if you wrote out a list of "what is bonded to what" for two stereoisomers, the lists would be identical. You'd only see the difference in a 3D model.
 
-JONAH: Within stereoisomerism, the IB asks you about two types. Cis-trans isomerism and optical isomerism. Let's preview both.
+LUCAS: Within stereoisomerism, the IB asks you about two types. Cis-trans isomerism and optical isomerism. Let's preview both.
 
-MAYA: Cis-trans isomerism happens when rotation is restricted. The classic case is a carbon carbon double bond. Take but-2-ene. C H three, C H double bond C H, C H three.
+SOFIA: Cis-trans isomerism happens when rotation is restricted. The classic case is a carbon carbon double bond. Take but-2-ene. C H three, C H double bond C H, C H three.
 
-JONAH: Each carbon in the double bond has a hydrogen and a methyl group. Now, those two methyl groups can either be on the same side of the double bond, which we call cis, or on opposite sides, which is trans.
+LUCAS: Each carbon in the double bond has a hydrogen and a methyl group. Now, those two methyl groups can either be on the same side of the double bond, which we call cis, or on opposite sides, which is trans.
 
-MAYA: And because the double bond can't twist, you can't turn one into the other without breaking a bond. So they're genuinely two different compounds, with different boiling points and melting points.
+SOFIA: And because the double bond can't twist, you can't turn one into the other without breaking a bond. So they're genuinely two different compounds, with different boiling points and melting points.
 
-JONAH: Why can't the double bond twist? Because a double bond contains a pi bond, formed by sideways overlap of p orbitals above and below the axis between the carbons. Rotating would pull those p orbitals out of alignment and break the pi bond.
+LUCAS: Why can't the double bond twist? Because a double bond contains a pi bond, formed by sideways overlap of p orbitals above and below the axis between the carbons. Rotating would pull those p orbitals out of alignment and break the pi bond.
 
-MAYA: My metaphor is a door with two hinges. A single bond is like an axle, it spins freely. A double bond is like a door bolted at the top and the bottom. It's not going anywhere.
+SOFIA: My metaphor is a door with two hinges. A single bond is like an axle, it spins freely. A double bond is like a door bolted at the top and the bottom. It's not going anywhere.
 
-JONAH: And the same thing happens in rings. In a cycloalkane, the ring stops rotation, so two substituents can be on the same face of the ring or on opposite faces.
+LUCAS: And the same thing happens in rings. In a cycloalkane, the ring stops rotation, so two substituents can be on the same face of the ring or on opposite faces.
 
-MAYA: Now the second type, optical isomerism. This is the hands analogy. It occurs when a carbon atom is bonded to four different groups. We call that a chiral carbon or a chiral centre.
+SOFIA: Now the second type, optical isomerism. This is the hands analogy. It occurs when a carbon atom is bonded to four different groups. We call that a chiral carbon or a chiral centre.
 
-JONAH: Let's do a worked example. Butan-2-ol. C H three, C H with an O H, C H two, C H three. Look at carbon two.
+LUCAS: Let's do a worked example. Butan-2-ol. C H three, C H with an O H, C H two, C H three. Look at carbon two.
 
-MAYA: Carbon two is bonded to four things: a hydrogen atom, an O H group, a methyl group, and an ethyl group. Four different groups. So it's a chiral centre.
+SOFIA: Carbon two is bonded to four things: a hydrogen atom, an O H group, a methyl group, and an ethyl group. Four different groups. So it's a chiral centre.
 
-JONAH: That means butan-2-ol exists as two forms that are mirror images of each other but are non-superimposable. We call that pair enantiomers.
+LUCAS: That means butan-2-ol exists as two forms that are mirror images of each other but are non-superimposable. We call that pair enantiomers.
 
-MAYA: Now compare propan-2-ol. C H three, C H O H, C H three. Carbon two is bonded to a hydrogen, an O H, and two methyl groups. Two identical groups. Not chiral. Its mirror image is just itself, rotated.
+SOFIA: Now compare propan-2-ol. C H three, C H O H, C H three. Carbon two is bonded to a hydrogen, an O H, and two methyl groups. Two identical groups. Not chiral. Its mirror image is just itself, rotated.
 
-JONAH: And how do you tell enantiomers apart in the lab, if they have the same boiling point, same melting point, same density?
+LUCAS: And how do you tell enantiomers apart in the lab, if they have the same boiling point, same melting point, same density?
 
-MAYA: They interact differently with plane-polarized light. One rotates the plane clockwise, the other anticlockwise, by exactly the same angle. That's why they're called optical isomers, and we measure it with a polarimeter. That's track four.
+SOFIA: They interact differently with plane-polarized light. One rotates the plane clockwise, the other anticlockwise, by exactly the same angle. That's why they're called optical isomers, and we measure it with a polarimeter. That's track four.
 
-JONAH: Let's hit the misconceptions. One: "stereoisomers have different bonds". No, the bonds are identical, only the spatial arrangement differs.
+LUCAS: Let's hit the misconceptions. One: "stereoisomers have different bonds". No, the bonds are identical, only the spatial arrangement differs.
 
-MAYA: Two: "any double bond gives cis-trans isomers". No. Each carbon of the double bond must carry two different groups. But-1-ene has two hydrogens on carbon one, so no cis-trans isomers.
+SOFIA: Two: "any double bond gives cis-trans isomers". No. Each carbon of the double bond must carry two different groups. But-1-ene has two hydrogens on carbon one, so no cis-trans isomers.
 
-JONAH: Three: "a chiral centre needs four different atoms". It needs four different groups. In butan-2-ol, two of the groups start with a carbon atom, methyl and ethyl, but the groups as a whole are different.
+LUCAS: Three: "a chiral centre needs four different atoms". It needs four different groups. In butan-2-ol, two of the groups start with a carbon atom, methyl and ethyl, but the groups as a whole are different.
 
-MAYA: Four: thinking that bending a molecule or rotating a single bond creates a new isomer. It doesn't. Free rotation about sigma bonds doesn't give separable isomers.
+SOFIA: Four: thinking that bending a molecule or rotating a single bond creates a new isomer. It doesn't. Free rotation about sigma bonds doesn't give separable isomers.
 
-JONAH: Exam tip. When asked whether a molecule shows stereoisomerism, run two checks every time. Check one: is there a C double bond C, or a ring, with two different groups on each relevant carbon? Check two: is there any carbon with four different groups attached? Then state clearly which type you've found and why.
+LUCAS: Exam tip. When asked whether a molecule shows stereoisomerism, run two checks every time. Check one: is there a C double bond C, or a ring, with two different groups on each relevant carbon? Check two: is there any carbon with four different groups attached? Then state clearly which type you've found and why.
 
-MAYA: Quick recap. Stereoisomers have the same connectivity but different arrangements in space. Cis-trans isomerism comes from restricted rotation, around a double bond or in a ring, with two different groups on each carbon. Optical isomerism comes from a chiral carbon with four different groups, giving non-superimposable mirror images called enantiomers.
+SOFIA: Quick recap. Stereoisomers have the same connectivity but different arrangements in space. Cis-trans isomerism comes from restricted rotation, around a double bond or in a ring, with two different groups on each carbon. Optical isomerism comes from a chiral carbon with four different groups, giving non-superimposable mirror images called enantiomers.
 
-JONAH: Next track, we'll lock that door and look at cis-trans isomers in much more detail. See you there.
+LUCAS: Next track, we'll lock that door and look at cis-trans isomers in much more detail. See you there.

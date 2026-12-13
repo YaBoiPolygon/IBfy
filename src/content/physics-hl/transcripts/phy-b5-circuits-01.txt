@@ -1,67 +1,67 @@
-JONAH: Welcome to IBfy. Maya, confession time. When I see a circuit diagram with more than about three resistors, I panic a little.
+LUCAS: Welcome to IBfy. Sofia, confession time. When I see a circuit diagram with more than about three resistors, I panic a little.
 
-MAYA: You're in good company. But here's the thing: every circuit, no matter how scary it looks, is built from just two patterns, series and parallel. Once you really understand those two, the rest is bookkeeping.
+SOFIA: You're in good company. But here's the thing: every circuit, no matter how scary it looks, is built from just two patterns, series and parallel. Once you really understand those two, the rest is bookkeeping.
 
-JONAH: Okay. Series first.
+LUCAS: Okay. Series first.
 
-MAYA: In series, components are connected one after another in a single loop, like beads on a necklace. There's only one path, so every bit of charge passes through every component. That gives the first rule: in series, the current is the same everywhere.
+SOFIA: In series, components are connected one after another in a single loop, like beads on a necklace. There's only one path, so every bit of charge passes through every component. That gives the first rule: in series, the current is the same everywhere.
 
-JONAH: And the voltage?
+LUCAS: And the voltage?
 
-MAYA: The voltage, the potential difference, is shared out. Think of each coulomb as a hiker going round a loop. The battery lifts them up a hill, giving them energy. Then they walk down through each resistor, losing some height each time. By the time they're back at the battery, they've lost exactly what they gained.
+SOFIA: The voltage, the potential difference, is shared out. Think of each coulomb as a hiker going round a loop. The battery lifts them up a hill, giving them energy. Then they walk down through each resistor, losing some height each time. By the time they're back at the battery, they've lost exactly what they gained.
 
-JONAH: So the pds across the components add up to the battery's voltage.
+LUCAS: So the pds across the components add up to the battery's voltage.
 
-MAYA: Exactly. And it follows that series resistances simply add: R total equals R one plus R two plus R three. Two four ohm resistors in series make eight ohms. Adding more resistors in series always increases the total, because you're making the charges push through more obstacles.
+SOFIA: Exactly. And it follows that series resistances simply add: R total equals R one plus R two plus R three. Two four ohm resistors in series make eight ohms. Adding more resistors in series always increases the total, because you're making the charges push through more obstacles.
 
-JONAH: Now parallel.
+LUCAS: Now parallel.
 
-MAYA: In parallel, components sit side by side on separate branches, each connected across the same two points. Imagine a motorway that splits into several lanes and then merges again. Each branch gets the full pd, because each branch connects the same two points.
+SOFIA: In parallel, components sit side by side on separate branches, each connected across the same two points. Imagine a motorway that splits into several lanes and then merges again. Each branch gets the full pd, because each branch connects the same two points.
 
-JONAH: So in parallel, the voltage is the same across each branch.
+LUCAS: So in parallel, the voltage is the same across each branch.
 
-MAYA: Yes. And the current splits. The total current going in equals the sum of the branch currents. More of it goes down the branch with less resistance, just like more traffic takes the clearer lane.
+SOFIA: Yes. And the current splits. The total current going in equals the sum of the branch currents. More of it goes down the branch with less resistance, just like more traffic takes the clearer lane.
 
-JONAH: And the resistance formula is the upside-down one.
+LUCAS: And the resistance formula is the upside-down one.
 
-MAYA: One over R total equals one over R one plus one over R two, and so on. And here's the key intuition: adding a resistor in parallel always decreases the total resistance. You're adding another lane, so traffic flows more easily.
+SOFIA: One over R total equals one over R one plus one over R two, and so on. And here's the key intuition: adding a resistor in parallel always decreases the total resistance. You're adding another lane, so traffic flows more easily.
 
-JONAH: Even if the extra lane is really narrow? Like a huge resistor?
+LUCAS: Even if the extra lane is really narrow? Like a huge resistor?
 
-MAYA: Even then. It's a tiny decrease, but it's still a decrease. That gives you a brilliant sanity check: the total resistance of a parallel combination is always smaller than the smallest single resistor in it.
+SOFIA: Even then. It's a tiny decrease, but it's still a decrease. That gives you a brilliant sanity check: the total resistance of a parallel combination is always smaller than the smallest single resistor in it.
 
-JONAH: Let's do one.
+LUCAS: Let's do one.
 
-MAYA: Okay. A twelve volt battery with negligible internal resistance. Connected to it is a six ohm resistor in series with a parallel pair, which is a four ohm and a twelve ohm resistor side by side. Find the current from the battery and the current through the four ohm resistor.
+SOFIA: Okay. A twelve volt battery with negligible internal resistance. Connected to it is a six ohm resistor in series with a parallel pair, which is a four ohm and a twelve ohm resistor side by side. Find the current from the battery and the current through the four ohm resistor.
 
-JONAH: Okay, start with the parallel pair. One over R equals one over four plus one over twelve. That's three twelfths plus one twelfth, four twelfths, so R is three ohms.
+LUCAS: Okay, start with the parallel pair. One over R equals one over four plus one over twelve. That's three twelfths plus one twelfth, four twelfths, so R is three ohms.
 
-MAYA: And check: three is smaller than four, so that passes the sanity test.
+SOFIA: And check: three is smaller than four, so that passes the sanity test.
 
-JONAH: Then the three ohms is in series with the six ohms, so the total resistance is nine ohms. The current from the battery is twelve over nine, which is one point three three amps.
+LUCAS: Then the three ohms is in series with the six ohms, so the total resistance is nine ohms. The current from the battery is twelve over nine, which is one point three three amps.
 
-MAYA: Now the four ohm resistor.
+SOFIA: Now the four ohm resistor.
 
-JONAH: Hmm. The full one point three three amps goes through the six ohm, so the pd across it is six times one point three three, which is eight volts.
+LUCAS: Hmm. The full one point three three amps goes through the six ohm, so the pd across it is six times one point three three, which is eight volts.
 
-MAYA: Good.
+SOFIA: Good.
 
-JONAH: That leaves twelve minus eight, four volts across the parallel pair. So both the four ohm and the twelve ohm have four volts across them. Current through the four ohm is four over four, one amp.
+LUCAS: That leaves twelve minus eight, four volts across the parallel pair. So both the four ohm and the twelve ohm have four volts across them. Current through the four ohm is four over four, one amp.
 
-MAYA: And through the twelve ohm?
+SOFIA: And through the twelve ohm?
 
-JONAH: Four over twelve, zero point three three amps. And one plus zero point three three gives one point three three, which matches the total. Nice.
+LUCAS: Four over twelve, zero point three three amps. And one plus zero point three three gives one point three three, which matches the total. Nice.
 
-MAYA: That last step is gold: you just checked your answer using the junction rule, which is actually Kirchhoff's first law. Current into a junction equals current out, because charge is conserved. And the hiker idea, pds round a loop adding up to the emf, is Kirchhoff's second law, which comes from energy conservation. We'll go deep on those next episode.
+SOFIA: That last step is gold: you just checked your answer using the junction rule, which is actually Kirchhoff's first law. Current into a junction equals current out, because charge is conserved. And the hiker idea, pds round a loop adding up to the emf, is Kirchhoff's second law, which comes from energy conservation. We'll go deep on those next episode.
 
-JONAH: What's the classic misconception here?
+LUCAS: What's the classic misconception here?
 
-MAYA: Thinking the current gets used up as it goes round, so that the second bulb in a series circuit gets less current than the first. It doesn't. Current is the same all the way round a series loop. What decreases is the potential, the energy per coulomb.
+SOFIA: Thinking the current gets used up as it goes round, so that the second bulb in a series circuit gets less current than the first. It doesn't. Current is the same all the way round a series loop. What decreases is the potential, the energy per coulomb.
 
-JONAH: And the exam tip?
+LUCAS: And the exam tip?
 
-MAYA: Always simplify from the inside out. Find the parallel bits, replace each with a single equivalent resistor, then add series parts. Then work back out to find the individual currents and pds. And keep checking: do the pds round each loop add up? Do the currents at each junction balance?
+SOFIA: Always simplify from the inside out. Find the parallel bits, replace each with a single equivalent resistor, then add series parts. Then work back out to find the individual currents and pds. And keep checking: do the pds round each loop add up? Do the currents at each junction balance?
 
-JONAH: Recap. Series: same current, pds add up, resistances add. Parallel: same pd across each branch, currents add up, one over R total equals the sum of one over R. A parallel combination is always smaller than its smallest resistor. And simplify inside out, then work back.
+LUCAS: Recap. Series: same current, pds add up, resistances add. Parallel: same pd across each branch, currents add up, one over R total equals the sum of one over R. A parallel combination is always smaller than its smallest resistor. And simplify inside out, then work back.
 
-MAYA: Brilliant. Next time, Kirchhoff takes the stage. See you there.
+SOFIA: Brilliant. Next time, Kirchhoff takes the stage. See you there.

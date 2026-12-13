@@ -1,61 +1,61 @@
-JONAH: Welcome back to the normal distribution playlist. Episode two: areas are probabilities. Today we actually calculate.
+LUCAS: Welcome back to the normal distribution playlist. Episode two: areas are probabilities. Today we actually calculate.
 
-MAYA: And the motto for this episode is: sketch, shade, then calculate. In that order. Every time.
+SOFIA: And the motto for this episode is: sketch, shade, then calculate. In that order. Every time.
 
-JONAH: Let's set up a scenario. A nursery grows tomato seedlings. Their heights are normally distributed with mean twelve point four centimetres and standard deviation one point eight centimetres.
+LUCAS: Let's set up a scenario. A nursery grows tomato seedlings. Their heights are normally distributed with mean twelve point four centimetres and standard deviation one point eight centimetres.
 
-MAYA: So H is distributed normally with mean twelve point four and variance one point eight squared.
+SOFIA: So H is distributed normally with mean twelve point four and variance one point eight squared.
 
-JONAH: Question one: what's the probability that a randomly chosen seedling is taller than fifteen centimetres?
+LUCAS: Question one: what's the probability that a randomly chosen seedling is taller than fifteen centimetres?
 
-MAYA: Sketch. Bell curve, twelve point four in the middle, fifteen a bit to the right. We want taller than fifteen, so shade the right tail beyond fifteen. It's a small sliver, so I'm expecting a small answer, maybe less than ten percent.
+SOFIA: Sketch. Bell curve, twelve point four in the middle, fifteen a bit to the right. We want taller than fifteen, so shade the right tail beyond fifteen. It's a small sliver, so I'm expecting a small answer, maybe less than ten percent.
 
-JONAH: Now the calculator. Every model is a bit different, but they all have a function called normal cdf, for cumulative distribution function. It asks for four things: a lower bound, an upper bound, the mean and the standard deviation.
+LUCAS: Now the calculator. Every model is a bit different, but they all have a function called normal cdf, for cumulative distribution function. It asks for four things: a lower bound, an upper bound, the mean and the standard deviation.
 
-MAYA: Lower bound fifteen. Upper bound: we need infinity, but calculators don't have an infinity button, so we type a huge number, like ten to the power of ninety nine. Mean twelve point four. Standard deviation one point eight.
+SOFIA: Lower bound fifteen. Upper bound: we need infinity, but calculators don't have an infinity button, so we type a huge number, like ten to the power of ninety nine. Mean twelve point four. Standard deviation one point eight.
 
-JONAH: And out comes zero point zero seven four three, to three significant figures.
+LUCAS: And out comes zero point zero seven four three, to three significant figures.
 
-MAYA: Which matches our sketch. Small, under ten percent. Good.
+SOFIA: Which matches our sketch. Small, under ten percent. Good.
 
-JONAH: Question two: probability that a seedling is between ten and fourteen centimetres.
+LUCAS: Question two: probability that a seedling is between ten and fourteen centimetres.
 
-MAYA: Sketch: both values marked, shade the middle chunk between them. It contains the mean, so it's going to be a decent size. More than half, I'd guess.
+SOFIA: Sketch: both values marked, shade the middle chunk between them. It contains the mean, so it's going to be a decent size. More than half, I'd guess.
 
-JONAH: Normal cdf, lower bound ten, upper bound fourteen, mean twelve point four, standard deviation one point eight. That gives zero point seven two two.
+LUCAS: Normal cdf, lower bound ten, upper bound fourteen, mean twelve point four, standard deviation one point eight. That gives zero point seven two two.
 
-MAYA: And question three: shorter than ten centimetres. Left tail. Lower bound minus ten to the ninety nine, upper bound ten. That gives zero point zero nine one two.
+SOFIA: And question three: shorter than ten centimetres. Left tail. Lower bound minus ten to the ninety nine, upper bound ten. That gives zero point zero nine one two.
 
-JONAH: Then the examiner often adds a twist. The nursery has three hundred seedlings. How many would you expect to be shorter than ten centimetres?
+LUCAS: Then the examiner often adds a twist. The nursery has three hundred seedlings. How many would you expect to be shorter than ten centimetres?
 
-MAYA: Expected number equals n times p. Three hundred times zero point zero nine one two is twenty seven point four. You can leave it as twenty seven point four, because an expected value doesn't have to be a whole number. Some markschemes accept twenty seven too.
+SOFIA: Expected number equals n times p. Three hundred times zero point zero nine one two is twenty seven point four. You can leave it as twenty seven point four, because an expected value doesn't have to be a whole number. Some markschemes accept twenty seven too.
 
-JONAH: Let's talk about the three shapes of question you'll see. "Less than" is a left tail. "More than" is a right tail. "Between" is a middle chunk. In all three cases, the calculator command is the same, you just change the bounds.
+LUCAS: Let's talk about the three shapes of question you'll see. "Less than" is a left tail. "More than" is a right tail. "Between" is a middle chunk. In all three cases, the calculator command is the same, you just change the bounds.
 
-MAYA: And there's no difference between less than and less than or equal to. For a continuous variable, the probability of hitting one exact value is zero, so the endpoints don't matter.
+SOFIA: And there's no difference between less than and less than or equal to. For a continuous variable, the probability of hitting one exact value is zero, so the endpoints don't matter.
 
-JONAH: Let's do a quick symmetry problem without a calculator, because paper one loves these. The time to walk to school is normal with mean twenty minutes, and the probability of more than twenty four minutes is zero point one five. What's the probability of less than sixteen minutes?
+LUCAS: Let's do a quick symmetry problem without a calculator, because paper one loves these. The time to walk to school is normal with mean twenty minutes, and the probability of more than twenty four minutes is zero point one five. What's the probability of less than sixteen minutes?
 
-MAYA: Sixteen and twenty four are both four minutes from the mean, on opposite sides. By symmetry, the tails are equal. So it's zero point one five.
+SOFIA: Sixteen and twenty four are both four minutes from the mean, on opposite sides. By symmetry, the tails are equal. So it's zero point one five.
 
-JONAH: And between sixteen and twenty four?
+LUCAS: And between sixteen and twenty four?
 
-MAYA: One minus zero point one five minus zero point one five, which is zero point seven. And between twenty and twenty four is half of that, zero point three five.
+SOFIA: One minus zero point one five minus zero point one five, which is zero point seven. And between twenty and twenty four is half of that, zero point three five.
 
-JONAH: No calculator, just a picture and symmetry. That's the paper one version of this skill.
+LUCAS: No calculator, just a picture and symmetry. That's the paper one version of this skill.
 
-MAYA: Common mistakes. Number one by a mile: entering the variance instead of the standard deviation. If the question says N of twelve point four comma three point two four, the standard deviation is one point eight. Your calculator wants one point eight.
+SOFIA: Common mistakes. Number one by a mile: entering the variance instead of the standard deviation. If the question says N of twelve point four comma three point two four, the standard deviation is one point eight. Your calculator wants one point eight.
 
-JONAH: Number two: wrong tail. If the question says more than, and you put the value as the upper bound, you get the complement. A sketch catches that instantly.
+LUCAS: Number two: wrong tail. If the question says more than, and you put the value as the upper bound, you get the complement. A sketch catches that instantly.
 
-MAYA: Number three: rounding too early. If an answer from part a gets used in part b, keep the full calculator value. Store it in memory. Only round the final answer, to three significant figures unless told otherwise.
+SOFIA: Number three: rounding too early. If an answer from part a gets used in part b, keep the full calculator value. Store it in memory. Only round the final answer, to three significant figures unless told otherwise.
 
-JONAH: Number four, and this one is about communication. Writing only the final number. In the IB, you should write what you're finding, like P of H greater than fifteen equals zero point zero seven four three. That shows the examiner your method even though the calculator did the work.
+LUCAS: Number four, and this one is about communication. Writing only the final number. In the IB, you should write what you're finding, like P of H greater than fifteen equals zero point zero seven four three. That shows the examiner your method even though the calculator did the work.
 
-MAYA: Some teachers also like you to write down the inputs you used. Lower fifteen, upper ten to the ninety nine, mean twelve point four, standard deviation one point eight. It's not required, but if you make a typo, it can rescue a method mark.
+SOFIA: Some teachers also like you to write down the inputs you used. Lower fifteen, upper ten to the ninety nine, mean twelve point four, standard deviation one point eight. It's not required, but if you make a typo, it can rescue a method mark.
 
-JONAH: Exam tip. Read the units and the context. If the question asks for a percentage, convert. If it asks for an expected number, multiply by n. If it asks how many, think about whether to round.
+LUCAS: Exam tip. Read the units and the context. If the question asks for a percentage, convert. If it asks for an expected number, multiply by n. If it asks how many, think about whether to round.
 
-MAYA: Recap. Sketch, shade, calculate. Normal cdf with lower bound, upper bound, mean and standard deviation. Use a huge number for infinity. Left tail, right tail or middle. Use symmetry when there's no calculator. And keep full accuracy until the end.
+SOFIA: Recap. Sketch, shade, calculate. Normal cdf with lower bound, upper bound, mean and standard deviation. Use a huge number for infinity. Left tail, right tail or middle. Use symmetry when there's no calculator. And keep full accuracy until the end.
 
-JONAH: Next episode, we go backwards: from a probability to a value.
+LUCAS: Next episode, we go backwards: from a probability to a value.

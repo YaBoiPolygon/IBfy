@@ -1,59 +1,59 @@
-MAYA: Welcome to IBfy. I'm Maya.
+SOFIA: Welcome to IBfy. I'm Sofia.
 
-JONAH: I'm Jonah. In SL you met the derivatives of sine and cosine. Today, we meet the rest of the trig family: tan, sec, cosec and cot.
+LUCAS: I'm Lucas. In SL you met the derivatives of sine and cosine. Today, we meet the rest of the trig family: tan, sec, cosec and cot.
 
-MAYA: And the good news is we don't need to memorise anything new from scratch. We can build all four from sine and cosine, using the quotient rule.
+SOFIA: And the good news is we don't need to memorise anything new from scratch. We can build all four from sine and cosine, using the quotient rule.
 
-JONAH: Quick reminder of the definitions. Tan x is sine x over cos x. Sec x is one over cos x. Cosec x is one over sine x. And cot x is cos x over sine x, or one over tan x.
+LUCAS: Quick reminder of the definitions. Tan x is sine x over cos x. Sec x is one over cos x. Cosec x is one over sine x. And cot x is cos x over sine x, or one over tan x.
 
-MAYA: Let's start with tan. Tan x equals sine x over cos x. Quotient rule: low d high minus high d low, over low squared.
+SOFIA: Let's start with tan. Tan x equals sine x over cos x. Quotient rule: low d high minus high d low, over low squared.
 
-JONAH: Low is cos x, high is sine x. Low d high: cos x times cos x, so cos squared x. High d low: sine x times minus sine x, so minus sine squared x.
+LUCAS: Low is cos x, high is sine x. Low d high: cos x times cos x, so cos squared x. High d low: sine x times minus sine x, so minus sine squared x.
 
-MAYA: Low d high minus high d low: cos squared x minus minus sine squared x, which is cos squared plus sine squared. And that's one, by Pythagoras.
+SOFIA: Low d high minus high d low: cos squared x minus minus sine squared x, which is cos squared plus sine squared. And that's one, by Pythagoras.
 
-JONAH: Over cos squared x. So the derivative of tan x is one over cos squared x, which is sec squared x.
+LUCAS: Over cos squared x. So the derivative of tan x is one over cos squared x, which is sec squared x.
 
-MAYA: I find that so satisfying. The Pythagorean identity just drops out in the middle.
+SOFIA: I find that so satisfying. The Pythagorean identity just drops out in the middle.
 
-JONAH: And it makes sense on the graph. Tan x is always increasing between its asymptotes, so its derivative should always be positive. Sec squared is a square, so it's positive. And at x equals zero, sec squared is one, which matches the fact that tan x looks like the line y equals x near the origin.
+LUCAS: And it makes sense on the graph. Tan x is always increasing between its asymptotes, so its derivative should always be positive. Sec squared is a square, so it's positive. And at x equals zero, sec squared is one, which matches the fact that tan x looks like the line y equals x near the origin.
 
-MAYA: Next, sec x. Sec x is one over cos x, or cos x to the minus one. Chain rule: minus one, cos x to the minus two, times the derivative of cos x, which is minus sine x.
+SOFIA: Next, sec x. Sec x is one over cos x, or cos x to the minus one. Chain rule: minus one, cos x to the minus two, times the derivative of cos x, which is minus sine x.
 
-JONAH: The two minuses cancel. So sine x over cos squared x. Split that as one over cos x, times sine x over cos x. Which is sec x tan x.
+LUCAS: The two minuses cancel. So sine x over cos squared x. Split that as one over cos x, times sine x over cos x. Which is sec x tan x.
 
-MAYA: Cosec x by the same method. Sine x to the minus one. Minus one, sine x to the minus two, times cos x. So minus cos x over sine squared x. Split it: minus one over sine x, times cos x over sine x. That's minus cosec x cot x.
+SOFIA: Cosec x by the same method. Sine x to the minus one. Minus one, sine x to the minus two, times cos x. So minus cos x over sine squared x. Split it: minus one over sine x, times cos x over sine x. That's minus cosec x cot x.
 
-JONAH: And cot x. Cos x over sine x. Quotient rule: sine x times minus sine x, minus cos x times cos x, over sine squared x. That's minus sine squared minus cos squared, which is minus one. So minus one over sine squared x, which is minus cosec squared x.
+LUCAS: And cot x. Cos x over sine x. Quotient rule: sine x times minus sine x, minus cos x times cos x, over sine squared x. That's minus sine squared minus cos squared, which is minus one. So minus one over sine squared x, which is minus cosec squared x.
 
-MAYA: So here's the full list. Tan goes to sec squared. Sec goes to sec tan. Cot goes to minus cosec squared. Cosec goes to minus cosec cot.
+SOFIA: So here's the full list. Tan goes to sec squared. Sec goes to sec tan. Cot goes to minus cosec squared. Cosec goes to minus cosec cot.
 
-JONAH: And a memory trick for the signs: the "co" functions, cosine, cosec and cot, all have a minus sign in their derivatives. Every function starting with "co" picks up a minus.
+LUCAS: And a memory trick for the signs: the "co" functions, cosine, cosec and cot, all have a minus sign in their derivatives. Every function starting with "co" picks up a minus.
 
-MAYA: And there's a pairing pattern. Tan and sec go together; cot and cosec go together. Tan's derivative uses sec. Cot's derivative uses cosec.
+SOFIA: And there's a pairing pattern. Tan and sec go together; cot and cosec go together. Tan's derivative uses sec. Cot's derivative uses cosec.
 
-JONAH: Full worked example. Differentiate y equals tan of three x, plus sec x squared. And I mean sec of x squared.
+LUCAS: Full worked example. Differentiate y equals tan of three x, plus sec x squared. And I mean sec of x squared.
 
-MAYA: Tan of three x. Outside: tan, derivative sec squared, keep the inside. Sec squared of three x. Times the inner derivative three. So three sec squared three x.
+SOFIA: Tan of three x. Outside: tan, derivative sec squared, keep the inside. Sec squared of three x. Times the inner derivative three. So three sec squared three x.
 
-JONAH: Sec of x squared. Outside: sec, derivative sec tan, keep the inside. Sec of x squared, tan of x squared. Times the inner derivative two x.
+LUCAS: Sec of x squared. Outside: sec, derivative sec tan, keep the inside. Sec of x squared, tan of x squared. Times the inner derivative two x.
 
-MAYA: So d y by d x equals three sec squared three x, plus two x sec x squared tan x squared.
+SOFIA: So d y by d x equals three sec squared three x, plus two x sec x squared tan x squared.
 
-JONAH: Let's do an exact value too. Find the gradient of y equals tan x at x equals pi over three.
+LUCAS: Let's do an exact value too. Find the gradient of y equals tan x at x equals pi over three.
 
-MAYA: Sec squared of pi over three. Cos of pi over three is a half, so sec is two, and sec squared is four. The gradient is four.
+SOFIA: Sec squared of pi over three. Cos of pi over three is a half, so sec is two, and sec squared is four. The gradient is four.
 
-JONAH: Common mistakes. Number one: sign errors on the co-functions. Use the "co gets a minus" rule.
+LUCAS: Common mistakes. Number one: sign errors on the co-functions. Use the "co gets a minus" rule.
 
-MAYA: Number two: writing sec squared as sec of x squared. Sec squared x means sec x, all squared. Sec of x squared means you square x first. Very different.
+SOFIA: Number two: writing sec squared as sec of x squared. Sec squared x means sec x, all squared. Sec of x squared means you square x first. Very different.
 
-JONAH: Number three: forgetting the chain rule with these new functions. They follow exactly the same chain rule as sine and cos.
+LUCAS: Number three: forgetting the chain rule with these new functions. They follow exactly the same chain rule as sine and cos.
 
-MAYA: Number four: trying to use these in degrees. Calculus with trig is always in radians.
+SOFIA: Number four: trying to use these in degrees. Calculus with trig is always in radians.
 
-JONAH: Exam tip. Derivatives of tan, sec, cosec and cot are in the formula booklet. But a classic Paper 1 question is "show that the derivative of sec x is sec x tan x." So know how to derive them, not just quote them.
+LUCAS: Exam tip. Derivatives of tan, sec, cosec and cot are in the formula booklet. But a classic Paper 1 question is "show that the derivative of sec x is sec x tan x." So know how to derive them, not just quote them.
 
-MAYA: Recap. Build the derivatives from sine and cosine with the quotient or chain rule. Tan goes to sec squared, sec to sec tan, cot to minus cosec squared, cosec to minus cosec cot. Co-functions get a minus. And always use the chain rule for anything inside.
+SOFIA: Recap. Build the derivatives from sine and cosine with the quotient or chain rule. Tan goes to sec squared, sec to sec tan, cot to minus cosec squared, cosec to minus cosec cot. Co-functions get a minus. And always use the chain rule for anything inside.
 
-JONAH: Next episode: inverse trig functions, and where those mysterious square roots come from. See you there.
+LUCAS: Next episode: inverse trig functions, and where those mysterious square roots come from. See you there.

@@ -1,55 +1,55 @@
-JONAH: Picture a bumper-car arena. Cars everywhere, bumping into each other all the time. Now imagine a rule: you only score a point if you hit another car hard enough, and you hit it head-on at the front bumper.
+LUCAS: Picture a bumper-car arena. Cars everywhere, bumping into each other all the time. Now imagine a rule: you only score a point if you hit another car hard enough, and you hit it head-on at the front bumper.
 
-MAYA: That's collision theory in a nutshell. For particles to react, three things have to happen. They have to collide. They have to collide with enough energy. And they have to collide with the right orientation.
+SOFIA: That's collision theory in a nutshell. For particles to react, three things have to happen. They have to collide. They have to collide with enough energy. And they have to collide with the right orientation.
 
-JONAH: Let's take those one at a time. First: they have to collide. Particles in a gas or a solution are moving randomly, and reactions can only happen when they actually meet. No contact, no reaction.
+LUCAS: Let's take those one at a time. First: they have to collide. Particles in a gas or a solution are moving randomly, and reactions can only happen when they actually meet. No contact, no reaction.
 
-MAYA: Second: enough energy. Most collisions are just gentle bumps where the particles bounce off each other unchanged. To react, the collision has to supply enough energy to start breaking bonds. That minimum energy is called the activation energy, E a.
+SOFIA: Second: enough energy. Most collisions are just gentle bumps where the particles bounce off each other unchanged. To react, the collision has to supply enough energy to start breaking bonds. That minimum energy is called the activation energy, E a.
 
-JONAH: I think of it as a hill. The reactants have to get over the top of the hill before they can roll down the other side to products. If a collision doesn't have enough energy, the particles just roll back.
+LUCAS: I think of it as a hill. The reactants have to get over the top of the hill before they can roll down the other side to products. If a collision doesn't have enough energy, the particles just roll back.
 
-MAYA: Third: orientation. Even with enough energy, the particles have to hit the right way round. If a reaction needs an oxygen atom to attack a carbon atom, but the molecules meet hydrogen-end to hydrogen-end, nothing happens.
+SOFIA: Third: orientation. Even with enough energy, the particles have to hit the right way round. If a reaction needs an oxygen atom to attack a carbon atom, but the molecules meet hydrogen-end to hydrogen-end, nothing happens.
 
-JONAH: So we call a collision that meets both the energy and the orientation conditions a successful collision. And the rate of reaction depends on how many successful collisions happen per second.
+LUCAS: So we call a collision that meets both the energy and the orientation conditions a successful collision. And the rate of reaction depends on how many successful collisions happen per second.
 
-MAYA: That phrase, "frequency of successful collisions", is gold in exams. Not just "more collisions". Frequency, meaning per unit time, and successful, meaning energy and orientation are right.
+SOFIA: That phrase, "frequency of successful collisions", is gold in exams. Not just "more collisions". Frequency, meaning per unit time, and successful, meaning energy and orientation are right.
 
-JONAH: Now, what is the rate of a reaction exactly? It's how fast a reactant is used up or a product is formed. Formally, the change in concentration per unit time. So units of moles per decimetre cubed per second.
+LUCAS: Now, what is the rate of a reaction exactly? It's how fast a reactant is used up or a product is formed. Formally, the change in concentration per unit time. So units of moles per decimetre cubed per second.
 
-MAYA: Let's use collision theory to explain the main factors. And there's a neat way to sort them. Some factors change how often particles collide. Others change what fraction of collisions have enough energy.
+SOFIA: Let's use collision theory to explain the main factors. And there's a neat way to sort them. Some factors change how often particles collide. Others change what fraction of collisions have enough energy.
 
-JONAH: Concentration first. More particles in the same volume, more crowded, more frequent collisions. So the frequency of successful collisions goes up. But the energy of each collision is unchanged.
+LUCAS: Concentration first. More particles in the same volume, more crowded, more frequent collisions. So the frequency of successful collisions goes up. But the energy of each collision is unchanged.
 
-MAYA: Pressure for gases is the same idea. Squeeze the gas into a smaller volume, the particles are closer together, collisions happen more often.
+SOFIA: Pressure for gases is the same idea. Squeeze the gas into a smaller volume, the particles are closer together, collisions happen more often.
 
-JONAH: Surface area for solids. Only particles on the surface of a solid can be hit. Crush a marble chip into powder and suddenly far more particles are exposed. More collisions per second.
+LUCAS: Surface area for solids. Only particles on the surface of a solid can be hit. Crush a marble chip into powder and suddenly far more particles are exposed. More collisions per second.
 
-MAYA: Temperature is the special one. Higher temperature means particles move faster, so they collide a bit more often. But the bigger effect is that a much larger fraction of collisions now have energy greater than or equal to the activation energy.
+SOFIA: Temperature is the special one. Higher temperature means particles move faster, so they collide a bit more often. But the bigger effect is that a much larger fraction of collisions now have energy greater than or equal to the activation energy.
 
-JONAH: And catalysts. A catalyst provides an alternative route with a lower activation energy. So a bigger fraction of the collisions that already happen now have enough energy. It's like digging a tunnel through the hill instead of climbing over it.
+LUCAS: And catalysts. A catalyst provides an alternative route with a lower activation energy. So a bigger fraction of the collisions that already happen now have enough energy. It's like digging a tunnel through the hill instead of climbing over it.
 
-MAYA: Let's do a worked example, talking it through like an exam answer. Question: explain why powdered calcium carbonate reacts faster with hydrochloric acid than the same mass of marble chips.
+SOFIA: Let's do a worked example, talking it through like an exam answer. Question: explain why powdered calcium carbonate reacts faster with hydrochloric acid than the same mass of marble chips.
 
-JONAH: Step one, identify the factor. Surface area. Powder has a larger surface area.
+LUCAS: Step one, identify the factor. Surface area. Powder has a larger surface area.
 
-MAYA: Step two, link to collisions. More calcium carbonate particles are exposed to the acid, so collisions between acid particles and the solid happen more frequently.
+SOFIA: Step two, link to collisions. More calcium carbonate particles are exposed to the acid, so collisions between acid particles and the solid happen more frequently.
 
-JONAH: Step three, link to rate. So the frequency of successful collisions increases and the rate increases.
+LUCAS: Step three, link to rate. So the frequency of successful collisions increases and the rate increases.
 
-MAYA: And for a bonus point, the energy of the collisions is unchanged, so the fraction of collisions that succeed is the same. It's purely a frequency effect.
+SOFIA: And for a bonus point, the energy of the collisions is unchanged, so the fraction of collisions that succeed is the same. It's purely a frequency effect.
 
-JONAH: That three-step structure, factor, collisions, rate, works for almost any "explain" question in this topic.
+LUCAS: That three-step structure, factor, collisions, rate, works for almost any "explain" question in this topic.
 
-MAYA: Misconceptions. One: "a higher temperature makes particles collide harder, so more collisions happen". Mixed up. Higher temperature gives more energetic collisions, so a bigger fraction succeed. The increase in the number of collisions is actually quite small.
+SOFIA: Misconceptions. One: "a higher temperature makes particles collide harder, so more collisions happen". Mixed up. Higher temperature gives more energetic collisions, so a bigger fraction succeed. The increase in the number of collisions is actually quite small.
 
-JONAH: Two: "catalysts give particles more energy". No. Catalysts don't change the energy of the particles at all. They lower the energy needed.
+LUCAS: Two: "catalysts give particles more energy". No. Catalysts don't change the energy of the particles at all. They lower the energy needed.
 
-MAYA: Three: "increasing concentration increases the energy of collisions". No. Concentration only affects frequency.
+SOFIA: Three: "increasing concentration increases the energy of collisions". No. Concentration only affects frequency.
 
-JONAH: Four: thinking surface area matters for reactions in solution between two dissolved species. Surface area is about solids, or the boundary between phases.
+LUCAS: Four: thinking surface area matters for reactions in solution between two dissolved species. Surface area is about solids, or the boundary between phases.
 
-MAYA: Exam tip. Whenever you see "explain" with rate, use the phrase "frequency of successful collisions", and for temperature or catalyst questions, mention the proportion of particles with energy greater than or equal to E a. Those two phrases appear in markschemes again and again.
+SOFIA: Exam tip. Whenever you see "explain" with rate, use the phrase "frequency of successful collisions", and for temperature or catalyst questions, mention the proportion of particles with energy greater than or equal to E a. Those two phrases appear in markschemes again and again.
 
-JONAH: Recap. Particles must collide, with energy at least equal to the activation energy, and with the right orientation. Concentration, pressure and surface area increase collision frequency. Temperature mainly increases the proportion of collisions with enough energy. Catalysts lower the activation energy by providing an alternative pathway.
+LUCAS: Recap. Particles must collide, with energy at least equal to the activation energy, and with the right orientation. Concentration, pressure and surface area increase collision frequency. Temperature mainly increases the proportion of collisions with enough energy. Catalysts lower the activation energy by providing an alternative pathway.
 
-MAYA: Next time, we work out how to actually measure a rate in the lab, with gas syringes, balances and tangents. See you there.
+SOFIA: Next time, we work out how to actually measure a rate in the lab, with gas syringes, balances and tangents. See you there.

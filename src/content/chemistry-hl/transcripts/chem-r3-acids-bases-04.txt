@@ -1,51 +1,51 @@
-JONAH: Here's a question that sounds silly. Is pure water an acid or a base?
+LUCAS: Here's a question that sounds silly. Is pure water an acid or a base?
 
-MAYA: And the answer is: both, a little bit, all the time. Even the purest water contains a tiny amount of H plus ions and O H minus ions, because water molecules pass protons to each other.
+SOFIA: And the answer is: both, a little bit, all the time. Even the purest water contains a tiny amount of H plus ions and O H minus ions, because water molecules pass protons to each other.
 
-JONAH: One water molecule acts as an acid and gives a proton to another, which acts as a base. You get H three O plus and O H minus. We usually simplify it as H two O, in equilibrium with H plus plus O H minus.
+LUCAS: One water molecule acts as an acid and gives a proton to another, which acts as a base. You get H three O plus and O H minus. We usually simplify it as H two O, in equilibrium with H plus plus O H minus.
 
-MAYA: It's a very small effect. In a glass of pure water at twenty-five degrees, only about two in every billion water molecules are ionised at any moment. But it's always there, and it's the foundation of the whole pH scale.
+SOFIA: It's a very small effect. In a glass of pure water at twenty-five degrees, only about two in every billion water molecules are ionised at any moment. But it's always there, and it's the foundation of the whole pH scale.
 
-JONAH: Because it's an equilibrium, we can write an equilibrium constant. And since water itself is in huge excess, its concentration is effectively constant, so we fold it into the constant. We're left with the ionic product of water, K w.
+LUCAS: Because it's an equilibrium, we can write an equilibrium constant. And since water itself is in huge excess, its concentration is effectively constant, so we fold it into the constant. We're left with the ionic product of water, K w.
 
-MAYA: K w equals the concentration of H plus times the concentration of O H minus. And at two hundred and ninety-eight kelvin, K w equals one point zero zero times ten to the minus fourteen. That value's in your data booklet.
+SOFIA: K w equals the concentration of H plus times the concentration of O H minus. And at two hundred and ninety-eight kelvin, K w equals one point zero zero times ten to the minus fourteen. That value's in your data booklet.
 
-JONAH: Now here's the power of that equation. It's true in every aqueous solution, not just pure water. Acids, alkalis, salt solutions, anything. Multiply H plus by O H minus, and you always get ten to the minus fourteen at twenty-five degrees.
+LUCAS: Now here's the power of that equation. It's true in every aqueous solution, not just pure water. Acids, alkalis, salt solutions, anything. Multiply H plus by O H minus, and you always get ten to the minus fourteen at twenty-five degrees.
 
-MAYA: So H plus and O H minus are on a seesaw. If one goes up, the other goes down. Add acid, H plus rises, O H minus falls. Add alkali, O H minus rises, H plus falls.
+SOFIA: So H plus and O H minus are on a seesaw. If one goes up, the other goes down. Add acid, H plus rises, O H minus falls. Add alkali, O H minus rises, H plus falls.
 
-JONAH: In pure water, they must be equal, because each ionisation makes one of each. So H plus equals O H minus equals the square root of ten to the minus fourteen, which is ten to the minus seven. And minus log of ten to the minus seven is seven. That's why neutral is pH seven, at twenty-five degrees.
+LUCAS: In pure water, they must be equal, because each ionisation makes one of each. So H plus equals O H minus equals the square root of ten to the minus fourteen, which is ten to the minus seven. And minus log of ten to the minus seven is seven. That's why neutral is pH seven, at twenty-five degrees.
 
-MAYA: Now let's use K w to find the pH of an alkali. Worked example: sodium hydroxide at zero point zero five zero moles per decimetre cubed.
+SOFIA: Now let's use K w to find the pH of an alkali. Worked example: sodium hydroxide at zero point zero five zero moles per decimetre cubed.
 
-JONAH: Sodium hydroxide is a strong base, fully dissociated, so O H minus is zero point zero five zero.
+LUCAS: Sodium hydroxide is a strong base, fully dissociated, so O H minus is zero point zero five zero.
 
-MAYA: Use K w to find H plus. H plus equals K w divided by O H minus. One times ten to the minus fourteen over zero point zero five zero. That's two point zero times ten to the minus thirteen.
+SOFIA: Use K w to find H plus. H plus equals K w divided by O H minus. One times ten to the minus fourteen over zero point zero five zero. That's two point zero times ten to the minus thirteen.
 
-JONAH: Then pH equals minus log of two point zero times ten to the minus thirteen. That's twelve point seven zero.
+LUCAS: Then pH equals minus log of two point zero times ten to the minus thirteen. That's twelve point seven zero.
 
-MAYA: And sanity check: alkali, so pH above seven. Fairly concentrated, so high, around twelve or thirteen. Good.
+SOFIA: And sanity check: alkali, so pH above seven. Fairly concentrated, so high, around twelve or thirteen. Good.
 
-JONAH: Second example, going the other way. A solution has a pH of eleven point three zero. What's the hydroxide concentration?
+LUCAS: Second example, going the other way. A solution has a pH of eleven point three zero. What's the hydroxide concentration?
 
-MAYA: First H plus. Ten to the minus eleven point three zero, which is five point zero one times ten to the minus twelve.
+SOFIA: First H plus. Ten to the minus eleven point three zero, which is five point zero one times ten to the minus twelve.
 
-JONAH: Then O H minus equals K w over H plus. Ten to the minus fourteen over five point zero one times ten to the minus twelve. About two point zero times ten to the minus three moles per decimetre cubed.
+LUCAS: Then O H minus equals K w over H plus. Ten to the minus fourteen over five point zero one times ten to the minus twelve. About two point zero times ten to the minus three moles per decimetre cubed.
 
-MAYA: Now the twist that examiners love. K w changes with temperature. The ionisation of water is endothermic. So by Le Chatelier, heating it shifts the equilibrium to the right. More H plus and O H minus. K w gets bigger.
+SOFIA: Now the twist that examiners love. K w changes with temperature. The ionisation of water is endothermic. So by Le Chatelier, heating it shifts the equilibrium to the right. More H plus and O H minus. K w gets bigger.
 
-JONAH: At fifty degrees, K w is about five point five times ten to the minus fourteen. Square root of that is about two point three times ten to the minus seven, so the pH of pure water at fifty degrees is about six point six.
+LUCAS: At fifty degrees, K w is about five point five times ten to the minus fourteen. Square root of that is about two point three times ten to the minus seven, so the pH of pure water at fifty degrees is about six point six.
 
-MAYA: So is hot pure water acidic?
+SOFIA: So is hot pure water acidic?
 
-JONAH: No! This is the trap. It's still neutral, because H plus still equals O H minus. Both went up by the same amount. Neutral means equal concentrations of H plus and O H minus. It only means pH seven at twenty-five degrees.
+LUCAS: No! This is the trap. It's still neutral, because H plus still equals O H minus. Both went up by the same amount. Neutral means equal concentrations of H plus and O H minus. It only means pH seven at twenty-five degrees.
 
-MAYA: Misconceptions. One: "pH seven always means neutral." Only at twenty-five degrees. The proper definition of neutral is H plus equals O H minus. Two: "acids contain no O H minus." Every aqueous solution contains both ions. An acid just has much more H plus than O H minus.
+SOFIA: Misconceptions. One: "pH seven always means neutral." Only at twenty-five degrees. The proper definition of neutral is H plus equals O H minus. Two: "acids contain no O H minus." Every aqueous solution contains both ions. An acid just has much more H plus than O H minus.
 
-JONAH: Three: using K w equals ten to the minus fourteen at other temperatures. If the question gives you a different K w, use the value they give.
+LUCAS: Three: using K w equals ten to the minus fourteen at other temperatures. If the question gives you a different K w, use the value they give.
 
-MAYA: Exam tip. For any alkali pH calculation, write two lines. Line one: H plus equals K w over O H minus. Line two: pH equals minus log H plus. And if a question mentions a temperature other than twenty-five degrees, it's almost certainly testing whether you know neutral isn't always pH seven.
+SOFIA: Exam tip. For any alkali pH calculation, write two lines. Line one: H plus equals K w over O H minus. Line two: pH equals minus log H plus. And if a question mentions a temperature other than twenty-five degrees, it's almost certainly testing whether you know neutral isn't always pH seven.
 
-JONAH: Recap. Water self-ionises into H plus and O H minus. K w equals H plus times O H minus, which is one times ten to the minus fourteen at two hundred and ninety-eight kelvin. It applies to every aqueous solution. Use it to find H plus in alkalis. And neutral means H plus equals O H minus, which is only pH seven at twenty-five degrees.
+LUCAS: Recap. Water self-ionises into H plus and O H minus. K w equals H plus times O H minus, which is one times ten to the minus fourteen at two hundred and ninety-eight kelvin. It applies to every aqueous solution. Use it to find H plus in alkalis. And neutral means H plus equals O H minus, which is only pH seven at twenty-five degrees.
 
-MAYA: Next time, strong versus weak acids, and why strength has nothing to do with concentration. See you there.
+SOFIA: Next time, strong versus weak acids, and why strength has nothing to do with concentration. See you there.

@@ -1,75 +1,75 @@
-MAYA: Final track of the shapes playlist. I'm Maya.
+SOFIA: Final track of the shapes playlist. I'm Sofia.
 
-JONAH: I'm Jonah. Today: six electron domains, and then we bring everything together into one exam playbook.
+LUCAS: I'm Lucas. Today: six electron domains, and then we bring everything together into one exam playbook.
 
-MAYA: Good news first. Six domains is much friendlier than five, because six points can be spread perfectly evenly. Picture a three-dimensional plus sign. Two domains along the up-down axis, two along left-right, two along front-back. That's an octahedron.
+SOFIA: Good news first. Six domains is much friendlier than five, because six points can be spread perfectly evenly. Picture a three-dimensional plus sign. Two domains along the up-down axis, two along left-right, two along front-back. That's an octahedron.
 
-JONAH: And every adjacent pair of domains is at ninety degrees, and opposite ones are at one hundred and eighty.
+LUCAS: And every adjacent pair of domains is at ninety degrees, and opposite ones are at one hundred and eighty.
 
-MAYA: Exactly. All six positions are equivalent. No axial versus equatorial drama.
+SOFIA: Exactly. All six positions are equivalent. No axial versus equatorial drama.
 
-JONAH: Classic example: sulfur hexafluoride, S F six. The gas used in high-voltage electrical equipment, and the one that makes your voice go deep.
+LUCAS: Classic example: sulfur hexafluoride, S F six. The gas used in high-voltage electrical equipment, and the one that makes your voice go deep.
 
-MAYA: Let's count. Sulfur six, six fluorines forty-two. Forty-eight electrons, twenty-four pairs. Six S F bonds use six pairs, the fluorines take three lone pairs each, eighteen pairs. That's all twenty-four. Sulfur has six bonding pairs, twelve electrons, no lone pairs.
+SOFIA: Let's count. Sulfur six, six fluorines forty-two. Forty-eight electrons, twenty-four pairs. Six S F bonds use six pairs, the fluorines take three lone pairs each, eighteen pairs. That's all twenty-four. Sulfur has six bonding pairs, twelve electrons, no lone pairs.
 
-JONAH: Six domains, octahedral, ninety degrees. And it's non-polar, because it's totally symmetric.
+LUCAS: Six domains, octahedral, ninety degrees. And it's non-polar, because it's totally symmetric.
 
-MAYA: Now add a lone pair. Bromine pentafluoride, Br F five. Fully worked example. Jonah, you drive.
+SOFIA: Now add a lone pair. Bromine pentafluoride, Br F five. Fully worked example. Lucas, you drive.
 
-JONAH: Bromine seven, five fluorines thirty-five. Forty-two electrons, twenty-one pairs. Five Br F bonds, five pairs. Fifteen lone pairs on the fluorines. Twenty pairs used, one left, on bromine. Six domains, five bonds, one lone pair.
+LUCAS: Bromine seven, five fluorines thirty-five. Forty-two electrons, twenty-one pairs. Five Br F bonds, five pairs. Fifteen lone pairs on the fluorines. Twenty pairs used, one left, on bromine. Six domains, five bonds, one lone pair.
 
-MAYA: And since all six positions are equivalent, the lone pair can go anywhere. Say it goes at the bottom.
+SOFIA: And since all six positions are equivalent, the lone pair can go anywhere. Say it goes at the bottom.
 
-JONAH: Then the five fluorines are: four in a square around the middle, and one on top. Like a pyramid with a square base, upside down relative to the lone pair.
+LUCAS: Then the five fluorines are: four in a square around the middle, and one on top. Like a pyramid with a square base, upside down relative to the lone pair.
 
-MAYA: Square pyramidal. And the angles?
+SOFIA: Square pyramidal. And the angles?
 
-JONAH: The lone pair pushes the four square fluorines up, away from it, so the angle between the top fluorine and the square ones is slightly less than ninety degrees.
+LUCAS: The lone pair pushes the four square fluorines up, away from it, so the angle between the top fluorine and the square ones is slightly less than ninety degrees.
 
-MAYA: Perfect. Now two lone pairs. Xenon tetrafluoride, X e F four.
+SOFIA: Perfect. Now two lone pairs. Xenon tetrafluoride, X e F four.
 
-JONAH: Xenon eight, four fluorines twenty-eight, thirty-six electrons, eighteen pairs. Four bonds, twelve lone pairs on fluorine, two lone pairs left on xenon. Six domains, two lone pairs.
+LUCAS: Xenon eight, four fluorines twenty-eight, thirty-six electrons, eighteen pairs. Four bonds, twelve lone pairs on fluorine, two lone pairs left on xenon. Six domains, two lone pairs.
 
-MAYA: Where do the two lone pairs go?
+SOFIA: Where do the two lone pairs go?
 
-JONAH: As far from each other as possible, so opposite each other, one above and one below.
+LUCAS: As far from each other as possible, so opposite each other, one above and one below.
 
-MAYA: Exactly, at one hundred and eighty degrees. Then the four fluorines sit in a flat square around the middle. Square planar, ninety degrees. And because the two lone pairs cancel each other's push, the angle stays exactly ninety.
+SOFIA: Exactly, at one hundred and eighty degrees. Then the four fluorines sit in a flat square around the middle. Square planar, ninety degrees. And because the two lone pairs cancel each other's push, the angle stays exactly ninety.
 
-JONAH: And it's non-polar. Lone pairs on the centre, but perfectly symmetric.
+LUCAS: And it's non-polar. Lone pairs on the centre, but perfectly symmetric.
 
-MAYA: Same for the ion I Cl four minus: iodine seven, four chlorines twenty-eight, plus one for the charge, thirty-six electrons. Same as X e F four. Square planar.
+SOFIA: Same for the ion I Cl four minus: iodine seven, four chlorines twenty-eight, plus one for the charge, thirty-six electrons. Same as X e F four. Square planar.
 
-JONAH: Okay, now the playbook. Let's lay out a full system.
+LUCAS: Okay, now the playbook. Let's lay out a full system.
 
-MAYA: Step one: count valence electrons, adjusting for charge. Step two: draw the Lewis formula, with every lone pair. For a central atom in period three or below, allow more than eight electrons if the count demands it. Step three: count electron domains on the central atom, where each lone pair, single, double or triple bond is one domain. Step four: pick the electron domain geometry: two linear, three trigonal planar, four tetrahedral, five trigonal bipyramidal, six octahedral. Step five: place lone pairs, equatorial first for five domains, opposite each other for two lone pairs in six. Step six: name the shape from the atoms only, and give the angle, reduced if lone pairs are present.
+SOFIA: Step one: count valence electrons, adjusting for charge. Step two: draw the Lewis formula, with every lone pair. For a central atom in period three or below, allow more than eight electrons if the count demands it. Step three: count electron domains on the central atom, where each lone pair, single, double or triple bond is one domain. Step four: pick the electron domain geometry: two linear, three trigonal planar, four tetrahedral, five trigonal bipyramidal, six octahedral. Step five: place lone pairs, equatorial first for five domains, opposite each other for two lone pairs in six. Step six: name the shape from the atoms only, and give the angle, reduced if lone pairs are present.
 
-JONAH: And the master list of shapes?
+LUCAS: And the master list of shapes?
 
-MAYA: Two domains: linear. Three: trigonal planar, or bent with one lone pair. Four: tetrahedral, trigonal pyramidal, or bent. Five: trigonal bipyramidal, see-saw, T-shaped, or linear. Six: octahedral, square pyramidal, or square planar.
+SOFIA: Two domains: linear. Three: trigonal planar, or bent with one lone pair. Four: tetrahedral, trigonal pyramidal, or bent. Five: trigonal bipyramidal, see-saw, T-shaped, or linear. Six: octahedral, square pyramidal, or square planar.
 
-JONAH: Let me quiz you with a mixed bag, quick fire. P F six minus.
+LUCAS: Let me quiz you with a mixed bag, quick fire. P F six minus.
 
-MAYA: Phosphorus five, six fluorines forty-two, plus one: forty-eight. Six bonds, no lone pairs. Octahedral, ninety.
+SOFIA: Phosphorus five, six fluorines forty-two, plus one: forty-eight. Six bonds, no lone pairs. Octahedral, ninety.
 
-JONAH: Phosphorus trichloride.
+LUCAS: Phosphorus trichloride.
 
-MAYA: Twenty-six electrons. Three bonds, one lone pair, four domains. Trigonal pyramidal, less than one oh nine point five. Note: no expanded octet needed just because it's period three.
+SOFIA: Twenty-six electrons. Three bonds, one lone pair, four domains. Trigonal pyramidal, less than one oh nine point five. Note: no expanded octet needed just because it's period three.
 
-JONAH: Good catch. I Cl two minus.
+LUCAS: Good catch. I Cl two minus.
 
-MAYA: Iodine seven, two chlorines fourteen, plus one, twenty-two. Two bonds, three lone pairs, five domains. Linear, one eighty.
+SOFIA: Iodine seven, two chlorines fourteen, plus one, twenty-two. Two bonds, three lone pairs, five domains. Linear, one eighty.
 
-JONAH: Misconceptions to close.
+LUCAS: Misconceptions to close.
 
-MAYA: One: expanding an octet when you don't have to. Phosphorus trichloride is a normal octet. Only expand when the electron count forces it. Two: confusing square planar with tetrahedral for four-atom species. Check the lone pairs on the centre: zero lone pairs is tetrahedral, two is square planar. Three: forgetting that "shape" means the atom positions.
+SOFIA: One: expanding an octet when you don't have to. Phosphorus trichloride is a normal octet. Only expand when the electron count forces it. Two: confusing square planar with tetrahedral for four-atom species. Check the lone pairs on the centre: zero lone pairs is tetrahedral, two is square planar. Three: forgetting that "shape" means the atom positions.
 
-JONAH: Final exam tip.
+LUCAS: Final exam tip.
 
-MAYA: Paper one multiple choice loves shape and angle combinations, so practise until counting is automatic. In paper two, for full marks you usually need the Lewis formula with all lone pairs, the correct shape name, an angle, and if asked to explain, the phrase "electron domains repel and adopt positions of minimum repulsion, with lone pairs repelling more than bonding pairs". Also, the data booklet does not list shapes, so this knowledge must be yours.
+SOFIA: Paper one multiple choice loves shape and angle combinations, so practise until counting is automatic. In paper two, for full marks you usually need the Lewis formula with all lone pairs, the correct shape name, an angle, and if asked to explain, the phrase "electron domains repel and adopt positions of minimum repulsion, with lone pairs repelling more than bonding pairs". Also, the data booklet does not list shapes, so this knowledge must be yours.
 
-JONAH: Recap of the whole playlist?
+LUCAS: Recap of the whole playlist?
 
-MAYA: Count electrons, draw Lewis, count domains on the centre, choose the geometry, place lone pairs, name the atoms, give the angle. Lone pairs repel most and squeeze angles. Symmetric shapes cancel bond dipoles. And at higher level, period three atoms can expand to five or six domains, giving the trigonal bipyramidal and octahedral families.
+SOFIA: Count electrons, draw Lewis, count domains on the centre, choose the geometry, place lone pairs, name the atoms, give the angle. Lone pairs repel most and squeeze angles. Symmetric shapes cancel bond dipoles. And at higher level, period three atoms can expand to five or six domains, giving the trigonal bipyramidal and octahedral families.
 
-JONAH: That's molecular shapes done. Now go practise with the question bank attached to this playlist. See you next time.
+LUCAS: That's molecular shapes done. Now go practise with the question bank attached to this playlist. See you next time.

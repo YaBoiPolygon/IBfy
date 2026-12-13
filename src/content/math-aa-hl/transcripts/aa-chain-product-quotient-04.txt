@@ -1,61 +1,61 @@
-MAYA: Welcome back to IBfy. I'm Maya.
+SOFIA: Welcome back to IBfy. I'm Sofia.
 
-JONAH: I'm Jonah. Today, the last of the big three: the quotient rule. How to differentiate a fraction where both the top and the bottom are functions of x.
+LUCAS: I'm Lucas. Today, the last of the big three: the quotient rule. How to differentiate a fraction where both the top and the bottom are functions of x.
 
-MAYA: Things like ln x over x. Or e to the two x over x squared plus one. Or sine x over x.
+SOFIA: Things like ln x over x. Or e to the two x over x squared plus one. Or sine x over x.
 
-JONAH: Here's the rule. If y equals u over v, then d y by d x equals v times u dash, minus u times v dash, all over v squared.
+LUCAS: Here's the rule. If y equals u over v, then d y by d x equals v times u dash, minus u times v dash, all over v squared.
 
-MAYA: And the famous mnemonic. Call the top "high" and the bottom "low". Then it's: low d high, minus high d low, over the square of what's below.
+SOFIA: And the famous mnemonic. Call the top "high" and the bottom "low". Then it's: low d high, minus high d low, over the square of what's below.
 
-JONAH: Low d high, minus high d low, over the square of what's below. Say it three times and it's yours forever.
+LUCAS: Low d high, minus high d low, over the square of what's below. Say it three times and it's yours forever.
 
-MAYA: The order matters here, unlike the product rule. In the product rule, the two terms are added, so you can write them either way round. In the quotient rule there's a minus sign, so if you swap the terms, you get the negative of the right answer.
+SOFIA: The order matters here, unlike the product rule. In the product rule, the two terms are added, so you can write them either way round. In the quotient rule there's a minus sign, so if you swap the terms, you get the negative of the right answer.
 
-JONAH: Which is why the mnemonic starts with "low". The bottom function comes first.
+LUCAS: Which is why the mnemonic starts with "low". The bottom function comes first.
 
-MAYA: Where does the rule come from? You could actually derive it from the product rule and the chain rule. Write u over v as u times v to the minus one. Differentiate with the product rule, using the chain rule on v to the minus one, and put everything over a common denominator. The quotient rule pops out.
+SOFIA: Where does the rule come from? You could actually derive it from the product rule and the chain rule. Write u over v as u times v to the minus one. Differentiate with the product rule, using the chain rule on v to the minus one, and put everything over a common denominator. The quotient rule pops out.
 
-JONAH: Which is a useful fact for later, because it means you never strictly need the quotient rule. But it's tidier for genuine fractions.
+LUCAS: Which is a useful fact for later, because it means you never strictly need the quotient rule. But it's tidier for genuine fractions.
 
-MAYA: Full worked example. f of x equals ln x over x. Show that f dash of x is one minus ln x, over x squared, and find the stationary point.
+SOFIA: Full worked example. f of x equals ln x over x. Show that f dash of x is one minus ln x, over x squared, and find the stationary point.
 
-JONAH: High is ln x, so d high is one over x. Low is x, so d low is one.
+LUCAS: High is ln x, so d high is one over x. Low is x, so d low is one.
 
-MAYA: Low d high: x times one over x, which is one. High d low: ln x times one, which is ln x. Over the square of what's below: x squared.
+SOFIA: Low d high: x times one over x, which is one. High d low: ln x times one, which is ln x. Over the square of what's below: x squared.
 
-JONAH: So f dash of x is one minus ln x, over x squared. Exactly as required.
+LUCAS: So f dash of x is one minus ln x, over x squared. Exactly as required.
 
-MAYA: Now the stationary point. A fraction is zero only when its numerator is zero. So one minus ln x equals zero, ln x equals one, x equals e.
+SOFIA: Now the stationary point. A fraction is zero only when its numerator is zero. So one minus ln x equals zero, ln x equals one, x equals e.
 
-JONAH: And the y coordinate is f of e, which is ln e over e, so one over e. The stationary point is at e, one over e.
+LUCAS: And the y coordinate is f of e, which is ln e over e, so one over e. The stationary point is at e, one over e.
 
-MAYA: And to classify it, look at the sign of the derivative. The bottom, x squared, is always positive. So the sign depends on one minus ln x. When x is less than e, ln x is less than one, so the derivative is positive. When x is bigger than e, it's negative.
+SOFIA: And to classify it, look at the sign of the derivative. The bottom, x squared, is always positive. So the sign depends on one minus ln x. When x is less than e, ln x is less than one, so the derivative is positive. When x is bigger than e, it's negative.
 
-JONAH: Positive then negative: going up then going down. A maximum.
+LUCAS: Positive then negative: going up then going down. A maximum.
 
-MAYA: Let's do a second one quickly: e to the two x over x squared plus one.
+SOFIA: Let's do a second one quickly: e to the two x over x squared plus one.
 
-JONAH: High is e to the two x, d high is two e to the two x. Low is x squared plus one, d low is two x.
+LUCAS: High is e to the two x, d high is two e to the two x. Low is x squared plus one, d low is two x.
 
-MAYA: Low d high: x squared plus one, times two e to the two x. Minus high d low: e to the two x times two x. Over x squared plus one, all squared.
+SOFIA: Low d high: x squared plus one, times two e to the two x. Minus high d low: e to the two x times two x. Over x squared plus one, all squared.
 
-JONAH: Factor out two e to the two x from the top. You get two e to the two x, times x squared minus x plus one, over x squared plus one squared.
+LUCAS: Factor out two e to the two x from the top. You get two e to the two x, times x squared minus x plus one, over x squared plus one squared.
 
-MAYA: Now here's a lovely exam follow-up. Is this function always increasing? The bottom is a square, so positive. Two e to the two x is positive. And x squared minus x plus one has a negative discriminant, one minus four, so it's always positive too. So the derivative is always positive, and the function is always increasing.
+SOFIA: Now here's a lovely exam follow-up. Is this function always increasing? The bottom is a square, so positive. Two e to the two x is positive. And x squared minus x plus one has a negative discriminant, one minus four, so it's always positive too. So the derivative is always positive, and the function is always increasing.
 
-JONAH: Common mistakes. Number one: swapping the order on top. High d low minus low d high gives you the wrong sign.
+LUCAS: Common mistakes. Number one: swapping the order on top. High d low minus low d high gives you the wrong sign.
 
-MAYA: Number two: forgetting to square the bottom. Or squaring it but then expanding it for no reason. Leave the denominator as a bracket squared; it's easier to work with.
+SOFIA: Number two: forgetting to square the bottom. Or squaring it but then expanding it for no reason. Leave the denominator as a bracket squared; it's easier to work with.
 
-JONAH: Number three: using the quotient rule when the bottom is just a constant. x cubed over four is just a quarter x cubed. Don't make your life harder.
+LUCAS: Number three: using the quotient rule when the bottom is just a constant. x cubed over four is just a quarter x cubed. Don't make your life harder.
 
-MAYA: And number four: using it when the bottom is a simple power of x. Something like x squared plus three, over x, is easier split into x plus three over x, which is x plus three x to the minus one. Power rule, done.
+SOFIA: And number four: using it when the bottom is a simple power of x. Something like x squared plus three, over x, is easier split into x plus three over x, which is x plus three x to the minus one. Power rule, done.
 
-JONAH: Exam tip. In "show that" questions, the final answer is given to you. Use it as a target. If you know the numerator should be one minus ln x and you got ln x minus one, you know immediately you swapped the order.
+LUCAS: Exam tip. In "show that" questions, the final answer is given to you. Use it as a target. If you know the numerator should be one minus ln x and you got ln x minus one, you know immediately you swapped the order.
 
-MAYA: Second tip: after the quotient rule, always look for a common factor on the top. Examiners love answers that factorise, because then the follow-up questions about stationary points or increasing functions become easy.
+SOFIA: Second tip: after the quotient rule, always look for a common factor on the top. Examiners love answers that factorise, because then the follow-up questions about stationary points or increasing functions become easy.
 
-JONAH: Quick recap. Low d high, minus high d low, over the square of what's below. Order matters. Factorise the numerator. A fraction is zero when its top is zero. And skip the rule entirely when the bottom is a constant or a single power.
+LUCAS: Quick recap. Low d high, minus high d low, over the square of what's below. Order matters. Factorise the numerator. A fraction is zero when its top is zero. And skip the rule entirely when the bottom is a constant or a single power.
 
-MAYA: Next episode, we throw all three rules into one function and learn how to untangle them. See you there.
+SOFIA: Next episode, we throw all three rules into one function and learn how to untangle them. See you there.

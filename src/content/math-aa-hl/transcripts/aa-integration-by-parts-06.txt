@@ -1,55 +1,55 @@
-MAYA: Welcome back to IBfy. I'm Maya.
+SOFIA: Welcome back to IBfy. I'm Sofia.
 
-JONAH: I'm Jonah. Last episode of the integration by parts playlist. Today: how this technique shows up in exams, and how to present your work so you collect every mark.
+LUCAS: I'm Lucas. Last episode of the integration by parts playlist. Today: how this technique shows up in exams, and how to present your work so you collect every mark.
 
-MAYA: Let's start with definite integrals by parts. The formula has a definite version: the integral from a to b of u d v equals u v evaluated from a to b, minus the integral from a to b of v d u.
+SOFIA: Let's start with definite integrals by parts. The formula has a definite version: the integral from a to b of u d v equals u v evaluated from a to b, minus the integral from a to b of v d u.
 
-JONAH: So the boundary term, u v, gets its own square brackets with the limits. You can evaluate it straight away, which often simplifies things early.
+LUCAS: So the boundary term, u v, gets its own square brackets with the limits. You can evaluate it straight away, which often simplifies things early.
 
-MAYA: Worked example. The integral from one to e of x squared ln x.
+SOFIA: Worked example. The integral from one to e of x squared ln x.
 
-JONAH: LIATE says u equals ln x. d v by d x equals x squared, so v equals x cubed over three. d u by d x equals one over x.
+LUCAS: LIATE says u equals ln x. d v by d x equals x squared, so v equals x cubed over three. d u by d x equals one over x.
 
-MAYA: Boundary term: x cubed over three times ln x, from one to e. At e: e cubed over three times one, so e cubed over three. At one: one third times ln one, which is zero. So the boundary term is e cubed over three.
+SOFIA: Boundary term: x cubed over three times ln x, from one to e. At e: e cubed over three times one, so e cubed over three. At one: one third times ln one, which is zero. So the boundary term is e cubed over three.
 
-JONAH: Remaining integral: minus the integral from one to e of x squared over three. That's minus x cubed over nine, from one to e. Which is minus e cubed over nine, plus one ninth.
+LUCAS: Remaining integral: minus the integral from one to e of x squared over three. That's minus x cubed over nine, from one to e. Which is minus e cubed over nine, plus one ninth.
 
-MAYA: Total: e cubed over three minus e cubed over nine plus one ninth. Common denominator nine: three e cubed minus e cubed plus one, over nine. So two e cubed plus one, over nine.
+SOFIA: Total: e cubed over three minus e cubed over nine plus one ninth. Common denominator nine: three e cubed minus e cubed plus one, over nine. So two e cubed plus one, over nine.
 
-JONAH: Notice how ln one equals zero and ln e equals one made the boundary term painless. Exam questions are often designed with limits like that. If your limits involve e or one with a log, expect simplification.
+LUCAS: Notice how ln one equals zero and ln e equals one made the boundary term painless. Exam questions are often designed with limits like that. If your limits involve e or one with a log, expect simplification.
 
-MAYA: Next exam pattern: the "hence" chain. Part a: find the integral of x sine x. Part b: hence find the area under y equals x sine x from zero to pi.
+SOFIA: Next exam pattern: the "hence" chain. Part a: find the integral of x sine x. Part b: hence find the area under y equals x sine x from zero to pi.
 
-JONAH: The "hence" means use part a. Don't start again. x sine x integrates to minus x cos x plus sine x. Evaluate from zero to pi. At pi: minus pi times minus one, plus zero, which is pi. At zero: zero. So the area is pi.
+LUCAS: The "hence" means use part a. Don't start again. x sine x integrates to minus x cos x plus sine x. Evaluate from zero to pi. At pi: minus pi times minus one, plus zero, which is pi. At zero: zero. So the area is pi.
 
-MAYA: Next pattern: volumes of revolution that need parts. For example, rotate y equals ln x from one to e around the x axis. The volume is pi times the integral of ln x squared.
+SOFIA: Next pattern: volumes of revolution that need parts. For example, rotate y equals ln x from one to e around the x axis. The volume is pi times the integral of ln x squared.
 
-JONAH: And the integral of ln x squared needs parts twice. Or, often, the exam gives you a derivative to check first, like "show that the derivative of x ln x squared minus two x ln x plus two x is ln x squared". Then the integral is immediate.
+LUCAS: And the integral of ln x squared needs parts twice. Or, often, the exam gives you a derivative to check first, like "show that the derivative of x ln x squared minus two x ln x plus two x is ln x squared". Then the integral is immediate.
 
-MAYA: That's a really important skill: recognising when a "show that the derivative is" part is secretly giving you an antiderivative for the next part.
+SOFIA: That's a really important skill: recognising when a "show that the derivative is" part is secretly giving you an antiderivative for the next part.
 
-JONAH: Next pattern: reduction formulas. Something like: I n equals the integral from zero to one of x to the n e to the x. Show that I n equals e minus n I n minus one.
+LUCAS: Next pattern: reduction formulas. Something like: I n equals the integral from zero to one of x to the n e to the x. Show that I n equals e minus n I n minus one.
 
-MAYA: The method: parts with u equals x to the n. The boundary term is x to the n e to the x from zero to one, which is e minus zero. The remaining integral is n times the integral of x to the n minus one e to the x, which is n I n minus one.
+SOFIA: The method: parts with u equals x to the n. The boundary term is x to the n e to the x from zero to one, which is e minus zero. The remaining integral is n times the integral of x to the n minus one e to the x, which is n I n minus one.
 
-JONAH: Then they'll ask you to find I zero directly, and climb up. I zero is e minus one. I one is e minus one times I zero, which is one. I two is e minus two. I three is six minus two e.
+LUCAS: Then they'll ask you to find I zero directly, and climb up. I zero is e minus one. I one is e minus one times I zero, which is one. I two is e minus two. I three is six minus two e.
 
-MAYA: And a nice check: the values should be positive and decreasing, because x to the n gets smaller on the interval from zero to one as n grows.
+SOFIA: And a nice check: the values should be positive and decreasing, because x to the n gets smaller on the interval from zero to one as n grows.
 
-JONAH: Now presentation. Here's what examiners want to see. One: the choice of u and d v by d x, clearly stated. Two: d u by d x and v. Three: the formula applied, with the boundary term and the new integral written out before simplifying. Four: the evaluation.
+LUCAS: Now presentation. Here's what examiners want to see. One: the choice of u and d v by d x, clearly stated. Two: d u by d x and v. Three: the formula applied, with the boundary term and the new integral written out before simplifying. Four: the evaluation.
 
-MAYA: In "show that" questions, every one of those lines matters, because the answer is on the paper already. Skip a line and you might skip a mark.
+SOFIA: In "show that" questions, every one of those lines matters, because the answer is on the paper already. Skip a line and you might skip a mark.
 
-JONAH: Common mistakes in exams. Number one: evaluating limits incorrectly, especially with ln one and e to the zero. ln one is zero. e to the zero is one. cos pi is minus one.
+LUCAS: Common mistakes in exams. Number one: evaluating limits incorrectly, especially with ln one and e to the zero. ln one is zero. e to the zero is one. cos pi is minus one.
 
-MAYA: Number two: forgetting the boundary term's lower limit. If the lower limit isn't zero, it often contributes something.
+SOFIA: Number two: forgetting the boundary term's lower limit. If the lower limit isn't zero, it often contributes something.
 
-JONAH: Number three: losing the negative sign before the second integral in definite problems. Treat it exactly like the indefinite version.
+LUCAS: Number three: losing the negative sign before the second integral in definite problems. Treat it exactly like the indefinite version.
 
-MAYA: Some final strategy. If you're stuck, ask three questions. Is it a product where one part simplifies when differentiated? Use parts with LIATE. Is it a single log or inverse trig? Multiply by one. Do both parts cycle, like e to the x and sine? Use the loop.
+SOFIA: Some final strategy. If you're stuck, ask three questions. Is it a product where one part simplifies when differentiated? Use parts with LIATE. Is it a single log or inverse trig? Multiply by one. Do both parts cycle, like e to the x and sine? Use the loop.
 
-JONAH: And always check whether substitution is faster. If you see a function next to its own derivative, that's substitution, not parts.
+LUCAS: And always check whether substitution is faster. If you see a function next to its own derivative, that's substitution, not parts.
 
-MAYA: Quick recap of the whole playlist. Integration by parts is the product rule in reverse: u v minus the integral of v d u. Choose u with LIATE. Write ln x or arctan x as times one. Repeat for higher powers, minding the minus signs. Loop back and solve for I when nothing simplifies. And in exams, show every line.
+SOFIA: Quick recap of the whole playlist. Integration by parts is the product rule in reverse: u v minus the integral of v d u. Choose u with LIATE. Write ln x or arctan x as times one. Repeat for higher powers, minding the minus signs. Loop back and solve for I when nothing simplifies. And in exams, show every line.
 
-JONAH: That's the end of the playlist. Go try the question bank, especially the reduction formula and the volume question. See you next time.
+LUCAS: That's the end of the playlist. Go try the question bank, especially the reduction formula and the volume question. See you next time.

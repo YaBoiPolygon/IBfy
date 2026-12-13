@@ -1,65 +1,65 @@
-MAYA: Welcome back. Last episode we nailed the defining condition for simple harmonic motion. Acceleration proportional to displacement, and in the opposite direction.
+SOFIA: Welcome back. Last episode we nailed the defining condition for simple harmonic motion. Acceleration proportional to displacement, and in the opposite direction.
 
-JONAH: Today we're zooming in on the constant in that equation. Omega. And how it controls the timing of an oscillator.
+LUCAS: Today we're zooming in on the constant in that equation. Omega. And how it controls the timing of an oscillator.
 
-MAYA: So, a equals minus omega squared x. Omega is called the angular frequency, and its unit is radians per second. Which immediately confuses people, because nothing is rotating.
+SOFIA: So, a equals minus omega squared x. Omega is called the angular frequency, and its unit is radians per second. Which immediately confuses people, because nothing is rotating.
 
-JONAH: Right, there's no wheel. So here's the picture I like. Imagine a ball stuck to the edge of a turntable, going round in a circle at a steady rate. Now shine a torch from the side so the ball casts a shadow on the wall.
+LUCAS: Right, there's no wheel. So here's the picture I like. Imagine a ball stuck to the edge of a turntable, going round in a circle at a steady rate. Now shine a torch from the side so the ball casts a shadow on the wall.
 
-MAYA: And the shadow just slides back and forth in a straight line.
+SOFIA: And the shadow just slides back and forth in a straight line.
 
-JONAH: Exactly. And it turns out that shadow moves in perfect simple harmonic motion. Omega is how many radians per second the imaginary turntable spins. One full rotation, two pi radians, equals one full oscillation of the shadow.
+LUCAS: Exactly. And it turns out that shadow moves in perfect simple harmonic motion. Omega is how many radians per second the imaginary turntable spins. One full rotation, two pi radians, equals one full oscillation of the shadow.
 
-MAYA: Which gives us the first link. Omega equals two pi f, where f is the frequency in hertz, the number of complete oscillations per second.
+SOFIA: Which gives us the first link. Omega equals two pi f, where f is the frequency in hertz, the number of complete oscillations per second.
 
-JONAH: And since period T is the time for one oscillation, T equals one over f, so T also equals two pi over omega.
+LUCAS: And since period T is the time for one oscillation, T equals one over f, so T also equals two pi over omega.
 
-MAYA: Those are both in the data booklet, but you should be able to move between them instantly. Omega, f, and T are three ways of describing the same thing.
+SOFIA: Those are both in the data booklet, but you should be able to move between them instantly. Omega, f, and T are three ways of describing the same thing.
 
-JONAH: Let's do one quickly. An oscillator has a period of zero point five seconds. What's omega?
+LUCAS: Let's do one quickly. An oscillator has a period of zero point five seconds. What's omega?
 
-MAYA: Frequency is one over zero point five, so two hertz. Omega is two pi times two, which is four pi, about twelve point six radians per second.
+SOFIA: Frequency is one over zero point five, so two hertz. Omega is two pi times two, which is four pi, about twelve point six radians per second.
 
-JONAH: Nice. And here's something really important. In simple harmonic motion, the period does not depend on the amplitude. Pull the spring out a little or a lot, the time for one oscillation stays the same.
+LUCAS: Nice. And here's something really important. In simple harmonic motion, the period does not depend on the amplitude. Pull the spring out a little or a lot, the time for one oscillation stays the same.
 
-MAYA: That's called being isochronous, which is a lovely word. It's why pendulum clocks work. As the swing slowly dies away, the clock still keeps time.
+SOFIA: That's called being isochronous, which is a lovely word. It's why pendulum clocks work. As the swing slowly dies away, the clock still keeps time.
 
-JONAH: How does that make sense intuitively though? If you pull it further, it has further to go.
+LUCAS: How does that make sense intuitively though? If you pull it further, it has further to go.
 
-MAYA: But it's also pulled back harder. Twice the distance, twice the force, so it travels faster. The extra distance and the extra speed cancel out perfectly. That cancellation only happens because the force is proportional to displacement. That's the magic of SHM.
+SOFIA: But it's also pulled back harder. Twice the distance, twice the force, so it travels faster. The extra distance and the extra speed cancel out perfectly. That cancellation only happens because the force is proportional to displacement. That's the magic of SHM.
 
-JONAH: Okay, now let's talk graphs, because IB loves them. If you plot displacement against time for SHM, you get a sine or cosine curve.
+LUCAS: Okay, now let's talk graphs, because IB loves them. If you plot displacement against time for SHM, you get a sine or cosine curve.
 
-MAYA: Say we release the mass from maximum displacement at time zero. Then displacement starts at the top, at x nought, and follows a cosine shape.
+SOFIA: Say we release the mass from maximum displacement at time zero. Then displacement starts at the top, at x nought, and follows a cosine shape.
 
-JONAH: Now, velocity is the gradient of the displacement-time graph. At time zero, the displacement graph is flat at the peak, so velocity is zero. Then the graph slopes downward most steeply as it crosses zero, so velocity is most negative there.
+LUCAS: Now, velocity is the gradient of the displacement-time graph. At time zero, the displacement graph is flat at the peak, so velocity is zero. Then the graph slopes downward most steeply as it crosses zero, so velocity is most negative there.
 
-MAYA: So the velocity graph is a sine curve flipped upside down. It's shifted by a quarter of a cycle from the displacement graph.
+SOFIA: So the velocity graph is a sine curve flipped upside down. It's shifted by a quarter of a cycle from the displacement graph.
 
-JONAH: And acceleration is the gradient of the velocity graph. But we already know from the defining equation that acceleration is minus omega squared times displacement. So the acceleration graph is just the displacement graph flipped upside down and scaled.
+LUCAS: And acceleration is the gradient of the velocity graph. But we already know from the defining equation that acceleration is minus omega squared times displacement. So the acceleration graph is just the displacement graph flipped upside down and scaled.
 
-MAYA: So displacement and acceleration are in antiphase, half a cycle apart. Velocity sits a quarter cycle between them.
+SOFIA: So displacement and acceleration are in antiphase, half a cycle apart. Velocity sits a quarter cycle between them.
 
-JONAH: Here's a quick sanity check you can do in an exam. Wherever displacement is at a peak, velocity must be zero and acceleration must be at an opposite peak. If your sketch doesn't do that, something's wrong.
+LUCAS: Here's a quick sanity check you can do in an exam. Wherever displacement is at a peak, velocity must be zero and acceleration must be at an opposite peak. If your sketch doesn't do that, something's wrong.
 
-MAYA: Let's do a worked example with graph reading. Suppose a displacement-time graph shows a peak of four centimetres, and you can see that three complete oscillations take one point five seconds. Find omega and the maximum acceleration.
+SOFIA: Let's do a worked example with graph reading. Suppose a displacement-time graph shows a peak of four centimetres, and you can see that three complete oscillations take one point five seconds. Find omega and the maximum acceleration.
 
-JONAH: Period is one point five divided by three, so zero point five seconds. Omega is two pi over zero point five, which is four pi radians per second, about twelve point six.
+LUCAS: Period is one point five divided by three, so zero point five seconds. Omega is two pi over zero point five, which is four pi radians per second, about twelve point six.
 
-MAYA: Maximum acceleration happens at maximum displacement. So it's omega squared times x nought.
+SOFIA: Maximum acceleration happens at maximum displacement. So it's omega squared times x nought.
 
-JONAH: Omega squared is sixteen pi squared, about one hundred and fifty eight. Times zero point zero four metres gives about six point three metres per second squared.
+LUCAS: Omega squared is sixteen pi squared, about one hundred and fifty eight. Times zero point zero four metres gives about six point three metres per second squared.
 
-MAYA: Great. And notice we converted centimetres to metres. That's a classic mark lost.
+SOFIA: Great. And notice we converted centimetres to metres. That's a classic mark lost.
 
-JONAH: Common mistakes with omega. First, mixing up omega and f. If a question gives frequency in hertz, you must multiply by two pi before squaring. Second, calculators in degree mode. If you ever use sine or cosine with omega t, your calculator must be in radians, because omega t is an angle in radians.
+LUCAS: Common mistakes with omega. First, mixing up omega and f. If a question gives frequency in hertz, you must multiply by two pi before squaring. Second, calculators in degree mode. If you ever use sine or cosine with omega t, your calculator must be in radians, because omega t is an angle in radians.
 
-MAYA: Third, measuring period from a graph using just one cycle. Always use as many complete cycles as you can read accurately, then divide. It reduces the reading uncertainty.
+SOFIA: Third, measuring period from a graph using just one cycle. Always use as many complete cycles as you can read accurately, then divide. It reduces the reading uncertainty.
 
-JONAH: Exam tip. When a question says "show that the period is about" some value, show the full substitution with numbers, and give one more significant figure than the value they quote. That proves you actually calculated it.
+LUCAS: Exam tip. When a question says "show that the period is about" some value, show the full substitution with numbers, and give one more significant figure than the value they quote. That proves you actually calculated it.
 
-MAYA: Recap. Omega is the angular frequency, in radians per second. Omega equals two pi f equals two pi over T. Period is independent of amplitude in SHM. Displacement and acceleration are in antiphase, velocity is a quarter cycle out from both.
+SOFIA: Recap. Omega is the angular frequency, in radians per second. Omega equals two pi f equals two pi over T. Period is independent of amplitude in SHM. Displacement and acceleration are in antiphase, velocity is a quarter cycle out from both.
 
-JONAH: Next time, springs and pendulums, the two classic oscillators, and where their period formulas come from.
+LUCAS: Next time, springs and pendulums, the two classic oscillators, and where their period formulas come from.
 
-MAYA: See you then.
+SOFIA: See you then.

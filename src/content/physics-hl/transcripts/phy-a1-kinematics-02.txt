@@ -1,0 +1,63 @@
+SOFIA: Welcome back to IBfy. Last time we built the language of motion. Today we turn it into pictures, because motion graphs are where a huge chunk of kinematics marks live.
+
+LUCAS: There are three graphs to know. Displacement against time, velocity against time, and acceleration against time. And for each one, there are really only two questions you ever ask. What does the gradient mean? And what does the area under it mean?
+
+SOFIA: Let's start with displacement against time. The gradient of a displacement–time graph is the velocity. A steep line means fast. A flat, horizontal line means the object isn't moving at all.
+
+LUCAS: And a straight line means constant velocity, because the gradient isn't changing. If the line curves and gets steeper, the object is speeding up. If it curves and flattens out, it's slowing down.
+
+SOFIA: If the graph is curved, the instantaneous velocity at a moment is the gradient of the tangent at that point. Draw a long, straight tangent with a ruler, pick two points far apart on it, and do rise over run.
+
+LUCAS: And if the line slopes downwards, the velocity is negative. The object is moving back towards where it started, in the negative direction.
+
+SOFIA: What about the area under a displacement–time graph? Nothing useful. Don't calculate it. That's a classic trap.
+
+LUCAS: Now the big one, velocity against time. This is the graph examiners love most. The gradient of a velocity–time graph is the acceleration.
+
+SOFIA: Straight line, constant acceleration. Horizontal line, zero acceleration, constant velocity. Sloping down, negative acceleration.
+
+LUCAS: And here's the really powerful part. The area under a velocity–time graph is the displacement. Area between the line and the time axis.
+
+SOFIA: Why does that work? Because displacement is velocity times time. For a constant velocity that's just a rectangle, height times width. And for a changing velocity you're adding up lots of thin rectangles, which is exactly the area.
+
+LUCAS: Let's do a full worked example, the kind you'll see on Paper 2. A cyclist starts from rest and accelerates uniformly to eight metres per second in four seconds. She rides at a constant eight metres per second for ten seconds. Then she decelerates uniformly to rest in six seconds.
+
+SOFIA: First, sketch it. Uniform acceleration means straight-line sections. So a straight line rising from zero to eight over the first four seconds. Then a flat line at eight, from four seconds to fourteen seconds. Then a straight line falling back to zero at twenty seconds. The shape is a trapezium.
+
+LUCAS: Label the key values on the axes. Eight metres per second on the velocity axis. Four, fourteen and twenty seconds on the time axis. That's what gets the sketch marks.
+
+SOFIA: Now the acceleration in the first part. Gradient equals eight divided by four. Two metres per second squared.
+
+LUCAS: And the total distance. Area under the graph. Split the trapezium into pieces. The first triangle: one half times four times eight, which is sixteen metres. The rectangle in the middle: ten times eight, eighty metres. The final triangle: one half times six times eight, twenty four metres.
+
+SOFIA: Total: sixteen plus eighty plus twenty four. One hundred and twenty metres.
+
+LUCAS: And then the average speed, which is a classic one-mark follow-up. Total distance divided by total time. One hundred and twenty metres over twenty seconds. Six metres per second.
+
+SOFIA: Notice what you should not do. Don't average the speeds, like zero plus eight over two. Average speed is always total distance divided by total time.
+
+LUCAS: Now, one subtle point with velocity–time graphs. If the line dips below the time axis, the velocity is negative. The object is moving backwards. Area below the axis counts as negative displacement.
+
+SOFIA: So if a question asks for displacement, you subtract the area below the axis. If it asks for distance travelled, you add all the areas as positive numbers. Same graph, different answers.
+
+LUCAS: A ball thrown straight up is the perfect example. Taking up as positive, its velocity–time graph is a single straight line sloping downwards, starting positive, crossing zero at the top of the flight, then going negative as it falls.
+
+SOFIA: And the gradient is the same all the way, minus nine point eight one. A straight line, even through the top. That's the graph version of "zero velocity does not mean zero acceleration".
+
+LUCAS: Finally, acceleration against time. The area under an acceleration–time graph is the change in velocity. Not the velocity itself. The change.
+
+SOFIA: So if the area is twelve metres per second, and it started at three metres per second, it finishes at fifteen. You need the starting velocity as well.
+
+LUCAS: For uniform acceleration, the acceleration–time graph is just a flat horizontal line. Easy to sketch, easy to forget.
+
+SOFIA: Here's a quick way to remember all of it. Going down the chain, displacement to velocity to acceleration, you take gradients. Going back up the chain, acceleration to velocity to displacement, you take areas.
+
+LUCAS: Common mistakes. One: reading the value off a graph when the question wants the gradient. Two: forgetting units on the axes, especially when time is in minutes or velocity is in kilometres per hour. Convert first. Three: using a small triangle for a tangent gradient. Big triangles give more accurate answers.
+
+SOFIA: Four: on a curved velocity–time graph, estimating area by counting squares. That's allowed. Count full squares, count roughly half squares as halves, and multiply by the area each square represents in metres.
+
+LUCAS: Exam tip. When you calculate an area, write the shapes out explicitly. "Triangle, plus rectangle, plus triangle." Even if you slip on the arithmetic, the method marks are yours.
+
+SOFIA: Recap. Displacement–time: gradient is velocity. Velocity–time: gradient is acceleration, area is displacement. Acceleration–time: area is change in velocity. Below the axis means negative. Average speed is total distance over total time.
+
+LUCAS: Next episode, the SUVAT equations, which are basically these graphs turned into algebra.

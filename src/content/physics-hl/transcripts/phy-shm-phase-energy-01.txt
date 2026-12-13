@@ -1,71 +1,71 @@
-MAYA: Welcome to IBfy. This is the higher level SHM playlist, and today we're talking about phase.
+SOFIA: Welcome to IBfy. This is the higher level SHM playlist, and today we're talking about phase.
 
-JONAH: Which is one of those words that sounds fancy but is really just answering a simple question. Where in the cycle are you right now?
+LUCAS: Which is one of those words that sounds fancy but is really just answering a simple question. Where in the cycle are you right now?
 
-MAYA: Let's start with a picture. Imagine two kids on two identical swings, side by side. Same length chains, so same period.
+SOFIA: Let's start with a picture. Imagine two kids on two identical swings, side by side. Same length chains, so same period.
 
-JONAH: If they were pushed off together, they swing perfectly in step. Both reach the front together, both reach the back together. We say they're in phase.
+LUCAS: If they were pushed off together, they swing perfectly in step. Both reach the front together, both reach the back together. We say they're in phase.
 
-MAYA: Now imagine one kid was pushed off a little later. They still swing with the same period, but one is always a bit behind. That "bit behind" is the phase difference.
+SOFIA: Now imagine one kid was pushed off a little later. They still swing with the same period, but one is always a bit behind. That "bit behind" is the phase difference.
 
-JONAH: And the cleanest way to measure it is as an angle. Remember from SL that SHM is like the shadow of something going round a circle at a steady rate. One full trip round the circle is one full oscillation, which is two pi radians.
+LUCAS: And the cleanest way to measure it is as an angle. Remember from SL that SHM is like the shadow of something going round a circle at a steady rate. One full trip round the circle is one full oscillation, which is two pi radians.
 
-MAYA: So phase is just "how far round the circle are you", measured in radians. And phase difference is the angle between two oscillators on that imaginary circle.
+SOFIA: So phase is just "how far round the circle are you", measured in radians. And phase difference is the angle between two oscillators on that imaginary circle.
 
-JONAH: A full cycle is two pi. Half a cycle is pi. A quarter cycle is pi over two.
+LUCAS: A full cycle is two pi. Half a cycle is pi. A quarter cycle is pi over two.
 
-MAYA: Let's interpret those. Phase difference of zero, or two pi, or any whole number of two pi: in phase. Identical motion.
+SOFIA: Let's interpret those. Phase difference of zero, or two pi, or any whole number of two pi: in phase. Identical motion.
 
-JONAH: Phase difference of pi: antiphase. Completely opposite. When one is at its maximum positive displacement, the other is at its maximum negative. Like two kids on a seesaw.
+LUCAS: Phase difference of pi: antiphase. Completely opposite. When one is at its maximum positive displacement, the other is at its maximum negative. Like two kids on a seesaw.
 
-MAYA: Phase difference of pi over two: a quarter cycle out. When one is at an extreme, the other is whizzing through the middle.
+SOFIA: Phase difference of pi over two: a quarter cycle out. When one is at an extreme, the other is whizzing through the middle.
 
-JONAH: And this is exactly the relationship between displacement and velocity in SHM, by the way. Velocity leads displacement by pi over two. And acceleration is in antiphase with displacement, a phase difference of pi.
+LUCAS: And this is exactly the relationship between displacement and velocity in SHM, by the way. Velocity leads displacement by pi over two. And acceleration is in antiphase with displacement, a phase difference of pi.
 
-MAYA: Now, how do you calculate a phase difference from a time lag? Here's the trick. Work out what fraction of a period the time lag is, then multiply by two pi.
+SOFIA: Now, how do you calculate a phase difference from a time lag? Here's the trick. Work out what fraction of a period the time lag is, then multiply by two pi.
 
-JONAH: Phase difference equals two pi times delta t over T.
+LUCAS: Phase difference equals two pi times delta t over T.
 
-MAYA: Let's do one. Two oscillators have a period of zero point eight seconds. Oscillator B reaches its peak zero point two seconds after A.
+SOFIA: Let's do one. Two oscillators have a period of zero point eight seconds. Oscillator B reaches its peak zero point two seconds after A.
 
-JONAH: Zero point two over zero point eight is a quarter. A quarter of two pi is pi over two. So B lags A by pi over two radians.
+LUCAS: Zero point two over zero point eight is a quarter. A quarter of two pi is pi over two. So B lags A by pi over two radians.
 
-MAYA: Another. Period of two seconds, time lag of zero point five seconds. Zero point five over two is a quarter again, so pi over two.
+SOFIA: Another. Period of two seconds, time lag of zero point five seconds. Zero point five over two is a quarter again, so pi over two.
 
-JONAH: And a time lag of one second with a period of two seconds?
+LUCAS: And a time lag of one second with a period of two seconds?
 
-MAYA: Half a cycle. Pi radians. Antiphase.
+SOFIA: Half a cycle. Pi radians. Antiphase.
 
-JONAH: Now let's connect phase to the equation, because that's where HL really goes. The general SHM displacement equation is x equals x nought sine of omega t plus phi.
+LUCAS: Now let's connect phase to the equation, because that's where HL really goes. The general SHM displacement equation is x equals x nought sine of omega t plus phi.
 
-MAYA: Here, x nought is the amplitude, omega is the angular frequency, and phi, the Greek letter, is the phase angle. Specifically, it's the phase at time zero. It tells you where in the cycle the oscillator starts.
+SOFIA: Here, x nought is the amplitude, omega is the angular frequency, and phi, the Greek letter, is the phase angle. Specifically, it's the phase at time zero. It tells you where in the cycle the oscillator starts.
 
-JONAH: If phi is zero, then at t equals zero, x equals x nought sine zero, which is zero. So the oscillator starts at equilibrium, moving in the positive direction.
+LUCAS: If phi is zero, then at t equals zero, x equals x nought sine zero, which is zero. So the oscillator starts at equilibrium, moving in the positive direction.
 
-MAYA: If phi is pi over two, then sine of pi over two is one, so x starts at x nought, the maximum displacement. That's the "pull it back and let go" case. And sine of omega t plus pi over two is the same as cosine omega t, which is why you often see x equals x nought cos omega t.
+SOFIA: If phi is pi over two, then sine of pi over two is one, so x starts at x nought, the maximum displacement. That's the "pull it back and let go" case. And sine of omega t plus pi over two is the same as cosine omega t, which is why you often see x equals x nought cos omega t.
 
-JONAH: So phi is really just a starting position dial. Turn the dial, and you shift the whole sine curve left or right along the time axis.
+LUCAS: So phi is really just a starting position dial. Turn the dial, and you shift the whole sine curve left or right along the time axis.
 
-MAYA: Worked example to pull it together. A mass oscillates with amplitude five centimetres and period one second. At time zero it's at plus two point five centimetres, moving away from equilibrium. Find phi.
+SOFIA: Worked example to pull it together. A mass oscillates with amplitude five centimetres and period one second. At time zero it's at plus two point five centimetres, moving away from equilibrium. Find phi.
 
-JONAH: At t equals zero, x equals x nought sine phi. So two point five equals five sine phi, which gives sine phi equals a half.
+LUCAS: At t equals zero, x equals x nought sine phi. So two point five equals five sine phi, which gives sine phi equals a half.
 
-MAYA: Sine phi equals a half has two answers between zero and two pi. Pi over six and five pi over six. How do we pick?
+SOFIA: Sine phi equals a half has two answers between zero and two pi. Pi over six and five pi over six. How do we pick?
 
-JONAH: Use the direction. The velocity is the derivative, x nought omega cos of omega t plus phi. At t equals zero, that's proportional to cos phi. Moving away from equilibrium means moving in the positive direction, so velocity is positive, so cos phi must be positive.
+LUCAS: Use the direction. The velocity is the derivative, x nought omega cos of omega t plus phi. At t equals zero, that's proportional to cos phi. Moving away from equilibrium means moving in the positive direction, so velocity is positive, so cos phi must be positive.
 
-MAYA: Cos of pi over six is positive. Cos of five pi over six is negative. So phi equals pi over six.
+SOFIA: Cos of pi over six is positive. Cos of five pi over six is negative. So phi equals pi over six.
 
-JONAH: That "two possible angles" thing is a classic trap. Your calculator only gives you one of them. Always check the direction of motion.
+LUCAS: That "two possible angles" thing is a classic trap. Your calculator only gives you one of them. Always check the direction of motion.
 
-MAYA: Misconceptions. First, mixing up phase difference with time difference. Phase is an angle, in radians. Time lag is in seconds. Convert using two pi times delta t over T.
+SOFIA: Misconceptions. First, mixing up phase difference with time difference. Phase is an angle, in radians. Time lag is in seconds. Convert using two pi times delta t over T.
 
-JONAH: Second, using degrees. Phase angles in these equations are in radians, and your calculator must be in radian mode whenever you evaluate sine of omega t plus phi.
+LUCAS: Second, using degrees. Phase angles in these equations are in radians, and your calculator must be in radian mode whenever you evaluate sine of omega t plus phi.
 
-MAYA: Third, thinking a phase difference means different frequencies. No. Phase difference only has a fixed meaning when the two oscillators have the same frequency.
+SOFIA: Third, thinking a phase difference means different frequencies. No. Phase difference only has a fixed meaning when the two oscillators have the same frequency.
 
-JONAH: Exam tip. If asked to state a phase difference from two graphs, find two matching features, like two peaks, measure the time gap, divide by the period, and multiply by two pi. Write that working down, it's usually worth a mark on its own.
+LUCAS: Exam tip. If asked to state a phase difference from two graphs, find two matching features, like two peaks, measure the time gap, divide by the period, and multiply by two pi. Write that working down, it's usually worth a mark on its own.
 
-MAYA: Recap. Phase tells you where in the cycle an oscillator is. In phase means zero, antiphase means pi, a quarter cycle is pi over two. Phase difference equals two pi delta t over T. And in x equals x nought sine omega t plus phi, phi sets the starting point.
+SOFIA: Recap. Phase tells you where in the cycle an oscillator is. In phase means zero, antiphase means pi, a quarter cycle is pi over two. Phase difference equals two pi delta t over T. And in x equals x nought sine omega t plus phi, phi sets the starting point.
 
-JONAH: Next episode, we'll get fluent with that equation and its velocity partner.
+LUCAS: Next episode, we'll get fluent with that equation and its velocity partner.

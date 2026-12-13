@@ -1,53 +1,53 @@
-MAYA: Welcome back to IBfy. I'm Maya.
+SOFIA: Welcome back to IBfy. I'm Sofia.
 
-JONAH: And I'm Jonah. Today we're starting Reactivity 1, and the very first idea is one you already believe without knowing it: heat has to go somewhere.
+LUCAS: And I'm Lucas. Today we're starting Reactivity 1, and the very first idea is one you already believe without knowing it: heat has to go somewhere.
 
-MAYA: Energy is conserved. It can't be created or destroyed, only moved around or changed from one form to another. So when a reaction "gives out heat", that energy didn't appear from nowhere. It was stored in the chemicals, and it moved out into everything around them.
+SOFIA: Energy is conserved. It can't be created or destroyed, only moved around or changed from one form to another. So when a reaction "gives out heat", that energy didn't appear from nowhere. It was stored in the chemicals, and it moved out into everything around them.
 
-JONAH: Which is why chemists split the world into two parts. The system is the reaction itself, the reacting particles. The surroundings are literally everything else: the water they're dissolved in, the beaker, the thermometer, the air, you.
+LUCAS: Which is why chemists split the world into two parts. The system is the reaction itself, the reacting particles. The surroundings are literally everything else: the water they're dissolved in, the beaker, the thermometer, the air, you.
 
-MAYA: I like to picture the system as a bank account. Enthalpy, written as H, is a bit like the balance of chemical energy in that account. We can't actually measure the total balance, but we can measure deposits and withdrawals. That change is delta H.
+SOFIA: I like to picture the system as a bank account. Enthalpy, written as H, is a bit like the balance of chemical energy in that account. We can't actually measure the total balance, but we can measure deposits and withdrawals. That change is delta H.
 
-JONAH: So if the system pays energy out to the surroundings, its balance goes down. Delta H is negative. That's an exothermic reaction.
+LUCAS: So if the system pays energy out to the surroundings, its balance goes down. Delta H is negative. That's an exothermic reaction.
 
-MAYA: And if the system takes energy in from the surroundings, the balance goes up, delta H is positive, and we call it endothermic.
+SOFIA: And if the system takes energy in from the surroundings, the balance goes up, delta H is positive, and we call it endothermic.
 
-JONAH: Now here's the bit that trips up so many students. What does the thermometer measure?
+LUCAS: Now here's the bit that trips up so many students. What does the thermometer measure?
 
-MAYA: The surroundings. Always the surroundings. The thermometer sits in the water. In an exothermic reaction, energy flows from the chemicals into the water, so the water gets hotter, and the thermometer reading goes up.
+SOFIA: The surroundings. Always the surroundings. The thermometer sits in the water. In an exothermic reaction, energy flows from the chemicals into the water, so the water gets hotter, and the thermometer reading goes up.
 
-JONAH: And in an endothermic reaction, the chemicals pull energy out of the water, the water cools down, the reading drops. So a falling temperature means a positive delta H. That feels backwards the first time you see it.
+LUCAS: And in an endothermic reaction, the chemicals pull energy out of the water, the water cools down, the reading drops. So a falling temperature means a positive delta H. That feels backwards the first time you see it.
 
-MAYA: Let's ground it with everyday stuff. Those hand warmers you snap in winter? Iron rusting very quickly inside a packet. Exothermic. Energy leaves the system, warms your hands.
+SOFIA: Let's ground it with everyday stuff. Those hand warmers you snap in winter? Iron rusting very quickly inside a packet. Exothermic. Energy leaves the system, warms your hands.
 
-JONAH: And an instant cold pack in a sports first-aid kit. You squeeze it, ammonium nitrate dissolves in water, and the pack goes freezing cold. Endothermic. The dissolving process is pulling energy out of the water and out of your sprained ankle.
+LUCAS: And an instant cold pack in a sports first-aid kit. You squeeze it, ammonium nitrate dissolves in water, and the pack goes freezing cold. Endothermic. The dissolving process is pulling energy out of the water and out of your sprained ankle.
 
-MAYA: Other classic exothermic examples: combustion, neutralisation of an acid with an alkali, most oxidation reactions, and a reactive metal like magnesium reacting with acid.
+SOFIA: Other classic exothermic examples: combustion, neutralisation of an acid with an alkali, most oxidation reactions, and a reactive metal like magnesium reacting with acid.
 
-JONAH: Classic endothermic examples: thermal decomposition, like heating calcium carbonate to make lime, photosynthesis, which runs on absorbed light energy, and dissolving certain salts like ammonium nitrate or potassium chloride.
+LUCAS: Classic endothermic examples: thermal decomposition, like heating calcium carbonate to make lime, photosynthesis, which runs on absorbed light energy, and dissolving certain salts like ammonium nitrate or potassium chloride.
 
-MAYA: Let's do a quick worked example so this becomes numbers rather than just words. Imagine a reaction happens in one hundred grams of water, and the temperature goes up by five degrees.
+SOFIA: Let's do a quick worked example so this becomes numbers rather than just words. Imagine a reaction happens in one hundred grams of water, and the temperature goes up by five degrees.
 
-JONAH: First question: exothermic or endothermic?
+LUCAS: First question: exothermic or endothermic?
 
-MAYA: Temperature of the surroundings went up, so energy went out of the system. Exothermic, delta H negative.
+SOFIA: Temperature of the surroundings went up, so energy went out of the system. Exothermic, delta H negative.
 
-JONAH: Second question: how much energy moved? For that we need the specific heat capacity of water, which is in the data booklet as four point one eight joules per gram per kelvin. That means it takes four point one eight joules to warm one gram of water by one degree.
+LUCAS: Second question: how much energy moved? For that we need the specific heat capacity of water, which is in the data booklet as four point one eight joules per gram per kelvin. That means it takes four point one eight joules to warm one gram of water by one degree.
 
-MAYA: So for one hundred grams warming by five degrees, it's one hundred times four point one eight times five. That's two thousand and ninety joules, or about two point zero nine kilojoules.
+SOFIA: So for one hundred grams warming by five degrees, it's one hundred times four point one eight times five. That's two thousand and ninety joules, or about two point zero nine kilojoules.
 
-JONAH: That's the famous q equals m c delta T. And notice something. The m in that equation is the mass of the water, the surroundings, not the mass of the chemicals that reacted. Students mix those up all the time.
+LUCAS: That's the famous q equals m c delta T. And notice something. The m in that equation is the mass of the water, the surroundings, not the mass of the chemicals that reacted. Students mix those up all the time.
 
-MAYA: Also notice that a change of five degrees Celsius is exactly the same size as a change of five kelvin. So for temperature differences you don't need to add two hundred and seventy three.
+SOFIA: Also notice that a change of five degrees Celsius is exactly the same size as a change of five kelvin. So for temperature differences you don't need to add two hundred and seventy three.
 
-JONAH: Now let's clear up a couple of misconceptions. Misconception one: "endothermic reactions can't happen by themselves, because they need heating." Not true. The cold pack reaction happens on its own at room temperature. It just takes energy from its surroundings to do it.
+LUCAS: Now let's clear up a couple of misconceptions. Misconception one: "endothermic reactions can't happen by themselves, because they need heating." Not true. The cold pack reaction happens on its own at room temperature. It just takes energy from its surroundings to do it.
 
-MAYA: Misconception two: "exothermic reactions don't need any energy to start." Also not true. A match needs a strike, a gas cooker needs a spark. That initial push is the activation energy, and we'll look at it properly in the next episode on energy profiles.
+SOFIA: Misconception two: "exothermic reactions don't need any energy to start." Also not true. A match needs a strike, a gas cooker needs a spark. That initial push is the activation energy, and we'll look at it properly in the next episode on energy profiles.
 
-JONAH: Misconception three: writing delta H as positive just because energy is "released" and released sounds like a positive thing. Delta H is from the point of view of the system. If the system loses energy, the sign is negative. Every time.
+LUCAS: Misconception three: writing delta H as positive just because energy is "released" and released sounds like a positive thing. Delta H is from the point of view of the system. If the system loses energy, the sign is negative. Every time.
 
-MAYA: Here's an exam tip. When a question says "describe what is observed" or asks about the temperature, think about the surroundings. When it asks for the sign or value of delta H, think about the system. Two different points of view, and a lot of lost marks come from swapping them. Quick recap. Energy is conserved, it just moves between the system and the surroundings. Exothermic means energy leaves the system, delta H is negative, and the surroundings get hotter. Endothermic means energy enters the system, delta H is positive, and the surroundings get colder.
+SOFIA: Here's an exam tip. When a question says "describe what is observed" or asks about the temperature, think about the surroundings. When it asks for the sign or value of delta H, think about the system. Two different points of view, and a lot of lost marks come from swapping them. Quick recap. Energy is conserved, it just moves between the system and the surroundings. Exothermic means energy leaves the system, delta H is negative, and the surroundings get hotter. Endothermic means energy enters the system, delta H is positive, and the surroundings get colder.
 
-JONAH: The thermometer reads the surroundings. And q equals m c delta T uses the mass of the water, not of the reactants.
+LUCAS: The thermometer reads the surroundings. And q equals m c delta T uses the mass of the water, not of the reactants.
 
-MAYA: Next time, we turn this into a picture: the energy profile, where we can actually see activation energy and stability. See you there.
+SOFIA: Next time, we turn this into a picture: the energy profile, where we can actually see activation energy and stability. See you there.

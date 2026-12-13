@@ -1,55 +1,55 @@
-MAYA: Last time we said concentration and pressure shift the position of equilibrium, but leave K unchanged. Today we meet the one factor that actually changes K: temperature.
+SOFIA: Last time we said concentration and pressure shift the position of equilibrium, but leave K unchanged. Today we meet the one factor that actually changes K: temperature.
 
-JONAH: And the reason it's different is that temperature doesn't just rearrange the mixture. It changes the balance between the forward and reverse reactions themselves.
+LUCAS: And the reason it's different is that temperature doesn't just rearrange the mixture. It changes the balance between the forward and reverse reactions themselves.
 
-MAYA: Here's the key. Every reversible reaction is exothermic in one direction and endothermic in the other. If the forward reaction has a delta H of minus ninety-two, the reverse has a delta H of plus ninety-two.
+SOFIA: Here's the key. Every reversible reaction is exothermic in one direction and endothermic in the other. If the forward reaction has a delta H of minus ninety-two, the reverse has a delta H of plus ninety-two.
 
-JONAH: Now apply Le Chatelier. If you increase the temperature, the system tries to absorb the extra heat. So the endothermic direction is favoured.
+LUCAS: Now apply Le Chatelier. If you increase the temperature, the system tries to absorb the extra heat. So the endothermic direction is favoured.
 
-MAYA: And if you decrease the temperature, the system tries to release heat to make up for it. So the exothermic direction is favoured.
+SOFIA: And if you decrease the temperature, the system tries to release heat to make up for it. So the exothermic direction is favoured.
 
-JONAH: Let's do the Haber process as the worked example. Nitrogen plus three hydrogen in equilibrium with two ammonia. Delta H is minus ninety-two kilojoules per mole. So the forward reaction is exothermic.
+LUCAS: Let's do the Haber process as the worked example. Nitrogen plus three hydrogen in equilibrium with two ammonia. Delta H is minus ninety-two kilojoules per mole. So the forward reaction is exothermic.
 
-MAYA: Increase the temperature. The endothermic direction is favoured, which is the reverse. The position shifts to the left. Less ammonia at equilibrium.
+SOFIA: Increase the temperature. The endothermic direction is favoured, which is the reverse. The position shifts to the left. Less ammonia at equilibrium.
 
-JONAH: And because ammonia's concentration falls, while nitrogen and hydrogen rise, the value of K c, ammonia squared over nitrogen times hydrogen cubed, gets smaller.
+LUCAS: And because ammonia's concentration falls, while nitrogen and hydrogen rise, the value of K c, ammonia squared over nitrogen times hydrogen cubed, gets smaller.
 
-MAYA: So for an exothermic forward reaction, increasing temperature decreases K. For an endothermic forward reaction, increasing temperature increases K.
+SOFIA: So for an exothermic forward reaction, increasing temperature decreases K. For an endothermic forward reaction, increasing temperature increases K.
 
-JONAH: That gives us a neat way to work backwards in data questions. If you're told K gets bigger as temperature rises, the forward reaction must be endothermic.
+LUCAS: That gives us a neat way to work backwards in data questions. If you're told K gets bigger as temperature rises, the forward reaction must be endothermic.
 
-MAYA: There's also a lovely lab example. Cobalt chloride in solution. The pink hexaaqua cobalt ion is in equilibrium with a blue tetrachloro cobalt complex. Heat it in a water bath, it turns blue. Put it in ice, it turns pink.
+SOFIA: There's also a lovely lab example. Cobalt chloride in solution. The pink hexaaqua cobalt ion is in equilibrium with a blue tetrachloro cobalt complex. Heat it in a water bath, it turns blue. Put it in ice, it turns pink.
 
-JONAH: So heating favours the blue side. Heating favours the endothermic direction. Therefore the forward reaction, pink to blue, is endothermic. You just deduced the sign of delta H from a colour change.
+LUCAS: So heating favours the blue side. Heating favours the endothermic direction. Therefore the forward reaction, pink to blue, is endothermic. You just deduced the sign of delta H from a colour change.
 
-MAYA: Now, catalysts. And this is a crucial one. What does a catalyst do to an equilibrium?
+SOFIA: Now, catalysts. And this is a crucial one. What does a catalyst do to an equilibrium?
 
-JONAH: It speeds up the forward and reverse reactions by exactly the same factor, because it lowers the activation energy for both directions equally. The same alternative pathway is available both ways.
+LUCAS: It speeds up the forward and reverse reactions by exactly the same factor, because it lowers the activation energy for both directions equally. The same alternative pathway is available both ways.
 
-MAYA: So the position of equilibrium doesn't change. K doesn't change. The yield at equilibrium doesn't change. What changes is how quickly you get there.
+SOFIA: So the position of equilibrium doesn't change. K doesn't change. The yield at equilibrium doesn't change. What changes is how quickly you get there.
 
-JONAH: Which, in industry, is enormously valuable. Time is money.
+LUCAS: Which, in industry, is enormously valuable. Time is money.
 
-MAYA: So let's bring it all together with the Haber process compromise. The goal is to make as much ammonia as possible, as fast as possible, as cheaply as possible.
+SOFIA: So let's bring it all together with the Haber process compromise. The goal is to make as much ammonia as possible, as fast as possible, as cheaply as possible.
 
-JONAH: Temperature first. For the best equilibrium yield, you'd want a low temperature, because the forward reaction is exothermic. But at low temperature the rate is painfully slow. So industry uses a moderate temperature, around four hundred to four hundred and fifty degrees Celsius. A compromise between yield and rate.
+LUCAS: Temperature first. For the best equilibrium yield, you'd want a low temperature, because the forward reaction is exothermic. But at low temperature the rate is painfully slow. So industry uses a moderate temperature, around four hundred to four hundred and fifty degrees Celsius. A compromise between yield and rate.
 
-MAYA: Pressure next. Four moles of gas go to two, so high pressure shifts the equilibrium to the right, more ammonia. High pressure also increases the rate, because the gases are more concentrated. So why not use enormous pressure?
+SOFIA: Pressure next. Four moles of gas go to two, so high pressure shifts the equilibrium to the right, more ammonia. High pressure also increases the rate, because the gases are more concentrated. So why not use enormous pressure?
 
-JONAH: Cost and safety. High-pressure equipment needs thick, expensive steel, and compressing gases uses a lot of energy. A pipe bursting at hundreds of atmospheres is very dangerous. So industry uses around twenty megapascals, about two hundred atmospheres. Another compromise.
+LUCAS: Cost and safety. High-pressure equipment needs thick, expensive steel, and compressing gases uses a lot of energy. A pipe bursting at hundreds of atmospheres is very dangerous. So industry uses around twenty megapascals, about two hundred atmospheres. Another compromise.
 
-MAYA: Then an iron catalyst, which allows a reasonable rate at the moderate temperature. And finally, the ammonia is removed by cooling it until it liquefies, and the unreacted nitrogen and hydrogen go back round. So even though each pass only converts maybe fifteen percent, almost everything eventually turns into ammonia.
+SOFIA: Then an iron catalyst, which allows a reasonable rate at the moderate temperature. And finally, the ammonia is removed by cooling it until it liquefies, and the unreacted nitrogen and hydrogen go back round. So even though each pass only converts maybe fifteen percent, almost everything eventually turns into ammonia.
 
-JONAH: Misconceptions. One: "a catalyst increases the yield." No. A catalyst increases the rate at which equilibrium is reached. The yield at equilibrium is the same.
+LUCAS: Misconceptions. One: "a catalyst increases the yield." No. A catalyst increases the rate at which equilibrium is reached. The yield at equilibrium is the same.
 
-MAYA: Two: "higher temperature always increases the yield, because it speeds things up." It always increases the rate, but whether it increases the yield depends on the sign of delta H. For exothermic reactions, higher temperature decreases the equilibrium yield.
+SOFIA: Two: "higher temperature always increases the yield, because it speeds things up." It always increases the rate, but whether it increases the yield depends on the sign of delta H. For exothermic reactions, higher temperature decreases the equilibrium yield.
 
-JONAH: Three: "temperature changes the position of equilibrium but not K." No, temperature is the one thing that does change K.
+LUCAS: Three: "temperature changes the position of equilibrium but not K." No, temperature is the one thing that does change K.
 
-MAYA: Four: confusing rate and yield in compromise questions. Always mention both explicitly. "Lower temperature gives a higher equilibrium yield, but a lower rate."
+SOFIA: Four: confusing rate and yield in compromise questions. Always mention both explicitly. "Lower temperature gives a higher equilibrium yield, but a lower rate."
 
-JONAH: Exam tip. For any industrial conditions question, structure your answer as: equilibrium argument, rate argument, cost or safety argument. Three separate sentences. That covers almost every markscheme point. And never forget to mention that the catalyst doesn't affect the position of equilibrium.
+LUCAS: Exam tip. For any industrial conditions question, structure your answer as: equilibrium argument, rate argument, cost or safety argument. Three separate sentences. That covers almost every markscheme point. And never forget to mention that the catalyst doesn't affect the position of equilibrium.
 
-MAYA: Recap. Increasing temperature favours the endothermic direction. For an exothermic forward reaction, K decreases with temperature. Catalysts speed up both directions equally, so they don't change K or the yield, only the time to reach equilibrium. Industrial conditions are compromises between yield, rate and cost.
+SOFIA: Recap. Increasing temperature favours the endothermic direction. For an exothermic forward reaction, K decreases with temperature. Catalysts speed up both directions equally, so they don't change K or the yield, only the time to reach equilibrium. Industrial conditions are compromises between yield, rate and cost.
 
-JONAH: Next time, our exam clinic. We'll practise writing equilibrium explanations that collect every mark. See you there.
+LUCAS: Next time, our exam clinic. We'll practise writing equilibrium explanations that collect every mark. See you there.

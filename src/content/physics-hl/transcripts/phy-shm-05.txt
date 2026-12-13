@@ -1,71 +1,71 @@
-JONAH: Welcome back to IBfy. This episode is all worked examples. Grab some paper, because we're going to talk through three problems step by step, the way you'd actually write them in an exam.
+LUCAS: Welcome back to IBfy. This episode is all worked examples. Grab some paper, because we're going to talk through three problems step by step, the way you'd actually write them in an exam.
 
-MAYA: Pause whenever you want to try one yourself before we do it.
+SOFIA: Pause whenever you want to try one yourself before we do it.
 
-JONAH: Problem one. A spring hangs vertically. When a four hundred gram mass is attached, the spring stretches by nine point eight centimetres. The mass is then pulled down a further five centimetres and released. Find the spring constant, the period, and the maximum speed of the mass.
+LUCAS: Problem one. A spring hangs vertically. When a four hundred gram mass is attached, the spring stretches by nine point eight centimetres. The mass is then pulled down a further five centimetres and released. Find the spring constant, the period, and the maximum speed of the mass.
 
-MAYA: Okay, step one, the spring constant. At the new equilibrium, the spring force balances the weight. So k times the extension equals m g.
+SOFIA: Okay, step one, the spring constant. At the new equilibrium, the spring force balances the weight. So k times the extension equals m g.
 
-JONAH: So k equals m g over the extension. Zero point four times nine point eight one, divided by zero point zero nine eight.
+LUCAS: So k equals m g over the extension. Zero point four times nine point eight one, divided by zero point zero nine eight.
 
-MAYA: Zero point four times nine point eight one is three point nine two four newtons. Divide by zero point zero nine eight and you get about forty newtons per metre.
+SOFIA: Zero point four times nine point eight one is three point nine two four newtons. Divide by zero point zero nine eight and you get about forty newtons per metre.
 
-JONAH: Step two, the period. T equals two pi root m over k. That's two pi times the square root of zero point four over forty.
+LUCAS: Step two, the period. T equals two pi root m over k. That's two pi times the square root of zero point four over forty.
 
-MAYA: Zero point four over forty is zero point zero one. Square root is zero point one. Two pi times zero point one is about zero point six three seconds.
+SOFIA: Zero point four over forty is zero point zero one. Square root is zero point one. Two pi times zero point one is about zero point six three seconds.
 
-JONAH: And remember the shortcut from earlier. Two pi root of extension over g gives exactly the same answer, because m over k equals extension over g.
+LUCAS: And remember the shortcut from earlier. Two pi root of extension over g gives exactly the same answer, because m over k equals extension over g.
 
-MAYA: Step three, maximum speed. The amplitude is the extra five centimetres we pulled it down, because oscillations happen about the new equilibrium. Not the full fourteen point eight centimetres from the spring's natural length.
+SOFIA: Step three, maximum speed. The amplitude is the extra five centimetres we pulled it down, because oscillations happen about the new equilibrium. Not the full fourteen point eight centimetres from the spring's natural length.
 
-JONAH: That's the trap in this question, by the way. The amplitude is measured from equilibrium.
+LUCAS: That's the trap in this question, by the way. The amplitude is measured from equilibrium.
 
-MAYA: So we use energy. Total oscillation energy is one half k times amplitude squared. One half times forty times zero point zero five squared. That's twenty times zero point zero zero two five, which is zero point zero five joules.
+SOFIA: So we use energy. Total oscillation energy is one half k times amplitude squared. One half times forty times zero point zero five squared. That's twenty times zero point zero zero two five, which is zero point zero five joules.
 
-JONAH: At equilibrium that's all kinetic. One half times zero point four times v squared equals zero point zero five. So v squared equals zero point two five, and v equals zero point five metres per second.
+LUCAS: At equilibrium that's all kinetic. One half times zero point four times v squared equals zero point zero five. So v squared equals zero point two five, and v equals zero point five metres per second.
 
-MAYA: Lovely round numbers. Final answers: forty newtons per metre, zero point six three seconds, zero point five zero metres per second.
+SOFIA: Lovely round numbers. Final answers: forty newtons per metre, zero point six three seconds, zero point five zero metres per second.
 
-JONAH: Problem two, a graph question. You're given a graph of acceleration against displacement for an oscillating object. It's a straight line passing through the origin, going from plus eight metres per second squared at a displacement of minus five centimetres, to minus eight metres per second squared at plus five centimetres. Show that the motion is simple harmonic, and find the period.
+LUCAS: Problem two, a graph question. You're given a graph of acceleration against displacement for an oscillating object. It's a straight line passing through the origin, going from plus eight metres per second squared at a displacement of minus five centimetres, to minus eight metres per second squared at plus five centimetres. Show that the motion is simple harmonic, and find the period.
 
-MAYA: First, the "show that". The graph is a straight line through the origin, so acceleration is proportional to displacement. And the gradient is negative, so acceleration is opposite to displacement. Those two facts together are the definition of SHM.
+SOFIA: First, the "show that". The graph is a straight line through the origin, so acceleration is proportional to displacement. And the gradient is negative, so acceleration is opposite to displacement. Those two facts together are the definition of SHM.
 
-JONAH: Now the period. The gradient of the line is minus omega squared. Gradient equals change in acceleration over change in displacement.
+LUCAS: Now the period. The gradient of the line is minus omega squared. Gradient equals change in acceleration over change in displacement.
 
-MAYA: From minus eight to plus eight is a change of minus sixteen, sorry, let me go left to right. Displacement goes from minus zero point zero five to plus zero point zero five, a change of zero point one metres. Acceleration goes from plus eight to minus eight, a change of minus sixteen.
+SOFIA: From minus eight to plus eight is a change of minus sixteen, sorry, let me go left to right. Displacement goes from minus zero point zero five to plus zero point zero five, a change of zero point one metres. Acceleration goes from plus eight to minus eight, a change of minus sixteen.
 
-JONAH: So gradient is minus sixteen over zero point one, which is minus one hundred and sixty per second squared.
+LUCAS: So gradient is minus sixteen over zero point one, which is minus one hundred and sixty per second squared.
 
-MAYA: So omega squared is one hundred and sixty, and omega is about twelve point six radians per second.
+SOFIA: So omega squared is one hundred and sixty, and omega is about twelve point six radians per second.
 
-JONAH: Period is two pi over omega, two pi over twelve point six, which is about zero point five zero seconds.
+LUCAS: Period is two pi over omega, two pi over twelve point six, which is about zero point five zero seconds.
 
-MAYA: Again, notice the unit conversion. Centimetres to metres before computing the gradient. If you forget, you'll be out by a factor of one hundred in omega squared.
+SOFIA: Again, notice the unit conversion. Centimetres to metres before computing the gradient. If you forget, you'll be out by a factor of one hundred in omega squared.
 
-JONAH: Problem three. Conceptual one. An old pendulum clock is found to run slow. It loses time. Should the clock maker make the pendulum longer or shorter? Explain.
+LUCAS: Problem three. Conceptual one. An old pendulum clock is found to run slow. It loses time. Should the clock maker make the pendulum longer or shorter? Explain.
 
-MAYA: If the clock runs slow, each swing is taking too long. So the period is too big.
+SOFIA: If the clock runs slow, each swing is taking too long. So the period is too big.
 
-JONAH: Period is two pi root l over g. To reduce the period, reduce the length. So shorten the pendulum.
+LUCAS: Period is two pi root l over g. To reduce the period, reduce the length. So shorten the pendulum.
 
-MAYA: And a follow-up they might ask: by what factor would you change the length to halve the period?
+SOFIA: And a follow-up they might ask: by what factor would you change the length to halve the period?
 
-JONAH: Period goes with the square root of length. To halve the period, you'd need to divide the length by four.
+LUCAS: Period goes with the square root of length. To halve the period, you'd need to divide the length by four.
 
-MAYA: And if they ask whether swapping the brass bob for a heavier lead one would fix it?
+SOFIA: And if they ask whether swapping the brass bob for a heavier lead one would fix it?
 
-JONAH: No. Mass doesn't appear in the pendulum formula. It wouldn't change the period at all.
+LUCAS: No. Mass doesn't appear in the pendulum formula. It wouldn't change the period at all.
 
-MAYA: Let's pull out some general problem-solving habits from these. One. Always identify the equilibrium position first, and measure displacement and amplitude from it.
+SOFIA: Let's pull out some general problem-solving habits from these. One. Always identify the equilibrium position first, and measure displacement and amplitude from it.
 
-JONAH: Two. Convert everything to SI units straight away. Grams to kilograms, centimetres to metres.
+LUCAS: Two. Convert everything to SI units straight away. Grams to kilograms, centimetres to metres.
 
-MAYA: Three. When you see a graph of a against x, think "gradient equals minus omega squared". When you see a graph of x against t, think "read the period from several cycles, read the amplitude from the peak".
+SOFIA: Three. When you see a graph of a against x, think "gradient equals minus omega squared". When you see a graph of x against t, think "read the period from several cycles, read the amplitude from the peak".
 
-JONAH: Four. For speeds, energy conservation is often the cleanest route.
+LUCAS: Four. For speeds, energy conservation is often the cleanest route.
 
-MAYA: And five. Significant figures. Give your final answer to the same number of significant figures as the least precise data, usually two or three in IB questions. Writing zero point six two eight three one eight seconds won't lose you a mark every time, but it looks careless, and occasionally it does cost you.
+SOFIA: And five. Significant figures. Give your final answer to the same number of significant figures as the least precise data, usually two or three in IB questions. Writing zero point six two eight three one eight seconds won't lose you a mark every time, but it looks careless, and occasionally it does cost you.
 
-JONAH: Recap of today's answers. Spring: forty newtons per metre, zero point six three seconds, zero point five metres per second. Graph: omega squared of one hundred sixty, period about half a second. Clock: shorten it, and mass doesn't matter.
+LUCAS: Recap of today's answers. Spring: forty newtons per metre, zero point six three seconds, zero point five metres per second. Graph: omega squared of one hundred sixty, period about half a second. Clock: shorten it, and mass doesn't matter.
 
-MAYA: Next and final episode in this playlist, the exam clinic. Traps, graph sketches, and how to squeeze every mark out of SHM questions.
+SOFIA: Next and final episode in this playlist, the exam clinic. Traps, graph sketches, and how to squeeze every mark out of SHM questions.

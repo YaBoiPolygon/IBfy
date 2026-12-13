@@ -1,57 +1,57 @@
-JONAH: Welcome to IBfy. I'm Jonah.
+LUCAS: Welcome to IBfy. I'm Lucas.
 
-MAYA: And I'm Maya. Today we're moving graphs around. Translations, the simplest kind of transformation.
+SOFIA: And I'm Sofia. Today we're moving graphs around. Translations, the simplest kind of transformation.
 
-JONAH: Here's the big idea of this whole playlist. If you know what the graph of y equals f of x looks like, you can predict the graph of all sorts of related functions, without plotting a single point. Like f of x plus three, or f of x minus two, or two f of x.
+LUCAS: Here's the big idea of this whole playlist. If you know what the graph of y equals f of x looks like, you can predict the graph of all sorts of related functions, without plotting a single point. Like f of x plus three, or f of x minus two, or two f of x.
 
-MAYA: Think of the graph as a sticker on a sheet of glass. Translations slide the sticker around without rotating or stretching it.
+SOFIA: Think of the graph as a sticker on a sheet of glass. Translations slide the sticker around without rotating or stretching it.
 
-JONAH: Let's start with vertical translations. y equals f of x plus three.
+LUCAS: Let's start with vertical translations. y equals f of x plus three.
 
-MAYA: For every x, the new output is the old output plus three. So every point moves up three units. If the old graph passed through two, five, the new one passes through two, eight.
+SOFIA: For every x, the new output is the old output plus three. So every point moves up three units. If the old graph passed through two, five, the new one passes through two, eight.
 
-JONAH: And y equals f of x minus three moves everything down three units. That's the intuitive one. What you see is what you get.
+LUCAS: And y equals f of x minus three moves everything down three units. That's the intuitive one. What you see is what you get.
 
-MAYA: For example, x squared plus three is the parabola x squared slid up three, so the vertex goes from zero, zero to zero, three.
+SOFIA: For example, x squared plus three is the parabola x squared slid up three, so the vertex goes from zero, zero to zero, three.
 
-JONAH: Now horizontal translations, which are where everyone's intuition breaks. y equals f of x minus three.
+LUCAS: Now horizontal translations, which are where everyone's intuition breaks. y equals f of x minus three.
 
-MAYA: Students look at the minus three and think "move left". But it actually moves right. Let's see why.
+SOFIA: Students look at the minus three and think "move left". But it actually moves right. Let's see why.
 
-JONAH: Take f of x equals x squared, with its vertex at zero. Now look at x minus three, squared. Where's the new vertex? Where the bracket is zero, which is at x equals three. So the vertex moved from zero to three. That's to the right.
+LUCAS: Take f of x equals x squared, with its vertex at zero. Now look at x minus three, squared. Where's the new vertex? Where the bracket is zero, which is at x equals three. So the vertex moved from zero to three. That's to the right.
 
-MAYA: Here's my favourite way to think about it. The new function needs a bigger x to do the same job. To get the output that f gave at x equals zero, the new function needs x equals three, because three minus three is zero. Everything happens three units later. Later means to the right.
+SOFIA: Here's my favourite way to think about it. The new function needs a bigger x to do the same job. To get the output that f gave at x equals zero, the new function needs x equals three, because three minus three is zero. Everything happens three units later. Later means to the right.
 
-JONAH: So, the rule. Changes outside the function, added on the end, affect y and do exactly what they say. Changes inside the function, attached to x, affect x and do the opposite of what they look like.
+LUCAS: So, the rule. Changes outside the function, added on the end, affect y and do exactly what they say. Changes inside the function, attached to x, affect x and do the opposite of what they look like.
 
-MAYA: f of x plus two moves left two. f of x minus two moves right two.
+SOFIA: f of x plus two moves left two. f of x minus two moves right two.
 
-JONAH: And we can describe a translation with a column vector. The top number is the horizontal shift, the bottom is the vertical shift. So y equals f of x minus three, plus one, is a translation by the vector three, one. Three right, one up.
+LUCAS: And we can describe a translation with a column vector. The top number is the horizontal shift, the bottom is the vertical shift. So y equals f of x minus three, plus one, is a translation by the vector three, one. Three right, one up.
 
-MAYA: Let's do a worked example. The point two, five is on the graph of y equals f of x. What's the image of that point on y equals f of x minus three, plus one?
+SOFIA: Let's do a worked example. The point two, five is on the graph of y equals f of x. What's the image of that point on y equals f of x minus three, plus one?
 
-JONAH: Inside minus three: move right three, so x goes from two to five. Outside plus one: move up one, so y goes from five to six. The image is five, six.
+LUCAS: Inside minus three: move right three, so x goes from two to five. Outside plus one: move up one, so y goes from five to six. The image is five, six.
 
-MAYA: And we can check it makes sense. The new function at x equals five is f of five minus three, plus one, which is f of two plus one. f of two is five. So five plus one is six. It works.
+SOFIA: And we can check it makes sense. The new function at x equals five is f of five minus three, plus one, which is f of two plus one. f of two is five. So five plus one is six. It works.
 
-JONAH: Now let's apply translations to features. If f has a vertical asymptote at x equals zero, like one over x, then f of x minus three has a vertical asymptote at x equals three. Asymptotes move with the graph.
+LUCAS: Now let's apply translations to features. If f has a vertical asymptote at x equals zero, like one over x, then f of x minus three has a vertical asymptote at x equals three. Asymptotes move with the graph.
 
-MAYA: And a horizontal asymptote at y equals zero, after adding two, becomes y equals two. So y equals one over x minus three, plus two has asymptotes x equals three and y equals two. That's the rational functions playlist, linked right here.
+SOFIA: And a horizontal asymptote at y equals zero, after adding two, becomes y equals two. So y equals one over x minus three, plus two has asymptotes x equals three and y equals two. That's the rational functions playlist, linked right here.
 
-JONAH: Let's do the quadratic version, because it connects to vertex form. y equals x plus one, squared, minus four. Compared to x squared, that's left one and down four. So the vertex is at negative one, negative four.
+LUCAS: Let's do the quadratic version, because it connects to vertex form. y equals x plus one, squared, minus four. Compared to x squared, that's left one and down four. So the vertex is at negative one, negative four.
 
-MAYA: Which is why vertex form, a times x minus h squared plus k, has its vertex at h, k. It's the basic parabola translated by the vector h, k.
+SOFIA: Which is why vertex form, a times x minus h squared plus k, has its vertex at h, k. It's the basic parabola translated by the vector h, k.
 
-JONAH: Common mistakes. One: moving the wrong way for horizontal shifts. Two: mixing up which changes affect x and which affect y. Three: forgetting to move asymptotes and intercepts along with the graph.
+LUCAS: Common mistakes. One: moving the wrong way for horizontal shifts. Two: mixing up which changes affect x and which affect y. Three: forgetting to move asymptotes and intercepts along with the graph.
 
-MAYA: Four: applying the translation to the wrong coordinate. f of x plus three moves the graph up, but students sometimes add three to the x coordinates instead.
+SOFIA: Four: applying the translation to the wrong coordinate. f of x plus three moves the graph up, but students sometimes add three to the x coordinates instead.
 
-JONAH: Exam tip. When describing a translation, the IB wants the word "translation" and either a vector or a clear description with direction and distance, like "translation by three units in the positive x direction". "Moved over a bit" will not get the mark.
+LUCAS: Exam tip. When describing a translation, the IB wants the word "translation" and either a vector or a clear description with direction and distance, like "translation by three units in the positive x direction". "Moved over a bit" will not get the mark.
 
-MAYA: And if asked for the image of a point, always do the quick substitution check.
+SOFIA: And if asked for the image of a point, always do the quick substitution check.
 
-JONAH: Recap. f of x plus k moves the graph up by k. f of x minus h moves the graph right by h. Changes outside do what they say and affect y. Changes inside do the opposite and affect x. Combined, y equals f of x minus h, plus k is a translation by the vector h, k. And asymptotes, vertices and every other feature move with the graph.
+LUCAS: Recap. f of x plus k moves the graph up by k. f of x minus h moves the graph right by h. Changes outside do what they say and affect y. Changes inside do the opposite and affect x. Combined, y equals f of x minus h, plus k is a translation by the vector h, k. And asymptotes, vertices and every other feature move with the graph.
 
-MAYA: Next time, stretches and reflections.
+SOFIA: Next time, stretches and reflections.
 
-JONAH: See you there.
+LUCAS: See you there.

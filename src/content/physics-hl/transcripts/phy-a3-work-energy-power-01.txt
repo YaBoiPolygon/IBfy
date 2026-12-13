@@ -1,61 +1,61 @@
-JONAH: Welcome back to IBfy. I'm Jonah.
+LUCAS: Welcome back to IBfy. I'm Lucas.
 
-MAYA: And I'm Maya. Today we're starting the work, energy and power playlist, and I want to open with an analogy.
+SOFIA: And I'm Sofia. Today we're starting the work, energy and power playlist, and I want to open with an analogy.
 
-JONAH: Go on.
+LUCAS: Go on.
 
-MAYA: Think of energy as the universe's currency. It's stored in different accounts: kinetic energy, gravitational potential energy, elastic energy, thermal energy, chemical energy and so on. Energy can be moved between accounts, but the total amount of money in the universe never changes. Nothing is ever printed, nothing is ever destroyed.
+SOFIA: Think of energy as the universe's currency. It's stored in different accounts: kinetic energy, gravitational potential energy, elastic energy, thermal energy, chemical energy and so on. Energy can be moved between accounts, but the total amount of money in the universe never changes. Nothing is ever printed, nothing is ever destroyed.
 
-JONAH: That's the principle of conservation of energy. Energy cannot be created or destroyed, only transferred or transformed.
+LUCAS: That's the principle of conservation of energy. Energy cannot be created or destroyed, only transferred or transformed.
 
-MAYA: And then the question is, how do you move energy from one account to another? One of the main ways is by doing work.
+SOFIA: And then the question is, how do you move energy from one account to another? One of the main ways is by doing work.
 
-JONAH: In physics, work has a very specific meaning. Work is done when a force moves its point of application along the direction of the force.
+LUCAS: In physics, work has a very specific meaning. Work is done when a force moves its point of application along the direction of the force.
 
-MAYA: The formula: work equals force times displacement times cos theta, where theta is the angle between the force and the displacement. W equals F s cos theta.
+SOFIA: The formula: work equals force times displacement times cos theta, where theta is the angle between the force and the displacement. W equals F s cos theta.
 
-JONAH: And the unit is the joule. One joule is the work done when a force of one newton moves something one metre in the direction of the force.
+LUCAS: And the unit is the joule. One joule is the work done when a force of one newton moves something one metre in the direction of the force.
 
-MAYA: The work done equals the energy transferred. So when I do fifty joules of work lifting a bag, I've transferred fifty joules out of my chemical energy store, some into the bag's gravitational potential energy and some into thermal energy in my muscles.
+SOFIA: The work done equals the energy transferred. So when I do fifty joules of work lifting a bag, I've transferred fifty joules out of my chemical energy store, some into the bag's gravitational potential energy and some into thermal energy in my muscles.
 
-JONAH: Let's do a worked example. You're pulling a wheeled suitcase through an airport. You pull the handle with a force of forty newtons at sixty degrees to the horizontal, and you walk fifty metres. How much work do you do on the suitcase?
+LUCAS: Let's do a worked example. You're pulling a wheeled suitcase through an airport. You pull the handle with a force of forty newtons at sixty degrees to the horizontal, and you walk fifty metres. How much work do you do on the suitcase?
 
-MAYA: The displacement is horizontal, fifty metres. The force is at sixty degrees to it. So work equals forty times fifty times cos sixty.
+SOFIA: The displacement is horizontal, fifty metres. The force is at sixty degrees to it. So work equals forty times fifty times cos sixty.
 
-JONAH: Cos sixty is a half, so that's forty times fifty times zero point five, which is a thousand joules.
+LUCAS: Cos sixty is a half, so that's forty times fifty times zero point five, which is a thousand joules.
 
-MAYA: Notice only the horizontal component of your force, forty cos sixty, which is twenty newtons, does work. The vertical component, which is partly lifting the suitcase handle, does no work, because the suitcase doesn't move vertically.
+SOFIA: Notice only the horizontal component of your force, forty cos sixty, which is twenty newtons, does work. The vertical component, which is partly lifting the suitcase handle, does no work, because the suitcase doesn't move vertically.
 
-JONAH: That leads to some surprising cases where the work done is zero.
+LUCAS: That leads to some surprising cases where the work done is zero.
 
-MAYA: Case one: you hold a heavy bag perfectly still. Your arms get tired, but physics says you do zero work on the bag, because the bag doesn't move. Your muscles are using chemical energy internally, but no energy goes into the bag.
+SOFIA: Case one: you hold a heavy bag perfectly still. Your arms get tired, but physics says you do zero work on the bag, because the bag doesn't move. Your muscles are using chemical energy internally, but no energy goes into the bag.
 
-JONAH: Case two: you carry a bag horizontally across a room at constant velocity. Your upward force on the bag is perpendicular to its motion. Cos ninety is zero. Zero work on the bag.
+LUCAS: Case two: you carry a bag horizontally across a room at constant velocity. Your upward force on the bag is perpendicular to its motion. Cos ninety is zero. Zero work on the bag.
 
-JONAH: What about negative work?
+LUCAS: What about negative work?
 
-MAYA: If the angle is more than ninety degrees, cos theta is negative and the work is negative. That means the force is taking energy away from the object. Friction on a sliding box does negative work, removing kinetic energy and turning it into thermal energy.
+SOFIA: If the angle is more than ninety degrees, cos theta is negative and the work is negative. That means the force is taking energy away from the object. Friction on a sliding box does negative work, removing kinetic energy and turning it into thermal energy.
 
-JONAH: Let's connect work to the energy stores. Say you lift a two kilogram bag up onto a shelf one point five metres high, at a steady speed.
+LUCAS: Let's connect work to the energy stores. Say you lift a two kilogram bag up onto a shelf one point five metres high, at a steady speed.
 
-MAYA: The force you need is equal to the weight, two times nine point eight one, about nineteen point six newtons. Work done is force times distance, nineteen point six times one point five, about twenty nine point four joules.
+SOFIA: The force you need is equal to the weight, two times nine point eight one, about nineteen point six newtons. Work done is force times distance, nineteen point six times one point five, about twenty nine point four joules.
 
-JONAH: And that's exactly the gain in gravitational potential energy, m g delta h, two times nine point eight one times one point five.
+LUCAS: And that's exactly the gain in gravitational potential energy, m g delta h, two times nine point eight one times one point five.
 
-MAYA: Now let the bag fall off the shelf. Ignoring air resistance, the gravitational potential energy converts to kinetic energy. Twenty nine point four joules equals a half m v squared. So v squared equals twenty nine point four divided by one, since a half times two kilograms is one. So v is about five point four metres per second just before it hits the floor.
+SOFIA: Now let the bag fall off the shelf. Ignoring air resistance, the gravitational potential energy converts to kinetic energy. Twenty nine point four joules equals a half m v squared. So v squared equals twenty nine point four divided by one, since a half times two kilograms is one. So v is about five point four metres per second just before it hits the floor.
 
-JONAH: And that's the real power of energy methods. We didn't need time, acceleration or any SUVAT. Just start energy equals end energy.
+LUCAS: And that's the real power of energy methods. We didn't need time, acceleration or any SUVAT. Just start energy equals end energy.
 
-MAYA: Now some misconceptions.
+SOFIA: Now some misconceptions.
 
-JONAH: One: "work is done whenever you push something." Only if it moves, and only the component of force along the motion counts.
+LUCAS: One: "work is done whenever you push something." Only if it moves, and only the component of force along the motion counts.
 
-MAYA: Two: "energy is used up." Energy is never used up. It's transferred into less useful forms, usually thermal energy spread out in the surroundings. We say it's dissipated or degraded.
+SOFIA: Two: "energy is used up." Energy is never used up. It's transferred into less useful forms, usually thermal energy spread out in the surroundings. We say it's dissipated or degraded.
 
-JONAH: Three: mixing up work and power. Work is the amount of energy transferred. Power is how fast it's transferred. Climbing stairs slowly or running up them takes the same work, but running needs more power.
+LUCAS: Three: mixing up work and power. Work is the amount of energy transferred. Power is how fast it's transferred. Climbing stairs slowly or running up them takes the same work, but running needs more power.
 
-MAYA: Exam tip. When you use W equals F s cos theta, always state the angle clearly and check it's between the force and the displacement. And in "energy conservation" questions, write a full energy statement first, like "loss in gravitational potential energy equals gain in kinetic energy plus work done against friction". It earns a method mark, and it keeps you organised.
+SOFIA: Exam tip. When you use W equals F s cos theta, always state the angle clearly and check it's between the force and the displacement. And in "energy conservation" questions, write a full energy statement first, like "loss in gravitational potential energy equals gain in kinetic energy plus work done against friction". It earns a method mark, and it keeps you organised.
 
-JONAH: Recap. Energy is conserved; it moves between stores. Work is energy transferred by a force: F s cos theta, measured in joules. No movement, or movement perpendicular to the force, means no work. Negative work removes energy from an object. And energy methods let you skip the details of motion entirely.
+LUCAS: Recap. Energy is conserved; it moves between stores. Work is energy transferred by a force: F s cos theta, measured in joules. No movement, or movement perpendicular to the force, means no work. Negative work removes energy from an object. And energy methods let you skip the details of motion entirely.
 
-MAYA: Next episode: the energy stores themselves, kinetic, gravitational and elastic. See you there.
+SOFIA: Next episode: the energy stores themselves, kinetic, gravitational and elastic. See you there.

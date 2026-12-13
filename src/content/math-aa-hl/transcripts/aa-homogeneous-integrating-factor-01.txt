@@ -1,55 +1,55 @@
-MAYA: Welcome to IBfy. I'm Maya.
+SOFIA: Welcome to IBfy. I'm Sofia.
 
-JONAH: I'm Jonah. Last playlist, we separated variables. Today, we meet differential equations that refuse to separate, and the first trick for dealing with them: homogeneous equations.
+LUCAS: I'm Lucas. Last playlist, we separated variables. Today, we meet differential equations that refuse to separate, and the first trick for dealing with them: homogeneous equations.
 
-MAYA: Here's an example. d y by d x equals x squared plus y squared, over x y. Try to separate that. You can't. x squared plus y squared is a sum, and there's no way to factor it into a function of x times a function of y.
+SOFIA: Here's an example. d y by d x equals x squared plus y squared, over x y. Try to separate that. You can't. x squared plus y squared is a sum, and there's no way to factor it into a function of x times a function of y.
 
-JONAH: But look closely. Divide the top and bottom by x squared. The top becomes one plus y over x, squared. The bottom becomes y over x.
+LUCAS: But look closely. Divide the top and bottom by x squared. The top becomes one plus y over x, squared. The bottom becomes y over x.
 
-MAYA: So the whole right-hand side only depends on the ratio y over x. That's what makes it homogeneous. The equation doesn't care about x and y separately, only about their ratio.
+SOFIA: So the whole right-hand side only depends on the ratio y over x. That's what makes it homogeneous. The equation doesn't care about x and y separately, only about their ratio.
 
-JONAH: Here's an everyday picture. Imagine a photo on your phone. If you zoom in or out, the shapes in the photo keep their proportions. A homogeneous equation is like that: if you scale x and y by the same factor, the gradient doesn't change. Only the direction from the origin matters.
+LUCAS: Here's an everyday picture. Imagine a photo on your phone. If you zoom in or out, the shapes in the photo keep their proportions. A homogeneous equation is like that: if you scale x and y by the same factor, the gradient doesn't change. Only the direction from the origin matters.
 
-MAYA: And that suggests the trick. Give that ratio a name. Let v equal y over x. In other words, y equals v x, where v is a new variable that depends on x.
+SOFIA: And that suggests the trick. Give that ratio a name. Let v equal y over x. In other words, y equals v x, where v is a new variable that depends on x.
 
-JONAH: Now we need d y by d x in terms of v. And this is the step that makes or breaks the method. y equals v times x is a product. So by the product rule, d y by d x equals v times one plus x times d v by d x. So v plus x d v by d x.
+LUCAS: Now we need d y by d x in terms of v. And this is the step that makes or breaks the method. y equals v times x is a product. So by the product rule, d y by d x equals v times one plus x times d v by d x. So v plus x d v by d x.
 
-MAYA: Let's do the full worked example. d y by d x equals x squared plus y squared over x y, with y equals two when x equals one.
+SOFIA: Let's do the full worked example. d y by d x equals x squared plus y squared over x y, with y equals two when x equals one.
 
-JONAH: Step one: rewrite the right side in terms of v. One plus v squared over v.
+LUCAS: Step one: rewrite the right side in terms of v. One plus v squared over v.
 
-MAYA: Step two: replace the left side with v plus x d v by d x. So v plus x d v by d x equals one plus v squared, over v.
+SOFIA: Step two: replace the left side with v plus x d v by d x. So v plus x d v by d x equals one plus v squared, over v.
 
-JONAH: Step three: simplify. One plus v squared over v is one over v plus v. So v plus x d v by d x equals one over v plus v. The v's cancel on each side, leaving x d v by d x equals one over v.
+LUCAS: Step three: simplify. One plus v squared over v is one over v plus v. So v plus x d v by d x equals one over v plus v. The v's cancel on each side, leaving x d v by d x equals one over v.
 
-MAYA: And now it's separable! v d v equals one over x d x.
+SOFIA: And now it's separable! v d v equals one over x d x.
 
-JONAH: Step four: integrate. v squared over two equals ln x plus c.
+LUCAS: Step four: integrate. v squared over two equals ln x plus c.
 
-MAYA: Step five: substitute back v equals y over x. y squared over two x squared equals ln x plus c. Multiply by two x squared: y squared equals two x squared ln x plus two c x squared.
+SOFIA: Step five: substitute back v equals y over x. y squared over two x squared equals ln x plus c. Multiply by two x squared: y squared equals two x squared ln x plus two c x squared.
 
-JONAH: Step six: initial condition. At x equals one, y equals two. Four equals two times one times ln one, which is zero, plus two c. So two c equals four.
+LUCAS: Step six: initial condition. At x equals one, y equals two. Four equals two times one times ln one, which is zero, plus two c. So two c equals four.
 
-MAYA: So y squared equals x squared times two ln x plus four. And since y is positive at the starting point, y equals x times the square root of two ln x plus four.
+SOFIA: So y squared equals x squared times two ln x plus four. And since y is positive at the starting point, y equals x times the square root of two ln x plus four.
 
-JONAH: Let's summarise the method. Check the equation is homogeneous by writing the right side in terms of y over x. Substitute y equals v x and d y by d x equals v plus x d v by d x. Simplify until it separates. Separate, integrate, substitute back, and use the initial condition.
+LUCAS: Let's summarise the method. Check the equation is homogeneous by writing the right side in terms of y over x. Substitute y equals v x and d y by d x equals v plus x d v by d x. Simplify until it separates. Separate, integrate, substitute back, and use the initial condition.
 
-MAYA: Now, quickly, the other technique in this playlist: integrating factors. That's for linear equations, of the form d y by d x plus P of x times y equals Q of x.
+SOFIA: Now, quickly, the other technique in this playlist: integrating factors. That's for linear equations, of the form d y by d x plus P of x times y equals Q of x.
 
-JONAH: The trick there is to multiply through by e to the integral of P. That magically turns the left-hand side into the derivative of a product, which you can integrate directly. We'll go through that fully in the next episode.
+LUCAS: The trick there is to multiply through by e to the integral of P. That magically turns the left-hand side into the derivative of a product, which you can integrate directly. We'll go through that fully in the next episode.
 
-MAYA: Common mistakes with homogeneous equations. Number one, the big one: writing d y by d x equals d v by d x. You must use the product rule: v plus x d v by d x.
+SOFIA: Common mistakes with homogeneous equations. Number one, the big one: writing d y by d x equals d v by d x. You must use the product rule: v plus x d v by d x.
 
-JONAH: Number two: forgetting to substitute back at the end. The answer has to be in terms of x and y, not v.
+LUCAS: Number two: forgetting to substitute back at the end. The answer has to be in terms of x and y, not v.
 
-MAYA: Number three: algebra slips when simplifying. Combine the v terms carefully. Often a v cancels from both sides, which is a sign you're on the right track.
+SOFIA: Number three: algebra slips when simplifying. Combine the v terms carefully. Often a v cancels from both sides, which is a sign you're on the right track.
 
-JONAH: Number four: using the initial condition before substituting back. You can, but you must convert it: at x equals one and y equals two, v equals two. It's usually safer to substitute back first.
+LUCAS: Number four: using the initial condition before substituting back. You can, but you must convert it: at x equals one and y equals two, v equals two. It's usually safer to substitute back first.
 
-MAYA: Exam tip. IB questions on homogeneous equations almost always tell you the substitution: "use the substitution y equals v x to show that x d v by d x equals" something. So the show-that is about getting the product rule step and the algebra right. Write each line clearly.
+SOFIA: Exam tip. IB questions on homogeneous equations almost always tell you the substitution: "use the substitution y equals v x to show that x d v by d x equals" something. So the show-that is about getting the product rule step and the algebra right. Write each line clearly.
 
-JONAH: And second tip: you can check your final answer by implicit differentiation. Differentiate y squared equals two x squared ln x plus four x squared, solve for d y by d x, and see if it matches the original equation.
+LUCAS: And second tip: you can check your final answer by implicit differentiation. Differentiate y squared equals two x squared ln x plus four x squared, solve for d y by d x, and see if it matches the original equation.
 
-MAYA: Recap. A homogeneous equation has a right side that depends only on y over x. Substitute y equals v x, and d y by d x equals v plus x d v by d x. That turns it into a separable equation in v and x. Solve, substitute back, use the initial condition.
+SOFIA: Recap. A homogeneous equation has a right side that depends only on y over x. Substitute y equals v x, and d y by d x equals v plus x d v by d x. That turns it into a separable equation in v and x. Solve, substitute back, use the initial condition.
 
-JONAH: Next episode: integrating factors in full. See you there.
+LUCAS: Next episode: integrating factors in full. See you there.

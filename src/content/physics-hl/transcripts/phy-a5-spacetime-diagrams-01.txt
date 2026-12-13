@@ -1,79 +1,79 @@
-JONAH: Maya, relativity has felt like a lot of formulas so far. Is there a way to just see it?
+LUCAS: Sofia, relativity has felt like a lot of formulas so far. Is there a way to just see it?
 
-MAYA: There is: the spacetime diagram. It turns relativity into geometry, and once you can read one, many of the paradoxes become almost obvious.
+SOFIA: There is: the spacetime diagram. It turns relativity into geometry, and once you can read one, many of the paradoxes become almost obvious.
 
-JONAH: Okay, sell it to me. What does it look like?
+LUCAS: Okay, sell it to me. What does it look like?
 
-MAYA: It looks like a graph, but with a twist. Time goes up the vertical axis, and space goes along the horizontal axis. Just one space dimension, x, to keep things simple.
+SOFIA: It looks like a graph, but with a twist. Time goes up the vertical axis, and space goes along the horizontal axis. Just one space dimension, x, to keep things simple.
 
-JONAH: Wait, that's backwards from a normal displacement-time graph. There, time is on the horizontal axis.
+LUCAS: Wait, that's backwards from a normal displacement-time graph. There, time is on the horizontal axis.
 
-MAYA: Exactly, and that trips people up. In spacetime diagrams, time always goes up the page. Second twist: we plot c times t, not t.
+SOFIA: Exactly, and that trips people up. In spacetime diagrams, time always goes up the page. Second twist: we plot c times t, not t.
 
-JONAH: Why c t?
+LUCAS: Why c t?
 
-MAYA: So both axes have units of distance. If t is one second, c t is three times ten to the eight metres, one light-second. You'll often see light-years on both axes, with ct in light-years when t is in years.
+SOFIA: So both axes have units of distance. If t is one second, c t is three times ten to the eight metres, one light-second. You'll often see light-years on both axes, with ct in light-years when t is in years.
 
-JONAH: Okay. So I've got ct going up, x going across. What do I draw on it?
+LUCAS: Okay. So I've got ct going up, x going across. What do I draw on it?
 
-MAYA: Events and worldlines. An event is a single point: something that happens at one place at one instant. A camera flash at x equals two light-years, ct equals three light-years. A dot.
+SOFIA: Events and worldlines. An event is a single point: something that happens at one place at one instant. A camera flash at x equals two light-years, ct equals three light-years. A dot.
 
-JONAH: And a worldline?
+LUCAS: And a worldline?
 
-MAYA: A worldline is the path of an object through spacetime: the line connecting all the events in its history. Every object has one, even if it's sitting still.
+SOFIA: A worldline is the path of an object through spacetime: the line connecting all the events in its history. Every object has one, even if it's sitting still.
 
-JONAH: Let's start there. What does sitting still look like?
+LUCAS: Let's start there. What does sitting still look like?
 
-MAYA: If you're at rest, your x never changes, but time ticks on. So your worldline is a straight vertical line, going up the page. You're always moving through spacetime, even when you're not moving through space.
+SOFIA: If you're at rest, your x never changes, but time ticks on. So your worldline is a straight vertical line, going up the page. You're always moving through spacetime, even when you're not moving through space.
 
-JONAH: I like that. And moving at constant speed?
+LUCAS: I like that. And moving at constant speed?
 
-MAYA: A straight line, tilted away from the vertical. The faster you go, the more x you cover per unit of ct, so the more it tilts. The angle between your worldline and the ct axis satisfies tan theta equals v over c.
+SOFIA: A straight line, tilted away from the vertical. The faster you go, the more x you cover per unit of ct, so the more it tilts. The angle between your worldline and the ct axis satisfies tan theta equals v over c.
 
-JONAH: Let's try a number. Something moving at zero point five c.
+LUCAS: Let's try a number. Something moving at zero point five c.
 
-MAYA: Tan theta equals zero point five, so theta is about twenty-six point six degrees from the vertical.
+SOFIA: Tan theta equals zero point five, so theta is about twenty-six point six degrees from the vertical.
 
-JONAH: And light itself?
+LUCAS: And light itself?
 
-MAYA: Light moves at v equals c, so tan theta equals one, and theta is forty-five degrees. In one unit of ct, light covers one unit of x. That's why we use ct: light always travels along forty-five degree lines. Beautiful and simple.
+SOFIA: Light moves at v equals c, so tan theta equals one, and theta is forty-five degrees. In one unit of ct, light covers one unit of x. That's why we use ct: light always travels along forty-five degree lines. Beautiful and simple.
 
-JONAH: So nothing with mass can have a worldline tilted more than forty-five degrees from the vertical.
+LUCAS: So nothing with mass can have a worldline tilted more than forty-five degrees from the vertical.
 
-MAYA: Exactly. Every massive object's worldline is steeper than forty-five degrees. An accelerating object has a curved worldline, but it stays steeper than the light lines everywhere.
+SOFIA: Exactly. Every massive object's worldline is steeper than forty-five degrees. An accelerating object has a curved worldline, but it stays steeper than the light lines everywhere.
 
-JONAH: Let's do a worked example, out loud.
+LUCAS: Let's do a worked example, out loud.
 
-MAYA: A spaceship leaves Earth at the origin and travels at zero point four c. Earth's worldline?
+SOFIA: A spaceship leaves Earth at the origin and travels at zero point four c. Earth's worldline?
 
-JONAH: Earth's at rest at x equals zero, so it's the ct axis itself. Vertical.
+LUCAS: Earth's at rest at x equals zero, so it's the ct axis itself. Vertical.
 
-MAYA: The spaceship's worldline?
+SOFIA: The spaceship's worldline?
 
-JONAH: A straight line from the origin, tilted at tan inverse of zero point four, about twenty-two degrees from the vertical. For every five light-years up, it goes two light-years across.
+LUCAS: A straight line from the origin, tilted at tan inverse of zero point four, about twenty-two degrees from the vertical. For every five light-years up, it goes two light-years across.
 
-MAYA: Now, at the origin, Earth also sends a radio message after the ship. Draw it.
+SOFIA: Now, at the origin, Earth also sends a radio message after the ship. Draw it.
 
-JONAH: Radio is light, so a forty-five degree line from the origin, going right.
+LUCAS: Radio is light, so a forty-five degree line from the origin, going right.
 
-MAYA: Right. Now flip it: the ship sends a signal back to Earth when it's at x equals two light-years, ct equals five light-years. When does Earth receive it?
+SOFIA: Right. Now flip it: the ship sends a signal back to Earth when it's at x equals two light-years, ct equals five light-years. When does Earth receive it?
 
-JONAH: The signal travels left at forty-five degrees. To cover two light-years of x, it rises two light-years in ct. So it hits the ct axis at ct equals seven light-years. Earth receives it seven years after launch.
+LUCAS: The signal travels left at forty-five degrees. To cover two light-years of x, it rises two light-years in ct. So it hits the ct axis at ct equals seven light-years. Earth receives it seven years after launch.
 
-MAYA: Perfect. Draw the forty-five degree lines and the answers pop out.
+SOFIA: Perfect. Draw the forty-five degree lines and the answers pop out.
 
-JONAH: And light cones?
+LUCAS: And light cones?
 
-MAYA: Draw the two forty-five degree lines through any event, one going up-right, one going up-left. In real three-dimensional space that shape would be a cone, so we call it a light cone. Everything inside the upper cone is the future that the event can influence. Everything inside the lower cone is the past that could have influenced it. Events outside the cone can't be causally connected to it at all, because a signal would need to travel faster than light.
+SOFIA: Draw the two forty-five degree lines through any event, one going up-right, one going up-left. In real three-dimensional space that shape would be a cone, so we call it a light cone. Everything inside the upper cone is the future that the event can influence. Everything inside the lower cone is the past that could have influenced it. Events outside the cone can't be causally connected to it at all, because a signal would need to travel faster than light.
 
-JONAH: Common mistakes?
+LUCAS: Common mistakes?
 
-MAYA: Putting time on the horizontal axis out of habit. Forgetting that light is exactly forty-five degrees, which only works because we use ct. And measuring the angle of a worldline from the x axis instead of the ct axis when using tan theta equals v over c. Always measure from the vertical.
+SOFIA: Putting time on the horizontal axis out of habit. Forgetting that light is exactly forty-five degrees, which only works because we use ct. And measuring the angle of a worldline from the x axis instead of the ct axis when using tan theta equals v over c. Always measure from the vertical.
 
-JONAH: Exam tip?
+LUCAS: Exam tip?
 
-MAYA: Use a ruler and draw light lines at exactly forty-five degrees. Label your axes ct and x with units. Examiners give marks for a correct, labelled light line even before any calculation.
+SOFIA: Use a ruler and draw light lines at exactly forty-five degrees. Label your axes ct and x with units. Examiners give marks for a correct, labelled light line even before any calculation.
 
-JONAH: Recap. Spacetime diagrams plot ct up and x across. Events are points, worldlines are paths. At rest is vertical, constant speed is a tilted straight line with tan theta equals v over c from the vertical, acceleration is a curve, and light is at forty-five degrees. Light cones separate events that can be causally connected from those that can't.
+LUCAS: Recap. Spacetime diagrams plot ct up and x across. Events are points, worldlines are paths. At rest is vertical, constant speed is a tilted straight line with tan theta equals v over c from the vertical, acceleration is a curve, and light is at forty-five degrees. Light cones separate events that can be causally connected from those that can't.
 
-MAYA: Next episode: add a second, moving observer, and watch their axes tilt.
+SOFIA: Next episode: add a second, moving observer, and watch their axes tilt.

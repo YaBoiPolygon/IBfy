@@ -1,59 +1,59 @@
-MAYA: Welcome to IBfy. Today, a higher level topic that surprises almost everyone the first time. Single-slit diffraction.
+SOFIA: Welcome to IBfy. Today, a higher level topic that surprises almost everyone the first time. Single-slit diffraction.
 
-JONAH: Because you'd think one slit is boring, right? Light goes through a gap, you get a patch of light on the screen. Done.
+LUCAS: Because you'd think one slit is boring, right? Light goes through a gap, you get a patch of light on the screen. Done.
 
-MAYA: But shine a laser through a really narrow slit, a fraction of a millimetre wide, and on a far wall you don't see a sharp slit-shaped line. You see a bright, wide central band, with a row of much dimmer bands on either side, separated by dark gaps.
+SOFIA: But shine a laser through a really narrow slit, a fraction of a millimetre wide, and on a far wall you don't see a sharp slit-shaped line. You see a bright, wide central band, with a row of much dimmer bands on either side, separated by dark gaps.
 
-JONAH: Dark gaps! From one slit! There's nothing for the light to interfere with... or is there?
+LUCAS: Dark gaps! From one slit! There's nothing for the light to interfere with... or is there?
 
-MAYA: That's the twist. The light interferes with itself. Different parts of the same slit act as separate sources.
+SOFIA: That's the twist. The light interferes with itself. Different parts of the same slit act as separate sources.
 
-JONAH: This is an idea called Huygens' principle. Every point on a wavefront acts as a little source of secondary wavelets. So when a plane wave arrives at the slit, you can imagine the slit is filled with a whole row of tiny point sources, all oscillating in phase.
+LUCAS: This is an idea called Huygens' principle. Every point on a wavefront acts as a little source of secondary wavelets. So when a plane wave arrives at the slit, you can imagine the slit is filled with a whole row of tiny point sources, all oscillating in phase.
 
-MAYA: Think of a slit as a row of tiny loudspeakers, all playing the same note together. Straight ahead, every wavelet travels essentially the same distance to the screen. They all arrive in phase. Massive constructive interference. That's the bright central maximum.
+SOFIA: Think of a slit as a row of tiny loudspeakers, all playing the same note together. Straight ahead, every wavelet travels essentially the same distance to the screen. They all arrive in phase. Massive constructive interference. That's the bright central maximum.
 
-JONAH: Now let's look at an angle off to the side. At an angle, wavelets from different parts of the slit travel different distances. There's a path difference between the top of the slit and the bottom.
+LUCAS: Now let's look at an angle off to the side. At an angle, wavelets from different parts of the slit travel different distances. There's a path difference between the top of the slit and the bottom.
 
-MAYA: Here's the clever argument. Suppose at some angle the path difference between the very top and the very bottom of the slit is exactly one wavelength.
+SOFIA: Here's the clever argument. Suppose at some angle the path difference between the very top and the very bottom of the slit is exactly one wavelength.
 
-JONAH: Split the slit into a top half and a bottom half. Pair up each wavelet in the top half with the matching one in the bottom half, half a slit width below it. Their path difference is half a wavelength.
+LUCAS: Split the slit into a top half and a bottom half. Pair up each wavelet in the top half with the matching one in the bottom half, half a slit width below it. Their path difference is half a wavelength.
 
-MAYA: So each pair cancels. Top of the top half cancels top of the bottom half. Middle cancels middle. Every single wavelet finds a partner to cancel with.
+SOFIA: So each pair cancels. Top of the top half cancels top of the bottom half. Middle cancels middle. Every single wavelet finds a partner to cancel with.
 
-JONAH: Total darkness at that angle. That's the first minimum.
+LUCAS: Total darkness at that angle. That's the first minimum.
 
-MAYA: And the geometry gives us where it is. The path difference across the slit is b sine theta, where b is the slit width. Set that equal to lambda. For small angles, sine theta is roughly theta in radians. So theta equals lambda over b.
+SOFIA: And the geometry gives us where it is. The path difference across the slit is b sine theta, where b is the slit width. Set that equal to lambda. For small angles, sine theta is roughly theta in radians. So theta equals lambda over b.
 
-JONAH: That's the equation in the data booklet. Theta equals lambda over b. The angle to the first minimum, in radians.
+LUCAS: That's the equation in the data booklet. Theta equals lambda over b. The angle to the first minimum, in radians.
 
-MAYA: Let's get the intuition from that equation. Narrow slit, small b, big angle. The light spreads out more. A wider slit, less spreading.
+SOFIA: Let's get the intuition from that equation. Narrow slit, small b, big angle. The light spreads out more. A wider slit, less spreading.
 
-JONAH: That's the opposite of what people expect. You'd think squeezing light through a tinier gap would make a tighter beam. But no, the narrower the gap, the more it spreads.
+LUCAS: That's the opposite of what people expect. You'd think squeezing light through a tinier gap would make a tighter beam. But no, the narrower the gap, the more it spreads.
 
-MAYA: And longer wavelengths spread more. Red light gives a wider pattern than blue light through the same slit.
+SOFIA: And longer wavelengths spread more. Red light gives a wider pattern than blue light through the same slit.
 
-JONAH: Worked example. Red laser light, wavelength six hundred and fifty nanometres, through a slit zero point one zero millimetres wide. Screen three metres away. How wide is the central maximum?
+LUCAS: Worked example. Red laser light, wavelength six hundred and fifty nanometres, through a slit zero point one zero millimetres wide. Screen three metres away. How wide is the central maximum?
 
-MAYA: Theta equals lambda over b. Six hundred fifty times ten to the minus nine, divided by zero point one times ten to the minus three. That's six point five times ten to the minus three radians.
+SOFIA: Theta equals lambda over b. Six hundred fifty times ten to the minus nine, divided by zero point one times ten to the minus three. That's six point five times ten to the minus three radians.
 
-JONAH: Distance on the screen from the centre to the first minimum is D times theta. Three times six point five times ten to the minus three, about nineteen point five millimetres.
+LUCAS: Distance on the screen from the centre to the first minimum is D times theta. Three times six point five times ten to the minus three, about nineteen point five millimetres.
 
-MAYA: But the central maximum stretches from the first minimum on one side to the first minimum on the other side. So it's double that, about thirty nine millimetres wide. Nearly four centimetres from a slit a tenth of a millimetre wide!
+SOFIA: But the central maximum stretches from the first minimum on one side to the first minimum on the other side. So it's double that, about thirty nine millimetres wide. Nearly four centimetres from a slit a tenth of a millimetre wide!
 
-JONAH: And that factor of two is a classic trap. Theta gives you the half-width.
+LUCAS: And that factor of two is a classic trap. Theta gives you the half-width.
 
-MAYA: Now, what about the rest of the pattern? Beyond the first minimum, there are secondary maxima, the dimmer side bands. They're much less intense than the central one, and each successive one is dimmer still.
+SOFIA: Now, what about the rest of the pattern? Beyond the first minimum, there are secondary maxima, the dimmer side bands. They're much less intense than the central one, and each successive one is dimmer still.
 
-JONAH: An important shape detail. The central maximum is twice as wide as each of the side maxima. If you sketch a single-slit intensity graph in an exam, make sure the central peak is clearly wider and much taller than the others.
+LUCAS: An important shape detail. The central maximum is twice as wide as each of the side maxima. If you sketch a single-slit intensity graph in an exam, make sure the central peak is clearly wider and much taller than the others.
 
-MAYA: Compare that with the double-slit pattern from SL, where all the bright fringes are equally spaced and, in the ideal case, similarly bright. Different patterns, different physics.
+SOFIA: Compare that with the double-slit pattern from SL, where all the bright fringes are equally spaced and, in the ideal case, similarly bright. Different patterns, different physics.
 
-JONAH: Common misconceptions. One: thinking a narrower slit gives a narrower pattern. It's the opposite. Two: using degrees in theta equals lambda over b. That formula gives radians. Three: forgetting that the central maximum is two theta wide, not theta.
+LUCAS: Common misconceptions. One: thinking a narrower slit gives a narrower pattern. It's the opposite. Two: using degrees in theta equals lambda over b. That formula gives radians. Three: forgetting that the central maximum is two theta wide, not theta.
 
-MAYA: Four: thinking the dark fringes mean light has been destroyed. Energy is redistributed. Most of it ends up in the central maximum.
+SOFIA: Four: thinking the dark fringes mean light has been destroyed. Energy is redistributed. Most of it ends up in the central maximum.
 
-JONAH: Exam tip. When asked to explain the first minimum, use the pairing argument: divide the slit into two halves, wavelets from corresponding points have a path difference of half a wavelength, so they cancel in pairs. That explanation earns marks.
+LUCAS: Exam tip. When asked to explain the first minimum, use the pairing argument: divide the slit into two halves, wavelets from corresponding points have a path difference of half a wavelength, so they cancel in pairs. That explanation earns marks.
 
-MAYA: Recap. A single slit gives a wide bright central maximum and dimmer side maxima. The first minimum is at theta equals lambda over b, in radians. Narrower slits and longer wavelengths spread more. The central maximum is two theta wide and twice as wide as the side maxima.
+SOFIA: Recap. A single slit gives a wide bright central maximum and dimmer side maxima. The first minimum is at theta equals lambda over b, in radians. Narrower slits and longer wavelengths spread more. The central maximum is two theta wide and twice as wide as the side maxima.
 
-JONAH: Next episode, we'll dig into that pairing argument in more detail.
+LUCAS: Next episode, we'll dig into that pairing argument in more detail.

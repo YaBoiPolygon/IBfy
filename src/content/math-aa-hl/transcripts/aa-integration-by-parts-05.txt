@@ -1,67 +1,67 @@
-MAYA: Welcome back to IBfy. I'm Maya.
+SOFIA: Welcome back to IBfy. I'm Sofia.
 
-JONAH: I'm Jonah. Today: the loop. The strangest and coolest trick in integration by parts.
+LUCAS: I'm Lucas. Today: the loop. The strangest and coolest trick in integration by parts.
 
-MAYA: Here's the integral. e to the x times sine x. Which part should be u?
+SOFIA: Here's the integral. e to the x times sine x. Which part should be u?
 
-JONAH: That's the problem. Neither part ever simplifies. Differentiate sine x, you get cos x. Differentiate again, minus sine x. Differentiate e to the x, still e to the x. Nothing ever disappears.
+LUCAS: That's the problem. Neither part ever simplifies. Differentiate sine x, you get cos x. Differentiate again, minus sine x. Differentiate e to the x, still e to the x. Nothing ever disappears.
 
-MAYA: So repeated parts won't peel anything away. But something surprising happens if you do it twice anyway.
+SOFIA: So repeated parts won't peel anything away. But something surprising happens if you do it twice anyway.
 
-JONAH: Let's call the integral I. I equals the integral of e to the x sine x d x.
+LUCAS: Let's call the integral I. I equals the integral of e to the x sine x d x.
 
-MAYA: Round one. Let u equal sine x, and d v by d x equal e to the x. So d u by d x is cos x, and v is e to the x.
+SOFIA: Round one. Let u equal sine x, and d v by d x equal e to the x. So d u by d x is cos x, and v is e to the x.
 
-JONAH: Formula: e to the x sine x, minus the integral of e to the x cos x.
+LUCAS: Formula: e to the x sine x, minus the integral of e to the x cos x.
 
-MAYA: Round two, on the integral of e to the x cos x. And this is crucial: keep the same roles. The trig function is u again, and the exponential is d v by d x again. So u equals cos x, d u by d x equals minus sine x, v equals e to the x.
+SOFIA: Round two, on the integral of e to the x cos x. And this is crucial: keep the same roles. The trig function is u again, and the exponential is d v by d x again. So u equals cos x, d u by d x equals minus sine x, v equals e to the x.
 
-JONAH: Formula: e to the x cos x, minus the integral of e to the x times minus sine x. Which is e to the x cos x, plus the integral of e to the x sine x.
+LUCAS: Formula: e to the x cos x, minus the integral of e to the x times minus sine x. Which is e to the x cos x, plus the integral of e to the x sine x.
 
-MAYA: And look at that last integral. It's I! Our original integral has come back.
+SOFIA: And look at that last integral. It's I! Our original integral has come back.
 
-JONAH: So put round two into round one. I equals e to the x sine x, minus, bracket, e to the x cos x plus I.
+LUCAS: So put round two into round one. I equals e to the x sine x, minus, bracket, e to the x cos x plus I.
 
-MAYA: Which is I equals e to the x sine x minus e to the x cos x minus I.
+SOFIA: Which is I equals e to the x sine x minus e to the x cos x minus I.
 
-JONAH: Now here's the magic. Treat I like an unknown in an equation. Add I to both sides. Two I equals e to the x sine x minus e to the x cos x.
+LUCAS: Now here's the magic. Treat I like an unknown in an equation. Add I to both sides. Two I equals e to the x sine x minus e to the x cos x.
 
-MAYA: Divide by two. I equals e to the x over two, times sine x minus cos x. Plus c.
+SOFIA: Divide by two. I equals e to the x over two, times sine x minus cos x. Plus c.
 
-JONAH: It feels like a magic trick, but it's just algebra. We didn't compute the integral directly. We found an equation that the integral has to satisfy, and solved it.
+LUCAS: It feels like a magic trick, but it's just algebra. We didn't compute the integral directly. We found an equation that the integral has to satisfy, and solved it.
 
-MAYA: It's like asking someone "what number is equal to ten minus itself?" You don't guess. You write x equals ten minus x, so two x equals ten, x equals five.
+SOFIA: It's like asking someone "what number is equal to ten minus itself?" You don't guess. You write x equals ten minus x, so two x equals ten, x equals five.
 
-JONAH: Let's verify by differentiating. e to the x over two times sine x minus cos x. Product rule: e to the x over two times sine x minus cos x, plus e to the x over two times cos x plus sine x.
+LUCAS: Let's verify by differentiating. e to the x over two times sine x minus cos x. Product rule: e to the x over two times sine x minus cos x, plus e to the x over two times cos x plus sine x.
 
-MAYA: Inside the brackets: sine minus cos plus cos plus sine, which is two sine x. Times e to the x over two gives e to the x sine x. It checks out.
+SOFIA: Inside the brackets: sine minus cos plus cos plus sine, which is two sine x. Times e to the x over two gives e to the x sine x. It checks out.
 
-JONAH: Now, what happens if you switch roles in round two? Say in round one you had u equals sine x, but in round two you choose u equals e to the x.
+LUCAS: Now, what happens if you switch roles in round two? Say in round one you had u equals sine x, but in round two you choose u equals e to the x.
 
-MAYA: Then round two exactly undoes round one, and you end up with I equals I. True, but useless. That's mistake number one with loops: switching roles.
+SOFIA: Then round two exactly undoes round one, and you end up with I equals I. True, but useless. That's mistake number one with loops: switching roles.
 
-JONAH: As long as you're consistent, you can choose either way. If you start with u equals e to the x in round one, keep u equals e to the x in round two. You'll get the same answer.
+LUCAS: As long as you're consistent, you can choose either way. If you start with u equals e to the x in round one, keep u equals e to the x in round two. You'll get the same answer.
 
-MAYA: Now the definite version as an exam-style example. Find the integral from zero to pi of e to the x sine x.
+SOFIA: Now the definite version as an exam-style example. Find the integral from zero to pi of e to the x sine x.
 
-JONAH: Using our formula: e to the x over two, times sine x minus cos x, from zero to pi.
+LUCAS: Using our formula: e to the x over two, times sine x minus cos x, from zero to pi.
 
-MAYA: At pi: sine pi is zero, cos pi is minus one. So zero minus minus one is one. Times e to the pi over two. So e to the pi over two.
+SOFIA: At pi: sine pi is zero, cos pi is minus one. So zero minus minus one is one. Times e to the pi over two. So e to the pi over two.
 
-JONAH: At zero: sine zero is zero, cos zero is one. So zero minus one is minus one. Times one half. So minus a half.
+LUCAS: At zero: sine zero is zero, cos zero is one. So zero minus one is minus one. Times one half. So minus a half.
 
-MAYA: Top minus bottom: e to the pi over two, minus minus a half. So e to the pi plus one, over two.
+SOFIA: Top minus bottom: e to the pi over two, minus minus a half. So e to the pi plus one, over two.
 
-JONAH: About twelve point oh seven. And it's positive, which makes sense because sine x is positive between zero and pi.
+LUCAS: About twelve point oh seven. And it's positive, which makes sense because sine x is positive between zero and pi.
 
-MAYA: The loop also shows up with things like e to the two x cos three x. Same method, just more constants to carry. Let the coefficient bookkeeping be slow and careful.
+SOFIA: The loop also shows up with things like e to the two x cos three x. Same method, just more constants to carry. Let the coefficient bookkeeping be slow and careful.
 
-JONAH: And a related idea is the reduction formula. Sometimes, instead of looping back to the same integral, parts gives you a similar integral with a smaller power. Like I n equals e minus n times I n minus one, for the integral of x to the n e to the x from zero to one. Then you can climb down step by step.
+LUCAS: And a related idea is the reduction formula. Sometimes, instead of looping back to the same integral, parts gives you a similar integral with a smaller power. Like I n equals e minus n times I n minus one, for the integral of x to the n e to the x from zero to one. Then you can climb down step by step.
 
-MAYA: Common mistakes. Number one: switching roles between rounds. Number two: sign errors in round two, especially from differentiating cos x to minus sine x. Number three: forgetting the plus c after solving for I. And number four: dividing only part of the right side by two.
+SOFIA: Common mistakes. Number one: switching roles between rounds. Number two: sign errors in round two, especially from differentiating cos x to minus sine x. Number three: forgetting the plus c after solving for I. And number four: dividing only part of the right side by two.
 
-JONAH: Exam tip. These questions are almost always "show that" questions, with the final answer given. So present each round clearly, then write "hence two I equals", then "I equals". Examiners specifically look for the step where you recognise I and rearrange. Make it obvious.
+LUCAS: Exam tip. These questions are almost always "show that" questions, with the final answer given. So present each round clearly, then write "hence two I equals", then "I equals". Examiners specifically look for the step where you recognise I and rearrange. Make it obvious.
 
-MAYA: Recap. When neither function simplifies, like e to the x times sine or cos, do parts twice with the same roles. The original integral reappears. Call it I, collect the I terms, and solve for it. Then add plus c.
+SOFIA: Recap. When neither function simplifies, like e to the x times sine or cos, do parts twice with the same roles. The original integral reappears. Call it I, collect the I terms, and solve for it. Then add plus c.
 
-JONAH: Next episode: exam strategy for integration by parts, including definite integrals and volumes. See you there.
+LUCAS: Next episode: exam strategy for integration by parts, including definite integrals and volumes. See you there.

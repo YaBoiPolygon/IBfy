@@ -1,63 +1,63 @@
-MAYA: Welcome to IBfy. Today, a higher level episode about one of the boldest ideas in the history of physics. The Bohr model of the atom.
+SOFIA: Welcome to IBfy. Today, a higher level episode about one of the boldest ideas in the history of physics. The Bohr model of the atom.
 
-JONAH: To appreciate it, we need to see the crisis it solved. After Rutherford, everyone pictured the atom as a mini solar system. A tiny nucleus, with electrons orbiting round it like planets.
+LUCAS: To appreciate it, we need to see the crisis it solved. After Rutherford, everyone pictured the atom as a mini solar system. A tiny nucleus, with electrons orbiting round it like planets.
 
-MAYA: But there was a huge problem with that picture. An electron going round in a circle is accelerating, because its direction keeps changing. And classical physics says that an accelerating charge radiates electromagnetic waves. It gives off energy.
+SOFIA: But there was a huge problem with that picture. An electron going round in a circle is accelerating, because its direction keeps changing. And classical physics says that an accelerating charge radiates electromagnetic waves. It gives off energy.
 
-JONAH: So an orbiting electron should be constantly losing energy, spiralling inwards, and crashing into the nucleus. Calculations said this should take about a hundred trillionth of a second.
+LUCAS: So an orbiting electron should be constantly losing energy, spiralling inwards, and crashing into the nucleus. Calculations said this should take about a hundred trillionth of a second.
 
-MAYA: Which means, according to classical physics, every atom in the universe should have collapsed almost instantly. Including the ones in your body. Clearly that's not happening.
+SOFIA: Which means, according to classical physics, every atom in the universe should have collapsed almost instantly. Including the ones in your body. Clearly that's not happening.
 
-JONAH: And there was a second puzzle. When you heat hydrogen gas, it doesn't glow with a smooth rainbow. It emits light only at a few very specific wavelengths. Sharp spectral lines. Classical physics couldn't explain why.
+LUCAS: And there was a second puzzle. When you heat hydrogen gas, it doesn't glow with a smooth rainbow. It emits light only at a few very specific wavelengths. Sharp spectral lines. Classical physics couldn't explain why.
 
-MAYA: In nineteen thirteen, Niels Bohr, a young Danish physicist, proposed a fix. It wasn't derived from anything. It was a set of rules that he just declared, because they worked.
+SOFIA: In nineteen thirteen, Niels Bohr, a young Danish physicist, proposed a fix. It wasn't derived from anything. It was a set of rules that he just declared, because they worked.
 
-JONAH: Rule one. Electrons can only move in certain allowed orbits, and while they're in one of these orbits, they do not radiate energy. These are called stationary states.
+LUCAS: Rule one. Electrons can only move in certain allowed orbits, and while they're in one of these orbits, they do not radiate energy. These are called stationary states.
 
-MAYA: Which is basically saying, classical physics, you're just wrong here. Electrons in these orbits are stable. Full stop.
+SOFIA: Which is basically saying, classical physics, you're just wrong here. Electrons in these orbits are stable. Full stop.
 
-JONAH: Rule two. Which orbits are allowed? The ones where the electron's angular momentum is a whole-number multiple of h over two pi. In symbols, m v r equals n h over two pi, where n is one, two, three, and so on.
+LUCAS: Rule two. Which orbits are allowed? The ones where the electron's angular momentum is a whole-number multiple of h over two pi. In symbols, m v r equals n h over two pi, where n is one, two, three, and so on.
 
-MAYA: m is the electron's mass, v its speed, r the orbit radius, and h is Planck's constant. And n is called the principal quantum number.
+SOFIA: m is the electron's mass, v its speed, r the orbit radius, and h is Planck's constant. And n is called the principal quantum number.
 
-JONAH: Rule three. Electrons can jump between allowed orbits. When an electron drops from a higher orbit to a lower one, it emits a single photon carrying exactly the energy difference. And to jump up, it must absorb a photon with exactly the right energy.
+LUCAS: Rule three. Electrons can jump between allowed orbits. When an electron drops from a higher orbit to a lower one, it emits a single photon carrying exactly the energy difference. And to jump up, it must absorb a photon with exactly the right energy.
 
-MAYA: So the photon energy is h f equals the difference between the two energy levels. That's what explains the sharp spectral lines! Only certain jumps are possible, so only certain photon energies, so only certain wavelengths.
+SOFIA: So the photon energy is h f equals the difference between the two energy levels. That's what explains the sharp spectral lines! Only certain jumps are possible, so only certain photon energies, so only certain wavelengths.
 
-JONAH: I love the staircase analogy. A ball on a ramp can sit at any height. But a ball on a staircase can only sit on the steps. Energy levels in an atom are like a staircase. No in-between.
+LUCAS: I love the staircase analogy. A ball on a ramp can sit at any height. But a ball on a staircase can only sit on the steps. Energy levels in an atom are like a staircase. No in-between.
 
-MAYA: Now, what happens when you combine Bohr's rule with ordinary physics? The electric attraction between the proton and electron provides the centripetal force, k e squared over r squared equals m v squared over r.
+SOFIA: Now, what happens when you combine Bohr's rule with ordinary physics? The electric attraction between the proton and electron provides the centripetal force, k e squared over r squared equals m v squared over r.
 
-JONAH: Combine that with m v r equals n h over two pi, do some algebra, and two beautiful results drop out. First, the orbit radius is proportional to n squared. The second orbit is four times bigger than the first, the third nine times bigger.
+LUCAS: Combine that with m v r equals n h over two pi, do some algebra, and two beautiful results drop out. First, the orbit radius is proportional to n squared. The second orbit is four times bigger than the first, the third nine times bigger.
 
-MAYA: The smallest radius, for n equals one, is about five point three times ten to the minus eleven metres. That's called the Bohr radius, and it's a decent estimate of the size of a hydrogen atom.
+SOFIA: The smallest radius, for n equals one, is about five point three times ten to the minus eleven metres. That's called the Bohr radius, and it's a decent estimate of the size of a hydrogen atom.
 
-JONAH: Second result, the energy levels. The energy of the electron in level n is minus thirteen point six electronvolts divided by n squared. That's in the data booklet.
+LUCAS: Second result, the energy levels. The energy of the electron in level n is minus thirteen point six electronvolts divided by n squared. That's in the data booklet.
 
-MAYA: Negative, because the electron is bound to the proton, just like a satellite bound to a planet. Zero energy means the electron has just escaped. That's ionisation.
+SOFIA: Negative, because the electron is bound to the proton, just like a satellite bound to a planet. Zero energy means the electron has just escaped. That's ionisation.
 
-JONAH: Let's do a worked example. What's the energy of a photon emitted when hydrogen's electron drops from n equals three to n equals two?
+LUCAS: Let's do a worked example. What's the energy of a photon emitted when hydrogen's electron drops from n equals three to n equals two?
 
-MAYA: Level three: minus thirteen point six over nine, about minus one point five one electronvolts. Level two: minus thirteen point six over four, minus three point four zero electronvolts.
+SOFIA: Level three: minus thirteen point six over nine, about minus one point five one electronvolts. Level two: minus thirteen point six over four, minus three point four zero electronvolts.
 
-JONAH: Difference: minus one point five one minus minus three point four, which is one point eight nine electronvolts.
+LUCAS: Difference: minus one point five one minus minus three point four, which is one point eight nine electronvolts.
 
-MAYA: Convert to joules: times one point six times ten to the minus nineteen, about three point zero two times ten to the minus nineteen joules. Then wavelength equals h c over E. Six point six three times ten to the minus thirty four, times three times ten to the eight, divided by three point zero two times ten to the minus nineteen.
+SOFIA: Convert to joules: times one point six times ten to the minus nineteen, about three point zero two times ten to the minus nineteen joules. Then wavelength equals h c over E. Six point six three times ten to the minus thirty four, times three times ten to the eight, divided by three point zero two times ten to the minus nineteen.
 
-JONAH: That's about six point six times ten to the minus seven metres. Six hundred and fifty-something nanometres. Red light.
+LUCAS: That's about six point six times ten to the minus seven metres. Six hundred and fifty-something nanometres. Red light.
 
-MAYA: And there really is a bright red line in hydrogen's spectrum at six hundred and fifty six nanometres. Bohr's model predicted it. That was a stunning success.
+SOFIA: And there really is a bright red line in hydrogen's spectrum at six hundred and fifty six nanometres. Bohr's model predicted it. That was a stunning success.
 
-JONAH: And the ionisation energy, the energy to remove an electron from the ground state, is thirteen point six electronvolts. Also matches experiment.
+LUCAS: And the ionisation energy, the energy to remove an electron from the ground state, is thirteen point six electronvolts. Also matches experiment.
 
-MAYA: But, limitations. The Bohr model only really works for hydrogen, or ions with just one electron. It can't explain why some lines are brighter than others. And its picture of electrons on neat circular orbits was later replaced by quantum mechanics, where electrons are described by wavefunctions, clouds of probability.
+SOFIA: But, limitations. The Bohr model only really works for hydrogen, or ions with just one electron. It can't explain why some lines are brighter than others. And its picture of electrons on neat circular orbits was later replaced by quantum mechanics, where electrons are described by wavefunctions, clouds of probability.
 
-JONAH: Misconceptions. One: thinking the electron radiates while orbiting in Bohr's model. It doesn't, that's the whole point. Two: dividing by n instead of n squared in the energy formula. Three: forgetting the energies are negative.
+LUCAS: Misconceptions. One: thinking the electron radiates while orbiting in Bohr's model. It doesn't, that's the whole point. Two: dividing by n instead of n squared in the energy formula. Three: forgetting the energies are negative.
 
-MAYA: Four: thinking a photon with slightly too much energy can still be absorbed by a bound electron jumping between levels. No, it must match exactly. The exception is ionisation, where any photon above the ionisation energy can free the electron.
+SOFIA: Four: thinking a photon with slightly too much energy can still be absorbed by a bound electron jumping between levels. No, it must match exactly. The exception is ionisation, where any photon above the ionisation energy can free the electron.
 
-JONAH: Exam tip. When calculating photon energies from Bohr levels, work in electronvolts until the very end, then convert to joules once. It keeps the numbers tidy and avoids conversion errors.
+LUCAS: Exam tip. When calculating photon energies from Bohr levels, work in electronvolts until the very end, then convert to joules once. It keeps the numbers tidy and avoids conversion errors.
 
-MAYA: Recap. Classical physics predicted atoms collapse. Bohr proposed stationary orbits with m v r equals n h over two pi. Radii go as n squared, energies are minus thirteen point six over n squared electronvolts, and photons carry the energy differences. Brilliant for hydrogen, but limited.
+SOFIA: Recap. Classical physics predicted atoms collapse. Bohr proposed stationary orbits with m v r equals n h over two pi. Radii go as n squared, energies are minus thirteen point six over n squared electronvolts, and photons carry the energy differences. Brilliant for hydrogen, but limited.
 
-JONAH: Next episode, we'll use the energy levels to predict the whole hydrogen spectrum.
+LUCAS: Next episode, we'll use the energy levels to predict the whole hydrogen spectrum.

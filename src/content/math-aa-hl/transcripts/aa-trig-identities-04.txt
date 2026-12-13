@@ -1,57 +1,57 @@
-JONAH: Welcome to episode four. Today, compound angles. This is HL content, and it's the engine room behind almost every other identity.
+LUCAS: Welcome to episode four. Today, compound angles. This is HL content, and it's the engine room behind almost every other identity.
 
-MAYA: The headline is a warning. Sine of A plus B is not sine A plus sine B.
+SOFIA: The headline is a warning. Sine of A plus B is not sine A plus sine B.
 
-JONAH: Test it. A equals thirty degrees, B equals sixty degrees. Sine of ninety is one. Sine thirty plus sine sixty is a half plus root three over two, which is about one point three seven. Not one. In fact it's bigger than one, which sine can never be.
+LUCAS: Test it. A equals thirty degrees, B equals sixty degrees. Sine of ninety is one. Sine thirty plus sine sixty is a half plus root three over two, which is about one point three seven. Not one. In fact it's bigger than one, which sine can never be.
 
-MAYA: So what's the real formula? Sine of A plus B equals sine A cosine B plus cosine A sine B.
+SOFIA: So what's the real formula? Sine of A plus B equals sine A cosine B plus cosine A sine B.
 
-JONAH: I hear it like a song. Sine cos, cos sine, with a plus in the middle, the same sign as the inside.
+LUCAS: I hear it like a song. Sine cos, cos sine, with a plus in the middle, the same sign as the inside.
 
-MAYA: And for subtraction: sine of A minus B equals sine A cosine B minus cosine A sine B. Same pattern, the sign follows.
+SOFIA: And for subtraction: sine of A minus B equals sine A cosine B minus cosine A sine B. Same pattern, the sign follows.
 
-JONAH: Cosine is the one that's a bit rebellious. Cosine of A plus B equals cosine A cosine B minus sine A sine B.
+LUCAS: Cosine is the one that's a bit rebellious. Cosine of A plus B equals cosine A cosine B minus sine A sine B.
 
-MAYA: Cos cos, sine sine, and the sign flips. Plus inside becomes minus outside. And cosine of A minus B equals cosine A cosine B plus sine A sine B.
+SOFIA: Cos cos, sine sine, and the sign flips. Plus inside becomes minus outside. And cosine of A minus B equals cosine A cosine B plus sine A sine B.
 
-JONAH: Why does cosine flip? Here's an intuition. Cosine is about horizontal position on the unit circle. When you rotate further anticlockwise, adding more angle, you move left, so the horizontal position shrinks. The minus sign is the cost of extra rotation.
+LUCAS: Why does cosine flip? Here's an intuition. Cosine is about horizontal position on the unit circle. When you rotate further anticlockwise, adding more angle, you move left, so the horizontal position shrinks. The minus sign is the cost of extra rotation.
 
-MAYA: All four are in the formula booklet, by the way. So the skill isn't memorising, it's using them quickly and getting the signs right.
+SOFIA: All four are in the formula booklet, by the way. So the skill isn't memorising, it's using them quickly and getting the signs right.
 
-JONAH: Where do they come from? Rotation. Take the point at angle A on the unit circle and rotate it by B. Its new coordinates are cosine of A plus B and sine of A plus B, and a bit of geometry turns that into these formulas.
+LUCAS: Where do they come from? Rotation. Take the point at angle A on the unit circle and rotate it by B. Its new coordinates are cosine of A plus B and sine of A plus B, and a bit of geometry turns that into these formulas.
 
-MAYA: Let's use them. Classic exam question: find the exact value of sine seventy five degrees.
+SOFIA: Let's use them. Classic exam question: find the exact value of sine seventy five degrees.
 
-JONAH: Seventy five isn't on our list of special angles. But seventy five is forty five plus thirty, and both of those are.
+LUCAS: Seventy five isn't on our list of special angles. But seventy five is forty five plus thirty, and both of those are.
 
-MAYA: So sine seventy five equals sine forty five cosine thirty plus cosine forty five sine thirty.
+SOFIA: So sine seventy five equals sine forty five cosine thirty plus cosine forty five sine thirty.
 
-JONAH: Sine forty five is root two over two. Cosine thirty is root three over two. Multiply: root six over four.
+LUCAS: Sine forty five is root two over two. Cosine thirty is root three over two. Multiply: root six over four.
 
-MAYA: Cosine forty five is root two over two. Sine thirty is one half. Multiply: root two over four.
+SOFIA: Cosine forty five is root two over two. Sine thirty is one half. Multiply: root two over four.
 
-JONAH: Add them: root six plus root two, all over four. About zero point nine six six. And sine seventy five on a calculator is zero point nine six five nine. Match.
+LUCAS: Add them: root six plus root two, all over four. About zero point nine six six. And sine seventy five on a calculator is zero point nine six five nine. Match.
 
-MAYA: And cosine fifteen degrees is exactly the same value, because sine and cosine of complementary angles are equal. Fifteen plus seventy five is ninety.
+SOFIA: And cosine fifteen degrees is exactly the same value, because sine and cosine of complementary angles are equal. Fifteen plus seventy five is ninety.
 
-JONAH: Second type of question. Given sine A equals three fifths and cosine B equals five thirteenths, with both angles acute, find sine of A plus B.
+LUCAS: Second type of question. Given sine A equals three fifths and cosine B equals five thirteenths, with both angles acute, find sine of A plus B.
 
-MAYA: We need all four ratios: sine A, cosine A, sine B, cosine B. From the three four five triangle, cosine A is four fifths. From the five twelve thirteen triangle, sine B is twelve thirteenths. Both positive because both angles are acute.
+SOFIA: We need all four ratios: sine A, cosine A, sine B, cosine B. From the three four five triangle, cosine A is four fifths. From the five twelve thirteen triangle, sine B is twelve thirteenths. Both positive because both angles are acute.
 
-JONAH: Then sine of A plus B equals sine A cosine B plus cosine A sine B. Three fifths times five thirteenths is fifteen over sixty five. Four fifths times twelve thirteenths is forty eight over sixty five. Total sixty three over sixty five.
+LUCAS: Then sine of A plus B equals sine A cosine B plus cosine A sine B. Three fifths times five thirteenths is fifteen over sixty five. Four fifths times twelve thirteenths is forty eight over sixty five. Total sixty three over sixty five.
 
-JONAH: Now, the compound angle formulas also generate other identities. Put B equal to A in sine of A plus B. You get sine two A equals two sine A cosine A. That's where the double angle formula comes from.
+LUCAS: Now, the compound angle formulas also generate other identities. Put B equal to A in sine of A plus B. You get sine two A equals two sine A cosine A. That's where the double angle formula comes from.
 
-MAYA: And with cosine: cosine of A plus A equals cosine squared A minus sine squared A. Cosine two A.
+SOFIA: And with cosine: cosine of A plus A equals cosine squared A minus sine squared A. Cosine two A.
 
-JONAH: They also explain the symmetry facts from the unit circle. Sine of pi minus x: sine pi cosine x minus cosine pi sine x. Sine pi is zero, cosine pi is minus one. So it's just sine x. Same thing for cosine of x plus pi over two equals minus sine x. You can derive any of those shifts in one line.
+LUCAS: They also explain the symmetry facts from the unit circle. Sine of pi minus x: sine pi cosine x minus cosine pi sine x. Sine pi is zero, cosine pi is minus one. So it's just sine x. Same thing for cosine of x plus pi over two equals minus sine x. You can derive any of those shifts in one line.
 
-MAYA: Common mistakes. One, distributing: writing sine of A plus B as sine A plus sine B. Two, the cosine sign. If you're unsure, test with A equals B equals zero: cosine of zero is one, and cosine zero cosine zero minus sine zero sine zero is one minus zero, which is one. Passes.
+SOFIA: Common mistakes. One, distributing: writing sine of A plus B as sine A plus sine B. Two, the cosine sign. If you're unsure, test with A equals B equals zero: cosine of zero is one, and cosine zero cosine zero minus sine zero sine zero is one minus zero, which is one. Passes.
 
-JONAH: Three, forgetting the quadrant signs for the second angle. If the question says B is obtuse, cosine B is negative. That flows into the formula and changes the answer.
+LUCAS: Three, forgetting the quadrant signs for the second angle. If the question says B is obtuse, cosine B is negative. That flows into the formula and changes the answer.
 
-MAYA: Exam tip. When you see a "strange" angle like fifteen, seventy five, one hundred and five, or pi over twelve, the examiner wants you to split it into special angles. One hundred and five is sixty plus forty five. Pi over twelve is pi over three minus pi over four. Write the split clearly in your first line; it often earns a method mark on its own.
+SOFIA: Exam tip. When you see a "strange" angle like fifteen, seventy five, one hundred and five, or pi over twelve, the examiner wants you to split it into special angles. One hundred and five is sixty plus forty five. Pi over twelve is pi over three minus pi over four. Write the split clearly in your first line; it often earns a method mark on its own.
 
-JONAH: Recap. Sine of A plus or minus B equals sine A cosine B plus or minus cosine A sine B, same sign. Cosine of A plus or minus B equals cosine A cosine B minus or plus sine A sine B, opposite sign. Use them for exact values of awkward angles, for combining given ratios, and to derive double angle and symmetry facts.
+LUCAS: Recap. Sine of A plus or minus B equals sine A cosine B plus or minus cosine A sine B, same sign. Cosine of A plus or minus B equals cosine A cosine B minus or plus sine A sine B, opposite sign. Use them for exact values of awkward angles, for combining given ratios, and to derive double angle and symmetry facts.
 
-MAYA: Next time, tangent gets its own compound angle formula.
+SOFIA: Next time, tangent gets its own compound angle formula.

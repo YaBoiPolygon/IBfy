@@ -1,51 +1,51 @@
-MAYA: Welcome to Reactivity 2, where we ask three questions about any reaction. How much? How fast? How far? Today is "how much", and it starts with something you've done in a kitchen.
+SOFIA: Welcome to Reactivity 2, where we ask three questions about any reaction. How much? How fast? How far? Today is "how much", and it starts with something you've done in a kitchen.
 
-JONAH: A pancake recipe. Two eggs, one cup of flour, one cup of milk makes eight pancakes. If you want sixteen pancakes, you double everything. Four eggs, two cups of flour, two cups of milk.
+LUCAS: A pancake recipe. Two eggs, one cup of flour, one cup of milk makes eight pancakes. If you want sixteen pancakes, you double everything. Four eggs, two cups of flour, two cups of milk.
 
-MAYA: A balanced chemical equation is exactly that kind of recipe. Take the combustion of methane. C H four plus two O two goes to C O two plus two H two O. The numbers in front, the coefficients, tell you the ratio in which particles react.
+SOFIA: A balanced chemical equation is exactly that kind of recipe. Take the combustion of methane. C H four plus two O two goes to C O two plus two H two O. The numbers in front, the coefficients, tell you the ratio in which particles react.
 
-JONAH: One methane molecule reacts with two oxygen molecules to make one carbon dioxide and two waters. And since a mole is just a fixed number of particles, the same ratio works in moles. One mole of methane reacts with two moles of oxygen.
+LUCAS: One methane molecule reacts with two oxygen molecules to make one carbon dioxide and two waters. And since a mole is just a fixed number of particles, the same ratio works in moles. One mole of methane reacts with two moles of oxygen.
 
-MAYA: Here's the crucial point, and it's where so many students go wrong. The ratio is in moles. Not in grams. One gram of methane does not react with two grams of oxygen.
+SOFIA: Here's the crucial point, and it's where so many students go wrong. The ratio is in moles. Not in grams. One gram of methane does not react with two grams of oxygen.
 
-JONAH: Because the particles have different masses. A methane molecule and an oxygen molecule are different sizes, the same way an egg and a cup of flour weigh different amounts.
+LUCAS: Because the particles have different masses. A methane molecule and an oxygen molecule are different sizes, the same way an egg and a cup of flour weigh different amounts.
 
-MAYA: So the golden rule of stoichiometry is: whatever units you're given, convert to moles first. Then use the mole ratio. Then convert back to whatever units the question wants.
+SOFIA: So the golden rule of stoichiometry is: whatever units you're given, convert to moles first. Then use the mole ratio. Then convert back to whatever units the question wants.
 
-JONAH: Three steps. Into moles, across the ratio, out of moles. I like to picture a bridge. You can only cross the river on the mole bridge.
+LUCAS: Three steps. Into moles, across the ratio, out of moles. I like to picture a bridge. You can only cross the river on the mole bridge.
 
-MAYA: Let's do a worked example. How many grams of carbon dioxide are produced when sixteen grams of methane burns completely?
+SOFIA: Let's do a worked example. How many grams of carbon dioxide are produced when sixteen grams of methane burns completely?
 
-JONAH: Step one, into moles. The molar mass of methane is twelve point zero one plus four times one point zero one, which is about sixteen point zero five grams per mole. So sixteen grams is sixteen divided by sixteen point zero five, very nearly one mole. Let's call it zero point nine nine seven mole.
+LUCAS: Step one, into moles. The molar mass of methane is twelve point zero one plus four times one point zero one, which is about sixteen point zero five grams per mole. So sixteen grams is sixteen divided by sixteen point zero five, very nearly one mole. Let's call it zero point nine nine seven mole.
 
-MAYA: Step two, across the ratio. The equation says one methane gives one carbon dioxide. Ratio one to one. So we get zero point nine nine seven mole of C O two.
+SOFIA: Step two, across the ratio. The equation says one methane gives one carbon dioxide. Ratio one to one. So we get zero point nine nine seven mole of C O two.
 
-JONAH: Step three, out of moles. The molar mass of carbon dioxide is twelve point zero one plus two times sixteen, forty-four point zero one. Multiply: zero point nine nine seven times forty-four point zero one is about forty-three point nine grams.
+LUCAS: Step three, out of moles. The molar mass of carbon dioxide is twelve point zero one plus two times sixteen, forty-four point zero one. Multiply: zero point nine nine seven times forty-four point zero one is about forty-three point nine grams.
 
-MAYA: Notice something lovely there. We burned sixteen grams of fuel and got almost forty-four grams of carbon dioxide. More mass out than in?
+SOFIA: Notice something lovely there. We burned sixteen grams of fuel and got almost forty-four grams of carbon dioxide. More mass out than in?
 
-JONAH: Because the oxygen from the air adds mass. The carbon dioxide contains oxygen atoms that weren't in the methane. Mass is conserved overall, it's just that we only weighed one of the reactants.
+LUCAS: Because the oxygen from the air adds mass. The carbon dioxide contains oxygen atoms that weren't in the methane. Mass is conserved overall, it's just that we only weighed one of the reactants.
 
-MAYA: That's actually a great intuition for why cars produce so much carbon dioxide. A tank of fuel weighing forty kilograms makes well over a hundred kilograms of C O two, because every carbon atom picks up two oxygen atoms from the air.
+SOFIA: That's actually a great intuition for why cars produce so much carbon dioxide. A tank of fuel weighing forty kilograms makes well over a hundred kilograms of C O two, because every carbon atom picks up two oxygen atoms from the air.
 
-JONAH: Now let's talk about where the ratio gets more interesting. Say the question asks how many moles of oxygen are needed to burn three moles of methane.
+LUCAS: Now let's talk about where the ratio gets more interesting. Say the question asks how many moles of oxygen are needed to burn three moles of methane.
 
-MAYA: Ratio is one methane to two oxygen. So three moles of methane needs six moles of oxygen. Multiply by the ratio, which you can write as a fraction: moles of what you want equals moles of what you have, times the coefficient of what you want, over the coefficient of what you have.
+SOFIA: Ratio is one methane to two oxygen. So three moles of methane needs six moles of oxygen. Multiply by the ratio, which you can write as a fraction: moles of what you want equals moles of what you have, times the coefficient of what you want, over the coefficient of what you have.
 
-JONAH: Wanted over given. Six equals three times two over one. That little fraction stops you flipping the ratio the wrong way.
+LUCAS: Wanted over given. Six equals three times two over one. That little fraction stops you flipping the ratio the wrong way.
 
-MAYA: Misconceptions. One: using mass ratios instead of mole ratios. If you ever find yourself dividing grams by a coefficient, stop.
+SOFIA: Misconceptions. One: using mass ratios instead of mole ratios. If you ever find yourself dividing grams by a coefficient, stop.
 
-JONAH: Two: unbalanced equations. If you haven't balanced the equation, your ratio is wrong, and every number after that is wrong. Always check the balancing before you touch a calculator.
+LUCAS: Two: unbalanced equations. If you haven't balanced the equation, your ratio is wrong, and every number after that is wrong. Always check the balancing before you touch a calculator.
 
-MAYA: Three: changing subscripts to balance. You can only change the coefficients in front. Changing H two O to H two O two turns water into hydrogen peroxide. Different substance entirely.
+SOFIA: Three: changing subscripts to balance. You can only change the coefficients in front. Changing H two O to H two O two turns water into hydrogen peroxide. Different substance entirely.
 
-JONAH: Four: forgetting that the coefficients also apply to state symbols and gases. For gases at the same temperature and pressure, equal volumes contain equal numbers of moles, so the mole ratio is also the volume ratio. One volume of methane needs two volumes of oxygen. That's a neat shortcut in gas questions.
+LUCAS: Four: forgetting that the coefficients also apply to state symbols and gases. For gases at the same temperature and pressure, equal volumes contain equal numbers of moles, so the mole ratio is also the volume ratio. One volume of methane needs two volumes of oxygen. That's a neat shortcut in gas questions.
 
-MAYA: Exam tip. Lay out your working in three clear lines: moles of given substance, moles of wanted substance using the ratio, and the final mass or volume. Even if you slip on the last line, you'll pick up method marks for the first two.
+SOFIA: Exam tip. Lay out your working in three clear lines: moles of given substance, moles of wanted substance using the ratio, and the final mass or volume. Even if you slip on the last line, you'll pick up method marks for the first two.
 
-JONAH: And keep at least four significant figures in the middle of a calculation, then round only at the end to match the data. Usually that's three significant figures in IB questions.
+LUCAS: And keep at least four significant figures in the middle of a calculation, then round only at the end to match the data. Usually that's three significant figures in IB questions.
 
-MAYA: Recap. A balanced equation is a recipe in moles. Always convert to moles first, use the ratio of coefficients, then convert back. Wanted over given. And never change subscripts to balance.
+SOFIA: Recap. A balanced equation is a recipe in moles. Always convert to moles first, use the ratio of coefficients, then convert back. Wanted over given. And never change subscripts to balance.
 
-JONAH: Next time: what happens when you run out of eggs before you run out of flour. The limiting reactant. See you there.
+LUCAS: Next time: what happens when you run out of eggs before you run out of flour. The limiting reactant. See you there.

@@ -1,71 +1,71 @@
-MAYA: Welcome back to IBfy. I'm Maya.
+SOFIA: Welcome back to IBfy. I'm Sofia.
 
-JONAH: And I'm Jonah. Today we're crossing a big bridge in statistics, from discrete random variables to continuous ones. And the star of the show is something called a probability density function.
+LUCAS: And I'm Lucas. Today we're crossing a big bridge in statistics, from discrete random variables to continuous ones. And the star of the show is something called a probability density function.
 
-MAYA: Let's start with a question that sounds silly but isn't. What's the probability that your bus arrives in exactly four minutes?
+SOFIA: Let's start with a question that sounds silly but isn't. What's the probability that your bus arrives in exactly four minutes?
 
-JONAH: Exactly four minutes? I mean, it might be four minutes and a tenth of a second. Or three minutes fifty-nine point nine nine nine seconds.
+LUCAS: Exactly four minutes? I mean, it might be four minutes and a tenth of a second. Or three minutes fifty-nine point nine nine nine seconds.
 
-MAYA: Right. Time is continuous. It can take any value in an interval, with infinitely many decimals. So the chance of hitting exactly four point zero zero zero forever is zero.
+SOFIA: Right. Time is continuous. It can take any value in an interval, with infinitely many decimals. So the chance of hitting exactly four point zero zero zero forever is zero.
 
-JONAH: But the bus definitely arrives at some time.
+LUCAS: But the bus definitely arrives at some time.
 
-MAYA: That's the paradox. Every single exact value has probability zero, but the probability of landing in an interval, say between three and five minutes, can be perfectly sensible, like zero point four.
+SOFIA: That's the paradox. Every single exact value has probability zero, but the probability of landing in an interval, say between three and five minutes, can be perfectly sensible, like zero point four.
 
-JONAH: Okay, so how do we describe that?
+LUCAS: Okay, so how do we describe that?
 
-MAYA: Think back to a histogram. Imagine you timed the bus for a thousand days and drew a histogram of the waiting times, using relative frequency density, so the total area of all the bars is one.
+SOFIA: Think back to a histogram. Imagine you timed the bus for a thousand days and drew a histogram of the waiting times, using relative frequency density, so the total area of all the bars is one.
 
-JONAH: And then the area of a bar is the proportion of days in that interval.
+LUCAS: And then the area of a bar is the proportion of days in that interval.
 
-MAYA: Exactly. Now imagine making the bars thinner and thinner with more and more data. The tops of the bars smooth out into a curve. That curve is the probability density function, which we write as little f of x.
+SOFIA: Exactly. Now imagine making the bars thinner and thinner with more and more data. The tops of the bars smooth out into a curve. That curve is the probability density function, which we write as little f of x.
 
-JONAH: So the curve is the limit of a histogram. And the key idea carries over: probability is area, not height.
+LUCAS: So the curve is the limit of a histogram. And the key idea carries over: probability is area, not height.
 
-MAYA: That's the sentence to remember. For a continuous random variable, the probability that X lies between a and b is the area under f of x from a to b. Which, because we're HL mathematicians, is the integral of f of x from a to b.
+SOFIA: That's the sentence to remember. For a continuous random variable, the probability that X lies between a and b is the area under f of x from a to b. Which, because we're HL mathematicians, is the integral of f of x from a to b.
 
-JONAH: And the height, f of x itself, is a density. It's not a probability. It can even be bigger than one.
+LUCAS: And the height, f of x itself, is a density. It's not a probability. It can even be bigger than one.
 
-MAYA: Yes! That catches people out. If all the probability is squashed into a tiny interval, say from zero to a half, the curve has to be tall, height two maybe, so that the area is still one.
+SOFIA: Yes! That catches people out. If all the probability is squashed into a tiny interval, say from zero to a half, the curve has to be tall, height two maybe, so that the area is still one.
 
-JONAH: So what makes a function a valid probability density function?
+LUCAS: So what makes a function a valid probability density function?
 
-MAYA: Two conditions. First, f of x is never negative. You can't have negative area meaning negative probability. Second, the total area under the curve, over all possible values, is exactly one.
+SOFIA: Two conditions. First, f of x is never negative. You can't have negative area meaning negative probability. Second, the total area under the curve, over all possible values, is exactly one.
 
-JONAH: Which is the continuous version of "the probabilities add to one".
+LUCAS: Which is the continuous version of "the probabilities add to one".
 
-MAYA: Exactly. Sums become integrals. That's really the theme of this whole playlist.
+SOFIA: Exactly. Sums become integrals. That's really the theme of this whole playlist.
 
-JONAH: Let's do one properly. Say f of x equals k x squared, for x between zero and three, and zero everywhere else.
+LUCAS: Let's do one properly. Say f of x equals k x squared, for x between zero and three, and zero everywhere else.
 
-MAYA: First job, find k. The total area must be one, so we integrate k x squared from zero to three and set it equal to one.
+SOFIA: First job, find k. The total area must be one, so we integrate k x squared from zero to three and set it equal to one.
 
-JONAH: The integral of x squared is x cubed over three. At three that's twenty-seven over three, which is nine. At zero it's zero. So the integral is nine k.
+LUCAS: The integral of x squared is x cubed over three. At three that's twenty-seven over three, which is nine. At zero it's zero. So the integral is nine k.
 
-MAYA: Nine k equals one, so k is one ninth. Now, what's the probability that X is less than two?
+SOFIA: Nine k equals one, so k is one ninth. Now, what's the probability that X is less than two?
 
-JONAH: Area from zero to two. So integrate x squared over nine from zero to two. That's x cubed over twenty-seven, evaluated at two, which is eight over twenty-seven.
+LUCAS: Area from zero to two. So integrate x squared over nine from zero to two. That's x cubed over twenty-seven, evaluated at two, which is eight over twenty-seven.
 
-MAYA: Lovely. About zero point three. And notice: even though two is two thirds of the way along the interval, the probability is less than a third. Why?
+SOFIA: Lovely. About zero point three. And notice: even though two is two thirds of the way along the interval, the probability is less than a third. Why?
 
-JONAH: Because the curve is x squared, so it's low on the left and tall on the right. Most of the area is near three.
+LUCAS: Because the curve is x squared, so it's low on the left and tall on the right. Most of the area is near three.
 
-MAYA: Exactly. Always picture the shape.
+SOFIA: Exactly. Always picture the shape.
 
-JONAH: Now here's a question people get wrong. What's the difference between the probability that X is less than two and the probability that X is less than or equal to two?
+LUCAS: Now here's a question people get wrong. What's the difference between the probability that X is less than two and the probability that X is less than or equal to two?
 
-MAYA: For a continuous variable, nothing! The single point x equals two has zero area, so including it or not doesn't change anything. Strict or non-strict inequalities give the same answer.
+SOFIA: For a continuous variable, nothing! The single point x equals two has zero area, so including it or not doesn't change anything. Strict or non-strict inequalities give the same answer.
 
-JONAH: The opposite of the binomial, where the boundary was everything. Okay, common mistakes?
+LUCAS: The opposite of the binomial, where the boundary was everything. Okay, common mistakes?
 
-MAYA: The big one: plugging in a value and calling f of two a probability. In our example, f of two is four ninths, and that's a height, not an answer. Second: forgetting the "zero otherwise" part. If the pdf only lives between zero and three, any probability involving values beyond three just stops at three.
+SOFIA: The big one: plugging in a value and calling f of two a probability. In our example, f of two is four ninths, and that's a height, not an answer. Second: forgetting the "zero otherwise" part. If the pdf only lives between zero and three, any probability involving values beyond three just stops at three.
 
-JONAH: Exam tip?
+LUCAS: Exam tip?
 
-MAYA: On paper one, write the integral with limits clearly before evaluating, because method marks are attached to the setup. On paper two, use the numerical integration function on your calculator, but still write the integral you're evaluating in your working.
+SOFIA: On paper one, write the integral with limits clearly before evaluating, because method marks are attached to the setup. On paper two, use the numerical integration function on your calculator, but still write the integral you're evaluating in your working.
 
-JONAH: Let's recap. A continuous random variable can take any value in an interval. Its behaviour is described by a probability density function f of x. Probability equals area under the curve, so probabilities are integrals. A valid pdf is never negative and has total area one. And the probability of any exact single value is zero.
+LUCAS: Let's recap. A continuous random variable can take any value in an interval. Its behaviour is described by a probability density function f of x. Probability equals area under the curve, so probabilities are integrals. A valid pdf is never negative and has total area one. And the probability of any exact single value is zero.
 
-MAYA: Next episode, we use that total-area-equals-one rule to hunt down unknown constants, including in some sneakier functions.
+SOFIA: Next episode, we use that total-area-equals-one rule to hunt down unknown constants, including in some sneakier functions.
 
-JONAH: See you there.
+LUCAS: See you there.

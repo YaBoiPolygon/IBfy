@@ -1,65 +1,65 @@
-MAYA: Welcome back to IBfy. I'm Maya.
+SOFIA: Welcome back to IBfy. I'm Sofia.
 
-JONAH: And I'm Jonah. Today we're starting the trig identities playlist, and we're starting with the one identity that basically everything else grows out of.
+LUCAS: And I'm Lucas. Today we're starting the trig identities playlist, and we're starting with the one identity that basically everything else grows out of.
 
-MAYA: Sine squared x plus cosine squared x equals one.
+SOFIA: Sine squared x plus cosine squared x equals one.
 
-JONAH: The celebrity of trigonometry. But I want people to actually see why it's true, not just memorise it.
+LUCAS: The celebrity of trigonometry. But I want people to actually see why it's true, not just memorise it.
 
-MAYA: Okay, picture the unit circle. A circle of radius one, centred at the origin. You walk round it anticlockwise from the positive x axis through some angle, call it theta.
+SOFIA: Okay, picture the unit circle. A circle of radius one, centred at the origin. You walk round it anticlockwise from the positive x axis through some angle, call it theta.
 
-JONAH: And wherever you stop, your x coordinate is cosine theta and your y coordinate is sine theta. That's the definition.
+LUCAS: And wherever you stop, your x coordinate is cosine theta and your y coordinate is sine theta. That's the definition.
 
-MAYA: Right. Now drop a vertical line from that point down to the x axis. You've made a right angled triangle. The horizontal side is cosine theta, the vertical side is sine theta, and the hypotenuse is the radius, which is one.
+SOFIA: Right. Now drop a vertical line from that point down to the x axis. You've made a right angled triangle. The horizontal side is cosine theta, the vertical side is sine theta, and the hypotenuse is the radius, which is one.
 
-JONAH: So Pythagoras says horizontal squared plus vertical squared equals hypotenuse squared. Cosine squared theta plus sine squared theta equals one squared. Done.
+LUCAS: So Pythagoras says horizontal squared plus vertical squared equals hypotenuse squared. Cosine squared theta plus sine squared theta equals one squared. Done.
 
-MAYA: That's it. It's literally Pythagoras wearing a trig costume. And because it comes from the circle, it works for every angle, not just acute ones. Even when cosine is negative, squaring it makes it positive, so the identity still holds.
+SOFIA: That's it. It's literally Pythagoras wearing a trig costume. And because it comes from the circle, it works for every angle, not just acute ones. Even when cosine is negative, squaring it makes it positive, so the identity still holds.
 
-JONAH: Quick notation thing, because it trips people up. Sine squared theta means sine of theta, all squared. It is not sine of theta squared. Different thing entirely.
+LUCAS: Quick notation thing, because it trips people up. Sine squared theta means sine of theta, all squared. It is not sine of theta squared. Different thing entirely.
 
-MAYA: Good. And there's a second basic identity people forget is an identity at all. Tan theta equals sine theta over cosine theta.
+SOFIA: Good. And there's a second basic identity people forget is an identity at all. Tan theta equals sine theta over cosine theta.
 
-JONAH: Which also comes from the circle. Tan is the gradient of the radius. Rise over run. Sine over cosine.
+LUCAS: Which also comes from the circle. Tan is the gradient of the radius. Rise over run. Sine over cosine.
 
-MAYA: So what's the identity actually for? Here's the everyday version. Imagine you know how far east a friend has walked from the centre of a circular park, but you need to know how far north they are. You don't need to know the angle. The circle constrains everything.
+SOFIA: So what's the identity actually for? Here's the everyday version. Imagine you know how far east a friend has walked from the centre of a circular park, but you need to know how far north they are. You don't need to know the angle. The circle constrains everything.
 
-JONAH: In exam language: you're given one trig ratio and asked for another, without finding the angle. Let's do one properly.
+LUCAS: In exam language: you're given one trig ratio and asked for another, without finding the angle. Let's do one properly.
 
-MAYA: Given that sine theta equals five thirteenths, and theta is between pi over two and pi, find the exact value of cosine theta and tan theta.
+SOFIA: Given that sine theta equals five thirteenths, and theta is between pi over two and pi, find the exact value of cosine theta and tan theta.
 
-JONAH: Step one. Use the identity. Cosine squared theta equals one minus sine squared theta. Sine squared is twenty five over one hundred and sixty nine. One minus that is one hundred and forty four over one hundred and sixty nine.
+LUCAS: Step one. Use the identity. Cosine squared theta equals one minus sine squared theta. Sine squared is twenty five over one hundred and sixty nine. One minus that is one hundred and forty four over one hundred and sixty nine.
 
-MAYA: So cosine theta is plus or minus the square root of that, which is plus or minus twelve thirteenths.
+SOFIA: So cosine theta is plus or minus the square root of that, which is plus or minus twelve thirteenths.
 
-JONAH: And here is where half the class loses a mark. Which sign?
+LUCAS: And here is where half the class loses a mark. Which sign?
 
-MAYA: Look at the interval. Theta is between pi over two and pi. That's the second quadrant. Top left of the circle. The x coordinate is negative there.
+SOFIA: Look at the interval. Theta is between pi over two and pi. That's the second quadrant. Top left of the circle. The x coordinate is negative there.
 
-JONAH: So cosine theta equals minus twelve thirteenths.
+LUCAS: So cosine theta equals minus twelve thirteenths.
 
-MAYA: And tan theta is sine over cosine. Five thirteenths divided by minus twelve thirteenths. The thirteenths cancel, so tan theta equals minus five twelfths.
+SOFIA: And tan theta is sine over cosine. Five thirteenths divided by minus twelve thirteenths. The thirteenths cancel, so tan theta equals minus five twelfths.
 
-JONAH: There's also a triangle shortcut people like. Sine is opposite over hypotenuse, so sketch a right triangle with opposite five and hypotenuse thirteen. Pythagoras gives the adjacent side as twelve. Read off the sizes of the other ratios.
+LUCAS: There's also a triangle shortcut people like. Sine is opposite over hypotenuse, so sketch a right triangle with opposite five and hypotenuse thirteen. Pythagoras gives the adjacent side as twelve. Read off the sizes of the other ratios.
 
-MAYA: But then you must attach the signs from the quadrant. The triangle only gives sizes. The circle gives signs.
+SOFIA: But then you must attach the signs from the quadrant. The triangle only gives sizes. The circle gives signs.
 
-JONAH: There's a memory aid for the signs. In the first quadrant, all three ratios are positive. Second quadrant, only sine. Third, only tan. Fourth, only cosine. Some people say "All Students Take Calculus", going anticlockwise from the first quadrant.
+LUCAS: There's a memory aid for the signs. In the first quadrant, all three ratios are positive. Second quadrant, only sine. Third, only tan. Fourth, only cosine. Some people say "All Students Take Calculus", going anticlockwise from the first quadrant.
 
-MAYA: Or just think about coordinates. Left of the y axis, x is negative, so cosine is negative. Below the x axis, y is negative, so sine is negative. Tan is their ratio, so it's positive when they have the same sign.
+SOFIA: Or just think about coordinates. Left of the y axis, x is negative, so cosine is negative. Below the x axis, y is negative, so sine is negative. Tan is their ratio, so it's positive when they have the same sign.
 
-JONAH: Let's talk mistakes. Number one, the plus or minus. When you take a square root, you get two options. The question always gives you an interval for a reason.
+LUCAS: Let's talk mistakes. Number one, the plus or minus. When you take a square root, you get two options. The question always gives you an interval for a reason.
 
-MAYA: Number two, people write things like sine squared plus cosine squared equals one, then try to "solve" it like an equation. It's not an equation. It's true for every theta. That's what identity means.
+SOFIA: Number two, people write things like sine squared plus cosine squared equals one, then try to "solve" it like an equation. It's not an equation. It's true for every theta. That's what identity means.
 
-JONAH: And number three, rearranging badly. If you need sine squared, it's one minus cosine squared. Not cosine squared minus one. That one would be negative or zero, which a square can't be unless it's zero.
+LUCAS: And number three, rearranging badly. If you need sine squared, it's one minus cosine squared. Not cosine squared minus one. That one would be negative or zero, which a square can't be unless it's zero.
 
-MAYA: The identity also gets used to tidy up expressions. Say you see one minus cosine squared x in the middle of an algebra mess. Replace it with sine squared x straight away. Or if you see an equation with both sine squared and cosine, swap the sine squared for one minus cosine squared and you get a quadratic in cosine. We'll do that in the trig equations playlist.
+SOFIA: The identity also gets used to tidy up expressions. Say you see one minus cosine squared x in the middle of an algebra mess. Replace it with sine squared x straight away. Or if you see an equation with both sine squared and cosine, swap the sine squared for one minus cosine squared and you get a quadratic in cosine. We'll do that in the trig equations playlist.
 
-JONAH: Exam tip. On paper one, these "find the exact value" questions are usually three or four marks. Show the identity line, show the plus or minus, and then write a short reason for your sign, like "since theta is obtuse, cosine is negative". That reason can be the difference between full marks and losing one.
+LUCAS: Exam tip. On paper one, these "find the exact value" questions are usually three or four marks. Show the identity line, show the plus or minus, and then write a short reason for your sign, like "since theta is obtuse, cosine is negative". That reason can be the difference between full marks and losing one.
 
-MAYA: Quick recap. Sine squared plus cosine squared equals one is Pythagoras on the unit circle. Tan equals sine over cosine. To find one ratio from another, use the identity, take the square root, then use the quadrant to choose the sign.
+SOFIA: Quick recap. Sine squared plus cosine squared equals one is Pythagoras on the unit circle. Tan equals sine over cosine. To find one ratio from another, use the identity, take the square root, then use the quadrant to choose the sign.
 
-JONAH: Next episode, we double the angle and see what happens.
+LUCAS: Next episode, we double the angle and see what happens.
 
-MAYA: See you there.
+SOFIA: See you there.

@@ -1,63 +1,63 @@
-JONAH: Welcome back to the projectiles playlist. I'm Jonah.
+LUCAS: Welcome back to the projectiles playlist. I'm Lucas.
 
-MAYA: And I'm Maya. Last time we said horizontal and vertical motions are independent. Today we tackle the obvious follow-up question. What if the ball isn't launched horizontally? What if it's kicked at an angle?
+SOFIA: And I'm Sofia. Last time we said horizontal and vertical motions are independent. Today we tackle the obvious follow-up question. What if the ball isn't launched horizontally? What if it's kicked at an angle?
 
-JONAH: Then the launch velocity is pointing diagonally, and we need to split it into a horizontal part and a vertical part.
+LUCAS: Then the launch velocity is pointing diagonally, and we need to split it into a horizontal part and a vertical part.
 
-MAYA: This is called resolving the velocity into components. And I want to start with a picture rather than a formula.
+SOFIA: This is called resolving the velocity into components. And I want to start with a picture rather than a formula.
 
-JONAH: Go for it.
+LUCAS: Go for it.
 
-MAYA: Imagine a torch shining straight down from above onto a football as it flies. The shadow on the ground moves in a straight line at a steady speed. That shadow's motion is the horizontal component. Now imagine a second torch shining sideways, from far to the side, casting a shadow onto a tall wall. That shadow just goes up and then down, like a ball thrown vertically. That's the vertical component.
+SOFIA: Imagine a torch shining straight down from above onto a football as it flies. The shadow on the ground moves in a straight line at a steady speed. That shadow's motion is the horizontal component. Now imagine a second torch shining sideways, from far to the side, casting a shadow onto a tall wall. That shadow just goes up and then down, like a ball thrown vertically. That's the vertical component.
 
-JONAH: So the real ball is the combination of those two shadows.
+LUCAS: So the real ball is the combination of those two shadows.
 
-MAYA: Exactly. And the components come from a right-angled triangle. Draw the launch velocity as an arrow of length u, at an angle theta above the horizontal. The horizontal side of the triangle is u cos theta. The vertical side is u sin theta.
+SOFIA: Exactly. And the components come from a right-angled triangle. Draw the launch velocity as an arrow of length u, at an angle theta above the horizontal. The horizontal side of the triangle is u cos theta. The vertical side is u sin theta.
 
-JONAH: A memory trick people use: cos goes with the side that touches the angle, the adjacent side. The horizontal side touches the angle at the base, so horizontal gets cos.
+LUCAS: A memory trick people use: cos goes with the side that touches the angle, the adjacent side. The horizontal side touches the angle at the base, so horizontal gets cos.
 
-MAYA: That works as long as theta is measured from the horizontal. If a question gives you the angle from the vertical, it swaps around. So always look at where the angle is drawn.
+SOFIA: That works as long as theta is measured from the horizontal. If a question gives you the angle from the vertical, it swaps around. So always look at where the angle is drawn.
 
-JONAH: Let's put numbers on it. A footballer kicks a ball at eighteen metres per second at thirty five degrees above the horizontal.
+LUCAS: Let's put numbers on it. A footballer kicks a ball at eighteen metres per second at thirty five degrees above the horizontal.
 
-MAYA: Horizontal component: eighteen times cos thirty five. Cos thirty five is about zero point eight one nine, so that's about fourteen point seven metres per second.
+SOFIA: Horizontal component: eighteen times cos thirty five. Cos thirty five is about zero point eight one nine, so that's about fourteen point seven metres per second.
 
-JONAH: Vertical component: eighteen times sin thirty five. Sin thirty five is about zero point five seven four, so about ten point three metres per second.
+LUCAS: Vertical component: eighteen times sin thirty five. Sin thirty five is about zero point five seven four, so about ten point three metres per second.
 
-MAYA: Quick sanity check: square them, add, and take the square root, and you get back to about eighteen. Good.
+SOFIA: Quick sanity check: square them, add, and take the square root, and you get back to about eighteen. Good.
 
-JONAH: Now the horizontal component, fourteen point seven metres per second, stays the same for the whole flight. The vertical component starts at ten point three upward and decreases by nine point eight one metres per second every second.
+LUCAS: Now the horizontal component, fourteen point seven metres per second, stays the same for the whole flight. The vertical component starts at ten point three upward and decreases by nine point eight one metres per second every second.
 
-MAYA: So after one second, the vertical velocity is ten point three minus nine point eight one, which is about zero point five metres per second, still just going up. After about one point zero five seconds it's zero. That's the top of the flight.
+SOFIA: So after one second, the vertical velocity is ten point three minus nine point eight one, which is about zero point five metres per second, still just going up. After about one point zero five seconds it's zero. That's the top of the flight.
 
-JONAH: And then it goes negative, which with up as positive means the ball is coming down.
+LUCAS: And then it goes negative, which with up as positive means the ball is coming down.
 
-MAYA: Now here's the reverse skill, which exam questions love. At some moment during the flight, they ask for the velocity of the ball. Not the speed, the velocity. So you need a magnitude and a direction.
+SOFIA: Now here's the reverse skill, which exam questions love. At some moment during the flight, they ask for the velocity of the ball. Not the speed, the velocity. So you need a magnitude and a direction.
 
-JONAH: Let's say at one point five seconds after the kick.
+LUCAS: Let's say at one point five seconds after the kick.
 
-MAYA: Horizontal velocity is still fourteen point seven. Vertical velocity is ten point three minus nine point eight one times one point five, which is ten point three minus fourteen point seven, giving minus four point four metres per second. So it's moving downward at four point four.
+SOFIA: Horizontal velocity is still fourteen point seven. Vertical velocity is ten point three minus nine point eight one times one point five, which is ten point three minus fourteen point seven, giving minus four point four metres per second. So it's moving downward at four point four.
 
-JONAH: To combine them, Pythagoras. Fourteen point seven squared plus four point four squared is about two hundred and seventeen plus nineteen, about two hundred and thirty six. Square root gives about fifteen point four metres per second.
+LUCAS: To combine them, Pythagoras. Fourteen point seven squared plus four point four squared is about two hundred and seventeen plus nineteen, about two hundred and thirty six. Square root gives about fifteen point four metres per second.
 
-MAYA: And the direction comes from tan. The angle below the horizontal is the inverse tan of four point four over fourteen point seven, which is about seventeen degrees below the horizontal.
+SOFIA: And the direction comes from tan. The angle below the horizontal is the inverse tan of four point four over fourteen point seven, which is about seventeen degrees below the horizontal.
 
-JONAH: And you must say "below the horizontal". An angle on its own isn't a direction.
+LUCAS: And you must say "below the horizontal". An angle on its own isn't a direction.
 
-MAYA: And notice the speed, fifteen point four, is less than the launch speed of eighteen, because the ball is still higher than where it started. Some kinetic energy is stored as gravitational potential energy.
+SOFIA: And notice the speed, fifteen point four, is less than the launch speed of eighteen, because the ball is still higher than where it started. Some kinetic energy is stored as gravitational potential energy.
 
-JONAH: Let's do misconceptions.
+LUCAS: Let's do misconceptions.
 
-MAYA: Number one: using the full launch speed in the vertical equations. The vertical motion only knows about u sin theta. If you put eighteen into a vertical SUVAT equation, everything after that is wrong.
+SOFIA: Number one: using the full launch speed in the vertical equations. The vertical motion only knows about u sin theta. If you put eighteen into a vertical SUVAT equation, everything after that is wrong.
 
-JONAH: Number two: thinking the horizontal component shrinks as the ball rises. It doesn't. Without air resistance, the horizontal velocity is constant, full stop.
+LUCAS: Number two: thinking the horizontal component shrinks as the ball rises. It doesn't. Without air resistance, the horizontal velocity is constant, full stop.
 
-MAYA: Number three: mixing up degrees and radians on the calculator. If sin thirty five comes out as about minus zero point four three, your calculator is in radians.
+SOFIA: Number three: mixing up degrees and radians on the calculator. If sin thirty five comes out as about minus zero point four three, your calculator is in radians.
 
-JONAH: Exam tip. Write the components down explicitly as the first line of your working, with labels. Something like "u x equals eighteen cos thirty five equals fourteen point seven metres per second". Examiners often award a mark just for correct components, even if a later step goes wrong.
+LUCAS: Exam tip. Write the components down explicitly as the first line of your working, with labels. Something like "u x equals eighteen cos thirty five equals fourteen point seven metres per second". Examiners often award a mark just for correct components, even if a later step goes wrong.
 
-MAYA: And keep an extra significant figure in intermediate values. Round only the final answer, usually to two or three significant figures, matching the data.
+SOFIA: And keep an extra significant figure in intermediate values. Round only the final answer, usually to two or three significant figures, matching the data.
 
-JONAH: Recap. Resolve the launch velocity into u cos theta horizontally and u sin theta vertically. The horizontal part never changes. The vertical part changes by g every second. To get a velocity back, combine the components with Pythagoras for the size and inverse tan for the angle.
+LUCAS: Recap. Resolve the launch velocity into u cos theta horizontally and u sin theta vertically. The horizontal part never changes. The vertical part changes by g every second. To get a velocity back, combine the components with Pythagoras for the size and inverse tan for the angle.
 
-MAYA: Next time, we go over the edge of a cliff. See you there.
+SOFIA: Next time, we go over the edge of a cliff. See you there.

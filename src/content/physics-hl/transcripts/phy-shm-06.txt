@@ -1,77 +1,77 @@
-MAYA: Welcome to the final episode of our simple harmonic motion playlist. This one's the exam clinic.
+SOFIA: Welcome to the final episode of our simple harmonic motion playlist. This one's the exam clinic.
 
-JONAH: We're going to go through the traps examiners love, how to sketch the graphs without losing marks, and how to use the data booklet efficiently.
+LUCAS: We're going to go through the traps examiners love, how to sketch the graphs without losing marks, and how to use the data booklet efficiently.
 
-MAYA: Let's start with definitions, because they're free marks if you get the wording right. If you're asked to state what is meant by simple harmonic motion, you need: acceleration, or restoring force, is proportional to displacement from the equilibrium position, and is directed towards the equilibrium position. Or opposite to the displacement.
+SOFIA: Let's start with definitions, because they're free marks if you get the wording right. If you're asked to state what is meant by simple harmonic motion, you need: acceleration, or restoring force, is proportional to displacement from the equilibrium position, and is directed towards the equilibrium position. Or opposite to the displacement.
 
-JONAH: The two most common ways people drop a mark: forgetting "from equilibrium", and forgetting the direction part.
+LUCAS: The two most common ways people drop a mark: forgetting "from equilibrium", and forgetting the direction part.
 
-MAYA: And don't say "proportional to distance". Displacement, please. It's a vector, and the direction matters here.
+SOFIA: And don't say "proportional to distance". Displacement, please. It's a vector, and the direction matters here.
 
-JONAH: Trap number one. The relationship between graphs. A question shows a displacement-time graph and asks which graph shows velocity, or acceleration, against time.
+LUCAS: Trap number one. The relationship between graphs. A question shows a displacement-time graph and asks which graph shows velocity, or acceleration, against time.
 
-MAYA: The rule: velocity is the gradient of displacement. So velocity is zero wherever the displacement graph is at a peak or trough, and largest wherever displacement crosses zero.
+SOFIA: The rule: velocity is the gradient of displacement. So velocity is zero wherever the displacement graph is at a peak or trough, and largest wherever displacement crosses zero.
 
-JONAH: And acceleration is just the negative of displacement, scaled. So it's an upside-down copy of the displacement graph. If displacement starts at a maximum, acceleration starts at a negative maximum.
+LUCAS: And acceleration is just the negative of displacement, scaled. So it's an upside-down copy of the displacement graph. If displacement starts at a maximum, acceleration starts at a negative maximum.
 
-MAYA: Practical trick: draw a vertical line through any peak of the displacement graph and check the other graphs there. Velocity zero, acceleration at the opposite extreme. Instant check.
+SOFIA: Practical trick: draw a vertical line through any peak of the displacement graph and check the other graphs there. Velocity zero, acceleration at the opposite extreme. Instant check.
 
-JONAH: Trap number two. Energy graphs. Kinetic and potential energy against time have double the frequency, half the period, of the displacement. And they never go below zero.
+LUCAS: Trap number two. Energy graphs. Kinetic and potential energy against time have double the frequency, half the period, of the displacement. And they never go below zero.
 
-MAYA: A really common wrong sketch is drawing kinetic energy against time as a full sine wave dipping below the axis. That's an automatic lost mark.
+SOFIA: A really common wrong sketch is drawing kinetic energy against time as a full sine wave dipping below the axis. That's an automatic lost mark.
 
-JONAH: Trap number three. Pendulum period with mass. Multiple choice loves giving you options that change the mass. If they double the mass of a pendulum bob, the period is unchanged.
+LUCAS: Trap number three. Pendulum period with mass. Multiple choice loves giving you options that change the mass. If they double the mass of a pendulum bob, the period is unchanged.
 
-MAYA: But for a spring, doubling the mass multiplies the period by root two, about one point four one. Know which system you're in.
+SOFIA: But for a spring, doubling the mass multiplies the period by root two, about one point four one. Know which system you're in.
 
-JONAH: Trap four. Changing amplitude. If you double the amplitude of an SHM oscillator, what happens?
+LUCAS: Trap four. Changing amplitude. If you double the amplitude of an SHM oscillator, what happens?
 
-MAYA: Period: unchanged. Maximum speed: doubles. Maximum acceleration: doubles. Total energy: quadruples, because it depends on amplitude squared.
+SOFIA: Period: unchanged. Maximum speed: doubles. Maximum acceleration: doubles. Total energy: quadruples, because it depends on amplitude squared.
 
-JONAH: That last one is very commonly tested. Energy goes with amplitude squared.
+LUCAS: That last one is very commonly tested. Energy goes with amplitude squared.
 
-MAYA: Trap five. The small-angle approximation for pendulums. If a question mentions a large amplitude, say thirty or forty degrees, be ready to say that the period formula is only valid for small angles, so the motion is only approximately simple harmonic.
+SOFIA: Trap five. The small-angle approximation for pendulums. If a question mentions a large amplitude, say thirty or forty degrees, be ready to say that the period formula is only valid for small angles, so the motion is only approximately simple harmonic.
 
-JONAH: Trap six. Units of omega. It's radians per second, or just per second. Not hertz. Hertz is for f.
+LUCAS: Trap six. Units of omega. It's radians per second, or just per second. Not hertz. Hertz is for f.
 
-MAYA: Now, data booklet strategy. In the SHM section, you'll find a equals minus omega squared x, T equals two pi over omega, T equals two pi root m over k, and T equals two pi root l over g. The relation omega equals two pi f, and T equals one over f, are there too.
+SOFIA: Now, data booklet strategy. In the SHM section, you'll find a equals minus omega squared x, T equals two pi over omega, T equals two pi root m over k, and T equals two pi root l over g. The relation omega equals two pi f, and T equals one over f, are there too.
 
-JONAH: What's not given explicitly as a ready-made formula at SL is "maximum speed". So you either get it from energy, one half k amplitude squared equals one half m v squared, or from the circular motion picture, where the maximum speed is omega times the amplitude.
+LUCAS: What's not given explicitly as a ready-made formula at SL is "maximum speed". So you either get it from energy, one half k amplitude squared equals one half m v squared, or from the circular motion picture, where the maximum speed is omega times the amplitude.
 
-MAYA: Let's do a rapid-fire round. I'll give a scenario, Jonah, you give the answer.
+SOFIA: Let's do a rapid-fire round. I'll give a scenario, Lucas, you give the answer.
 
-JONAH: Go.
+LUCAS: Go.
 
-MAYA: A pendulum of length zero point two five metres. Period on Earth?
+SOFIA: A pendulum of length zero point two five metres. Period on Earth?
 
-JONAH: Two pi root of zero point two five over nine point eight one. Root of about zero point zero two five five is about zero point one six. Times two pi, about one point zero seconds.
+LUCAS: Two pi root of zero point two five over nine point eight one. Root of about zero point zero two five five is about zero point one six. Times two pi, about one point zero seconds.
 
-MAYA: Spring, mass quadrupled. Period?
+SOFIA: Spring, mass quadrupled. Period?
 
-JONAH: Doubles. Root four is two.
+LUCAS: Doubles. Root four is two.
 
-MAYA: Oscillator with period two seconds. Period of the kinetic energy variation?
+SOFIA: Oscillator with period two seconds. Period of the kinetic energy variation?
 
-JONAH: One second.
+LUCAS: One second.
 
-MAYA: Displacement plus three centimetres, omega squared one hundred per second squared. Acceleration?
+SOFIA: Displacement plus three centimetres, omega squared one hundred per second squared. Acceleration?
 
-JONAH: Minus one hundred times zero point zero three, minus three metres per second squared. Directed towards equilibrium.
+LUCAS: Minus one hundred times zero point zero three, minus three metres per second squared. Directed towards equilibrium.
 
-MAYA: Perfect. Now some advice on the longer questions. Data-based questions often give you a table of pendulum lengths and periods, and ask you to determine g.
+SOFIA: Perfect. Now some advice on the longer questions. Data-based questions often give you a table of pendulum lengths and periods, and ask you to determine g.
 
-JONAH: Linearise! Plot T squared against l, draw a best-fit line, and find the gradient using a large triangle. Then g equals four pi squared over the gradient.
+LUCAS: Linearise! Plot T squared against l, draw a best-fit line, and find the gradient using a large triangle. Then g equals four pi squared over the gradient.
 
-MAYA: And for uncertainties, if the gradient has a fractional uncertainty of, say, two percent, then g also has a fractional uncertainty of two percent, because g is just a constant divided by the gradient.
+SOFIA: And for uncertainties, if the gradient has a fractional uncertainty of, say, two percent, then g also has a fractional uncertainty of two percent, because g is just a constant divided by the gradient.
 
-JONAH: Also, explain why you time many oscillations. Because the human reaction time uncertainty is roughly the same whether you time one swing or twenty, so the fractional uncertainty in the period is much smaller when you time twenty and divide.
+LUCAS: Also, explain why you time many oscillations. Because the human reaction time uncertainty is roughly the same whether you time one swing or twenty, so the fractional uncertainty in the period is much smaller when you time twenty and divide.
 
-MAYA: Significant figures. Match the data. If lengths are given to two significant figures, don't give g to six.
+SOFIA: Significant figures. Match the data. If lengths are given to two significant figures, don't give g to six.
 
-JONAH: Last thing. Command terms. "State" means a short answer, no working needed. "Show that" means every step must be visible, and you should end up one significant figure beyond the given value. "Explain" needs a reason, usually linking force to displacement. And "Determine" means you need to get a numerical answer with working.
+LUCAS: Last thing. Command terms. "State" means a short answer, no working needed. "Show that" means every step must be visible, and you should end up one significant figure beyond the given value. "Explain" needs a reason, usually linking force to displacement. And "Determine" means you need to get a numerical answer with working.
 
-MAYA: Final recap of the whole playlist. SHM means acceleration proportional to displacement and opposite in direction. a equals minus omega squared x. Omega equals two pi f. Springs: T equals two pi root m over k. Pendulums: T equals two pi root l over g, for small angles. Energy sloshes between kinetic and potential with a constant total, and energy scales with amplitude squared.
+SOFIA: Final recap of the whole playlist. SHM means acceleration proportional to displacement and opposite in direction. a equals minus omega squared x. Omega equals two pi f. Springs: T equals two pi root m over k. Pendulums: T equals two pi root l over g, for small angles. Energy sloshes between kinetic and potential with a constant total, and energy scales with amplitude squared.
 
-JONAH: If you can explain all of that out loud to a friend, you're in great shape for SHM questions.
+LUCAS: If you can explain all of that out loud to a friend, you're in great shape for SHM questions.
 
-MAYA: Thanks for listening, and go try the question bank attached to this playlist.
+SOFIA: Thanks for listening, and go try the question bank attached to this playlist.

@@ -1,51 +1,51 @@
-MAYA: A candle, a car engine, a sparkler, a gas hob. Different as they look, they're all doing the same chemistry. Combustion.
+SOFIA: A candle, a car engine, a sparkler, a gas hob. Different as they look, they're all doing the same chemistry. Combustion.
 
-JONAH: Combustion is simply a substance reacting with oxygen, usually releasing a lot of energy as heat and light. And it's always exothermic, which is why we use it to cook, to heat homes and to move cars.
+LUCAS: Combustion is simply a substance reacting with oxygen, usually releasing a lot of energy as heat and light. And it's always exothermic, which is why we use it to cook, to heat homes and to move cars.
 
-MAYA: The syllabus groups combustion into three families. Reactive metals, non-metals, and organic compounds. Let's take them one at a time.
+SOFIA: The syllabus groups combustion into three families. Reactive metals, non-metals, and organic compounds. Let's take them one at a time.
 
-JONAH: Metals first. Picture magnesium ribbon in a Bunsen flame. That blinding white light. Magnesium plus oxygen gives magnesium oxide. Two M g plus O two goes to two M g O.
+LUCAS: Metals first. Picture magnesium ribbon in a Bunsen flame. That blinding white light. Magnesium plus oxygen gives magnesium oxide. Two M g plus O two goes to two M g O.
 
-MAYA: And the product is a metal oxide, which is basic. If you add it to water with universal indicator, it turns blue or purple. Same pattern for sodium, calcium, iron wool. Metal plus oxygen gives a basic oxide.
+SOFIA: And the product is a metal oxide, which is basic. If you add it to water with universal indicator, it turns blue or purple. Same pattern for sodium, calcium, iron wool. Metal plus oxygen gives a basic oxide.
 
-JONAH: Non-metals next. Sulfur burns with a lovely blue flame to make sulfur dioxide. S plus O two goes to S O two. Carbon burns to carbon dioxide. Phosphorus burns to phosphorus oxides.
+LUCAS: Non-metals next. Sulfur burns with a lovely blue flame to make sulfur dioxide. S plus O two goes to S O two. Carbon burns to carbon dioxide. Phosphorus burns to phosphorus oxides.
 
-MAYA: And non-metal oxides tend to be acidic. That's why sulfur dioxide from burning coal or high-sulfur fuels is a problem, because it dissolves in rain to make it acidic.
+SOFIA: And non-metal oxides tend to be acidic. That's why sulfur dioxide from burning coal or high-sulfur fuels is a problem, because it dissolves in rain to make it acidic.
 
-JONAH: And the third family, the one that runs most of the world: organic compounds. Hydrocarbons like methane and octane, and also alcohols like ethanol. With plenty of oxygen, they all give the same two products: carbon dioxide and water.
+LUCAS: And the third family, the one that runs most of the world: organic compounds. Hydrocarbons like methane and octane, and also alcohols like ethanol. With plenty of oxygen, they all give the same two products: carbon dioxide and water.
 
-MAYA: Which is a nice shortcut. Complete combustion of any compound made of carbon, hydrogen and maybe oxygen gives C O two and H two O. You never need to guess the products. The only challenge is balancing.
+SOFIA: Which is a nice shortcut. Complete combustion of any compound made of carbon, hydrogen and maybe oxygen gives C O two and H two O. You never need to guess the products. The only challenge is balancing.
 
-JONAH: So let's balance one together, because there's a reliable method. Let's do butane, C four H ten.
+LUCAS: So let's balance one together, because there's a reliable method. Let's do butane, C four H ten.
 
-MAYA: Step one: balance carbon. Four carbons on the left, so four C O two on the right.
+SOFIA: Step one: balance carbon. Four carbons on the left, so four C O two on the right.
 
-JONAH: Step two: balance hydrogen. Ten hydrogens on the left. Each water has two, so we need five H two O.
+LUCAS: Step two: balance hydrogen. Ten hydrogens on the left. Each water has two, so we need five H two O.
 
-MAYA: Step three: count oxygens on the right. Four C O two gives eight oxygen atoms. Five waters give five. Total thirteen oxygen atoms.
+SOFIA: Step three: count oxygens on the right. Four C O two gives eight oxygen atoms. Five waters give five. Total thirteen oxygen atoms.
 
-JONAH: And oxygen comes in pairs as O two, so we need thirteen over two, six and a half O two.
+LUCAS: And oxygen comes in pairs as O two, so we need thirteen over two, six and a half O two.
 
-MAYA: Six and a half is fine chemically, but if the question wants whole numbers, double everything. Two C four H ten plus thirteen O two goes to eight C O two plus ten H two O.
+SOFIA: Six and a half is fine chemically, but if the question wants whole numbers, double everything. Two C four H ten plus thirteen O two goes to eight C O two plus ten H two O.
 
-JONAH: Carbon, then hydrogen, then oxygen last. Oxygen last, because it appears on its own as O two, so it's easy to adjust at the end.
+LUCAS: Carbon, then hydrogen, then oxygen last. Oxygen last, because it appears on its own as O two, so it's easy to adjust at the end.
 
-MAYA: And if the fuel itself contains oxygen, like ethanol, C two H five O H, remember to subtract that oxygen. Ethanol gives two C O two and three H two O. That's four plus three, seven oxygen atoms on the right. One already comes from the ethanol, so six from oxygen gas. Three O two.
+SOFIA: And if the fuel itself contains oxygen, like ethanol, C two H five O H, remember to subtract that oxygen. Ethanol gives two C O two and three H two O. That's four plus three, seven oxygen atoms on the right. One already comes from the ethanol, so six from oxygen gas. Three O two.
 
-JONAH: Let's talk about why combustion releases so much energy. Think back to bond enthalpies. In C O two and water, the bonds are very strong. C double bond O and O–H. Forming those releases more energy than it costs to break the C–H, C–C and O double bond O bonds in the reactants.
+LUCAS: Let's talk about why combustion releases so much energy. Think back to bond enthalpies. In C O two and water, the bonds are very strong. C double bond O and O–H. Forming those releases more energy than it costs to break the C–H, C–C and O double bond O bonds in the reactants.
 
-MAYA: Which is why, per mole, a big hydrocarbon like octane releases far more energy than methane. More bonds to break, but many more strong bonds formed.
+SOFIA: Which is why, per mole, a big hydrocarbon like octane releases far more energy than methane. More bonds to break, but many more strong bonds formed.
 
-JONAH: Misconception time. First: "combustion is just burning, so it's not a chemical reaction". It's absolutely a chemical reaction. New substances form, bonds break and form.
+LUCAS: Misconception time. First: "combustion is just burning, so it's not a chemical reaction". It's absolutely a chemical reaction. New substances form, bonds break and form.
 
-MAYA: Second: forgetting that the water from combustion is often written as a liquid for standard enthalpies of combustion, because the standard state of water at twenty-five degrees is liquid. In a hot engine it leaves as steam, but in the data booklet value it's liquid.
+SOFIA: Second: forgetting that the water from combustion is often written as a liquid for standard enthalpies of combustion, because the standard state of water at twenty-five degrees is liquid. In a hot engine it leaves as steam, but in the data booklet value it's liquid.
 
-JONAH: Third: thinking all oxides are the same. Metal oxides are basic, non-metal oxides are usually acidic. Examiners love asking you to predict the pH of an oxide in water.
+LUCAS: Third: thinking all oxides are the same. Metal oxides are basic, non-metal oxides are usually acidic. Examiners love asking you to predict the pH of an oxide in water.
 
-MAYA: Exam tip. When you write combustion equations, always include state symbols if the question involves enthalpy. And check your balancing by counting each element on both sides. Takes ten seconds, saves a mark.
+SOFIA: Exam tip. When you write combustion equations, always include state symbols if the question involves enthalpy. And check your balancing by counting each element on both sides. Takes ten seconds, saves a mark.
 
-JONAH: Another tip: if you're asked to "outline" why a fuel is useful, mention that combustion is highly exothermic, that the products are gases which carry energy away, and that the fuel is easy to store and transport. Link to the chemistry, not just to everyday life.
+LUCAS: Another tip: if you're asked to "outline" why a fuel is useful, mention that combustion is highly exothermic, that the products are gases which carry energy away, and that the fuel is easy to store and transport. Link to the chemistry, not just to everyday life.
 
-MAYA: Quick recap. Combustion is reaction with oxygen, and it's exothermic. Metals give basic oxides. Non-metals give acidic oxides. Organic compounds in excess oxygen give carbon dioxide and water. Balance carbon, then hydrogen, then oxygen last.
+SOFIA: Quick recap. Combustion is reaction with oxygen, and it's exothermic. Metals give basic oxides. Non-metals give acidic oxides. Organic compounds in excess oxygen give carbon dioxide and water. Balance carbon, then hydrogen, then oxygen last.
 
-JONAH: Next episode, we starve the flame of oxygen and find out where soot and carbon monoxide come from. See you there.
+LUCAS: Next episode, we starve the flame of oxygen and find out where soot and carbon monoxide come from. See you there.

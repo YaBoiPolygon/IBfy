@@ -1,67 +1,67 @@
-JONAH: Welcome to the final episode of the complex numbers playlist. I'm Jonah.
+LUCAS: Welcome to the final episode of the complex numbers playlist. I'm Lucas.
 
-MAYA: And I'm Maya. Today: exam strategy. We'll go through the common question types, how to check your work, and then talk through a full question together.
+SOFIA: And I'm Sofia. Today: exam strategy. We'll go through the common question types, how to check your work, and then talk through a full question together.
 
-JONAH: Let's start with a map of what can come up for complex numbers in Cartesian form. I'd say there are five main question types.
+LUCAS: Let's start with a map of what can come up for complex numbers in Cartesian form. I'd say there are five main question types.
 
-MAYA: Type one: arithmetic. Simplify a product or a quotient into the form a plus b i. The skills are expanding, using i squared equals negative one, and multiplying by the conjugate.
+SOFIA: Type one: arithmetic. Simplify a product or a quotient into the form a plus b i. The skills are expanding, using i squared equals negative one, and multiplying by the conjugate.
 
-JONAH: Type two: modulus and argument. Find them for a given number, usually with a quadrant trap.
+LUCAS: Type two: modulus and argument. Find them for a given number, usually with a quadrant trap.
 
-MAYA: Type three: solve an equation involving z and z star, by writing z as x plus i y and equating real and imaginary parts.
+SOFIA: Type three: solve an equation involving z and z star, by writing z as x plus i y and equating real and imaginary parts.
 
-JONAH: Type four: square roots of a complex number, again by equating parts.
+LUCAS: Type four: square roots of a complex number, again by equating parts.
 
-MAYA: And type five: quadratics with complex roots, or finding unknown real coefficients given a complex root.
+SOFIA: And type five: quadratics with complex roots, or finding unknown real coefficients given a complex root.
 
-JONAH: And very often, a single question mixes several of these. So let's do a mixed one together. Here it is.
+LUCAS: And very often, a single question mixes several of these. So let's do a mixed one together. Here it is.
 
-MAYA: Let z equal four plus k i, over two plus i, where k is real. Part a: find the value of k for which z is real. Part b: find the value of k for which z is purely imaginary. Part c: for that value of k, find the modulus and argument of z.
+SOFIA: Let z equal four plus k i, over two plus i, where k is real. Part a: find the value of k for which z is real. Part b: find the value of k for which z is purely imaginary. Part c: for that value of k, find the modulus and argument of z.
 
-JONAH: Okay, my first move: get z into the form a plus b i, in terms of k. Multiply top and bottom by the conjugate of the bottom, two minus i.
+LUCAS: Okay, my first move: get z into the form a plus b i, in terms of k. Multiply top and bottom by the conjugate of the bottom, two minus i.
 
-MAYA: Bottom: two plus i times two minus i is four plus one, which is five.
+SOFIA: Bottom: two plus i times two minus i is four plus one, which is five.
 
-JONAH: Top: four plus k i times two minus i. Four times two is eight. Four times negative i is negative four i. k i times two is two k i. k i times negative i is negative k i squared, which is plus k.
+LUCAS: Top: four plus k i times two minus i. Four times two is eight. Four times negative i is negative four i. k i times two is two k i. k i times negative i is negative k i squared, which is plus k.
 
-MAYA: Group: the real part is eight plus k. The imaginary part is two k minus four.
+SOFIA: Group: the real part is eight plus k. The imaginary part is two k minus four.
 
-JONAH: So z equals eight plus k, over five, plus two k minus four, over five, times i.
+LUCAS: So z equals eight plus k, over five, plus two k minus four, over five, times i.
 
-MAYA: Part a. z is real when the imaginary part is zero. So two k minus four equals zero, k equals two. And then z is ten over five, which is two. Lovely and clean.
+SOFIA: Part a. z is real when the imaginary part is zero. So two k minus four equals zero, k equals two. And then z is ten over five, which is two. Lovely and clean.
 
-JONAH: Part b. Purely imaginary means the real part is zero. Eight plus k equals zero, so k equals negative eight.
+LUCAS: Part b. Purely imaginary means the real part is zero. Eight plus k equals zero, so k equals negative eight.
 
-MAYA: Then the imaginary part is two times negative eight minus four, which is negative twenty, over five, which is negative four. So z equals negative four i.
+SOFIA: Then the imaginary part is two times negative eight minus four, which is negative twenty, over five, which is negative four. So z equals negative four i.
 
-JONAH: Let me check that directly. Four minus eight i over two plus i. Is that negative four i? Negative four i times two plus i is negative eight i minus four i squared, which is negative eight i plus four. Yes! Four minus eight i. Confirmed.
+LUCAS: Let me check that directly. Four minus eight i over two plus i. Is that negative four i? Negative four i times two plus i is negative eight i minus four i squared, which is negative eight i plus four. Yes! Four minus eight i. Confirmed.
 
-MAYA: Part c. z is negative four i. On the Argand diagram, that's four units straight down the imaginary axis.
+SOFIA: Part c. z is negative four i. On the Argand diagram, that's four units straight down the imaginary axis.
 
-JONAH: The modulus is four. And the argument: pointing straight down is a quarter turn clockwise, so negative pi over two.
+LUCAS: The modulus is four. And the argument: pointing straight down is a quarter turn clockwise, so negative pi over two.
 
-MAYA: Now let's talk about the checks you should do on every complex numbers question.
+SOFIA: Now let's talk about the checks you should do on every complex numbers question.
 
-JONAH: Check one: substitute your answer back in. For equations in z and z star, plug your z in and see if it works. It's quick and catches nearly every error.
+LUCAS: Check one: substitute your answer back in. For equations in z and z star, plug your z in and see if it works. It's quick and catches nearly every error.
 
-MAYA: Check two: for arguments, sketch the point and make sure your angle points to the right quadrant.
+SOFIA: Check two: for arguments, sketch the point and make sure your angle points to the right quadrant.
 
-JONAH: Check three: for square roots, square your answer. And remember there are always two square roots, negatives of each other.
+LUCAS: Check three: for square roots, square your answer. And remember there are always two square roots, negatives of each other.
 
-MAYA: Check four: for quadratics with real coefficients, the complex roots must be conjugates. If yours aren't, something's gone wrong.
+SOFIA: Check four: for quadratics with real coefficients, the complex roots must be conjugates. If yours aren't, something's gone wrong.
 
-JONAH: Now, calculator strategy for paper two. Most GDCs have a complex mode where you can type i directly, and they'll compute products, quotients, moduli and arguments. Some even convert to polar form. That's perfect for checking, and for questions where the arithmetic is horrible.
+LUCAS: Now, calculator strategy for paper two. Most GDCs have a complex mode where you can type i directly, and they'll compute products, quotients, moduli and arguments. Some even convert to polar form. That's perfect for checking, and for questions where the arithmetic is horrible.
 
-MAYA: On paper one, everything must be by hand, and answers should be exact. So root two, not one point four one four. And pi over three, not one point zero five.
+SOFIA: On paper one, everything must be by hand, and answers should be exact. So root two, not one point four one four. And pi over three, not one point zero five.
 
-JONAH: Let's talk about notation and wording, which can cost marks unexpectedly.
+LUCAS: Let's talk about notation and wording, which can cost marks unexpectedly.
 
-MAYA: "Express in the form a plus b i, where a and b are real" means you must separate the real and imaginary parts. Seven plus seventeen i over thirteen should be written as seven thirteenths plus seventeen thirteenths i.
+SOFIA: "Express in the form a plus b i, where a and b are real" means you must separate the real and imaginary parts. Seven plus seventeen i over thirteen should be written as seven thirteenths plus seventeen thirteenths i.
 
-JONAH: "Purely imaginary" means real part zero. Some students think it means the imaginary part is nonzero, which is a different condition.
+LUCAS: "Purely imaginary" means real part zero. Some students think it means the imaginary part is nonzero, which is a different condition.
 
-MAYA: Final recap of the playlist. i squared is negative one, and powers of i cycle every four. Complex numbers in Cartesian form are a plus b i. Multiply by expanding, divide using the conjugate. The Argand diagram plots them as points, with modulus as distance and argument as angle. Equate real and imaginary parts to turn one complex equation into two real ones. And quadratics with real coefficients have complex roots in conjugate pairs.
+SOFIA: Final recap of the playlist. i squared is negative one, and powers of i cycle every four. Complex numbers in Cartesian form are a plus b i. Multiply by expanding, divide using the conjugate. The Argand diagram plots them as points, with modulus as distance and argument as angle. Equate real and imaginary parts to turn one complex equation into two real ones. And quadratics with real coefficients have complex roots in conjugate pairs.
 
-JONAH: Next playlist, we move into polar form and Euler's form, where multiplication becomes rotation and things get really beautiful.
+LUCAS: Next playlist, we move into polar form and Euler's form, where multiplication becomes rotation and things get really beautiful.
 
-MAYA: Thanks for listening. Now go and try the question bank.
+SOFIA: Thanks for listening. Now go and try the question bank.

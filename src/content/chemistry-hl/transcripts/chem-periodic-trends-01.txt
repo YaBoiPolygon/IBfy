@@ -1,59 +1,59 @@
-MAYA: Welcome to IBfy. I'm Maya.
+SOFIA: Welcome to IBfy. I'm Sofia.
 
-JONAH: And I'm Jonah. Today we're opening Structure Three with the most famous poster in any science classroom: the periodic table.
+LUCAS: And I'm Lucas. Today we're opening Structure Three with the most famous poster in any science classroom: the periodic table.
 
-MAYA: And I want to start with a confession. For years I thought the periodic table was just a list of elements arranged in a slightly awkward shape. Like someone ran out of wall space.
+SOFIA: And I want to start with a confession. For years I thought the periodic table was just a list of elements arranged in a slightly awkward shape. Like someone ran out of wall space.
 
-JONAH: The weird bit sticking out at the top, the gap in the middle, the two rows floating at the bottom.
+LUCAS: The weird bit sticking out at the top, the gap in the middle, the two rows floating at the bottom.
 
-MAYA: Exactly. But the shape is not random at all. The shape is the electron configuration, drawn as a map. Once you see that, you can read an element's whole personality just from where it sits.
+SOFIA: Exactly. But the shape is not random at all. The shape is the electron configuration, drawn as a map. Once you see that, you can read an element's whole personality just from where it sits.
 
-JONAH: So let's build the map. Rows first. The horizontal rows are called periods. And the period number tells you the highest main energy level that contains electrons.
+LUCAS: So let's build the map. Rows first. The horizontal rows are called periods. And the period number tells you the highest main energy level that contains electrons.
 
-MAYA: So sodium is in period three, because its outermost electron sits in the third energy level. Its configuration is one s two, two s two, two p six, three s one. Highest n is three, period three.
+SOFIA: So sodium is in period three, because its outermost electron sits in the third energy level. Its configuration is one s two, two s two, two p six, three s one. Highest n is three, period three.
 
-JONAH: And potassium starts period four because it's the first element to put an electron into the fourth level, the four s sublevel.
+LUCAS: And potassium starts period four because it's the first element to put an electron into the fourth level, the four s sublevel.
 
-MAYA: Now columns. The vertical columns are groups, numbered one to eighteen. Elements in the same group have the same number of electrons in their outer level, the valence electrons, arranged the same way.
+SOFIA: Now columns. The vertical columns are groups, numbered one to eighteen. Elements in the same group have the same number of electrons in their outer level, the valence electrons, arranged the same way.
 
-JONAH: Which is why they behave alike. Lithium, sodium, potassium all have a single s electron in their outer shell. They all lose it easily, they all form plus-one ions, they all fizz in water.
+LUCAS: Which is why they behave alike. Lithium, sodium, potassium all have a single s electron in their outer shell. They all lose it easily, they all form plus-one ions, they all fizz in water.
 
-MAYA: Here's a metaphor I like. Think of a block of flats. The floor number is the period, it tells you how high up the outer electrons live. The flat number along the corridor is the group, and flats in the same position on every floor have the same layout. Same layout, similar life.
+SOFIA: Here's a metaphor I like. Think of a block of flats. The floor number is the period, it tells you how high up the outer electrons live. The flat number along the corridor is the group, and flats in the same position on every floor have the same layout. Same layout, similar life.
 
-JONAH: Okay, now the bit that explains the weird shape: blocks.
+LUCAS: Okay, now the bit that explains the weird shape: blocks.
 
-MAYA: Right. The periodic table is divided into four blocks named after the sublevel where the last electron goes. The s block is the two columns on the left, groups one and two. An s sublevel holds two electrons, so the block is two columns wide.
+SOFIA: Right. The periodic table is divided into four blocks named after the sublevel where the last electron goes. The s block is the two columns on the left, groups one and two. An s sublevel holds two electrons, so the block is two columns wide.
 
-JONAH: The p block is groups thirteen to eighteen on the right. A p sublevel holds six electrons, so six columns.
+LUCAS: The p block is groups thirteen to eighteen on the right. A p sublevel holds six electrons, so six columns.
 
-MAYA: The d block is the middle section, groups three to twelve, ten columns wide, because d sublevels hold ten electrons. And the f block is those two floating rows, the lanthanoids and actinoids, fourteen columns because f sublevels hold fourteen electrons.
+SOFIA: The d block is the middle section, groups three to twelve, ten columns wide, because d sublevels hold ten electrons. And the f block is those two floating rows, the lanthanoids and actinoids, fourteen columns because f sublevels hold fourteen electrons.
 
-JONAH: So the width of each block literally equals the capacity of the sublevel. Two, six, ten, fourteen. That's the secret of the shape.
+LUCAS: So the width of each block literally equals the capacity of the sublevel. Two, six, ten, fourteen. That's the secret of the shape.
 
-MAYA: And the f block only floats at the bottom so the poster fits on a wall. If you slotted it in properly, the table would be absurdly wide.
+SOFIA: And the f block only floats at the bottom so the poster fits on a wall. If you slotted it in properly, the table would be absurdly wide.
 
-JONAH: Let's do a worked example, the kind you'd see in a paper one question. An element has configuration one s two, two s two, two p six, three s two, three p five. Where is it?
+LUCAS: Let's do a worked example, the kind you'd see in a paper one question. An element has configuration one s two, two s two, two p six, three s two, three p five. Where is it?
 
-MAYA: Step one, period. Highest main energy level occupied is three, so period three.
+SOFIA: Step one, period. Highest main energy level occupied is three, so period three.
 
-JONAH: Step two, block. The last electron went into a p sublevel, so p block.
+LUCAS: Step two, block. The last electron went into a p sublevel, so p block.
 
-MAYA: Step three, group. Count valence electrons, three s two plus three p five makes seven. For the p block, the group number is ten plus the valence electrons, so group seventeen. That's chlorine, a halogen.
+SOFIA: Step three, group. Count valence electrons, three s two plus three p five makes seven. For the p block, the group number is ten plus the valence electrons, so group seventeen. That's chlorine, a halogen.
 
-JONAH: And here's the misconception I want to kill right now. Students see three p five and say "group five". No. The p count alone isn't the group. You need the s electrons too, plus the ten from the d block columns that sit in between in the modern numbering.
+LUCAS: And here's the misconception I want to kill right now. Students see three p five and say "group five". No. The p count alone isn't the group. You need the s electrons too, plus the ten from the d block columns that sit in between in the modern numbering.
 
-MAYA: Another one: hydrogen. It's usually drawn above group one, because it has one s electron, but it isn't an alkali metal. It's a gas made of diatomic molecules. Its position reflects its configuration, not its chemistry.
+SOFIA: Another one: hydrogen. It's usually drawn above group one, because it has one s electron, but it isn't an alkali metal. It's a gas made of diatomic molecules. Its position reflects its configuration, not its chemistry.
 
-JONAH: And helium is the opposite case. Its configuration is one s two, which looks like group two, but it sits in group eighteen because it has a full outer shell and behaves like the noble gases.
+LUCAS: And helium is the opposite case. Its configuration is one s two, which looks like group two, but it sits in group eighteen because it has a full outer shell and behaves like the noble gases.
 
-MAYA: Great point. So now, why does any of this matter? Because once you know period and group, you can start predicting trends. Going down a group, you add a whole new energy level each step, so atoms get bigger. Going across a period, electrons go into the same level while the nuclear charge climbs, so atoms get pulled smaller.
+SOFIA: Great point. So now, why does any of this matter? Because once you know period and group, you can start predicting trends. Going down a group, you add a whole new energy level each step, so atoms get bigger. Going across a period, electrons go into the same level while the nuclear charge climbs, so atoms get pulled smaller.
 
-JONAH: Which is the whole story of the next track, the tug of war between nuclear charge, shielding and distance.
+LUCAS: Which is the whole story of the next track, the tug of war between nuclear charge, shielding and distance.
 
-MAYA: One more big picture idea. Metals sit on the left and in the middle, non-metals on the upper right, and there's a staircase of metalloids like silicon and germanium between them. Metallic character decreases across a period and increases down a group.
+SOFIA: One more big picture idea. Metals sit on the left and in the middle, non-metals on the upper right, and there's a staircase of metalloids like silicon and germanium between them. Metallic character decreases across a period and increases down a group.
 
-JONAH: Exam tip. In a multiple choice question that gives you a configuration, always do period, block, group in that order. And remember the noble gas shortcut: you can write sodium as square bracket neon, three s one.
+LUCAS: Exam tip. In a multiple choice question that gives you a configuration, always do period, block, group in that order. And remember the noble gas shortcut: you can write sodium as square bracket neon, three s one.
 
-MAYA: Quick recap. Periods are rows, and the period number is the highest occupied energy level. Groups are columns, and elements in a group share their outer electron arrangement, which is why they react alike. The blocks, s, p, d and f, are named after the sublevel being filled, and their widths match the sublevel capacities of two, six, ten and fourteen.
+SOFIA: Quick recap. Periods are rows, and the period number is the highest occupied energy level. Groups are columns, and elements in a group share their outer electron arrangement, which is why they react alike. The blocks, s, p, d and f, are named after the sublevel being filled, and their widths match the sublevel capacities of two, six, ten and fourteen.
 
-JONAH: The periodic table isn't a list. It's a map of electrons. See you in the next track.
+LUCAS: The periodic table isn't a list. It's a map of electrons. See you in the next track.

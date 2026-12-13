@@ -1,55 +1,55 @@
-MAYA: Episode five: missing pieces. What do you do when the mean or the standard deviation is unknown?
+SOFIA: Episode five: missing pieces. What do you do when the mean or the standard deviation is unknown?
 
-JONAH: This is a favourite in Section B. The question gives you a probability fact and asks you to work out the parameter. And the calculator can't do it directly, because inverse normal needs both the mean and the standard deviation.
+LUCAS: This is a favourite in Section B. The question gives you a probability fact and asks you to work out the parameter. And the calculator can't do it directly, because inverse normal needs both the mean and the standard deviation.
 
-MAYA: So we route everything through the standard normal Z, where we know both: mean zero, standard deviation one. It's like when you can't phone someone directly, so you go through a friend who knows both of you.
+SOFIA: So we route everything through the standard normal Z, where we know both: mean zero, standard deviation one. It's like when you can't phone someone directly, so you go through a friend who knows both of you.
 
-JONAH: Let's start with one unknown. Bags of flour have mass normally distributed with mean one thousand grams and unknown standard deviation sigma. Eighteen percent of bags weigh more than one thousand and four grams. Find sigma.
+LUCAS: Let's start with one unknown. Bags of flour have mass normally distributed with mean one thousand grams and unknown standard deviation sigma. Eighteen percent of bags weigh more than one thousand and four grams. Find sigma.
 
-MAYA: Step one: write the probability statement. P of M greater than one thousand and four equals zero point one eight. Flip it to a left tail, because that's what inverse normal likes: P of M less than one thousand and four equals zero point eight two.
+SOFIA: Step one: write the probability statement. P of M greater than one thousand and four equals zero point one eight. Flip it to a left tail, because that's what inverse normal likes: P of M less than one thousand and four equals zero point eight two.
 
-JONAH: Step two: standardise. One thousand and four becomes z equals one thousand and four minus one thousand, over sigma. That's four over sigma.
+LUCAS: Step two: standardise. One thousand and four becomes z equals one thousand and four minus one thousand, over sigma. That's four over sigma.
 
-MAYA: So P of Z less than four over sigma equals zero point eight two.
+SOFIA: So P of Z less than four over sigma equals zero point eight two.
 
-JONAH: Step three: inverse normal on the standard normal. Area zero point eight two, mean zero, standard deviation one. That gives z equals zero point nine one five four.
+LUCAS: Step three: inverse normal on the standard normal. Area zero point eight two, mean zero, standard deviation one. That gives z equals zero point nine one five four.
 
-MAYA: Step four: set them equal and solve. Four over sigma equals zero point nine one five four. So sigma equals four divided by zero point nine one five four, which is four point three seven grams.
+SOFIA: Step four: set them equal and solve. Four over sigma equals zero point nine one five four. So sigma equals four divided by zero point nine one five four, which is four point three seven grams.
 
-JONAH: Sanity check: one thousand and four is above the mean, and the z value is positive. Good. And it's a bit less than one standard deviation above, which matches only eighteen percent being above it, a bit more than the sixteen percent we'd get at exactly one standard deviation.
+LUCAS: Sanity check: one thousand and four is above the mean, and the z value is positive. Good. And it's a bit less than one standard deviation above, which matches only eighteen percent being above it, a bit more than the sixteen percent we'd get at exactly one standard deviation.
 
-MAYA: Now the big one: both unknown. Reaction times in an online game are normal with unknown mean and unknown standard deviation. Twenty percent of players react faster than seventeen milliseconds, and ten percent take longer than thirty five milliseconds.
+SOFIA: Now the big one: both unknown. Reaction times in an online game are normal with unknown mean and unknown standard deviation. Twenty percent of players react faster than seventeen milliseconds, and ten percent take longer than thirty five milliseconds.
 
-JONAH: Two unknowns, so we need two equations. And each probability fact gives us one equation.
+LUCAS: Two unknowns, so we need two equations. And each probability fact gives us one equation.
 
-MAYA: First fact: P of R less than seventeen equals zero point two. Inverse normal on Z with area zero point two gives z equals minus zero point eight four one six. It's negative, because seventeen is in the lower tail, below the mean.
+SOFIA: First fact: P of R less than seventeen equals zero point two. Inverse normal on Z with area zero point two gives z equals minus zero point eight four one six. It's negative, because seventeen is in the lower tail, below the mean.
 
-JONAH: So seventeen minus mu, over sigma, equals minus zero point eight four one six. Multiply out: seventeen minus mu equals minus zero point eight four one six sigma. Rearranged: mu minus zero point eight four one six sigma equals seventeen.
+LUCAS: So seventeen minus mu, over sigma, equals minus zero point eight four one six. Multiply out: seventeen minus mu equals minus zero point eight four one six sigma. Rearranged: mu minus zero point eight four one six sigma equals seventeen.
 
-MAYA: Second fact: P of R greater than thirty five equals zero point one, so P of R less than thirty five equals zero point nine. Inverse normal with area zero point nine gives z equals one point two eight one six.
+SOFIA: Second fact: P of R greater than thirty five equals zero point one, so P of R less than thirty five equals zero point nine. Inverse normal with area zero point nine gives z equals one point two eight one six.
 
-JONAH: So thirty five minus mu, over sigma, equals one point two eight one six. Rearranged: mu plus one point two eight one six sigma equals thirty five.
+LUCAS: So thirty five minus mu, over sigma, equals one point two eight one six. Rearranged: mu plus one point two eight one six sigma equals thirty five.
 
-MAYA: Now we have simultaneous equations. Subtract the first from the second. The mus cancel. One point two eight one six plus zero point eight four one six is two point one two three two, times sigma, equals thirty five minus seventeen, which is eighteen.
+SOFIA: Now we have simultaneous equations. Subtract the first from the second. The mus cancel. One point two eight one six plus zero point eight four one six is two point one two three two, times sigma, equals thirty five minus seventeen, which is eighteen.
 
-JONAH: So sigma equals eighteen over two point one two three two, which is eight point four eight milliseconds.
+LUCAS: So sigma equals eighteen over two point one two three two, which is eight point four eight milliseconds.
 
-MAYA: Then substitute back: mu equals seventeen plus zero point eight four one six times eight point four eight, which gives twenty four point one milliseconds.
+SOFIA: Then substitute back: mu equals seventeen plus zero point eight four one six times eight point four eight, which gives twenty four point one milliseconds.
 
-JONAH: You can also use the calculator's simultaneous equation solver for that step, which is safer. Just make sure you've written the two equations down clearly first, because they carry the method marks.
+LUCAS: You can also use the calculator's simultaneous equation solver for that step, which is safer. Just make sure you've written the two equations down clearly first, because they carry the method marks.
 
-MAYA: Sanity check: the mean, twenty four point one, is between seventeen and thirty five. And it's a bit closer to seventeen, which makes sense, because twenty percent is below seventeen but only ten percent is above thirty five. The bigger tail is closer to the centre.
+SOFIA: Sanity check: the mean, twenty four point one, is between seventeen and thirty five. And it's a bit closer to seventeen, which makes sense, because twenty percent is below seventeen but only ten percent is above thirty five. The bigger tail is closer to the centre.
 
-JONAH: Love that check. Common mistakes now. Number one: the sign of z. Every value below the mean has a negative z. If you use plus zero point eight four one six for the seventeen, you'll get a nonsense answer, maybe even a negative standard deviation.
+LUCAS: Love that check. Common mistakes now. Number one: the sign of z. Every value below the mean has a negative z. If you use plus zero point eight four one six for the seventeen, you'll get a nonsense answer, maybe even a negative standard deviation.
 
-MAYA: Number two: using the right-tail area in inverse normal. Convert to a left-tail area first, or use the tail setting on your calculator carefully.
+SOFIA: Number two: using the right-tail area in inverse normal. Convert to a left-tail area first, or use the tail setting on your calculator carefully.
 
-JONAH: Number three: rounding the z values too early. Use at least four or five significant figures for z, or store them. Rounding z to two decimal places can shift your final answer enough to lose an accuracy mark.
+LUCAS: Number three: rounding the z values too early. Use at least four or five significant figures for z, or store them. Rounding z to two decimal places can shift your final answer enough to lose an accuracy mark.
 
-MAYA: Number four: trying to use inverse normal directly on X with a made-up sigma. You can't. Go through Z.
+SOFIA: Number four: trying to use inverse normal directly on X with a made-up sigma. You can't. Go through Z.
 
-JONAH: Exam tip. These questions often say "show that" one of the equations, with a given coefficient like zero point eight four one six. That's the examiner giving you a checkpoint. If your number matches, you're on track, and if it doesn't, you've probably got a tail wrong.
+LUCAS: Exam tip. These questions often say "show that" one of the equations, with a given coefficient like zero point eight four one six. That's the examiner giving you a checkpoint. If your number matches, you're on track, and if it doesn't, you've probably got a tail wrong.
 
-MAYA: Recap. To find unknown parameters, write each probability fact as a left-tail statement, standardise to z equals x minus mu over sigma, find z from inverse normal on the standard normal, and solve. One unknown, one equation. Two unknowns, two equations, solved simultaneously. Check signs and check the answer makes sense against the sketch.
+SOFIA: Recap. To find unknown parameters, write each probability fact as a left-tail statement, standardise to z equals x minus mu over sigma, find z from inverse normal on the standard normal, and solve. One unknown, one equation. Two unknowns, two equations, solved simultaneously. Check signs and check the answer makes sense against the sketch.
 
-JONAH: Next episode, the normal distribution teams up with the binomial.
+LUCAS: Next episode, the normal distribution teams up with the binomial.

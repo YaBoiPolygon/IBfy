@@ -1,59 +1,59 @@
-MAYA: Welcome back to IBfy. I'm Maya.
+SOFIA: Welcome back to IBfy. I'm Sofia.
 
-JONAH: And I'm Jonah. Today, quadratics that never touch the x axis, and where their roots actually go.
+LUCAS: And I'm Lucas. Today, quadratics that never touch the x axis, and where their roots actually go.
 
-MAYA: Let's set the scene. Picture the graph of y equals x squared minus four x plus thirteen. It's a U shaped parabola. Where's its lowest point?
+SOFIA: Let's set the scene. Picture the graph of y equals x squared minus four x plus thirteen. It's a U shaped parabola. Where's its lowest point?
 
-JONAH: Complete the square. x squared minus four x plus thirteen is x minus two, squared, plus nine. So the vertex is at two, nine. The lowest point is nine units above the x axis.
+LUCAS: Complete the square. x squared minus four x plus thirteen is x minus two, squared, plus nine. So the vertex is at two, nine. The lowest point is nine units above the x axis.
 
-MAYA: So the graph never crosses the x axis. In the real numbers, x squared minus four x plus thirteen equals zero has no solutions.
+SOFIA: So the graph never crosses the x axis. In the real numbers, x squared minus four x plus thirteen equals zero has no solutions.
 
-JONAH: But in the complex numbers, every quadratic has solutions. They're just not on the real number line. They live off in the complex plane, where the graph can't show them.
+LUCAS: But in the complex numbers, every quadratic has solutions. They're just not on the real number line. They live off in the complex plane, where the graph can't show them.
 
-MAYA: Let's find them. Quadratic formula. Negative b is four. b squared minus four a c is sixteen minus fifty two, which is negative thirty six.
+SOFIA: Let's find them. Quadratic formula. Negative b is four. b squared minus four a c is sixteen minus fifty two, which is negative thirty six.
 
-JONAH: The square root of negative thirty six is six i. So x is four plus or minus six i, all over two. That's two plus three i, or two minus three i.
+LUCAS: The square root of negative thirty six is six i. So x is four plus or minus six i, all over two. That's two plus three i, or two minus three i.
 
-MAYA: Or using completing the square, which I find more intuitive: x minus two, squared, equals negative nine. So x minus two equals plus or minus three i. So x equals two plus or minus three i. Same answer.
+SOFIA: Or using completing the square, which I find more intuitive: x minus two, squared, equals negative nine. So x minus two equals plus or minus three i. So x equals two plus or minus three i. Same answer.
 
-JONAH: And look at them. Two plus three i and two minus three i. They're conjugates of each other. Same real part, opposite imaginary parts.
+LUCAS: And look at them. Two plus three i and two minus three i. They're conjugates of each other. Same real part, opposite imaginary parts.
 
-MAYA: That's not a coincidence. It happens every time. Look at the quadratic formula: negative b, plus or minus the square root of the discriminant, over two a. If the discriminant is negative, its square root is some real number times i. The plus or minus gives you one root with plus that imaginary bit and one with minus it.
+SOFIA: That's not a coincidence. It happens every time. Look at the quadratic formula: negative b, plus or minus the square root of the discriminant, over two a. If the discriminant is negative, its square root is some real number times i. The plus or minus gives you one root with plus that imaginary bit and one with minus it.
 
-JONAH: So for any quadratic with real coefficients, if the roots aren't real, they come as a conjugate pair.
+LUCAS: So for any quadratic with real coefficients, if the roots aren't real, they come as a conjugate pair.
 
-MAYA: The phrase "with real coefficients" really matters. If the coefficients have i in them, all bets are off, and the roots don't need to be conjugates.
+SOFIA: The phrase "with real coefficients" really matters. If the coefficients have i in them, all bets are off, and the roots don't need to be conjugates.
 
-JONAH: Now let's flip the question. Suppose we're told that three minus i is a root of a quadratic with real coefficients. Find the quadratic.
+LUCAS: Now let's flip the question. Suppose we're told that three minus i is a root of a quadratic with real coefficients. Find the quadratic.
 
-MAYA: Since the coefficients are real, the other root must be the conjugate, three plus i.
+SOFIA: Since the coefficients are real, the other root must be the conjugate, three plus i.
 
-JONAH: Then the quadratic is x minus three minus i, times x minus three plus i. Group it cleverly: that's x minus three, minus i, times x minus three, plus i. A difference of two squares!
+LUCAS: Then the quadratic is x minus three minus i, times x minus three plus i. Group it cleverly: that's x minus three, minus i, times x minus three, plus i. A difference of two squares!
 
-MAYA: So x minus three, squared, minus i squared. x minus three squared is x squared minus six x plus nine. Minus i squared is plus one. Total: x squared minus six x plus ten.
+SOFIA: So x minus three, squared, minus i squared. x minus three squared is x squared minus six x plus nine. Minus i squared is plus one. Total: x squared minus six x plus ten.
 
-JONAH: There's an even faster method using sum and product of roots. The sum of the roots is three minus i plus three plus i, which is six. The product is three squared plus one squared, which is ten.
+LUCAS: There's an even faster method using sum and product of roots. The sum of the roots is three minus i plus three plus i, which is six. The product is three squared plus one squared, which is ten.
 
-MAYA: And a monic quadratic is x squared minus the sum times x plus the product. So x squared minus six x plus ten. Instant.
+SOFIA: And a monic quadratic is x squared minus the sum times x plus the product. So x squared minus six x plus ten. Instant.
 
-JONAH: Let's do the version you see in exams. Given that two minus i is a root of z squared plus p z plus q equals zero, where p and q are real, find p and q.
+LUCAS: Let's do the version you see in exams. Given that two minus i is a root of z squared plus p z plus q equals zero, where p and q are real, find p and q.
 
-MAYA: Method one: conjugate pair. Other root is two plus i. Sum is four, product is four plus one, which is five. So the quadratic is z squared minus four z plus five. So p is negative four, q is five.
+SOFIA: Method one: conjugate pair. Other root is two plus i. Sum is four, product is four plus one, which is five. So the quadratic is z squared minus four z plus five. So p is negative four, q is five.
 
-JONAH: Method two: substitute and equate. Two minus i, squared, is four minus four i plus i squared, which is three minus four i. Then p times two minus i is two p minus p i. So three minus four i plus two p minus p i plus q equals zero.
+LUCAS: Method two: substitute and equate. Two minus i, squared, is four minus four i plus i squared, which is three minus four i. Then p times two minus i is two p minus p i. So three minus four i plus two p minus p i plus q equals zero.
 
-MAYA: Real parts: three plus two p plus q equals zero. Imaginary parts: negative four minus p equals zero, so p is negative four. Then three minus eight plus q equals zero, so q is five.
+SOFIA: Real parts: three plus two p plus q equals zero. Imaginary parts: negative four minus p equals zero, so p is negative four. Then three minus eight plus q equals zero, so q is five.
 
-JONAH: Common mistakes. First, getting the sign of the sum wrong. The quadratic is x squared minus sum times x plus product. Minus sum, not plus.
+LUCAS: Common mistakes. First, getting the sign of the sum wrong. The quadratic is x squared minus sum times x plus product. Minus sum, not plus.
 
-MAYA: Second, writing the square root of negative thirty six as negative six, or as six. It's six i.
+SOFIA: Second, writing the square root of negative thirty six as negative six, or as six. It's six i.
 
-JONAH: Third, claiming the conjugate is also a root when the coefficients aren't real. Always check the question says real coefficients.
+LUCAS: Third, claiming the conjugate is also a root when the coefficients aren't real. Always check the question says real coefficients.
 
-MAYA: Exam tip. In the next playlists, you'll extend this to cubics and quartics. A cubic with real coefficients has either three real roots, or one real root and a conjugate pair. So if you're told one complex root, you get its conjugate for free, and that often unlocks the whole problem.
+SOFIA: Exam tip. In the next playlists, you'll extend this to cubics and quartics. A cubic with real coefficients has either three real roots, or one real root and a conjugate pair. So if you're told one complex root, you get its conjugate for free, and that often unlocks the whole problem.
 
-JONAH: Recap. When the discriminant is negative, a quadratic with real coefficients has two complex roots, and they're a conjugate pair. On the Argand diagram they're reflections in the real axis, with real part equal to the x coordinate of the vertex. To build a quadratic from a complex root, pair it with its conjugate and use x squared minus sum times x plus product.
+LUCAS: Recap. When the discriminant is negative, a quadratic with real coefficients has two complex roots, and they're a conjugate pair. On the Argand diagram they're reflections in the real axis, with real part equal to the x coordinate of the vertex. To build a quadratic from a complex root, pair it with its conjugate and use x squared minus sum times x plus product.
 
-MAYA: Final episode of this playlist next time: exam strategy for complex numbers in Cartesian form.
+SOFIA: Final episode of this playlist next time: exam strategy for complex numbers in Cartesian form.
 
-JONAH: See you there.
+LUCAS: See you there.

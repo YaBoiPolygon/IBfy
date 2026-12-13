@@ -1,59 +1,59 @@
-JONAH: Welcome to IBfy. I'm Jonah.
+LUCAS: Welcome to IBfy. I'm Lucas.
 
-MAYA: And I'm Maya. Today we're opening the forces playlist, and we're starting with the single most useful drawing in mechanics: the free-body diagram.
+SOFIA: And I'm Sofia. Today we're opening the forces playlist, and we're starting with the single most useful drawing in mechanics: the free-body diagram.
 
-JONAH: Most wrong answers in mechanics come from a missing force, or an extra force that doesn't exist.
+LUCAS: Most wrong answers in mechanics come from a missing force, or an extra force that doesn't exist.
 
-MAYA: So let's start at the beginning. What is a force?
+SOFIA: So let's start at the beginning. What is a force?
 
-JONAH: A push or a pull. And in IB terms, a force is an interaction between two objects. It's a vector, so it has a size, measured in newtons, and a direction.
+LUCAS: A push or a pull. And in IB terms, a force is an interaction between two objects. It's a vector, so it has a size, measured in newtons, and a direction.
 
-MAYA: The phrase "between two objects" is important. Every force has a cause, something doing the pushing or pulling. If you can't name what's exerting a force, it probably isn't there.
+SOFIA: The phrase "between two objects" is important. Every force has a cause, something doing the pushing or pulling. If you can't name what's exerting a force, it probably isn't there.
 
-JONAH: Forces come in two broad families. Contact forces, where the objects touch, and field forces, which act at a distance.
+LUCAS: Forces come in two broad families. Contact forces, where the objects touch, and field forces, which act at a distance.
 
-MAYA: The main field force in this topic is weight, the gravitational pull of the Earth on an object. Weight equals mass times g, the gravitational field strength, nine point eight one newtons per kilogram near Earth's surface.
+SOFIA: The main field force in this topic is weight, the gravitational pull of the Earth on an object. Weight equals mass times g, the gravitational field strength, nine point eight one newtons per kilogram near Earth's surface.
 
-JONAH: And the contact forces. Normal force, which is the push of a surface, always perpendicular to the surface. Friction, along the surface, opposing sliding or attempted sliding. Tension, the pull of a string, rope or cable. Then the more specialised ones: the elastic force of a spring, buoyancy in a fluid, and drag or air resistance.
+LUCAS: And the contact forces. Normal force, which is the push of a surface, always perpendicular to the surface. Friction, along the surface, opposing sliding or attempted sliding. Tension, the pull of a string, rope or cable. Then the more specialised ones: the elastic force of a spring, buoyancy in a fluid, and drag or air resistance.
 
-MAYA: We'll give each of those their own episode. Today is about the diagram.
+SOFIA: We'll give each of those their own episode. Today is about the diagram.
 
-JONAH: So what are the rules for a good free-body diagram?
+LUCAS: So what are the rules for a good free-body diagram?
 
-MAYA: Rule one: draw only one object. Isolate it, like cutting it out of the scene with scissors. Rule two: draw only the forces acting on that object, never the forces it exerts on other things. Rule three: each force is an arrow starting at the object, pointing in the direction of the force, with length roughly showing its size. Rule four: label every arrow with a clear name, like weight, normal force, tension, friction.
+SOFIA: Rule one: draw only one object. Isolate it, like cutting it out of the scene with scissors. Rule two: draw only the forces acting on that object, never the forces it exerts on other things. Rule three: each force is an arrow starting at the object, pointing in the direction of the force, with length roughly showing its size. Rule four: label every arrow with a clear name, like weight, normal force, tension, friction.
 
-JONAH: Let's try one. A lamp hanging from a single cord in a ceiling, at rest.
+LUCAS: Let's try one. A lamp hanging from a single cord in a ceiling, at rest.
 
-MAYA: Isolate the lamp. What touches it? Only the cord. So there's tension, pointing up along the cord. And it has weight, pointing down. That's it, two forces.
+SOFIA: Isolate the lamp. What touches it? Only the cord. So there's tension, pointing up along the cord. And it has weight, pointing down. That's it, two forces.
 
-JONAH: And because the lamp is at rest, the forces balance. If the lamp's mass is two kilograms, the weight is two times nine point eight one, about nineteen point six newtons, and so the tension is also nineteen point six newtons.
+LUCAS: And because the lamp is at rest, the forces balance. If the lamp's mass is two kilograms, the weight is two times nine point eight one, about nineteen point six newtons, and so the tension is also nineteen point six newtons.
 
-MAYA: Now a more interesting one. A ten kilogram box on a rough floor. You pull it with a rope at thirty degrees above the horizontal, with a force of forty newtons, and it slides along.
+SOFIA: Now a more interesting one. A ten kilogram box on a rough floor. You pull it with a rope at thirty degrees above the horizontal, with a force of forty newtons, and it slides along.
 
-JONAH: Okay, forces on the box. Weight, down, ten times nine point eight one, about ninety eight newtons. Normal force from the floor, up. Tension, forty newtons, at thirty degrees above horizontal. And friction, backward along the floor, opposing the sliding.
+LUCAS: Okay, forces on the box. Weight, down, ten times nine point eight one, about ninety eight newtons. Normal force from the floor, up. Tension, forty newtons, at thirty degrees above horizontal. And friction, backward along the floor, opposing the sliding.
 
-MAYA: Four forces. Now here's where resolving comes in. The tension is diagonal, so we split it into components. Horizontal: forty cos thirty, about thirty four point six newtons. Vertical: forty sin thirty, exactly twenty newtons, upward.
+SOFIA: Four forces. Now here's where resolving comes in. The tension is diagonal, so we split it into components. Horizontal: forty cos thirty, about thirty four point six newtons. Vertical: forty sin thirty, exactly twenty newtons, upward.
 
-JONAH: And here's a lovely subtlety. What's the normal force?
+LUCAS: And here's a lovely subtlety. What's the normal force?
 
-MAYA: Most people automatically say "m g", ninety eight newtons. But the rope is helping to hold the box up with twenty newtons. Vertically, the box isn't accelerating, so the upward forces balance the downward ones. Normal force plus twenty equals ninety eight, so the normal force is only about seventy eight newtons.
+SOFIA: Most people automatically say "m g", ninety eight newtons. But the rope is helping to hold the box up with twenty newtons. Vertically, the box isn't accelerating, so the upward forces balance the downward ones. Normal force plus twenty equals ninety eight, so the normal force is only about seventy eight newtons.
 
-JONAH: Which matters, because friction depends on the normal force. Pulling at an angle actually reduces the friction. That's why pulling a suitcase with the handle angled up feels easier than dragging it flat.
+LUCAS: Which matters, because friction depends on the normal force. Pulling at an angle actually reduces the friction. That's why pulling a suitcase with the handle angled up feels easier than dragging it flat.
 
-MAYA: So, the big lesson: the normal force is not automatically equal to the weight. It's whatever it needs to be to stop you sinking into the surface.
+SOFIA: So, the big lesson: the normal force is not automatically equal to the weight. It's whatever it needs to be to stop you sinking into the surface.
 
-JONAH: Let's hit some misconceptions.
+LUCAS: Let's hit some misconceptions.
 
-MAYA: One: drawing a "force of motion" in the direction the object moves. If a hockey puck slides across ice, there's no forward force keeping it going. Objects don't need a force to keep moving, only to change their motion.
+SOFIA: One: drawing a "force of motion" in the direction the object moves. If a hockey puck slides across ice, there's no forward force keeping it going. Objects don't need a force to keep moving, only to change their motion.
 
-JONAH: Two: including both forces of a Newton's third law pair on the same diagram. If the floor pushes up on the box, the box pushes down on the floor, but that second force acts on the floor, so it doesn't belong on the box's diagram.
+LUCAS: Two: including both forces of a Newton's third law pair on the same diagram. If the floor pushes up on the box, the box pushes down on the floor, but that second force acts on the floor, so it doesn't belong on the box's diagram.
 
-MAYA: Three: drawing a centripetal force or a resultant force as an extra arrow. The resultant is the sum of the real forces, not another force.
+SOFIA: Three: drawing a centripetal force or a resultant force as an extra arrow. The resultant is the sum of the real forces, not another force.
 
-MAYA: Exam tip. IB mark schemes usually want arrows with correct directions, labels, and sensible relative lengths. If the object is in equilibrium, opposite arrows should look equal. And use proper names: "normal reaction force" or "normal force", not just "N" with no explanation, and "weight", not "gravity".
+SOFIA: Exam tip. IB mark schemes usually want arrows with correct directions, labels, and sensible relative lengths. If the object is in equilibrium, opposite arrows should look equal. And use proper names: "normal reaction force" or "normal force", not just "N" with no explanation, and "weight", not "gravity".
 
-JONAH: Also, if a question says "smooth" surface, that's code for no friction. "Light" string means massless, and "inextensible" means it doesn't stretch.
+LUCAS: Also, if a question says "smooth" surface, that's code for no friction. "Light" string means massless, and "inextensible" means it doesn't stretch.
 
-MAYA: Recap. A force is an interaction between two objects, a vector measured in newtons. A free-body diagram shows one object and all forces acting on it, each as a labelled arrow. Resolve diagonal forces into perpendicular components. And the normal force isn't always m g.
+SOFIA: Recap. A force is an interaction between two objects, a vector measured in newtons. A free-body diagram shows one object and all forces acting on it, each as a labelled arrow. Resolve diagonal forces into perpendicular components. And the normal force isn't always m g.
 
-JONAH: Next episode: friction, the force that grips and the force that slides. See you there.
+LUCAS: Next episode: friction, the force that grips and the force that slides. See you there.

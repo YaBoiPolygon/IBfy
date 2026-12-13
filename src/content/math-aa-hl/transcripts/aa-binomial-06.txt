@@ -1,55 +1,55 @@
-MAYA: Welcome to the final episode of the binomial playlist on IBfy. I'm Maya.
+SOFIA: Welcome to the final episode of the binomial playlist on IBfy. I'm Sofia.
 
-JONAH: And I'm Jonah. Today is all about exam strategy. How to read binomial questions, what examiners are really asking for, and how to pick up every mark.
+LUCAS: And I'm Lucas. Today is all about exam strategy. How to read binomial questions, what examiners are really asking for, and how to pick up every mark.
 
-MAYA: Let's start by decoding the language. There are a handful of phrases that show up again and again.
+SOFIA: Let's start by decoding the language. There are a handful of phrases that show up again and again.
 
-JONAH: "Expand" or "expand and simplify" means write out every term, combine like terms, and simplify the coefficients. Use Pascal's triangle for small powers.
+LUCAS: "Expand" or "expand and simplify" means write out every term, combine like terms, and simplify the coefficients. Use Pascal's triangle for small powers.
 
-MAYA: "Find the coefficient of x to the k" means give a number, not a term. "Find the term in x to the k" means give the number with the x to the k attached.
+SOFIA: "Find the coefficient of x to the k" means give a number, not a term. "Find the term in x to the k" means give the number with the x to the k attached.
 
-JONAH: "In ascending powers of x" means start with the constant, then x, then x squared. "Descending" means the reverse. And "the first three terms" depends on which order they ask for.
+LUCAS: "In ascending powers of x" means start with the constant, then x, then x squared. "Descending" means the reverse. And "the first three terms" depends on which order they ask for.
 
-MAYA: "Hence" means use the previous part. "Hence or otherwise" means using the previous part is the smart way, but you're allowed another method.
+SOFIA: "Hence" means use the previous part. "Hence or otherwise" means using the previous part is the smart way, but you're allowed another method.
 
-JONAH: Okay, now my top strategy: always write the general term with brackets as your first line, even if you think you can do it in your head. It's a method mark, and it organises your thinking.
+LUCAS: Okay, now my top strategy: always write the general term with brackets as your first line, even if you think you can do it in your head. It's a method mark, and it organises your thinking.
 
-MAYA: My top strategy is the quick check. For a full expansion, substitute x equals one into both sides. The sum of all the coefficients must equal the bracket evaluated at x equals one.
+SOFIA: My top strategy is the quick check. For a full expansion, substitute x equals one into both sides. The sum of all the coefficients must equal the bracket evaluated at x equals one.
 
-JONAH: Here's a cute version of that. What's the sum of all the coefficients in two x minus one, to the power seven? You don't need to expand. Put x equals one. Two minus one is one. One to the seven is one. So the coefficients add up to one.
+LUCAS: Here's a cute version of that. What's the sum of all the coefficients in two x minus one, to the power seven? You don't need to expand. Put x equals one. Two minus one is one. One to the seven is one. So the coefficients add up to one.
 
-MAYA: Now let's walk through a full Section B style question, thinking out loud like you would in the exam.
+SOFIA: Now let's walk through a full Section B style question, thinking out loud like you would in the exam.
 
-JONAH: Here it is. Part a: the first three terms of the expansion of one plus a x, to the power n, are one minus ten x plus forty x squared. Find a and n. Part b: find the coefficient of x cubed. Part c: hence find the coefficient of x cubed in two plus x, times one plus a x to the n.
+LUCAS: Here it is. Part a: the first three terms of the expansion of one plus a x, to the power n, are one minus ten x plus forty x squared. Find a and n. Part b: find the coefficient of x cubed. Part c: hence find the coefficient of x cubed in two plus x, times one plus a x to the n.
 
-MAYA: Part a. First, I write the general first three terms: one plus n a x plus n times n minus one over two times a squared x squared.
+SOFIA: Part a. First, I write the general first three terms: one plus n a x plus n times n minus one over two times a squared x squared.
 
-JONAH: Then I compare coefficients. n a equals negative ten. And n times n minus one over two times a squared equals forty.
+LUCAS: Then I compare coefficients. n a equals negative ten. And n times n minus one over two times a squared equals forty.
 
-MAYA: Then the trick from episode four: group n a times n minus one times a. Substitute n a equals negative ten. Negative ten times n minus one times a over two equals forty, so n minus one times a is negative eight.
+SOFIA: Then the trick from episode four: group n a times n minus one times a. Substitute n a equals negative ten. Negative ten times n minus one times a over two equals forty, so n minus one times a is negative eight.
 
-JONAH: So n a minus a is negative eight, which gives negative ten minus a equals negative eight, so a is negative two and n is five.
+LUCAS: So n a minus a is negative eight, which gives negative ten minus a equals negative eight, so a is negative two and n is five.
 
-MAYA: And then, and this is the strategy part, I check before moving on. One minus two x to the five. n a is five times negative two, negative ten. Five choose two is ten, times a squared which is four, gives forty. Both match. I've now earned confidence for the rest of the question.
+SOFIA: And then, and this is the strategy part, I check before moving on. One minus two x to the five. n a is five times negative two, negative ten. Five choose two is ten, times a squared which is four, gives forty. Both match. I've now earned confidence for the rest of the question.
 
-JONAH: Part b. The x cubed term is five choose three times negative two x, cubed. Five choose three is ten. Negative two cubed is negative eight. So the coefficient is negative eighty.
+LUCAS: Part b. The x cubed term is five choose three times negative two x, cubed. Five choose three is ten. Negative two cubed is negative eight. So the coefficient is negative eighty.
 
-MAYA: Part c. "Hence" tells me to reuse. The x cubed terms in two plus x times the expansion come from two times the x cubed term, and x times the x squared term.
+SOFIA: Part c. "Hence" tells me to reuse. The x cubed terms in two plus x times the expansion come from two times the x cubed term, and x times the x squared term.
 
-JONAH: Two times negative eighty is negative one hundred and sixty. One times forty is forty. Total: negative one hundred and twenty.
+LUCAS: Two times negative eighty is negative one hundred and sixty. One times forty is forty. Total: negative one hundred and twenty.
 
-MAYA: Now some HL specific strategy for the extended binomial theorem.
+SOFIA: Now some HL specific strategy for the extended binomial theorem.
 
-JONAH: First, always state the interval of validity. If you factor out a number, the interval changes. For two plus x to some power, you factor out two, and the condition becomes the absolute value of x over two less than one, so the absolute value of x is less than two.
+LUCAS: First, always state the interval of validity. If you factor out a number, the interval changes. For two plus x to some power, you factor out two, and the condition becomes the absolute value of x over two less than one, so the absolute value of x is less than two.
 
-MAYA: Second, when a question asks you to approximate something, like the square root of a number, there's usually a hint in the numbers. Pick an x that's small and inside the interval, and show the substitution clearly.
+SOFIA: Second, when a question asks you to approximate something, like the square root of a number, there's usually a hint in the numbers. Pick an x that's small and inside the interval, and show the substitution clearly.
 
-JONAH: Third, with fractional powers, keep your coefficients as fractions throughout. Converting to decimals halfway through invites rounding errors, and paper one wants exact answers anyway.
+LUCAS: Third, with fractional powers, keep your coefficients as fractions throughout. Converting to decimals halfway through invites rounding errors, and paper one wants exact answers anyway.
 
-MAYA: Calculator tip for paper two. Your GDC has n C r. You can also use the table function: type in the general term as a function of r and scroll through. That's a great way to check which r gives a particular power.
+SOFIA: Calculator tip for paper two. Your GDC has n C r. You can also use the table function: type in the general term as a function of r and scroll through. That's a great way to check which r gives a particular power.
 
-JONAH: Final recap of the whole playlist. Binomial coefficients count choices. Pascal's triangle builds them by adding. The general term, n choose r times a to the n minus r times b to the r, finds any term. Track the power of x to find r. For two brackets, collect every way to make the power. For unknowns, compare coefficients. And at HL, rational powers give infinite series, valid when the absolute value of the variable bit is less than one.
+LUCAS: Final recap of the whole playlist. Binomial coefficients count choices. Pascal's triangle builds them by adding. The general term, n choose r times a to the n minus r times b to the r, finds any term. Track the power of x to find r. For two brackets, collect every way to make the power. For unknowns, compare coefficients. And at HL, rational powers give infinite series, valid when the absolute value of the variable bit is less than one.
 
-MAYA: Thanks for listening to the binomial playlist. Go hit the question bank and put this into practice.
+SOFIA: Thanks for listening to the binomial playlist. Go hit the question bank and put this into practice.
 
-JONAH: See you next playlist.
+LUCAS: See you next playlist.

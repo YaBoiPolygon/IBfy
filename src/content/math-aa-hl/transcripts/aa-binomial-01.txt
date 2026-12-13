@@ -1,51 +1,51 @@
-MAYA: Welcome to IBfy. I'm Maya.
+SOFIA: Welcome to IBfy. I'm Sofia.
 
-JONAH: And I'm Jonah. Today we're opening the binomial theorem playlist, and we're starting with a triangle.
+LUCAS: And I'm Lucas. Today we're opening the binomial theorem playlist, and we're starting with a triangle.
 
-MAYA: Pascal's triangle. But before we draw it, let's ask what problem it's solving.
+SOFIA: Pascal's triangle. But before we draw it, let's ask what problem it's solving.
 
-JONAH: Let's expand a plus b, all squared. Most people know this one. a squared plus two a b plus b squared.
+LUCAS: Let's expand a plus b, all squared. Most people know this one. a squared plus two a b plus b squared.
 
-MAYA: And where does that two come from? Write it as a plus b times a plus b. To get each term in the answer, you pick one thing from the first bracket and one thing from the second bracket, and multiply them.
+SOFIA: And where does that two come from? Write it as a plus b times a plus b. To get each term in the answer, you pick one thing from the first bracket and one thing from the second bracket, and multiply them.
 
-JONAH: So you can pick a and a, which gives a squared. Or b and b, which gives b squared. Or a from the first bracket and b from the second. Or b from the first and a from the second. Those last two both give a b. That's why there are two of them.
+LUCAS: So you can pick a and a, which gives a squared. Or b and b, which gives b squared. Or a from the first bracket and b from the second. Or b from the first and a from the second. Those last two both give a b. That's why there are two of them.
 
-MAYA: So the coefficient two is counting something. It's the number of ways of choosing which bracket gives you the b.
+SOFIA: So the coefficient two is counting something. It's the number of ways of choosing which bracket gives you the b.
 
-JONAH: Let's go up to a plus b, cubed. Three brackets now. Every term in the answer comes from choosing a or b from each of the three brackets.
+LUCAS: Let's go up to a plus b, cubed. Three brackets now. Every term in the answer comes from choosing a or b from each of the three brackets.
 
-MAYA: To get a cubed, you choose a from every bracket. Only one way. To get a squared b, you need exactly one b. Which bracket gives the b? The first, the second or the third. Three ways. So the term is three a squared b.
+SOFIA: To get a cubed, you choose a from every bracket. Only one way. To get a squared b, you need exactly one b. Which bracket gives the b? The first, the second or the third. Three ways. So the term is three a squared b.
 
-JONAH: Then a b squared: two of the three brackets give a b. That's three choose two, which is three. And b cubed, one way. So a plus b cubed equals a cubed plus three a squared b plus three a b squared plus b cubed.
+LUCAS: Then a b squared: two of the three brackets give a b. That's three choose two, which is three. And b cubed, one way. So a plus b cubed equals a cubed plus three a squared b plus three a b squared plus b cubed.
 
-MAYA: One, three, three, one. And this is the big idea of the whole playlist. The coefficients in a binomial expansion are counting problems. The coefficient of a to the n minus r times b to the r is n choose r: the number of ways to pick which r brackets give you a b.
+SOFIA: One, three, three, one. And this is the big idea of the whole playlist. The coefficients in a binomial expansion are counting problems. The coefficient of a to the n minus r times b to the r is n choose r: the number of ways to pick which r brackets give you a b.
 
-JONAH: Now, the triangle. Write a one at the top. The next row is one, one. Then every row starts and ends with one, and every number in the middle is the sum of the two numbers directly above it.
+LUCAS: Now, the triangle. Write a one at the top. The next row is one, one. Then every row starts and ends with one, and every number in the middle is the sum of the two numbers directly above it.
 
-MAYA: So row two is one, two, one. Row three, one, three, three, one. Row four, one, four, six, four, one. Row five, one, five, ten, ten, five, one.
+SOFIA: So row two is one, two, one. Row three, one, three, three, one. Row four, one, four, six, four, one. Row five, one, five, ten, ten, five, one.
 
-JONAH: And each row gives you the coefficients for that power. Row four is for a plus b to the four. Just remember the top single one is row zero, because a plus b to the zero is one.
+LUCAS: And each row gives you the coefficients for that power. Row four is for a plus b to the four. Just remember the top single one is row zero, because a plus b to the zero is one.
 
-MAYA: Okay, worked example. Expand x plus three, all to the power four.
+SOFIA: Okay, worked example. Expand x plus three, all to the power four.
 
-JONAH: Step one, get the row. Power four: one, four, six, four, one.
+LUCAS: Step one, get the row. Power four: one, four, six, four, one.
 
-MAYA: Step two, powers. The first term, x, starts at power four and goes down: x to the four, x cubed, x squared, x, then x to the zero. The second term, three, starts at power zero and goes up: three to the zero, three to the one, three squared, three cubed, three to the four.
+SOFIA: Step two, powers. The first term, x, starts at power four and goes down: x to the four, x cubed, x squared, x, then x to the zero. The second term, three, starts at power zero and goes up: three to the zero, three to the one, three squared, three cubed, three to the four.
 
-JONAH: And a nice check: in every term, the two powers add up to four.
+LUCAS: And a nice check: in every term, the two powers add up to four.
 
-MAYA: So the terms are: one times x to the four. Four times x cubed times three, which is twelve x cubed. Six times x squared times nine, which is fifty four x squared. Four times x times twenty seven, which is one hundred and eight x. And one times eighty one.
+SOFIA: So the terms are: one times x to the four. Four times x cubed times three, which is twelve x cubed. Six times x squared times nine, which is fifty four x squared. Four times x times twenty seven, which is one hundred and eight x. And one times eighty one.
 
-JONAH: So x to the four plus twelve x cubed plus fifty four x squared plus one hundred and eight x plus eighty one.
+LUCAS: So x to the four plus twelve x cubed plus fifty four x squared plus one hundred and eight x plus eighty one.
 
-MAYA: Common mistakes. Number one: forgetting to raise the number to the power. Students write four times x cubed times three, fine, but then six times x squared times three instead of three squared.
+SOFIA: Common mistakes. Number one: forgetting to raise the number to the power. Students write four times x cubed times three, fine, but then six times x squared times three instead of three squared.
 
-JONAH: Number two, and this is the big one, negative signs. If it were x minus three to the four, the second term is negative three. Raise negative three to the power and the signs alternate: plus, minus, plus, minus, plus. Keep the negative inside the bracket as you raise it to the power.
+LUCAS: Number two, and this is the big one, negative signs. If it were x minus three to the four, the second term is negative three. Raise negative three to the power and the signs alternate: plus, minus, plus, minus, plus. Keep the negative inside the bracket as you raise it to the power.
 
-MAYA: Exam tip. Pascal's triangle is perfect for small powers, up to about six. For anything bigger, or for a single term in the middle, you'll use n choose r directly, and your calculator has an n C r button on paper two. On paper one, you should be able to compute things like eight choose three by hand: eight times seven times six, over three times two times one, which is fifty six.
+SOFIA: Exam tip. Pascal's triangle is perfect for small powers, up to about six. For anything bigger, or for a single term in the middle, you'll use n choose r directly, and your calculator has an n C r button on paper two. On paper one, you should be able to compute things like eight choose three by hand: eight times seven times six, over three times two times one, which is fifty six.
 
-JONAH: Recap. Expanding a plus b to the n means choosing a or b from each bracket. The coefficient of a to the n minus r, b to the r, is n choose r, the number of ways to choose which brackets give b. Pascal's triangle lists these numbers, with each entry being the sum of the two above. Powers of the first term go down, powers of the second go up, and they always add to n. And check by putting x equals one.
+LUCAS: Recap. Expanding a plus b to the n means choosing a or b from each bracket. The coefficient of a to the n minus r, b to the r, is n choose r, the number of ways to choose which brackets give b. Pascal's triangle lists these numbers, with each entry being the sum of the two above. Powers of the first term go down, powers of the second go up, and they always add to n. And check by putting x equals one.
 
-MAYA: Next episode, we skip writing out the whole expansion and grab just the term we want, using the general term.
+SOFIA: Next episode, we skip writing out the whole expansion and grab just the term we want, using the general term.
 
-JONAH: See you there.
+LUCAS: See you there.

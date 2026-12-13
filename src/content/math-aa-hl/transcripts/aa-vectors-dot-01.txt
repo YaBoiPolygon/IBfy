@@ -1,63 +1,63 @@
-MAYA: Welcome to IBfy. Today we're starting vectors, which is one of the biggest chunks of the HL geometry course. And I want to begin with a really simple question. Jonah, how far is the café from here?
+SOFIA: Welcome to IBfy. Today we're starting vectors, which is one of the biggest chunks of the HL geometry course. And I want to begin with a really simple question. Lucas, how far is the café from here?
 
-JONAH: About two hundred metres.
+LUCAS: About two hundred metres.
 
-MAYA: Great. Which way?
+SOFIA: Great. Which way?
 
-JONAH: Ah. North-east, roughly.
+LUCAS: Ah. North-east, roughly.
 
-MAYA: And that's the whole idea of a vector. "Two hundred metres" on its own is a scalar, just a size. "Two hundred metres north-east" is a vector: a size and a direction together.
+SOFIA: And that's the whole idea of a vector. "Two hundred metres" on its own is a scalar, just a size. "Two hundred metres north-east" is a vector: a size and a direction together.
 
-JONAH: Temperature, mass, time, those are scalars. Velocity, force, displacement, those are vectors, because direction matters.
+LUCAS: Temperature, mass, time, those are scalars. Velocity, force, displacement, those are vectors, because direction matters.
 
-MAYA: So geometrically, we draw a vector as an arrow. The length of the arrow is the magnitude, and the way it points is the direction.
+SOFIA: So geometrically, we draw a vector as an arrow. The length of the arrow is the magnitude, and the way it points is the direction.
 
-JONAH: And here's something that surprises people. A vector doesn't care where it starts. Two arrows with the same length and the same direction are the same vector, even if they're drawn in different places.
+LUCAS: And here's something that surprises people. A vector doesn't care where it starts. Two arrows with the same length and the same direction are the same vector, even if they're drawn in different places.
 
-JONAH: Now, adding vectors. Geometrically, you do it nose to tail. Walk along the first arrow, then from where you end up, walk along the second arrow. The sum is the single arrow from your start to your finish.
+LUCAS: Now, adding vectors. Geometrically, you do it nose to tail. Walk along the first arrow, then from where you end up, walk along the second arrow. The sum is the single arrow from your start to your finish.
 
-MAYA: It's the "shortcut" vector. If you walk three blocks east and then four blocks north, your displacement is the diagonal arrow straight from start to finish. Five blocks, by Pythagoras, in a north-easterly direction.
+SOFIA: It's the "shortcut" vector. If you walk three blocks east and then four blocks north, your displacement is the diagonal arrow straight from start to finish. Five blocks, by Pythagoras, in a north-easterly direction.
 
-JONAH: And subtracting? A minus b is just a plus negative b. Negative b is the same arrow as b but pointing the opposite way.
+LUCAS: And subtracting? A minus b is just a plus negative b. Negative b is the same arrow as b but pointing the opposite way.
 
-MAYA: Multiplying by a scalar stretches the arrow. Two a is twice as long, same direction. Minus a half a is half as long and reversed.
+SOFIA: Multiplying by a scalar stretches the arrow. Two a is twice as long, same direction. Minus a half a is half as long and reversed.
 
-JONAH: And there's one special vector: the zero vector. No length, no direction. It's what you get from a minus a. You walked somewhere and came straight back.
+LUCAS: And there's one special vector: the zero vector. No length, no direction. It's what you get from a minus a. You walked somewhere and came straight back.
 
-MAYA: Now let's get algebraic, because exam questions are mostly numbers. In three dimensions we use three base vectors. i points one unit along the x-axis, j one unit along the y-axis, and k one unit along the z-axis.
+SOFIA: Now let's get algebraic, because exam questions are mostly numbers. In three dimensions we use three base vectors. i points one unit along the x-axis, j one unit along the y-axis, and k one unit along the z-axis.
 
-JONAH: So the vector two i minus j plus three k means: two steps in the x direction, one step back in y, three steps up in z. We can also write it as a column: two, minus one, three, stacked vertically.
+LUCAS: So the vector two i minus j plus three k means: two steps in the x direction, one step back in y, three steps up in z. We can also write it as a column: two, minus one, three, stacked vertically.
 
-MAYA: And the algebra is wonderfully lazy. To add vectors, add the matching components. To multiply by a scalar, multiply every component.
+SOFIA: And the algebra is wonderfully lazy. To add vectors, add the matching components. To multiply by a scalar, multiply every component.
 
-JONAH: Let's do a worked example. Let a be the column two, minus one, three, and b be minus one, four, two. Find two a minus b.
+LUCAS: Let's do a worked example. Let a be the column two, minus one, three, and b be minus one, four, two. Find two a minus b.
 
-MAYA: Two a is four, minus two, six. Now subtract b component by component. Four minus minus one is five. Minus two minus four is minus six. Six minus two is four. So two a minus b is five, minus six, four.
+SOFIA: Two a is four, minus two, six. Now subtract b component by component. Four minus minus one is five. Minus two minus four is minus six. Six minus two is four. So two a minus b is five, minus six, four.
 
-JONAH: And the magnitude of a vector is its length, by Pythagoras in three dimensions. Square each component, add them, square root.
+LUCAS: And the magnitude of a vector is its length, by Pythagoras in three dimensions. Square each component, add them, square root.
 
-MAYA: So the magnitude of a minus b. First, a minus b is three, minus five, one. Squares: nine, twenty-five, one. Total thirty-five. Magnitude is root thirty-five.
+SOFIA: So the magnitude of a minus b. First, a minus b is three, minus five, one. Squares: nine, twenty-five, one. Total thirty-five. Magnitude is root thirty-five.
 
-JONAH: Next idea: position vectors versus displacement vectors. A position vector is the arrow from the origin to a point. If A is the point one, two, three, then its position vector, little a, is one, two, three.
+LUCAS: Next idea: position vectors versus displacement vectors. A position vector is the arrow from the origin to a point. If A is the point one, two, three, then its position vector, little a, is one, two, three.
 
-JONAH: And the displacement vector from A to B, written AB with an arrow on top, is b minus a. End minus start.
+LUCAS: And the displacement vector from A to B, written AB with an arrow on top, is b minus a. End minus start.
 
-MAYA: Here's why. To get from A to B, you can go from A back to the origin, which is minus a, then from the origin to B, which is plus b. Total: b minus a.
+SOFIA: Here's why. To get from A to B, you can go from A back to the origin, which is minus a, then from the origin to B, which is plus b. Total: b minus a.
 
-JONAH: That "end minus start" rule is the single most useful fact in this whole chapter. People write a minus b all the time and get every sign wrong.
+LUCAS: That "end minus start" rule is the single most useful fact in this whole chapter. People write a minus b all the time and get every sign wrong.
 
-MAYA: Last idea for today: unit vectors. A unit vector has length exactly one. It's a pure direction with the size stripped away.
+SOFIA: Last idea for today: unit vectors. A unit vector has length exactly one. It's a pure direction with the size stripped away.
 
-JONAH: To make one, take any vector and divide it by its own magnitude. That's called normalising.
+LUCAS: To make one, take any vector and divide it by its own magnitude. That's called normalising.
 
-MAYA: Example. v equals two i minus six j plus three k. The magnitude is root of four plus thirty-six plus nine, which is root forty-nine, which is seven. So the unit vector is one seventh of v: two sevenths i, minus six sevenths j, three sevenths k.
+SOFIA: Example. v equals two i minus six j plus three k. The magnitude is root of four plus thirty-six plus nine, which is root forty-nine, which is seven. So the unit vector is one seventh of v: two sevenths i, minus six sevenths j, three sevenths k.
 
-JONAH: And once you have a unit vector, you can build a vector of any length you want in that direction. Want length twenty-one? Multiply the unit vector by twenty-one. Want it the opposite way? Multiply by minus twenty-one.
+LUCAS: And once you have a unit vector, you can build a vector of any length you want in that direction. Want length twenty-one? Multiply the unit vector by twenty-one. Want it the opposite way? Multiply by minus twenty-one.
 
-MAYA: Common mistakes. One: writing AB as a minus b instead of b minus a. Two: forgetting to square negative components properly when finding a magnitude. Minus six squared is plus thirty-six.
+SOFIA: Common mistakes. One: writing AB as a minus b instead of b minus a. Two: forgetting to square negative components properly when finding a magnitude. Minus six squared is plus thirty-six.
 
-MAYA: Exam tip. Always write the displacement vector you're using in full before doing anything else with it. The method mark often comes from that line alone, even if your arithmetic slips later.
+SOFIA: Exam tip. Always write the displacement vector you're using in full before doing anything else with it. The method mark often comes from that line alone, even if your arithmetic slips later.
 
-JONAH: Quick recap. A vector has magnitude and direction. Add nose to tail, or component by component. Position vectors start at the origin, displacement AB is b minus a. Magnitude is three-dimensional Pythagoras, and a unit vector is a vector divided by its own length.
+LUCAS: Quick recap. A vector has magnitude and direction. Add nose to tail, or component by component. Position vectors start at the origin, displacement AB is b minus a. Magnitude is three-dimensional Pythagoras, and a unit vector is a vector divided by its own length.
 
-MAYA: Next time, we put all of this into the i, j, k language properly and start doing geometry with it. See you then.
+SOFIA: Next time, we put all of this into the i, j, k language properly and start doing geometry with it. See you then.

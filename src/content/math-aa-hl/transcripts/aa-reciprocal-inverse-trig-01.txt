@@ -1,73 +1,73 @@
-MAYA: Welcome to IBfy. Today we're meeting three new trig functions that HL students have to know: secant, cosecant and cotangent.
+SOFIA: Welcome to IBfy. Today we're meeting three new trig functions that HL students have to know: secant, cosecant and cotangent.
 
-JONAH: And the good news is, they're not really new. They're the old functions flipped upside down.
+LUCAS: And the good news is, they're not really new. They're the old functions flipped upside down.
 
-MAYA: Exactly. Each one is a reciprocal. Secant x is one over cosine x. Cosecant x is one over sine x. And cotangent x is one over tangent x, which is the same as cosine x over sine x.
+SOFIA: Exactly. Each one is a reciprocal. Secant x is one over cosine x. Cosecant x is one over sine x. And cotangent x is one over tangent x, which is the same as cosine x over sine x.
 
-JONAH: On paper you'll see them shortened to sec, cosec or csc, and cot.
+LUCAS: On paper you'll see them shortened to sec, cosec or csc, and cot.
 
-MAYA: Now, the number one thing students mix up is which one pairs with which. Because you'd think secant goes with sine, they both start with S.
+SOFIA: Now, the number one thing students mix up is which one pairs with which. Because you'd think secant goes with sine, they both start with S.
 
-JONAH: And cosecant sounds like it should go with cosine.
+LUCAS: And cosecant sounds like it should go with cosine.
 
-MAYA: But it's the opposite. Here's the rule I use: every function gets exactly one "co". Cosine has a "co", so its partner secant doesn't. Sine has no "co", so its partner cosecant gets one. And tangent pairs with cotangent.
+SOFIA: But it's the opposite. Here's the rule I use: every function gets exactly one "co". Cosine has a "co", so its partner secant doesn't. Sine has no "co", so its partner cosecant gets one. And tangent pairs with cotangent.
 
-JONAH: One "co" per couple. That's actually really memorable.
+LUCAS: One "co" per couple. That's actually really memorable.
 
-MAYA: Let's get some intuition for what these look like. Think about secant, one over cosine. When cosine is one, secant is one. When cosine gets small, like a tenth, secant gets big, ten.
+SOFIA: Let's get some intuition for what these look like. Think about secant, one over cosine. When cosine is one, secant is one. When cosine gets small, like a tenth, secant gets big, ten.
 
-JONAH: And when cosine hits zero, at pi over two, secant is one over zero, which is undefined. So there's a vertical asymptote there.
+LUCAS: And when cosine hits zero, at pi over two, secant is one over zero, which is undefined. So there's a vertical asymptote there.
 
-MAYA: Here's a nice analogy. Imagine splitting a pizza among friends. The number of friends is like cosine, the slice size is like secant. Fewer friends, bigger slices. And if there are zero friends, the question "how big is each slice" stops making sense.
+SOFIA: Here's a nice analogy. Imagine splitting a pizza among friends. The number of friends is like cosine, the slice size is like secant. Fewer friends, bigger slices. And if there are zero friends, the question "how big is each slice" stops making sense.
 
-JONAH: Ha. A pizza asymptote.
+LUCAS: Ha. A pizza asymptote.
 
-MAYA: So the graph of secant has U shapes that open upward wherever cosine is positive, and upside-down U shapes wherever cosine is negative. It never goes between minus one and one, because cosine never goes beyond them.
+SOFIA: So the graph of secant has U shapes that open upward wherever cosine is positive, and upside-down U shapes wherever cosine is negative. It never goes between minus one and one, because cosine never goes beyond them.
 
-JONAH: Which means the range of secant is everything less than or equal to minus one, together with everything greater than or equal to one.
+LUCAS: Which means the range of secant is everything less than or equal to minus one, together with everything greater than or equal to one.
 
-MAYA: And cosecant is exactly the same story built on sine. Asymptotes wherever sine is zero, so at zero, pi, two pi, and so on.
+SOFIA: And cosecant is exactly the same story built on sine. Asymptotes wherever sine is zero, so at zero, pi, two pi, and so on.
 
-JONAH: Cotangent is a little different. It has asymptotes where tangent is zero, at multiples of pi, and it crosses zero where tangent has its asymptotes, at pi over two, three pi over two. Its period is pi, like tangent.
+LUCAS: Cotangent is a little different. It has asymptotes where tangent is zero, at multiples of pi, and it crosses zero where tangent has its asymptotes, at pi over two, three pi over two. Its period is pi, like tangent.
 
-MAYA: Let's do a worked example on exact values. Find secant of pi over three.
+SOFIA: Let's do a worked example on exact values. Find secant of pi over three.
 
-JONAH: Cosine of pi over three is one half. Flip it. Secant is two.
+LUCAS: Cosine of pi over three is one half. Flip it. Secant is two.
 
-MAYA: Cosecant of pi over four?
+SOFIA: Cosecant of pi over four?
 
-JONAH: Sine of pi over four is root two over two. Flip it: two over root two, which simplifies to root two.
+LUCAS: Sine of pi over four is root two over two. Flip it: two over root two, which simplifies to root two.
 
-MAYA: Now a harder one, with a sign. Cotangent of five pi over six.
+SOFIA: Now a harder one, with a sign. Cotangent of five pi over six.
 
-JONAH: Five pi over six is in the second quadrant. Cosine there is minus root three over two, and sine is one half. Cotangent is cosine over sine, so minus root three over two, divided by one half, which is minus root three.
+LUCAS: Five pi over six is in the second quadrant. Cosine there is minus root three over two, and sine is one half. Cotangent is cosine over sine, so minus root three over two, divided by one half, which is minus root three.
 
-MAYA: And the sign check: in quadrant two, cosine is negative and sine is positive, so their ratio is negative. Good.
+SOFIA: And the sign check: in quadrant two, cosine is negative and sine is positive, so their ratio is negative. Good.
 
-JONAH: Here's a tip for signs: a reciprocal always has the same sign as the original. If cosine is negative, secant is negative. Flipping a number never changes its sign.
+LUCAS: Here's a tip for signs: a reciprocal always has the same sign as the original. If cosine is negative, secant is negative. Flipping a number never changes its sign.
 
-MAYA: Now, the reason these functions matter in exams is the two new Pythagorean identities. Start with sine squared x plus cosine squared x equals one.
+SOFIA: Now, the reason these functions matter in exams is the two new Pythagorean identities. Start with sine squared x plus cosine squared x equals one.
 
-JONAH: Divide every term by cosine squared x. Sine squared over cosine squared is tangent squared. Cosine squared over cosine squared is one. And one over cosine squared is secant squared.
+LUCAS: Divide every term by cosine squared x. Sine squared over cosine squared is tangent squared. Cosine squared over cosine squared is one. And one over cosine squared is secant squared.
 
-MAYA: So: tangent squared x plus one equals secant squared x.
+SOFIA: So: tangent squared x plus one equals secant squared x.
 
-JONAH: Do the same thing but divide by sine squared x instead, and you get one plus cotangent squared x equals cosecant squared x.
+LUCAS: Do the same thing but divide by sine squared x instead, and you get one plus cotangent squared x equals cosecant squared x.
 
-MAYA: You don't need to memorise those blindly. If you ever forget, just divide the original identity by cos squared or sin squared. That takes ten seconds.
+SOFIA: You don't need to memorise those blindly. If you ever forget, just divide the original identity by cos squared or sin squared. That takes ten seconds.
 
-JONAH: Quick example. If tangent theta is three quarters and theta is in the third quadrant, find secant theta.
+LUCAS: Quick example. If tangent theta is three quarters and theta is in the third quadrant, find secant theta.
 
-MAYA: Secant squared equals one plus nine sixteenths, which is twenty-five sixteenths. So secant is plus or minus five quarters.
+SOFIA: Secant squared equals one plus nine sixteenths, which is twenty-five sixteenths. So secant is plus or minus five quarters.
 
-JONAH: Third quadrant: cosine is negative, so secant is negative. Minus five quarters.
+LUCAS: Third quadrant: cosine is negative, so secant is negative. Minus five quarters.
 
-MAYA: Common mistakes. One, pairing secant with sine. Two, writing secant squared equals one minus tangent squared. Three, forgetting the plus or minus when you square root, and not using the quadrant to decide.
+SOFIA: Common mistakes. One, pairing secant with sine. Two, writing secant squared equals one minus tangent squared. Three, forgetting the plus or minus when you square root, and not using the quadrant to decide.
 
-JONAH: Four, and this one's subtle: confusing secant x with inverse cosine. Secant is one over cosine. Inverse cosine, or arccos, is the function that undoes cosine. Totally different things, and the notation cos to the minus one doesn't help.
+LUCAS: Four, and this one's subtle: confusing secant x with inverse cosine. Secant is one over cosine. Inverse cosine, or arccos, is the function that undoes cosine. Totally different things, and the notation cos to the minus one doesn't help.
 
-MAYA: Exam tip. In identity proofs, if you see sec, csc or cot, rewrite everything in terms of sine and cosine first. Nine times out of ten the proof falls out once you find a common denominator.
+SOFIA: Exam tip. In identity proofs, if you see sec, csc or cot, rewrite everything in terms of sine and cosine first. Nine times out of ten the proof falls out once you find a common denominator.
 
-JONAH: Quick recap. Secant is one over cosine, cosecant is one over sine, cotangent is one over tangent. One "co" per couple. Reciprocals have asymptotes where the original is zero and keep the same sign. And the identities: one plus tan squared is sec squared, one plus cot squared is cosec squared.
+LUCAS: Quick recap. Secant is one over cosine, cosecant is one over sine, cotangent is one over tangent. One "co" per couple. Reciprocals have asymptotes where the original is zero and keep the same sign. And the identities: one plus tan squared is sec squared, one plus cot squared is cosec squared.
 
-MAYA: Next episode, we sketch all three graphs properly. See you there.
+SOFIA: Next episode, we sketch all three graphs properly. See you there.

@@ -1,49 +1,49 @@
-JONAH: Episode four. Today's star is the z score, which I like to call the universal translator.
+LUCAS: Episode four. Today's star is the z score, which I like to call the universal translator.
 
-MAYA: Because every normal distribution speaks its own language. Heights in centimetres, test scores in points, masses in grams. The z score translates all of them into one common language: how many standard deviations away from the mean are you?
+SOFIA: Because every normal distribution speaks its own language. Heights in centimetres, test scores in points, masses in grams. The z score translates all of them into one common language: how many standard deviations away from the mean are you?
 
-JONAH: The formula is z equals x minus mu, all over sigma. The value, minus the mean, divided by the standard deviation.
+LUCAS: The formula is z equals x minus mu, all over sigma. The value, minus the mean, divided by the standard deviation.
 
-MAYA: Let's break that down. x minus mu is how far you are from the mean, in the original units. Dividing by sigma converts that distance into "number of standard deviations". So z is a distance measured in standard deviation steps.
+SOFIA: Let's break that down. x minus mu is how far you are from the mean, in the original units. Dividing by sigma converts that distance into "number of standard deviations". So z is a distance measured in standard deviation steps.
 
-JONAH: Like converting a distance in kilometres to a number of laps of a running track. Different tracks, different lap lengths, but "three laps" means the same effort everywhere.
+LUCAS: Like converting a distance in kilometres to a number of laps of a running track. Different tracks, different lap lengths, but "three laps" means the same effort everywhere.
 
-MAYA: And the sign matters. Positive z means above the mean. Negative z means below. Zero means exactly at the mean.
+SOFIA: And the sign matters. Positive z means above the mean. Negative z means below. Zero means exactly at the mean.
 
-JONAH: When you standardise a normal variable like this, you get the standard normal distribution, called Z. It has mean zero and standard deviation one. Z is distributed normally with mean zero and variance one.
+LUCAS: When you standardise a normal variable like this, you get the standard normal distribution, called Z. It has mean zero and standard deviation one. Z is distributed normally with mean zero and variance one.
 
-MAYA: Here's the key fact that makes it useful. The probability that X is less than some value x is exactly the same as the probability that Z is less than the matching z score. Standardising doesn't change the area, it just relabels the axis.
+SOFIA: Here's the key fact that makes it useful. The probability that X is less than some value x is exactly the same as the probability that Z is less than the matching z score. Standardising doesn't change the area, it just relabels the axis.
 
-JONAH: Let's do the classic comparison question. Priya takes a physics test and a chemistry test. In physics, the mean is sixty four and the standard deviation is five, and she scores seventy two. In chemistry, the mean is seventy five and the standard deviation is four, and she scores eighty one. In which test did she do better relative to everyone else?
+LUCAS: Let's do the classic comparison question. Priya takes a physics test and a chemistry test. In physics, the mean is sixty four and the standard deviation is five, and she scores seventy two. In chemistry, the mean is seventy five and the standard deviation is four, and she scores eighty one. In which test did she do better relative to everyone else?
 
-MAYA: The raw scores say chemistry. Eighty one beats seventy two. But that's comparing different languages.
+SOFIA: The raw scores say chemistry. Eighty one beats seventy two. But that's comparing different languages.
 
-JONAH: So translate. Physics: seventy two minus sixty four is eight. Divided by five is one point six. So her physics z score is one point six.
+LUCAS: So translate. Physics: seventy two minus sixty four is eight. Divided by five is one point six. So her physics z score is one point six.
 
-MAYA: Chemistry: eighty one minus seventy five is six. Divided by four is one point five. So her chemistry z score is one point five.
+SOFIA: Chemistry: eighty one minus seventy five is six. Divided by four is one point five. So her chemistry z score is one point five.
 
-JONAH: One point six is bigger than one point five, so relative to the other candidates, she actually did better in physics. She was further above the average, measured in standard deviations.
+LUCAS: One point six is bigger than one point five, so relative to the other candidates, she actually did better in physics. She was further above the average, measured in standard deviations.
 
-MAYA: And we can go further. What proportion of candidates scored higher than her in physics? That's the probability that Z is greater than one point six. On the calculator, normal cdf with lower bound one point six, upper bound a huge number, mean zero, standard deviation one. That's zero point zero five four eight. So only about five and a half percent beat her.
+SOFIA: And we can go further. What proportion of candidates scored higher than her in physics? That's the probability that Z is greater than one point six. On the calculator, normal cdf with lower bound one point six, upper bound a huge number, mean zero, standard deviation one. That's zero point zero five four eight. So only about five and a half percent beat her.
 
-JONAH: Here's another way z scores help: they let you check whether a value is unusual. A bag of rice is labelled five hundred grams. Bags are normal with mean five hundred and standard deviation eight. You find a bag with four hundred and eighty eight grams.
+LUCAS: Here's another way z scores help: they let you check whether a value is unusual. A bag of rice is labelled five hundred grams. Bags are normal with mean five hundred and standard deviation eight. You find a bag with four hundred and eighty eight grams.
 
-MAYA: z equals four eight eight minus five hundred, over eight. That's minus twelve over eight, minus one point five. So it's one and a half standard deviations below the mean. Lighter than usual, but not shocking. Remember, ninety five percent of values are within two standard deviations.
+SOFIA: z equals four eight eight minus five hundred, over eight. That's minus twelve over eight, minus one point five. So it's one and a half standard deviations below the mean. Lighter than usual, but not shocking. Remember, ninety five percent of values are within two standard deviations.
 
-JONAH: Whereas a bag of four hundred and seventy grams would have z equals minus thirty over eight, minus three point seven five. That's really unusual. Worth complaining about.
+LUCAS: Whereas a bag of four hundred and seventy grams would have z equals minus thirty over eight, minus three point seven five. That's really unusual. Worth complaining about.
 
-MAYA: Now, why does the IB care about z scores when calculators can do everything directly? Two reasons.
+SOFIA: Now, why does the IB care about z scores when calculators can do everything directly? Two reasons.
 
-JONAH: Reason one: comparison, like Priya. Reason two, and this is the big one: when the mean or standard deviation is unknown, the calculator can't work directly with X. You have to go through Z. That's the whole of the next episode.
+LUCAS: Reason one: comparison, like Priya. Reason two, and this is the big one: when the mean or standard deviation is unknown, the calculator can't work directly with X. You have to go through Z. That's the whole of the next episode.
 
-MAYA: You can also rearrange the formula. If z equals x minus mu over sigma, then x equals mu plus z sigma. So a value is the mean plus some number of standard deviations. That's a handy way to think: the top five percent starts at the mean plus one point six four five standard deviations.
+SOFIA: You can also rearrange the formula. If z equals x minus mu over sigma, then x equals mu plus z sigma. So a value is the mean plus some number of standard deviations. That's a handy way to think: the top five percent starts at the mean plus one point six four five standard deviations.
 
-JONAH: Common mistakes. One: dividing by the variance instead of the standard deviation. Two: dropping the negative sign. A value below the mean must have a negative z score. Three: comparing raw distances from the mean without dividing. Eight points above the mean isn't automatically better than six points above, if the spreads differ.
+LUCAS: Common mistakes. One: dividing by the variance instead of the standard deviation. Two: dropping the negative sign. A value below the mean must have a negative z score. Three: comparing raw distances from the mean without dividing. Eight points above the mean isn't automatically better than six points above, if the spreads differ.
 
-MAYA: And four: thinking a z score is a probability. It's not. z equals one point six is a position on the axis. The probability comes from the area to one side of it.
+SOFIA: And four: thinking a z score is a probability. It's not. z equals one point six is a position on the axis. The probability comes from the area to one side of it.
 
-JONAH: Exam tip. When a question says "standardised score" or "z value", it wants z equals x minus mu over sigma, and you should show that substitution explicitly. It's often one or two easy marks, so don't skip the working.
+LUCAS: Exam tip. When a question says "standardised score" or "z value", it wants z equals x minus mu over sigma, and you should show that substitution explicitly. It's often one or two easy marks, so don't skip the working.
 
-MAYA: Recap. The z score is x minus mu over sigma: the number of standard deviations from the mean. Standardising turns any normal distribution into Z, with mean zero and standard deviation one, without changing probabilities. Use it to compare values across different distributions, to judge how unusual a value is, and to unlock unknown parameters.
+SOFIA: Recap. The z score is x minus mu over sigma: the number of standard deviations from the mean. Standardising turns any normal distribution into Z, with mean zero and standard deviation one, without changing probabilities. Use it to compare values across different distributions, to judge how unusual a value is, and to unlock unknown parameters.
 
-JONAH: And that last bit is next time.
+LUCAS: And that last bit is next time.

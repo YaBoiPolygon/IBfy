@@ -1,0 +1,65 @@
+SOFIA: Welcome back to IBfy. Today, friction. The force that lets you walk, lets cars brake, and makes pushing a heavy sofa so annoying.
+
+LUCAS: Friction is a contact force between two surfaces. It acts parallel to the surfaces, and it always opposes the relative motion, or the attempted relative motion, between them.
+
+SOFIA: That word "attempted" matters. There are two kinds of friction, and the difference between them is where most of the marks in this topic come from.
+
+LUCAS: Static friction acts when the surfaces are not sliding over each other. Dynamic friction, sometimes called kinetic friction, acts when they are sliding.
+
+SOFIA: Let's start with static, because it's the sneaky one. Picture a heavy crate on the floor. You push it gently. It doesn't move. Why not?
+
+LUCAS: Because static friction pushes back with exactly the same size of force. Push with ten newtons, friction is ten newtons. Push with thirty, friction is thirty. It matches you, so the resultant force stays zero and the crate stays put.
+
+SOFIA: But it can't keep matching you forever. There's a maximum. Static friction can grow up to a limit equal to mu s times N. Mu s is the coefficient of static friction, a number that depends on the two surfaces. And N is the normal force pressing the surfaces together.
+
+LUCAS: So the rule is: static friction is less than or equal to mu s N. It's only as big as it needs to be. It only reaches mu s N at the exact moment the crate is about to slip.
+
+SOFIA: And this is the most common mistake in the whole topic. People see friction and immediately write mu N. But mu s N is the maximum, not the actual value, unless the object is on the point of slipping.
+
+LUCAS: Once the crate starts sliding, it's dynamic friction. That's mu d times N, where mu d is the coefficient of dynamic friction. And for a given pair of surfaces, mu d is usually smaller than mu s.
+
+SOFIA: That's why it's harder to get something moving than to keep it moving. You feel it with the sofa. A huge shove to start it, then it gets easier.
+
+LUCAS: Let's do the classic exam question. A twelve kilogram crate rests on a horizontal floor. Coefficient of static friction, zero point four five. Coefficient of dynamic friction, zero point three zero.
+
+SOFIA: First, the normal force. The floor is horizontal and nothing else is pushing down, so N equals m g. Twelve times nine point eight one. About one hundred and seventeen point seven newtons.
+
+LUCAS: Part a. A horizontal push of thirty newtons is applied. What's the friction force?
+
+SOFIA: Check the maximum static friction first. Zero point four five times one hundred and seventeen point seven. About fifty three newtons. Thirty is less than fifty three, so the crate doesn't move. Static friction just matches the push. Thirty newtons.
+
+LUCAS: Not fifty three! The answer is thirty, and the explanation is that thirty is below the maximum. That explanation is worth a mark.
+
+SOFIA: Part b. What's the minimum force to start it moving? That's exactly the maximum static friction. About fifty three newtons.
+
+LUCAS: Part c. Once it's moving, the push is reduced to forty five newtons. What's the acceleration?
+
+SOFIA: Now it's sliding, so switch to dynamic friction. Zero point three zero times one hundred and seventeen point seven. About thirty five point three newtons.
+
+LUCAS: Resultant force: forty five minus thirty five point three. About nine point seven newtons. Divide by twelve kilograms. About zero point eight one metres per second squared.
+
+SOFIA: Notice the trap again. Forty five newtons wouldn't have been enough to start the crate, because that needed fifty three. But once it's moving, forty five is enough to keep it accelerating. Static to start, dynamic once sliding.
+
+LUCAS: Now, slopes. A block resting without moving on a rough slope at angle theta. What's the friction force on it?
+
+SOFIA: Split the weight into components. Along the slope, the weight component is m g sine theta, pulling the block down the slope. The block is still, so friction must exactly balance that. Friction equals m g sine theta.
+
+LUCAS: Not mu s m g cos theta. That's the maximum. Again, it's only equal to that if the block is just about to slide.
+
+SOFIA: And there's a beautiful result hiding here. On the point of slipping, m g sine theta equals mu s m g cos theta. The m g cancels, and you get tan theta equals mu s.
+
+LUCAS: So a block slips on a slope if tan theta is bigger than mu s. Mass doesn't matter at all.
+
+SOFIA: Where does friction come from? Even polished surfaces are rough at the microscopic level. Tiny bumps catch on each other, and at the contact points molecules actually stick together a little. Friction is those contacts resisting being dragged apart.
+
+LUCAS: And remember, friction isn't always the bad guy. When you walk, your foot pushes backwards on the ground. Static friction from the ground pushes you forwards. Without it, on ice, you go nowhere.
+
+SOFIA: Same for car wheels. The bottom of a rolling tyre is momentarily at rest on the road, so it's static friction that drives the car forwards and lets it brake. That's why skidding is bad. Dynamic friction is weaker.
+
+LUCAS: Common mistakes. One: always writing mu N. Check if it's static and below the limit first. Two: using mu s for a sliding object. Three: assuming N always equals m g. On a slope, N is m g cos theta. With an extra force pushing down or pulling up, N changes too.
+
+SOFIA: Exam tip. In any friction question, write one line before anything else: "Is it moving, or about to move, or neither?" That decides whether friction is mu d N, mu s N, or just whatever balances the other forces.
+
+LUCAS: Recap. Friction opposes relative motion, parallel to the surfaces. Static friction matches the applied force up to a maximum of mu s N. Dynamic friction is mu d N, usually smaller. On a slope, slipping happens when tan theta exceeds mu s.
+
+SOFIA: Next time, springs and Hooke's law.

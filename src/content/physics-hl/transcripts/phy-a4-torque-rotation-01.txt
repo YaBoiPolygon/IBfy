@@ -1,57 +1,57 @@
-MAYA: Welcome back. Today we're leaving the world of things that slide and entering the world of things that spin. And we're starting with one simple question: why is a door handle on the side furthest from the hinges? Try this. Push a door right next to the hinges. It barely moves, even if you shove hard. Now push at the handle with a gentle finger, and it swings open easily.
+SOFIA: Welcome back. Today we're leaving the world of things that slide and entering the world of things that spin. And we're starting with one simple question: why is a door handle on the side furthest from the hinges? Try this. Push a door right next to the hinges. It barely moves, even if you shove hard. Now push at the handle with a gentle finger, and it swings open easily.
 
-JONAH: Okay, so where you push matters, not just how hard.
+LUCAS: Okay, so where you push matters, not just how hard.
 
-MAYA: Exactly. That turning effect is called torque, and it's the rotational cousin of force. A force makes things accelerate in a straight line. A torque makes things start spinning, or spin faster, or slow their spin down.
+SOFIA: Exactly. That turning effect is called torque, and it's the rotational cousin of force. A force makes things accelerate in a straight line. A torque makes things start spinning, or spin faster, or slow their spin down.
 
-JONAH: So how do we put a number on it?
+LUCAS: So how do we put a number on it?
 
-MAYA: The simplest version: torque equals force times the perpendicular distance from the axis to the line of action of the force. The units are newton metres. So a twenty newton push at half a metre from the hinge gives ten newton metres.
+SOFIA: The simplest version: torque equals force times the perpendicular distance from the axis to the line of action of the force. The units are newton metres. So a twenty newton push at half a metre from the hinge gives ten newton metres.
 
-JONAH: Wait, newton metres. Isn't that the joule?
+LUCAS: Wait, newton metres. Isn't that the joule?
 
-MAYA: Great catch, and examiners love it. Dimensionally it's the same, but we never write torque in joules. Torque isn't energy. It's a turning effect. So always write newton metres, N m, for torque.
+SOFIA: Great catch, and examiners love it. Dimensionally it's the same, but we never write torque in joules. Torque isn't energy. It's a turning effect. So always write newton metres, N m, for torque.
 
-JONAH: Got it. Now, you said perpendicular distance. What if I push the door at an angle?
+LUCAS: Got it. Now, you said perpendicular distance. What if I push the door at an angle?
 
-MAYA: This is where the full formula comes in. Torque equals F times r times sine theta. Here r is the distance from the axis to where the force is applied, and theta is the angle between the force and that line, the line from the axis out to the point where you push.
+SOFIA: This is where the full formula comes in. Torque equals F times r times sine theta. Here r is the distance from the axis to where the force is applied, and theta is the angle between the force and that line, the line from the axis out to the point where you push.
 
-JONAH: So if I push straight along the door, towards the hinge...
+LUCAS: So if I push straight along the door, towards the hinge...
 
-MAYA: Theta is zero, sine of zero is zero, no torque. You just squash the door into its hinges. If you push at ninety degrees to the door, sine of ninety is one, and you get the maximum torque, F times r.
+SOFIA: Theta is zero, sine of zero is zero, no torque. You just squash the door into its hinges. If you push at ninety degrees to the door, sine of ninety is one, and you get the maximum torque, F times r.
 
-JONAH: And in between, only part of the push counts.
+LUCAS: And in between, only part of the push counts.
 
-MAYA: Right. Either take the perpendicular component, F sine theta, times r, or the whole force times the perpendicular distance from the axis to its line of action, r sine theta. Same answer.
+SOFIA: Right. Either take the perpendicular component, F sine theta, times r, or the whole force times the perpendicular distance from the axis to its line of action, r sine theta. Same answer.
 
-JONAH: Let's do one properly. Give me numbers.
+LUCAS: Let's do one properly. Give me numbers.
 
-MAYA: A mechanic uses a spanner thirty centimetres long, so r is zero point three zero metres. She pulls on the end with a force of fifty newtons, but her arm is at sixty degrees to the handle, not ninety. What's the torque on the bolt?
+SOFIA: A mechanic uses a spanner thirty centimetres long, so r is zero point three zero metres. She pulls on the end with a force of fifty newtons, but her arm is at sixty degrees to the handle, not ninety. What's the torque on the bolt?
 
-JONAH: Torque equals F r sine theta. So fifty times zero point three zero times sine sixty. Fifty times zero point three is fifteen. Sine sixty is about zero point eight seven. So about thirteen newton metres.
+LUCAS: Torque equals F r sine theta. So fifty times zero point three zero times sine sixty. Fifty times zero point three is fifteen. Sine sixty is about zero point eight seven. So about thirteen newton metres.
 
-MAYA: Spot on, thirteen newton metres to two significant figures. And if she'd pulled at ninety degrees she'd get the full fifteen. That's why mechanics instinctively pull perpendicular to the spanner. They're maximising sine theta. And for a stuck bolt, a longer spanner helps: doubling r doubles the torque.
+SOFIA: Spot on, thirteen newton metres to two significant figures. And if she'd pulled at ninety degrees she'd get the full fifteen. That's why mechanics instinctively pull perpendicular to the spanner. They're maximising sine theta. And for a stuck bolt, a longer spanner helps: doubling r doubles the torque.
 
-JONAH: Okay, now something I've seen in the syllabus: a couple. What's that?
+LUCAS: Okay, now something I've seen in the syllabus: a couple. What's that?
 
-MAYA: A couple is a pair of forces that are equal in size, opposite in direction, but not along the same line. Think of turning a steering wheel with both hands, one hand pushing up on one side, the other pulling down on the other side.
+SOFIA: A couple is a pair of forces that are equal in size, opposite in direction, but not along the same line. Think of turning a steering wheel with both hands, one hand pushing up on one side, the other pulling down on the other side.
 
-JONAH: So the forces cancel?
+LUCAS: So the forces cancel?
 
-MAYA: As forces, yes. The resultant force is zero, so the centre of the wheel doesn't accelerate anywhere. But the torques add up, because both hands are trying to turn the wheel the same way. The torque of a couple is one of the forces times the perpendicular distance between the two lines of action.
+SOFIA: As forces, yes. The resultant force is zero, so the centre of the wheel doesn't accelerate anywhere. But the torques add up, because both hands are trying to turn the wheel the same way. The torque of a couple is one of the forces times the perpendicular distance between the two lines of action.
 
-JONAH: So a couple gives pure rotation with no sliding. Neat.
+LUCAS: So a couple gives pure rotation with no sliding. Neat.
 
-MAYA: Which brings us to the big misconception. Students often say, the forces balance, so the object is in equilibrium. Not necessarily. For full equilibrium you need two conditions: the resultant force is zero, and the resultant torque about any axis is zero. A couple satisfies the first but not the second.
+SOFIA: Which brings us to the big misconception. Students often say, the forces balance, so the object is in equilibrium. Not necessarily. For full equilibrium you need two conditions: the resultant force is zero, and the resultant torque about any axis is zero. A couple satisfies the first but not the second.
 
-JONAH: And if the resultant torque isn't zero?
+LUCAS: And if the resultant torque isn't zero?
 
-MAYA: Then the body undergoes angular acceleration. An unbalanced torque on a rigid body changes how fast it spins, just like an unbalanced force changes how fast something moves.
+SOFIA: Then the body undergoes angular acceleration. An unbalanced torque on a rigid body changes how fast it spins, just like an unbalanced force changes how fast something moves.
 
-JONAH: Exam tip time.
+LUCAS: Exam tip time.
 
-MAYA: Three quick ones. First, always say which axis you're taking torques about. Second, in equilibrium problems, choose the axis through the point where an unknown force acts, because that force then has zero torque and disappears from your equation. Third, keep a consistent sign: clockwise one sign, anticlockwise the other.
+SOFIA: Three quick ones. First, always say which axis you're taking torques about. Second, in equilibrium problems, choose the axis through the point where an unknown force acts, because that force then has zero torque and disappears from your equation. Third, keep a consistent sign: clockwise one sign, anticlockwise the other.
 
-JONAH: Let me recap. Torque is the turning effect of a force, measured in newton metres. It equals F r sine theta, where theta is the angle between the force and the line from the axis. Longer lever arm, bigger torque. A couple is two equal and opposite forces that give zero resultant force but a non-zero torque. And equilibrium needs zero resultant force and zero resultant torque.
+LUCAS: Let me recap. Torque is the turning effect of a force, measured in newton metres. It equals F r sine theta, where theta is the angle between the force and the line from the axis. Longer lever arm, bigger torque. A couple is two equal and opposite forces that give zero resultant force but a non-zero torque. And equilibrium needs zero resultant force and zero resultant torque.
 
-MAYA: Perfect. Next episode, we put that second condition to work on planks, ladders and hinged beams. See you there.
+SOFIA: Perfect. Next episode, we put that second condition to work on planks, ladders and hinged beams. See you there.

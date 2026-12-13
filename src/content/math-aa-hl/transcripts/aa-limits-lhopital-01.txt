@@ -1,59 +1,59 @@
-MAYA: Welcome to IBfy. I'm Maya.
+SOFIA: Welcome to IBfy. I'm Sofia.
 
-JONAH: I'm Jonah. Today: limits that look impossible. Zero over zero, infinity over infinity. And a beautiful tool for dealing with them, called L'Hôpital's rule.
+LUCAS: I'm Lucas. Today: limits that look impossible. Zero over zero, infinity over infinity. And a beautiful tool for dealing with them, called L'Hôpital's rule.
 
-MAYA: Let's start with a puzzle. What's the limit as x tends to zero of sine x over x?
+SOFIA: Let's start with a puzzle. What's the limit as x tends to zero of sine x over x?
 
-JONAH: If you just substitute, you get sine zero over zero, which is zero over zero. And people's instinct is to say "that's undefined" or "that's zero" or "that's one".
+LUCAS: If you just substitute, you get sine zero over zero, which is zero over zero. And people's instinct is to say "that's undefined" or "that's zero" or "that's one".
 
-MAYA: But zero over zero isn't a number. It's a question. It's the maths equivalent of a tie in a race: both the top and the bottom are heading to zero, and we need to know who's getting there faster.
+SOFIA: But zero over zero isn't a number. It's a question. It's the maths equivalent of a tie in a race: both the top and the bottom are heading to zero, and we need to know who's getting there faster.
 
-JONAH: Here's an analogy. Imagine two runners both approaching a finish line. Both distances are shrinking to zero. The ratio of their distances depends on their speeds. If one runner is twice as fast, the ratio of the remaining distances heads towards one half or two, depending which way round you divide.
+LUCAS: Here's an analogy. Imagine two runners both approaching a finish line. Both distances are shrinking to zero. The ratio of their distances depends on their speeds. If one runner is twice as fast, the ratio of the remaining distances heads towards one half or two, depending which way round you divide.
 
-MAYA: And speed is a derivative. That's the whole idea of L'Hôpital's rule. If the top and bottom both tend to zero, compare their rates of change instead.
+SOFIA: And speed is a derivative. That's the whole idea of L'Hôpital's rule. If the top and bottom both tend to zero, compare their rates of change instead.
 
-JONAH: So here's the rule. If the limit of f of x over g of x gives zero over zero, or infinity over infinity, then the limit equals the limit of f dash of x over g dash of x, provided that new limit exists.
+LUCAS: So here's the rule. If the limit of f of x over g of x gives zero over zero, or infinity over infinity, then the limit equals the limit of f dash of x over g dash of x, provided that new limit exists.
 
-MAYA: You differentiate the top and the bottom separately. Not the quotient rule. Just top on its own, bottom on its own.
+SOFIA: You differentiate the top and the bottom separately. Not the quotient rule. Just top on its own, bottom on its own.
 
-JONAH: Let's do sine x over x. Top: sine x, derivative cos x. Bottom: x, derivative one. So the limit becomes cos x over one, as x tends to zero. Cos zero is one. So the limit is one.
+LUCAS: Let's do sine x over x. Top: sine x, derivative cos x. Bottom: x, derivative one. So the limit becomes cos x over one, as x tends to zero. Cos zero is one. So the limit is one.
 
-MAYA: And that's a famous result. Near zero, sine x and x are almost exactly equal. On a calculator, sine of zero point zero one in radians is zero point zero zero nine nine nine eight. Basically the same as zero point zero one.
+SOFIA: And that's a famous result. Near zero, sine x and x are almost exactly equal. On a calculator, sine of zero point zero one in radians is zero point zero zero nine nine nine eight. Basically the same as zero point zero one.
 
-JONAH: Full worked example now. Find the limit as x tends to two of x cubed minus eight, over x squared minus four.
+LUCAS: Full worked example now. Find the limit as x tends to two of x cubed minus eight, over x squared minus four.
 
-MAYA: Step one, always: check the form. Substitute two. Top: eight minus eight, zero. Bottom: four minus four, zero. Zero over zero. So L'Hôpital applies.
+SOFIA: Step one, always: check the form. Substitute two. Top: eight minus eight, zero. Bottom: four minus four, zero. Zero over zero. So L'Hôpital applies.
 
-JONAH: Step two: differentiate top and bottom separately. Top: three x squared. Bottom: two x.
+LUCAS: Step two: differentiate top and bottom separately. Top: three x squared. Bottom: two x.
 
-MAYA: Step three: take the limit of the new fraction. Three times four is twelve. Two times two is four. Twelve over four is three.
+SOFIA: Step three: take the limit of the new fraction. Three times four is twelve. Two times two is four. Twelve over four is three.
 
-JONAH: And we can double-check with algebra. x cubed minus eight factorises as x minus two, times x squared plus two x plus four. x squared minus four is x minus two times x plus two. Cancel the x minus two, substitute x equals two: twelve over four. Three. Same answer.
+LUCAS: And we can double-check with algebra. x cubed minus eight factorises as x minus two, times x squared plus two x plus four. x squared minus four is x minus two times x plus two. Cancel the x minus two, substitute x equals two: twelve over four. Three. Same answer.
 
-MAYA: So for polynomials, factorising also works. But L'Hôpital really shines when there's no algebraic trick, like with sine, e to the x, or ln.
+SOFIA: So for polynomials, factorising also works. But L'Hôpital really shines when there's no algebraic trick, like with sine, e to the x, or ln.
 
-JONAH: Let's do one of those. Limit as x tends to zero of e to the two x minus one, over x.
+LUCAS: Let's do one of those. Limit as x tends to zero of e to the two x minus one, over x.
 
-MAYA: Check the form: e to the zero minus one is zero, over zero. Good. Differentiate: top becomes two e to the two x, bottom becomes one. Substitute zero: two.
+SOFIA: Check the form: e to the zero minus one is zero, over zero. Good. Differentiate: top becomes two e to the two x, bottom becomes one. Substitute zero: two.
 
-JONAH: And sometimes, after one application, you still get zero over zero. Then you just apply the rule again. We'll do that properly in a later episode.
+LUCAS: And sometimes, after one application, you still get zero over zero. Then you just apply the rule again. We'll do that properly in a later episode.
 
-MAYA: Now, conditions. The rule only applies to zero over zero or infinity over infinity. If you apply it to something that isn't one of those forms, you'll get a wrong answer.
+SOFIA: Now, conditions. The rule only applies to zero over zero or infinity over infinity. If you apply it to something that isn't one of those forms, you'll get a wrong answer.
 
-JONAH: Example. Limit as x tends to zero of x plus one, over x plus two. Substitute: one over two. That's just a normal number. Done. If you blindly differentiated, you'd get one over one, which is one. Wrong.
+LUCAS: Example. Limit as x tends to zero of x plus one, over x plus two. Substitute: one over two. That's just a normal number. Done. If you blindly differentiated, you'd get one over one, which is one. Wrong.
 
-MAYA: So: common mistake number one, applying L'Hôpital without checking the form first.
+SOFIA: So: common mistake number one, applying L'Hôpital without checking the form first.
 
-JONAH: Common mistake number two: using the quotient rule. L'Hôpital is top derivative over bottom derivative, completely separately. No quotient rule.
+LUCAS: Common mistake number two: using the quotient rule. L'Hôpital is top derivative over bottom derivative, completely separately. No quotient rule.
 
-MAYA: Number three: after one application, not checking the form again. If it's still zero over zero, go again. If it's a number, stop.
+SOFIA: Number three: after one application, not checking the form again. If it's still zero over zero, go again. If it's a number, stop.
 
-JONAH: And number four: forgetting to write "limit as x tends to" on each line. The limit sign stays until you substitute.
+LUCAS: And number four: forgetting to write "limit as x tends to" on each line. The limit sign stays until you substitute.
 
-MAYA: Exam tip. Examiners want to see the justification. Write a line like "this is of the form zero over zero, so by L'Hôpital's rule" before you differentiate. That's often a mark in itself, and it shows you know the rule has conditions.
+SOFIA: Exam tip. Examiners want to see the justification. Write a line like "this is of the form zero over zero, so by L'Hôpital's rule" before you differentiate. That's often a mark in itself, and it shows you know the rule has conditions.
 
-JONAH: And a second tip: once you've got the answer, sanity check it with a calculator on Paper 2 or in your head. Plug in x equals zero point zero zero one and see if you get something close.
+LUCAS: And a second tip: once you've got the answer, sanity check it with a calculator on Paper 2 or in your head. Plug in x equals zero point zero zero one and see if you get something close.
 
-MAYA: Recap. Zero over zero and infinity over infinity are indeterminate: they're questions, not answers. L'Hôpital's rule says compare the rates: differentiate top and bottom separately, then take the limit. Always check the form first, and check again after each application.
+SOFIA: Recap. Zero over zero and infinity over infinity are indeterminate: they're questions, not answers. L'Hôpital's rule says compare the rates: differentiate top and bottom separately, then take the limit. Always check the form first, and check again after each application.
 
-JONAH: Next episode, we look at why the rule works and what happens when you need it more than once. See you there.
+LUCAS: Next episode, we look at why the rule works and what happens when you need it more than once. See you there.

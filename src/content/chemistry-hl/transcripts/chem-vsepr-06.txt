@@ -1,73 +1,73 @@
-MAYA: Welcome to track six, the first higher level episode of the shapes playlist. I'm Maya.
+SOFIA: Welcome to track six, the first higher level episode of the shapes playlist. I'm Sofia.
 
-JONAH: I'm Jonah. Today, the octet rule gets broken on purpose. We're talking expanded octets and five electron domains.
+LUCAS: I'm Lucas. Today, the octet rule gets broken on purpose. We're talking expanded octets and five electron domains.
 
-MAYA: So first, why can some atoms have more than eight electrons around them? Phosphorus, sulfur, chlorine, xenon. All of these are in period three or below. They're bigger atoms, with room around them for more electron domains, and they have valence shells that can hold more than eight electrons.
+SOFIA: So first, why can some atoms have more than eight electrons around them? Phosphorus, sulfur, chlorine, xenon. All of these are in period three or below. They're bigger atoms, with room around them for more electron domains, and they have valence shells that can hold more than eight electrons.
 
-JONAH: Whereas period two atoms, like carbon, nitrogen and oxygen, can never go past eight.
+LUCAS: Whereas period two atoms, like carbon, nitrogen and oxygen, can never go past eight.
 
-MAYA: Never. Nitrogen pentachloride does not exist, but phosphorus pentachloride does.
+SOFIA: Never. Nitrogen pentachloride does not exist, but phosphorus pentachloride does.
 
-JONAH: Okay, five domains. What happens geometrically?
+LUCAS: Okay, five domains. What happens geometrically?
 
-MAYA: This one is a bit odd, because there's no way to put five points on a sphere so they're all equally spaced. The best arrangement is called trigonal bipyramidal. Picture a trigonal planar triangle around the middle, like the equator of a globe. That's three domains at one hundred and twenty degrees to each other. Then add one domain pointing straight up to the north pole and one straight down to the south pole.
+SOFIA: This one is a bit odd, because there's no way to put five points on a sphere so they're all equally spaced. The best arrangement is called trigonal bipyramidal. Picture a trigonal planar triangle around the middle, like the equator of a globe. That's three domains at one hundred and twenty degrees to each other. Then add one domain pointing straight up to the north pole and one straight down to the south pole.
 
-JONAH: So two kinds of position. Three equatorial ones in the triangle, and two axial ones on the poles.
+LUCAS: So two kinds of position. Three equatorial ones in the triangle, and two axial ones on the poles.
 
-MAYA: And the angles: equatorial to equatorial, one hundred and twenty. Axial to equatorial, ninety. Axial to axial, one hundred and eighty, straight through the middle.
+SOFIA: And the angles: equatorial to equatorial, one hundred and twenty. Axial to equatorial, ninety. Axial to axial, one hundred and eighty, straight through the middle.
 
-JONAH: And the example is phosphorus pentachloride.
+LUCAS: And the example is phosphorus pentachloride.
 
-MAYA: Let's do it fully. Phosphorus has five valence electrons, five chlorines give thirty-five, total forty. Twenty pairs. Phosphorus in the centre, five single bonds to chlorine, five pairs used. Fifteen pairs left: three lone pairs on each chlorine uses all fifteen. Phosphorus has five bonding pairs, ten electrons, no lone pairs.
+SOFIA: Let's do it fully. Phosphorus has five valence electrons, five chlorines give thirty-five, total forty. Twenty pairs. Phosphorus in the centre, five single bonds to chlorine, five pairs used. Fifteen pairs left: three lone pairs on each chlorine uses all fifteen. Phosphorus has five bonding pairs, ten electrons, no lone pairs.
 
-JONAH: Five domains, all bonds, trigonal bipyramidal, ninety, one twenty and one eighty degrees.
+LUCAS: Five domains, all bonds, trigonal bipyramidal, ninety, one twenty and one eighty degrees.
 
-MAYA: Now the key question when lone pairs appear: where do they go, axial or equatorial?
+SOFIA: Now the key question when lone pairs appear: where do they go, axial or equatorial?
 
-MAYA: It matters completely. An axial position has three neighbours at ninety degrees. An equatorial position has only two neighbours at ninety degrees, the two axial ones; the others are at one hundred and twenty. Ninety degree interactions are the really painful ones. So lone pairs, which repel the most, always take equatorial positions first. They get more elbow room there.
+SOFIA: It matters completely. An axial position has three neighbours at ninety degrees. An equatorial position has only two neighbours at ninety degrees, the two axial ones; the others are at one hundred and twenty. Ninety degree interactions are the really painful ones. So lone pairs, which repel the most, always take equatorial positions first. They get more elbow room there.
 
-JONAH: Equatorial first. Got it. Let's do sulfur tetrafluoride, S F four, as a full worked example.
+LUCAS: Equatorial first. Got it. Let's do sulfur tetrafluoride, S F four, as a full worked example.
 
-MAYA: Go.
+SOFIA: Go.
 
-JONAH: Sulfur six valence electrons, four fluorines twenty-eight. Thirty-four electrons, seventeen pairs. Four S F single bonds use four pairs. Each fluorine needs three lone pairs: twelve pairs. Sixteen pairs used, one left, so it goes on sulfur as a lone pair. Sulfur has four bonds and one lone pair: ten electrons, five domains.
+LUCAS: Sulfur six valence electrons, four fluorines twenty-eight. Thirty-four electrons, seventeen pairs. Four S F single bonds use four pairs. Each fluorine needs three lone pairs: twelve pairs. Sixteen pairs used, one left, so it goes on sulfur as a lone pair. Sulfur has four bonds and one lone pair: ten electrons, five domains.
 
-MAYA: Where does the lone pair go?
+SOFIA: Where does the lone pair go?
 
-JONAH: Equatorial. So the four fluorines are two axial and two equatorial. The shape looks like a see-saw: the two axial fluorines are the plank, and the two equatorial ones are the legs. That's the name: see-saw.
+LUCAS: Equatorial. So the four fluorines are two axial and two equatorial. The shape looks like a see-saw: the two axial fluorines are the plank, and the two equatorial ones are the legs. That's the name: see-saw.
 
-MAYA: Lovely. And the angles?
+SOFIA: Lovely. And the angles?
 
-JONAH: The lone pair squeezes everything. So the equatorial F S F angle is less than one hundred and twenty, and the axial fluorines bend away from the lone pair, so the axial angle is a bit less than one hundred and eighty, and the axial to equatorial angles are a bit less than ninety.
+LUCAS: The lone pair squeezes everything. So the equatorial F S F angle is less than one hundred and twenty, and the axial fluorines bend away from the lone pair, so the axial angle is a bit less than one hundred and eighty, and the axial to equatorial angles are a bit less than ninety.
 
-MAYA: Exactly. In an exam, writing "less than one hundred and twenty and less than ninety" is the safe answer. Now add a second lone pair. Chlorine trifluoride, Cl F three.
+SOFIA: Exactly. In an exam, writing "less than one hundred and twenty and less than ninety" is the safe answer. Now add a second lone pair. Chlorine trifluoride, Cl F three.
 
-JONAH: Chlorine seven, three fluorines twenty-one, twenty-eight electrons, fourteen pairs. Three bonds use three. Nine lone pairs on the fluorines. Two pairs left, both on chlorine. Five domains: three bonds, two lone pairs.
+LUCAS: Chlorine seven, three fluorines twenty-one, twenty-eight electrons, fourteen pairs. Three bonds use three. Nine lone pairs on the fluorines. Two pairs left, both on chlorine. Five domains: three bonds, two lone pairs.
 
-MAYA: Both lone pairs go equatorial. That leaves one fluorine equatorial and two axial. The atoms make a letter T.
+SOFIA: Both lone pairs go equatorial. That leaves one fluorine equatorial and two axial. The atoms make a letter T.
 
-JONAH: T-shaped, with F Cl F angles slightly less than ninety degrees, because the lone pairs push the axial fluorines back.
+LUCAS: T-shaped, with F Cl F angles slightly less than ninety degrees, because the lone pairs push the axial fluorines back.
 
-MAYA: And the third case: three lone pairs. Xenon difluoride, X e F two. Xenon has eight valence electrons, two fluorines fourteen, twenty-two total, eleven pairs. Two bonds, six lone pairs on fluorine, three lone pairs left on xenon.
+SOFIA: And the third case: three lone pairs. Xenon difluoride, X e F two. Xenon has eight valence electrons, two fluorines fourteen, twenty-two total, eleven pairs. Two bonds, six lone pairs on fluorine, three lone pairs left on xenon.
 
-JONAH: All three lone pairs fill the equatorial triangle, and the two fluorines sit on the poles.
+LUCAS: All three lone pairs fill the equatorial triangle, and the two fluorines sit on the poles.
 
-MAYA: Which is a straight line. Linear, one hundred and eighty degrees. The tri-iodide ion, I three minus, does the same thing. Five domains, three lone pairs, linear.
+SOFIA: Which is a straight line. Linear, one hundred and eighty degrees. The tri-iodide ion, I three minus, does the same thing. Five domains, three lone pairs, linear.
 
-JONAH: And because it's perfectly symmetric, xenon difluoride is non-polar, even with three lone pairs.
+LUCAS: And because it's perfectly symmetric, xenon difluoride is non-polar, even with three lone pairs.
 
-MAYA: Great connection. Misconceptions now. Number one: putting lone pairs in axial positions. That gives the wrong shapes: students call S F four "trigonal pyramidal". Always equatorial first.
+SOFIA: Great connection. Misconceptions now. Number one: putting lone pairs in axial positions. That gives the wrong shapes: students call S F four "trigonal pyramidal". Always equatorial first.
 
-JONAH: Number two: trying to expand the octet of a period two atom. Oxygen and nitrogen can never have five domains.
+LUCAS: Number two: trying to expand the octet of a period two atom. Oxygen and nitrogen can never have five domains.
 
-MAYA: Number three: calling the shape of X e F two "bent" because of the lone pairs. Shape describes the atoms. They're in a straight line.
+SOFIA: Number three: calling the shape of X e F two "bent" because of the lone pairs. Shape describes the atoms. They're in a straight line.
 
-JONAH: Exam tip.
+LUCAS: Exam tip.
 
-MAYA: Memorise the five-domain family as a sequence: zero lone pairs, trigonal bipyramidal; one, see-saw; two, T-shaped; three, linear. And when you draw these, show the lone pairs clearly in equatorial positions. A neat 3D sketch with wedges often earns the mark by itself.
+SOFIA: Memorise the five-domain family as a sequence: zero lone pairs, trigonal bipyramidal; one, see-saw; two, T-shaped; three, linear. And when you draw these, show the lone pairs clearly in equatorial positions. A neat 3D sketch with wedges often earns the mark by itself.
 
-JONAH: Recap.
+LUCAS: Recap.
 
-MAYA: Period three and below can expand their octet. Five domains give a trigonal bipyramid with angles of ninety, one twenty and one eighty. Lone pairs go equatorial. P Cl five, trigonal bipyramidal. S F four, see-saw. Cl F three, T-shaped. X e F two and I three minus, linear.
+SOFIA: Period three and below can expand their octet. Five domains give a trigonal bipyramid with angles of ninety, one twenty and one eighty. Lone pairs go equatorial. P Cl five, trigonal bipyramidal. S F four, see-saw. Cl F three, T-shaped. X e F two and I three minus, linear.
 
-JONAH: Final track: six domains, and the complete exam playbook. See you there.
+LUCAS: Final track: six domains, and the complete exam playbook. See you there.

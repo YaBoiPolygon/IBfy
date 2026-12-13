@@ -1,63 +1,63 @@
-MAYA: Welcome to IBfy. Today we're looking at what happens when waves hit a boundary. They bounce, they bend, and sometimes they sneak round corners.
+SOFIA: Welcome to IBfy. Today we're looking at what happens when waves hit a boundary. They bounce, they bend, and sometimes they sneak round corners.
 
-JONAH: Reflection, refraction and diffraction. But first we need two drawing tools. Wavefronts and rays.
+LUCAS: Reflection, refraction and diffraction. But first we need two drawing tools. Wavefronts and rays.
 
-MAYA: A wavefront is a line joining points on a wave that are in phase. Think of the crests of ripples on a pond. Each crest is a wavefront. Drop a stone and you get circular wavefronts spreading out. Far away from the source, a small section of a huge circle looks straight, so we get plane wavefronts.
+SOFIA: A wavefront is a line joining points on a wave that are in phase. Think of the crests of ripples on a pond. Each crest is a wavefront. Drop a stone and you get circular wavefronts spreading out. Far away from the source, a small section of a huge circle looks straight, so we get plane wavefronts.
 
-JONAH: And a ray is a line showing the direction the wave is travelling. Rays are always perpendicular to the wavefronts.
+LUCAS: And a ray is a line showing the direction the wave is travelling. Rays are always perpendicular to the wavefronts.
 
-MAYA: So you can draw the same wave two ways. A set of parallel lines for the wavefronts, or an arrow at right angles to them for the ray.
+SOFIA: So you can draw the same wave two ways. A set of parallel lines for the wavefronts, or an arrow at right angles to them for the ray.
 
-JONAH: Let's start with reflection. A wave hits a flat barrier and bounces off. The law of reflection says the angle of incidence equals the angle of reflection.
+LUCAS: Let's start with reflection. A wave hits a flat barrier and bounces off. The law of reflection says the angle of incidence equals the angle of reflection.
 
-MAYA: And the crucial detail: both angles are measured from the normal, the line drawn perpendicular to the surface at the point where the ray hits. Not from the surface itself.
+SOFIA: And the crucial detail: both angles are measured from the normal, the line drawn perpendicular to the surface at the point where the ray hits. Not from the surface itself.
 
-JONAH: Snooker players use this all day long. Bounce a ball off a cushion and it comes off at the same angle it went in.
+LUCAS: Snooker players use this all day long. Bounce a ball off a cushion and it comes off at the same angle it went in.
 
-MAYA: Now, refraction, which is more interesting. Refraction is the change in direction of a wave when it passes from one medium into another, because its speed changes.
+SOFIA: Now, refraction, which is more interesting. Refraction is the change in direction of a wave when it passes from one medium into another, because its speed changes.
 
-JONAH: And here's my favourite picture for why speed change causes bending. Imagine a line of soldiers marching side by side, arms linked, across a paved square. They're heading at an angle towards a muddy field.
+LUCAS: And here's my favourite picture for why speed change causes bending. Imagine a line of soldiers marching side by side, arms linked, across a paved square. They're heading at an angle towards a muddy field.
 
-MAYA: The soldier at one end of the line hits the mud first and slows down. The others are still on the pavement, marching at full speed.
+SOFIA: The soldier at one end of the line hits the mud first and slows down. The others are still on the pavement, marching at full speed.
 
-JONAH: So the line swings round. The slow end lags behind, and the whole row pivots, changing direction. By the time they're all in the mud, they're marching at a new angle.
+LUCAS: So the line swings round. The slow end lags behind, and the whole row pivots, changing direction. By the time they're all in the mud, they're marching at a new angle.
 
-MAYA: The row of soldiers is a wavefront. And the result is: when a wave slows down, it bends towards the normal. When it speeds up, it bends away from the normal.
+SOFIA: The row of soldiers is a wavefront. And the result is: when a wave slows down, it bends towards the normal. When it speeds up, it bends away from the normal.
 
-JONAH: Light going from air into glass slows down, so it bends towards the normal. Light coming out of glass into air speeds up, and bends away.
+LUCAS: Light going from air into glass slows down, so it bends towards the normal. Light coming out of glass into air speeds up, and bends away.
 
-MAYA: And if the wave hits the boundary head-on, along the normal?
+SOFIA: And if the wave hits the boundary head-on, along the normal?
 
-JONAH: Then the whole line of soldiers reaches the mud at the same moment. They all slow down together, but nobody pivots. The speed and wavelength change, but the direction doesn't.
+LUCAS: Then the whole line of soldiers reaches the mud at the same moment. They all slow down together, but nobody pivots. The speed and wavelength change, but the direction doesn't.
 
-MAYA: That's a classic multiple-choice question. Refraction always involves a speed change, but a direction change only happens if the angle of incidence isn't zero.
+SOFIA: That's a classic multiple-choice question. Refraction always involves a speed change, but a direction change only happens if the angle of incidence isn't zero.
 
-JONAH: Now, what stays the same and what changes? The frequency stays the same. It's set by the source, and the wave can't make extra oscillations at the boundary.
+LUCAS: Now, what stays the same and what changes? The frequency stays the same. It's set by the source, and the wave can't make extra oscillations at the boundary.
 
-MAYA: The speed changes, and since v equals f lambda with f fixed, the wavelength changes in the same proportion. Slower means shorter wavelength. That's why, on a ripple tank diagram, the wavefronts get closer together in the shallow, slower region.
+SOFIA: The speed changes, and since v equals f lambda with f fixed, the wavelength changes in the same proportion. Slower means shorter wavelength. That's why, on a ripple tank diagram, the wavefronts get closer together in the shallow, slower region.
 
-JONAH: Let's do a talked-through example. Water waves in a ripple tank have a frequency of ten hertz and a speed of twenty centimetres per second in deep water. They cross into shallow water where the speed is fifteen centimetres per second. What happens?
+LUCAS: Let's do a talked-through example. Water waves in a ripple tank have a frequency of ten hertz and a speed of twenty centimetres per second in deep water. They cross into shallow water where the speed is fifteen centimetres per second. What happens?
 
-MAYA: In deep water, lambda equals v over f, twenty over ten, so two centimetres. In shallow water, frequency is still ten hertz, so lambda is fifteen over ten, one point five centimetres.
+SOFIA: In deep water, lambda equals v over f, twenty over ten, so two centimetres. In shallow water, frequency is still ten hertz, so lambda is fifteen over ten, one point five centimetres.
 
-JONAH: And since the wave slowed down, if it hit the boundary at an angle, it bends towards the normal. The wavefronts get closer together and swing round to be more parallel to the boundary.
+LUCAS: And since the wave slowed down, if it hit the boundary at an angle, it bends towards the normal. The wavefronts get closer together and swing round to be more parallel to the boundary.
 
-MAYA: Next episode we'll put numbers on that bending with Snell's law. But let's quickly introduce the third idea today, diffraction.
+SOFIA: Next episode we'll put numbers on that bending with Snell's law. But let's quickly introduce the third idea today, diffraction.
 
-JONAH: Diffraction is the spreading of a wave as it passes through a gap or around an obstacle.
+LUCAS: Diffraction is the spreading of a wave as it passes through a gap or around an obstacle.
 
-MAYA: It's most noticeable when the size of the gap is similar to the wavelength. Ocean waves passing through a harbour entrance spread out into a semicircle inside the harbour. Sound, with wavelengths of around a metre, spreads round doorways, which is why you can hear someone in the next room.
+SOFIA: It's most noticeable when the size of the gap is similar to the wavelength. Ocean waves passing through a harbour entrance spread out into a semicircle inside the harbour. Sound, with wavelengths of around a metre, spreads round doorways, which is why you can hear someone in the next room.
 
-JONAH: But light has a wavelength of about half a micrometre, much, much smaller than a doorway. So it barely spreads, and you can't see round the corner.
+LUCAS: But light has a wavelength of about half a micrometre, much, much smaller than a doorway. So it barely spreads, and you can't see round the corner.
 
-MAYA: Important detail: diffraction doesn't change the wavelength, speed, or frequency. The wave is in the same medium. Only the shape of the wavefronts changes, from straight to curved.
+SOFIA: Important detail: diffraction doesn't change the wavelength, speed, or frequency. The wave is in the same medium. Only the shape of the wavefronts changes, from straight to curved.
 
-JONAH: Misconceptions. One: measuring angles from the surface. Always from the normal. Two: thinking that frequency changes during refraction. It doesn't. Three: thinking diffraction changes the wavelength. It doesn't.
+LUCAS: Misconceptions. One: measuring angles from the surface. Always from the normal. Two: thinking that frequency changes during refraction. It doesn't. Three: thinking diffraction changes the wavelength. It doesn't.
 
-MAYA: Four: saying waves bend "because they enter a denser medium". The real reason is the change in wave speed. For sound, in fact, it goes faster in denser materials like water, so "denser" can be very misleading.
+SOFIA: Four: saying waves bend "because they enter a denser medium". The real reason is the change in wave speed. For sound, in fact, it goes faster in denser materials like water, so "denser" can be very misleading.
 
-JONAH: Exam tip. When drawing refraction on a wavefront diagram, keep the wavefronts continuous across the boundary, make the spacing smaller on the slow side, and bend them the right way. Examiners check all three.
+LUCAS: Exam tip. When drawing refraction on a wavefront diagram, keep the wavefronts continuous across the boundary, make the spacing smaller on the slow side, and bend them the right way. Examiners check all three.
 
-MAYA: Recap. Wavefronts join points in phase, rays are perpendicular to them. Reflection: angle in equals angle out, from the normal. Refraction: speed change causes direction change, frequency stays fixed. Diffraction: spreading through gaps, strongest when the gap is about one wavelength.
+SOFIA: Recap. Wavefronts join points in phase, rays are perpendicular to them. Reflection: angle in equals angle out, from the normal. Refraction: speed change causes direction change, frequency stays fixed. Diffraction: spreading through gaps, strongest when the gap is about one wavelength.
 
-JONAH: Next time, Snell's law. See you there.
+LUCAS: Next time, Snell's law. See you there.

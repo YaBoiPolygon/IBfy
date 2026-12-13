@@ -1,77 +1,77 @@
-JONAH: Welcome to the worked-example marathon. Three problems, getting harder, and we're going to talk through every single step out loud.
+LUCAS: Welcome to the worked-example marathon. Three problems, getting harder, and we're going to talk through every single step out loud.
 
-MAYA: Grab a calculator, grab a data booklet, and pause whenever you want to try a step before we do.
+SOFIA: Grab a calculator, grab a data booklet, and pause whenever you want to try a step before we do.
 
-JONAH: Problem one. An aspirin tablet contains three hundred and twenty-five milligrams of aspirin, which has the molecular formula C nine H eight O four. Calculate the amount of aspirin in moles, the number of aspirin molecules, and the number of carbon atoms in the tablet.
+LUCAS: Problem one. An aspirin tablet contains three hundred and twenty-five milligrams of aspirin, which has the molecular formula C nine H eight O four. Calculate the amount of aspirin in moles, the number of aspirin molecules, and the number of carbon atoms in the tablet.
 
-MAYA: First thing I notice: milligrams. So before anything else, convert to grams. Three hundred and twenty-five milligrams is zero point three two five grams.
+SOFIA: First thing I notice: milligrams. So before anything else, convert to grams. Three hundred and twenty-five milligrams is zero point three two five grams.
 
-JONAH: Good instinct. Next?
+LUCAS: Good instinct. Next?
 
-MAYA: Molar mass. Nine carbons at twelve point oh one is one hundred and eight point oh nine. Eight hydrogens at one point oh one is eight point oh eight. Four oxygens at sixteen point oh oh is sixty-four point oh oh. Total, one hundred and eighty point one seven grams per mole.
+SOFIA: Molar mass. Nine carbons at twelve point oh one is one hundred and eight point oh nine. Eight hydrogens at one point oh one is eight point oh eight. Four oxygens at sixteen point oh oh is sixty-four point oh oh. Total, one hundred and eighty point one seven grams per mole.
 
-JONAH: Now the amount.
+LUCAS: Now the amount.
 
-MAYA: n equals m over M. Zero point three two five divided by one hundred and eighty point one seven. That's one point eight oh times ten to the minus three moles.
+SOFIA: n equals m over M. Zero point three two five divided by one hundred and eighty point one seven. That's one point eight oh times ten to the minus three moles.
 
-JONAH: Number of molecules?
+LUCAS: Number of molecules?
 
-MAYA: Times the Avogadro constant. One point eight oh three nine times ten to the minus three, times six point oh two times ten to the twenty-three. That's one point oh nine times ten to the twenty-one molecules.
+SOFIA: Times the Avogadro constant. One point eight oh three nine times ten to the minus three, times six point oh two times ten to the twenty-three. That's one point oh nine times ten to the twenty-one molecules.
 
-JONAH: Notice Maya used the unrounded value, one point eight oh three nine, not the rounded one point eight oh. That's the habit we want. And carbon atoms?
+LUCAS: Notice Sofia used the unrounded value, one point eight oh three nine, not the rounded one point eight oh. That's the habit we want. And carbon atoms?
 
-MAYA: Nine carbons per molecule, so nine times that. Nine point seven seven times ten to the twenty-one carbon atoms.
+SOFIA: Nine carbons per molecule, so nine times that. Nine point seven seven times ten to the twenty-one carbon atoms.
 
-JONAH: Lovely. So in a little tablet you can hold between two fingers, there are almost ten thousand billion billion carbon atoms.
+LUCAS: Lovely. So in a little tablet you can hold between two fingers, there are almost ten thousand billion billion carbon atoms.
 
-MAYA: Problem two, which is a comparison question. Which contains more atoms: five point oh oh grams of aluminium, or five point oh oh grams of sulfur trioxide, S O three?
+SOFIA: Problem two, which is a comparison question. Which contains more atoms: five point oh oh grams of aluminium, or five point oh oh grams of sulfur trioxide, S O three?
 
-JONAH: Instinct check first. What would you guess?
+LUCAS: Instinct check first. What would you guess?
 
-MAYA: My gut says aluminium, because it's a single element and the atoms are light. But sulfur trioxide has four atoms per molecule, so I really don't know. Let's calculate.
+SOFIA: My gut says aluminium, because it's a single element and the atoms are light. But sulfur trioxide has four atoms per molecule, so I really don't know. Let's calculate.
 
-JONAH: Aluminium. Five point oh oh divided by twenty-six point nine eight. Zero point one eight five moles of aluminium atoms.
+LUCAS: Aluminium. Five point oh oh divided by twenty-six point nine eight. Zero point one eight five moles of aluminium atoms.
 
-MAYA: Sulfur trioxide. Molar mass is thirty-two point oh seven plus three times sixteen, which is eighty point oh seven. Five point oh oh divided by eighty point oh seven is zero point oh six two four moles of molecules.
+SOFIA: Sulfur trioxide. Molar mass is thirty-two point oh seven plus three times sixteen, which is eighty point oh seven. Five point oh oh divided by eighty point oh seven is zero point oh six two four moles of molecules.
 
-JONAH: And now the step people forget.
+LUCAS: And now the step people forget.
 
-MAYA: Multiply by four atoms per molecule. Zero point two five oh moles of atoms.
+SOFIA: Multiply by four atoms per molecule. Zero point two five oh moles of atoms.
 
-JONAH: So sulfur trioxide wins. Zero point two five oh moles of atoms versus zero point one eight five. Gut instinct defeated.
+LUCAS: So sulfur trioxide wins. Zero point two five oh moles of atoms versus zero point one eight five. Gut instinct defeated.
 
-MAYA: And notice we never needed the Avogadro constant. When you're comparing numbers of particles, comparing moles is enough, because the number of particles is just moles times the same constant.
+SOFIA: And notice we never needed the Avogadro constant. When you're comparing numbers of particles, comparing moles is enough, because the number of particles is just moles times the same constant.
 
-JONAH: That's a huge time-saver in Paper 1, where you don't have a calculator. Compare amounts in moles, not actual numbers.
+LUCAS: That's a huge time-saver in Paper 1, where you don't have a calculator. Compare amounts in moles, not actual numbers.
 
-MAYA: Problem three. A one carat diamond has a mass of zero point two oh oh grams. Diamond is pure carbon. Calculate the number of carbon atoms, and then calculate the mass of a single carbon atom from your answer.
+SOFIA: Problem three. A one carat diamond has a mass of zero point two oh oh grams. Diamond is pure carbon. Calculate the number of carbon atoms, and then calculate the mass of a single carbon atom from your answer.
 
-JONAH: Moles of carbon. Zero point two oh oh divided by twelve point oh one. That's zero point oh one six seven moles.
+LUCAS: Moles of carbon. Zero point two oh oh divided by twelve point oh one. That's zero point oh one six seven moles.
 
-MAYA: Number of atoms. Zero point oh one six six five three times six point oh two times ten to the twenty-three. One point oh oh times ten to the twenty-two carbon atoms.
+SOFIA: Number of atoms. Zero point oh one six six five three times six point oh two times ten to the twenty-three. One point oh oh times ten to the twenty-two carbon atoms.
 
-JONAH: And the mass of one atom?
+LUCAS: And the mass of one atom?
 
-MAYA: Total mass over number of atoms. Zero point two oh oh grams divided by one point oh oh two five times ten to the twenty-two. That gives two point oh oh times ten to the minus twenty-three grams.
+SOFIA: Total mass over number of atoms. Zero point two oh oh grams divided by one point oh oh two five times ten to the twenty-two. That gives two point oh oh times ten to the minus twenty-three grams.
 
-JONAH: Which is the same as twelve point oh one divided by the Avogadro constant, if you want a shortcut. Molar mass over L gives the mass of one particle.
+LUCAS: Which is the same as twelve point oh one divided by the Avogadro constant, if you want a shortcut. Molar mass over L gives the mass of one particle.
 
-MAYA: Let's pause on the sanity checks, because they catch so many errors. A single atom should have a tiny mass, something times ten to the minus twenty-something grams. A visible sample should contain an enormous number of particles, something times ten to the twenty-something.
+SOFIA: Let's pause on the sanity checks, because they catch so many errors. A single atom should have a tiny mass, something times ten to the minus twenty-something grams. A visible sample should contain an enormous number of particles, something times ten to the twenty-something.
 
-JONAH: If you ever get a single atom weighing ten to the plus twenty-three grams, you multiplied when you should have divided.
+LUCAS: If you ever get a single atom weighing ten to the plus twenty-three grams, you multiplied when you should have divided.
 
-MAYA: Let's do a quick misconceptions round from these problems. In problem one, forgetting milligrams to grams gives an answer a thousand times too big.
+SOFIA: Let's do a quick misconceptions round from these problems. In problem one, forgetting milligrams to grams gives an answer a thousand times too big.
 
-JONAH: In problem two, forgetting to multiply by four atoms per molecule flips the answer completely.
+LUCAS: In problem two, forgetting to multiply by four atoms per molecule flips the answer completely.
 
-MAYA: And in problem three, rounding the number of atoms to one times ten to the twenty-two before dividing is fine here, but in general keep the full number in your calculator.
+SOFIA: And in problem three, rounding the number of atoms to one times ten to the twenty-two before dividing is fine here, but in general keep the full number in your calculator.
 
-JONAH: Exam tip. Paper 2 mole questions are usually marked step by step. One mark for the molar mass, one for the amount, one for the final quantity. So set out your working in clear lines, with units, even when you can do it in your head.
+LUCAS: Exam tip. Paper 2 mole questions are usually marked step by step. One mark for the molar mass, one for the amount, one for the final quantity. So set out your working in clear lines, with units, even when you can do it in your head.
 
-MAYA: And if a later part says "hence", it means use your previous answer. Don't start again from scratch.
+SOFIA: And if a later part says "hence", it means use your previous answer. Don't start again from scratch.
 
-JONAH: Recap. Convert units first. Find the molar mass. Find the amount. Then scale by atoms per formula, or by the Avogadro constant, depending on what's asked. And always do a sanity check on the size of the answer.
+LUCAS: Recap. Convert units first. Find the molar mass. Find the amount. Then scale by atoms per formula, or by the Avogadro constant, depending on what's asked. And always do a sanity check on the size of the answer.
 
-MAYA: Final episode of the series next: exam strategy, significant figures, and the traps examiners set.
+SOFIA: Final episode of the series next: exam strategy, significant figures, and the traps examiners set.
 
-JONAH: See you there.
+LUCAS: See you there.

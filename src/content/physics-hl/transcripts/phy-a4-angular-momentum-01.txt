@@ -1,57 +1,57 @@
-JONAH: Here's a challenge for you, Maya. I hand you two baseball bats that weigh exactly the same. You hold each one by the handle and swing it. Will they feel the same?
+LUCAS: Here's a challenge for you, Sofia. I hand you two baseball bats that weigh exactly the same. You hold each one by the handle and swing it. Will they feel the same?
 
-MAYA: If they're identical bats, sure. But I'm guessing they're not identical.
+SOFIA: If they're identical bats, sure. But I'm guessing they're not identical.
 
-JONAH: Right. One is a normal bat, heavy at the far end. The other has the same mass, but it's been packed so most of it sits near the handle.
+LUCAS: Right. One is a normal bat, heavy at the far end. The other has the same mass, but it's been packed so most of it sits near the handle.
 
-MAYA: Then the normal one is much harder to swing. Choke up on a bat, or hold it by the fat end, and suddenly it whips round easily.
+SOFIA: Then the normal one is much harder to swing. Choke up on a bat, or hold it by the fat end, and suddenly it whips round easily.
 
-JONAH: And that's today's idea in one sentence. When it comes to rotation, it's not just how much mass you have. It's where that mass sits relative to the axis. The quantity that captures this is called the moment of inertia, written with a capital I.
+LUCAS: And that's today's idea in one sentence. When it comes to rotation, it's not just how much mass you have. It's where that mass sits relative to the axis. The quantity that captures this is called the moment of inertia, written with a capital I.
 
-MAYA: So moment of inertia is the rotational version of mass?
+SOFIA: So moment of inertia is the rotational version of mass?
 
-JONAH: Exactly. In straight-line motion, mass tells you how hard it is to change an object's velocity. In rotation, moment of inertia tells you how hard it is to change an object's angular velocity. A big moment of inertia means a sluggish spinner. A small one means it spins up easily.
+LUCAS: Exactly. In straight-line motion, mass tells you how hard it is to change an object's velocity. In rotation, moment of inertia tells you how hard it is to change an object's angular velocity. A big moment of inertia means a sluggish spinner. A small one means it spins up easily.
 
-MAYA: Okay, how do we calculate it?
+SOFIA: Okay, how do we calculate it?
 
-JONAH: For a single small mass going round in a circle, the moment of inertia is m r squared, the mass times the square of its distance from the axis. For lots of point masses, you add them up: I equals the sum of m r squared. The units are kilogram metres squared.
+LUCAS: For a single small mass going round in a circle, the moment of inertia is m r squared, the mass times the square of its distance from the axis. For lots of point masses, you add them up: I equals the sum of m r squared. The units are kilogram metres squared.
 
-MAYA: And that r squared is the crucial bit.
+SOFIA: And that r squared is the crucial bit.
 
-JONAH: It really is. Double the distance and the contribution goes up by four. That's why the end of the bat dominates. Mass far from the axis counts for far more than mass close to it.
+LUCAS: It really is. Double the distance and the contribution goes up by four. That's why the end of the bat dominates. Mass far from the axis counts for far more than mass close to it.
 
-MAYA: Let's do a worked example so people can hear it in action.
+SOFIA: Let's do a worked example so people can hear it in action.
 
-JONAH: Picture a light rod with two small masses on it, each two point zero kilograms. The rod spins about its middle, and each mass is zero point three zero metres from the axis. What's the moment of inertia?
+LUCAS: Picture a light rod with two small masses on it, each two point zero kilograms. The rod spins about its middle, and each mass is zero point three zero metres from the axis. What's the moment of inertia?
 
-MAYA: Each mass gives m r squared, so two times zero point three zero squared. Zero point three squared is zero point zero nine, times two is zero point one eight. There are two masses, so the total is zero point three six kilogram metres squared.
+SOFIA: Each mass gives m r squared, so two times zero point three zero squared. Zero point three squared is zero point zero nine, times two is zero point one eight. There are two masses, so the total is zero point three six kilogram metres squared.
 
-JONAH: Perfect. Now slide both masses out to zero point six zero metres. Same mass, just further out.
+LUCAS: Perfect. Now slide both masses out to zero point six zero metres. Same mass, just further out.
 
-MAYA: Distance doubles, so each r squared becomes four times bigger. Zero point three six times four, that's one point four four kilogram metres squared.
+SOFIA: Distance doubles, so each r squared becomes four times bigger. Zero point three six times four, that's one point four four kilogram metres squared.
 
-JONAH: Four times harder to spin up, without adding a single gram. If you apply the same torque, you'll get a quarter of the angular acceleration.
+LUCAS: Four times harder to spin up, without adding a single gram. If you apply the same torque, you'll get a quarter of the angular acceleration.
 
-MAYA: That's wild. What about real objects that aren't just point masses, like a solid disc or a hoop?
+SOFIA: That's wild. What about real objects that aren't just point masses, like a solid disc or a hoop?
 
-JONAH: In principle you add up every tiny piece, but in IB you won't have to derive those. You'll be given the formulas. For example, a thin hoop has I equals M R squared, because all its mass is at the rim. A uniform solid disc has I equals one half M R squared, because a lot of its mass is close to the centre. A solid sphere has two fifths M R squared.
+LUCAS: In principle you add up every tiny piece, but in IB you won't have to derive those. You'll be given the formulas. For example, a thin hoop has I equals M R squared, because all its mass is at the rim. A uniform solid disc has I equals one half M R squared, because a lot of its mass is close to the centre. A solid sphere has two fifths M R squared.
 
-MAYA: So the more mass near the centre, the smaller the fraction in front of M R squared.
+SOFIA: So the more mass near the centre, the smaller the fraction in front of M R squared.
 
-JONAH: Exactly. And here's a subtle point students miss. Moment of inertia isn't a fixed property of an object. It depends on the axis. A rod spun about its centre has a smaller moment of inertia than the same rod spun about one end, because about the end, more of the mass is far away.
+LUCAS: Exactly. And here's a subtle point students miss. Moment of inertia isn't a fixed property of an object. It depends on the axis. A rod spun about its centre has a smaller moment of inertia than the same rod spun about one end, because about the end, more of the mass is far away.
 
-MAYA: So whenever you quote I, you have to say about which axis.
+SOFIA: So whenever you quote I, you have to say about which axis.
 
-JONAH: Always. Let me throw in the common misconceptions. One: thinking two objects of the same mass have the same moment of inertia. Not if the mass is distributed differently. Two: forgetting to square the distance. Three: using the diameter instead of the radius. That one costs marks every year.
+LUCAS: Always. Let me throw in the common misconceptions. One: thinking two objects of the same mass have the same moment of inertia. Not if the mass is distributed differently. Two: forgetting to square the distance. Three: using the diameter instead of the radius. That one costs marks every year.
 
-MAYA: And the exam tip?
+SOFIA: And the exam tip?
 
-JONAH: When a question says "treat as a point mass", that's your cue for m r squared. When it involves a disc, hoop or sphere, look for the formula in the question itself, because it will usually be given. And when a system combines things, like a disc plus a child sitting on the rim, just add the moments of inertia: the disc's value plus m r squared for the child.
+LUCAS: When a question says "treat as a point mass", that's your cue for m r squared. When it involves a disc, hoop or sphere, look for the formula in the question itself, because it will usually be given. And when a system combines things, like a disc plus a child sitting on the rim, just add the moments of inertia: the disc's value plus m r squared for the child.
 
-MAYA: Where does this lead next?
+SOFIA: Where does this lead next?
 
-JONAH: To the rotational version of Newton's second law. Force equals mass times acceleration becomes torque equals I times alpha. Then angular momentum, L equals I omega, and the spinning skater.
+LUCAS: To the rotational version of Newton's second law. Force equals mass times acceleration becomes torque equals I times alpha. Then angular momentum, L equals I omega, and the spinning skater.
 
-MAYA: Quick recap, then. Moment of inertia measures how hard it is to change something's rotation. For point masses, it's the sum of m r squared. Distance matters more than mass because it's squared. It depends on the chosen axis. And for standard shapes, you'll be given formulas like one half M R squared for a disc.
+SOFIA: Quick recap, then. Moment of inertia measures how hard it is to change something's rotation. For point masses, it's the sum of m r squared. Distance matters more than mass because it's squared. It depends on the chosen axis. And for standard shapes, you'll be given formulas like one half M R squared for a disc.
 
-JONAH: Nailed it. Next time, torque meets moment of inertia. Bring a bicycle wheel.
+LUCAS: Nailed it. Next time, torque meets moment of inertia. Bring a bicycle wheel.

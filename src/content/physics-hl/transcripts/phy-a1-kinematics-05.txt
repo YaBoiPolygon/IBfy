@@ -1,0 +1,57 @@
+LUCAS: Welcome to the kinematics exam clinic. This is where we go through the traps that cost marks, and the habits that pick them back up.
+
+SOFIA: Trap number one, and it's in almost every Paper 1: distance versus displacement, and speed versus velocity.
+
+LUCAS: Here's a classic. A runner goes three hundred metres due east, then four hundred metres due north, in fifty seconds. What are the average speed and the magnitude of the average velocity?
+
+SOFIA: Average speed uses the total distance. Three hundred plus four hundred is seven hundred metres. Seven hundred over fifty is fourteen metres per second.
+
+LUCAS: Average velocity uses the displacement. The straight line from start to finish. That's the hypotenuse of a three, four, five triangle. Five hundred metres. Five hundred over fifty is ten metres per second.
+
+SOFIA: So fourteen and ten. And the options will include fourteen and fourteen, and ten and ten, waiting for you to mix them up. Distance and displacement are only equal for a straight line with no reversing.
+
+LUCAS: Trap number two: signs. Pick a positive direction at the very start of every problem, and write it down. "Up is positive." Then gravity is minus nine point eight one, the whole time.
+
+SOFIA: And remember the rule for speeding up and slowing down. If velocity and acceleration have the same sign, the object is speeding up. If they have opposite signs, it's slowing down. A negative acceleration doesn't always mean slowing down.
+
+LUCAS: Trap number three, the big one in hard questions: SUVAT only applies while acceleration is constant. Let's walk through a two-stage problem that catches lots of people.
+
+SOFIA: Car A drives along a straight road at a constant twenty metres per second. At time zero it passes car B, which is at rest. At that instant, car B starts accelerating at two point five metres per second squared, up to its top speed of thirty metres per second, and then it cruises.
+
+LUCAS: First: when does car B reach top speed, and how far has it gone? v equals u plus a t. Thirty equals zero plus two point five t. So t is twelve seconds. And distance, one half a t squared, is one half times two point five times one hundred and forty four. One hundred and eighty metres.
+
+SOFIA: Now, when does B catch A? Here's the trap. If you just set one point two five t squared equal to twenty t, you get sixteen seconds.
+
+LUCAS: But that assumes car B keeps accelerating past thirty metres per second, forever. It doesn't. At twelve seconds it stops accelerating. So that sixteen is wrong.
+
+SOFIA: Let's check where A is at twelve seconds. Twenty times twelve is two hundred and forty metres. B is only at one hundred and eighty. So B hasn't caught up yet.
+
+LUCAS: After twelve seconds, B's position is one hundred and eighty plus thirty times t minus twelve. A's position is twenty t. Set them equal. One eighty plus thirty t minus three sixty equals twenty t. So ten t equals one hundred and eighty, and t is eighteen seconds.
+
+SOFIA: And they meet at twenty times eighteen. Three hundred and sixty metres from the start.
+
+LUCAS: And one more classic part. When is the gap between them largest? It's when their velocities are equal. Before that, A is faster, so the gap grows. After that, B is faster, so the gap shrinks.
+
+SOFIA: B's velocity is two point five t. Set that equal to twenty. t is eight seconds. A has gone one hundred and sixty metres, B has gone one half times two point five times sixty four, which is eighty. So the maximum gap is eighty metres.
+
+LUCAS: That "equal velocities means maximum separation" idea comes up again and again. Learn it.
+
+SOFIA: Trap number four: graphs. Always check what's on the axes. Gradient of displacement–time is velocity. Gradient of velocity–time is acceleration. Area under velocity–time is displacement. Area under acceleration–time is change in velocity.
+
+LUCAS: And when you're sketching a velocity–time graph, uniform acceleration means straight lines, and you label the key times and velocities on the axes. Unlabelled sketches lose marks.
+
+SOFIA: Trap number five: significant figures and units. The IB usually expects your final answer to the same number of significant figures as the least precise data, often two or three. Don't write nine digits from your calculator.
+
+LUCAS: And convert units before you calculate. Kilometres per hour to metres per second: divide by three point six. Centimetres to metres. Minutes to seconds.
+
+SOFIA: Trap number six: describing motion in words. If a question asks you to describe a skydiver's motion, use the full chain. Speed increases, drag increases, resultant force decreases, acceleration decreases, until terminal velocity when drag equals weight.
+
+LUCAS: And remember, opening a parachute means she decelerates, with an upward acceleration, while still moving downwards. Not "she goes up".
+
+SOFIA: Here's a good checklist for any kinematics problem. One, draw a quick sketch with your positive direction. Two, write down s, u, v, a and t. Three, check acceleration is constant, and split into stages if it isn't. Four, choose the equation missing the letter you don't need. Five, check the answer makes physical sense.
+
+LUCAS: That last step is underrated. Is the time positive? Is the speed less than the speed of light? Does the car really stop in a sensible distance? A ten-second sanity check catches a lot.
+
+SOFIA: Recap. Distance versus displacement. Fixed sign convention. SUVAT only for constant acceleration, so split stages. Equal velocities means maximum separation. Gradients and areas on graphs. Units and significant figures.
+
+LUCAS: That's kinematics done. You're ready for the question bank. Next playlist, forces, and why things move the way they do.

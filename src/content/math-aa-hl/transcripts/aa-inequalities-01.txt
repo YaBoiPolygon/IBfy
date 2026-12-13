@@ -1,55 +1,55 @@
-JONAH: Welcome to IBfy. I'm Jonah.
+LUCAS: Welcome to IBfy. I'm Lucas.
 
-MAYA: And I'm Maya. Today, inequalities. But not the simple "x plus three is less than seven" kind. The HL kind, where we compare two functions and ask: when is one bigger than the other?
+SOFIA: And I'm Sofia. Today, inequalities. But not the simple "x plus three is less than seven" kind. The HL kind, where we compare two functions and ask: when is one bigger than the other?
 
-JONAH: Let's start with a picture, because inequalities are much easier if you think in graphs.
+LUCAS: Let's start with a picture, because inequalities are much easier if you think in graphs.
 
-MAYA: Imagine two runners on a track. One starts fast but tires. The other starts slow but speeds up. If you plot their distances against time, you get two curves. The question "when is runner A ahead?" is exactly the inequality "f of t is greater than g of t".
+SOFIA: Imagine two runners on a track. One starts fast but tires. The other starts slow but speeds up. If you plot their distances against time, you get two curves. The question "when is runner A ahead?" is exactly the inequality "f of t is greater than g of t".
 
-JONAH: And on the graph, that's simply where the curve for A is above the curve for B.
+LUCAS: And on the graph, that's simply where the curve for A is above the curve for B.
 
-MAYA: So the whole strategy is: find where the two curves cross, because that's where the lead can change. Then figure out, between each crossing, which one is on top.
+SOFIA: So the whole strategy is: find where the two curves cross, because that's where the lead can change. Then figure out, between each crossing, which one is on top.
 
-JONAH: Those crossing points are called critical values or boundary points. And here's the key insight: between two consecutive crossings, the order can't change. If A is ahead at one moment between crossings, A is ahead for that whole stretch.
+LUCAS: Those crossing points are called critical values or boundary points. And here's the key insight: between two consecutive crossings, the order can't change. If A is ahead at one moment between crossings, A is ahead for that whole stretch.
 
-MAYA: Let's make it algebraic. Instead of comparing f and g, it's often cleaner to compare their difference with zero. f of x greater than g of x is the same as f of x minus g of x greater than zero.
+SOFIA: Let's make it algebraic. Instead of comparing f and g, it's often cleaner to compare their difference with zero. f of x greater than g of x is the same as f of x minus g of x greater than zero.
 
-JONAH: Then the question becomes: where is the graph of the difference above the x axis? And its crossing points are where it equals zero.
+LUCAS: Then the question becomes: where is the graph of the difference above the x axis? And its crossing points are where it equals zero.
 
-MAYA: Worked example. Solve x squared greater than or equal to four x.
+SOFIA: Worked example. Solve x squared greater than or equal to four x.
 
-JONAH: The tempting move is to divide both sides by x. Then you'd get x greater than or equal to four. But that's wrong, or at least incomplete.
+LUCAS: The tempting move is to divide both sides by x. Then you'd get x greater than or equal to four. But that's wrong, or at least incomplete.
 
-MAYA: Why? Because when you divide an inequality by a negative number, you have to flip the sign. And x might be negative. Dividing by something whose sign you don't know is like walking blindfolded.
+SOFIA: Why? Because when you divide an inequality by a negative number, you have to flip the sign. And x might be negative. Dividing by something whose sign you don't know is like walking blindfolded.
 
-JONAH: So instead, bring everything to one side. x squared minus four x is greater than or equal to zero. Factorise: x times x minus four is greater than or equal to zero.
+LUCAS: So instead, bring everything to one side. x squared minus four x is greater than or equal to zero. Factorise: x times x minus four is greater than or equal to zero.
 
-MAYA: Critical values: zero and four. Now picture the graph of y equals x times x minus four. It's a smile shaped parabola crossing the axis at zero and four.
+SOFIA: Critical values: zero and four. Now picture the graph of y equals x times x minus four. It's a smile shaped parabola crossing the axis at zero and four.
 
-JONAH: It's above the axis outside the roots and below between them. We want greater than or equal to zero, so above or on the axis. That's x less than or equal to zero, or x greater than or equal to four.
+LUCAS: It's above the axis outside the roots and below between them. We want greater than or equal to zero, so above or on the axis. That's x less than or equal to zero, or x greater than or equal to four.
 
-MAYA: Let's do a cubic. Solve x minus one, times x plus three, times x minus four, greater than zero.
+SOFIA: Let's do a cubic. Solve x minus one, times x plus three, times x minus four, greater than zero.
 
-JONAH: Critical values: negative three, one and four. Now we build a sign diagram. Draw a number line, mark the three critical values, which splits it into four intervals.
+LUCAS: Critical values: negative three, one and four. Now we build a sign diagram. Draw a number line, mark the three critical values, which splits it into four intervals.
 
-MAYA: For a positive cubic, the far right is positive. And for single roots, the sign flips each time you cross one. So going right to left: positive, negative, positive, negative.
+SOFIA: For a positive cubic, the far right is positive. And for single roots, the sign flips each time you cross one. So going right to left: positive, negative, positive, negative.
 
-JONAH: Or test a point in each interval. For x greater than four, try five: four times eight times one, positive. Between one and four, try two: one times five times negative two, negative. Between negative three and one, try zero: negative one times three times negative four, positive. Below negative three, try negative four: negative five times negative one times negative eight, negative.
+LUCAS: Or test a point in each interval. For x greater than four, try five: four times eight times one, positive. Between one and four, try two: one times five times negative two, negative. Between negative three and one, try zero: negative one times three times negative four, positive. Below negative three, try negative four: negative five times negative one times negative eight, negative.
 
-MAYA: We want positive. So negative three less than x less than one, or x greater than four.
+SOFIA: We want positive. So negative three less than x less than one, or x greater than four.
 
-JONAH: One more case: when you can't solve it algebraically. Like e to the x greater than x plus two. There's no algebraic way to find where those meet.
+LUCAS: One more case: when you can't solve it algebraically. Like e to the x greater than x plus two. There's no algebraic way to find where those meet.
 
-MAYA: That's where the GDC comes in. Graph both, find the intersections. They cross at about negative one point eight four and one point one five.
+SOFIA: That's where the GDC comes in. Graph both, find the intersections. They cross at about negative one point eight four and one point one five.
 
-JONAH: Then decide which is on top in each region. At x equals zero, e to the zero is one, and x plus two is two. So the line is on top in the middle. That means the exponential is on top on the outsides: x less than negative one point eight four, or x greater than one point one five.
+LUCAS: Then decide which is on top in each region. At x equals zero, e to the zero is one, and x plus two is two. So the line is on top in the middle. That means the exponential is on top on the outsides: x less than negative one point eight four, or x greater than one point one five.
 
-MAYA: Common mistakes. First, multiplying or dividing by an expression whose sign you don't know. Second, solving the equation and forgetting to decide which side of the critical values you want. Third, getting the endpoints wrong: strict inequality means open endpoints, and points where a denominator is zero are always excluded.
+SOFIA: Common mistakes. First, multiplying or dividing by an expression whose sign you don't know. Second, solving the equation and forgetting to decide which side of the critical values you want. Third, getting the endpoints wrong: strict inequality means open endpoints, and points where a denominator is zero are always excluded.
 
-JONAH: Exam tip. Always state your critical values clearly, show a sign diagram or a sketch, and write your final answer as inequalities in x. Something like "x less than negative three, or one less than x less than four." And use a test value as a final check.
+LUCAS: Exam tip. Always state your critical values clearly, show a sign diagram or a sketch, and write your final answer as inequalities in x. Something like "x less than negative three, or one less than x less than four." And use a test value as a final check.
 
-MAYA: Recap. Rewrite f greater than g as f minus g greater than zero. Find the critical values where the expression is zero or undefined. The sign can only change at those values, so test one point in each interval or use a sign diagram. Never multiply or divide by an expression with unknown sign. And when algebra fails, use the GDC to find the intersections, then decide which curve is on top.
+SOFIA: Recap. Rewrite f greater than g as f minus g greater than zero. Find the critical values where the expression is zero or undefined. The sign can only change at those values, so test one point in each interval or use a sign diagram. Never multiply or divide by an expression with unknown sign. And when algebra fails, use the GDC to find the intersections, then decide which curve is on top.
 
-JONAH: Next episode, polynomial inequalities and sign diagrams in more depth.
+LUCAS: Next episode, polynomial inequalities and sign diagrams in more depth.
 
-MAYA: See you there.
+SOFIA: See you there.

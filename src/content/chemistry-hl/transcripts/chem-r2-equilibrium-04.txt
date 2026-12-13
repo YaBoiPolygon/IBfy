@@ -1,57 +1,57 @@
-JONAH: Imagine you're on a seesaw with a friend, perfectly balanced. Then someone drops a heavy bag onto your friend's end. What do you instinctively do?
+LUCAS: Imagine you're on a seesaw with a friend, perfectly balanced. Then someone drops a heavy bag onto your friend's end. What do you instinctively do?
 
-MAYA: Shift your weight to counteract it. You lean back to restore some balance. And that's exactly how an equilibrium responds when it's disturbed.
+SOFIA: Shift your weight to counteract it. You lean back to restore some balance. And that's exactly how an equilibrium responds when it's disturbed.
 
-JONAH: This is Le Chatelier's principle. When a system at equilibrium is subjected to a change in conditions, the position of equilibrium shifts to partially counteract that change.
+LUCAS: This is Le Chatelier's principle. When a system at equilibrium is subjected to a change in conditions, the position of equilibrium shifts to partially counteract that change.
 
-MAYA: Two words in there matter a lot. "Position", because it's the mixture that shifts. And "partially", because the system never fully undoes the change. It just reduces its effect.
+SOFIA: Two words in there matter a lot. "Position", because it's the mixture that shifts. And "partially", because the system never fully undoes the change. It just reduces its effect.
 
-JONAH: Today we're doing concentration and pressure. Temperature gets its own episode next time, because it's special.
+LUCAS: Today we're doing concentration and pressure. Temperature gets its own episode next time, because it's special.
 
-MAYA: Concentration first. Let's use a simple equilibrium in solution. Iron three plus ions plus thiocyanate ions, in equilibrium with an iron thiocyanate complex. The iron solution is pale yellow, and the complex is blood red.
+SOFIA: Concentration first. Let's use a simple equilibrium in solution. Iron three plus ions plus thiocyanate ions, in equilibrium with an iron thiocyanate complex. The iron solution is pale yellow, and the complex is blood red.
 
-JONAH: Suppose we add more iron three plus. We've increased a reactant concentration. How does the system counteract that?
+LUCAS: Suppose we add more iron three plus. We've increased a reactant concentration. How does the system counteract that?
 
-MAYA: It tries to use up some of the extra iron. So the forward reaction is favoured, and the position of equilibrium shifts to the right. More red complex forms, so the solution goes a deeper red.
+SOFIA: It tries to use up some of the extra iron. So the forward reaction is favoured, and the position of equilibrium shifts to the right. More red complex forms, so the solution goes a deeper red.
 
-JONAH: Now suppose we remove some thiocyanate, for example by adding something that reacts with it. The system tries to replace what we've taken away. It shifts to the left, the complex breaks up a little, and the colour fades.
+LUCAS: Now suppose we remove some thiocyanate, for example by adding something that reacts with it. The system tries to replace what we've taken away. It shifts to the left, the complex breaks up a little, and the colour fades.
 
-MAYA: So the rule for concentration is: add something, and the equilibrium shifts away from it. Remove something, and it shifts towards it, to replace it.
+SOFIA: So the rule for concentration is: add something, and the equilibrium shifts away from it. Remove something, and it shifts towards it, to replace it.
 
-JONAH: This has a really neat industrial use. If you keep removing a product as it forms, the equilibrium keeps shifting to make more. In the Haber process, ammonia is liquefied and removed, and the leftover nitrogen and hydrogen are recycled.
+LUCAS: This has a really neat industrial use. If you keep removing a product as it forms, the equilibrium keeps shifting to make more. In the Haber process, ammonia is liquefied and removed, and the leftover nitrogen and hydrogen are recycled.
 
-MAYA: Now pressure. This only matters for reactions with gases, and only when the number of moles of gas is different on each side.
+SOFIA: Now pressure. This only matters for reactions with gases, and only when the number of moles of gas is different on each side.
 
-JONAH: Why does pressure matter? Pressure in a gas comes from particles hitting the container walls. More gas molecules, more pressure. So if you increase the pressure, the system responds by reducing the number of gas molecules.
+LUCAS: Why does pressure matter? Pressure in a gas comes from particles hitting the container walls. More gas molecules, more pressure. So if you increase the pressure, the system responds by reducing the number of gas molecules.
 
-MAYA: Worked example. Two N O two, a brown gas, in equilibrium with N two O four, which is colourless. Two moles of gas on the left, one on the right.
+SOFIA: Worked example. Two N O two, a brown gas, in equilibrium with N two O four, which is colourless. Two moles of gas on the left, one on the right.
 
-JONAH: You push a syringe in and squeeze the gas. Pressure goes up. The system counteracts by shifting to the side with fewer gas molecules, which is N two O four, on the right.
+LUCAS: You push a syringe in and squeeze the gas. Pressure goes up. The system counteracts by shifting to the side with fewer gas molecules, which is N two O four, on the right.
 
-MAYA: And here's what you actually see, which is a lovely subtle detail. At the very instant you compress it, the colour gets darker, because the same brown molecules are crammed into a smaller space. Then, over a few seconds, it fades a bit as N O two converts to colourless N two O four.
+SOFIA: And here's what you actually see, which is a lovely subtle detail. At the very instant you compress it, the colour gets darker, because the same brown molecules are crammed into a smaller space. Then, over a few seconds, it fades a bit as N O two converts to colourless N two O four.
 
-JONAH: But it doesn't fade all the way back to the original colour. That's the "partially counteract" in action.
+LUCAS: But it doesn't fade all the way back to the original colour. That's the "partially counteract" in action.
 
-MAYA: And if the moles of gas are equal on both sides, like hydrogen plus iodine giving two hydrogen iodide, two moles on each side, then pressure has no effect on the position of equilibrium at all.
+SOFIA: And if the moles of gas are equal on both sides, like hydrogen plus iodine giving two hydrogen iodide, two moles on each side, then pressure has no effect on the position of equilibrium at all.
 
-JONAH: Now the big point for this episode. What happens to K c when you change concentration or pressure?
+LUCAS: Now the big point for this episode. What happens to K c when you change concentration or pressure?
 
-MAYA: Nothing. K c stays exactly the same. The concentrations rearrange themselves until the expression gives the same K c again. That's actually the reason the position shifts. It shifts because it has to restore the value of K.
+SOFIA: Nothing. K c stays exactly the same. The concentrations rearrange themselves until the expression gives the same K c again. That's actually the reason the position shifts. It shifts because it has to restore the value of K.
 
-JONAH: That's a deeper way to see Le Chatelier. If you add reactant, the bottom of the fraction gets bigger, so the ratio is temporarily smaller than K. The reaction goes forward, making more product, until the ratio climbs back up to K.
+LUCAS: That's a deeper way to see Le Chatelier. If you add reactant, the bottom of the fraction gets bigger, so the ratio is temporarily smaller than K. The reaction goes forward, making more product, until the ratio climbs back up to K.
 
-MAYA: Misconceptions time. One: "adding a reactant increases K." No. It shifts the position, K is unchanged.
+SOFIA: Misconceptions time. One: "adding a reactant increases K." No. It shifts the position, K is unchanged.
 
-JONAH: Two: "increasing pressure always shifts right." No. It shifts towards the side with fewer gas molecules, which could be either side.
+LUCAS: Two: "increasing pressure always shifts right." No. It shifts towards the side with fewer gas molecules, which could be either side.
 
-MAYA: Three: counting solids or liquids when you count gas moles. Only count the gases. A solid or liquid doesn't contribute meaningfully to the pressure.
+SOFIA: Three: counting solids or liquids when you count gas moles. Only count the gases. A solid or liquid doesn't contribute meaningfully to the pressure.
 
-JONAH: Four: forgetting that adding an inert gas at constant volume doesn't change the position. The partial pressures, or concentrations, of the reacting gases don't change. That one's an occasional higher-level trick.
+LUCAS: Four: forgetting that adding an inert gas at constant volume doesn't change the position. The partial pressures, or concentrations, of the reacting gases don't change. That one's an occasional higher-level trick.
 
-MAYA: Exam tip. A full-mark Le Chatelier answer has three parts. State the change. State the direction of shift. Explain why, linked to the principle. For example: "Increasing the pressure shifts the position of equilibrium to the right, because the right-hand side has fewer moles of gas, and this partially counteracts the increase in pressure."
+SOFIA: Exam tip. A full-mark Le Chatelier answer has three parts. State the change. State the direction of shift. Explain why, linked to the principle. For example: "Increasing the pressure shifts the position of equilibrium to the right, because the right-hand side has fewer moles of gas, and this partially counteracts the increase in pressure."
 
-JONAH: And if there's a colour or observation, add it: "so the mixture becomes paler". Examiners love observation marks.
+LUCAS: And if there's a colour or observation, add it: "so the mixture becomes paler". Examiners love observation marks.
 
-MAYA: Recap. Le Chatelier: the position shifts to partially counteract the change. Add a substance, shift away from it. Remove it, shift towards it. Increase pressure, shift to fewer gas moles. And K c is unchanged by concentration or pressure.
+SOFIA: Recap. Le Chatelier: the position shifts to partially counteract the change. Add a substance, shift away from it. Remove it, shift towards it. Increase pressure, shift to fewer gas moles. And K c is unchanged by concentration or pressure.
 
-JONAH: Next time, temperature, the only thing that changes K, plus catalysts and the industrial compromise. See you there.
+LUCAS: Next time, temperature, the only thing that changes K, plus catalysts and the industrial compromise. See you there.

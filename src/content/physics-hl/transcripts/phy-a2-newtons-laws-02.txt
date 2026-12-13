@@ -1,0 +1,29 @@
+SOFIA: Welcome back to IBfy. Last time we met all three of Newton's laws on a lift ride. Today we zoom right in on the engine of mechanics: F equals m a.
+
+LUCAS: Newton's second law is usually remembered as F equals m a, and that's completely true when mass is constant. But remember the crucial word sitting in front of F: RESULTANT force!
+
+SOFIA: Never plug in just one push or one friction force. F is the vector sum of every force acting on the object along your chosen axis. If two forces push forward with fifty newtons and friction drags backward with twenty, the resultant force is thirty newtons—that's what goes into F equals m a!
+
+LUCAS: And notice what m represents here: inertia—an object's resistance to having its velocity changed. Give a tiny shopping trolley and a full pickup truck the exact same push, and the truck barely moves because its mass m is huge.
+
+SOFIA: Let's run a classic Paper 1 warm-up so you never mix up force and momentum. A car of mass twelve hundred kilograms accelerates uniformly from rest to fifteen metres per second in six point zero seconds. What is the resultant force on the car?
+
+LUCAS: Step one: find the acceleration from kinematics: a equals v minus u over t, so fifteen minus zero divided by six point zero equals two point five metres per second squared.
+
+SOFIA: Step two: F equals m a: twelve hundred kilograms times two point five gives three thousand newtons! Notice the classic Paper 1 distractor: multiplying mass by speed directly gives eighteen thousand—that's momentum in kilogram metres per second, NOT force!
+
+LUCAS: Now notice the second way examiners love using F equals m a: vertical motion, especially lifts and scales! Suppose a seventy kilogram person stands on bathroom scales inside a lift.
+
+SOFIA: Stop and check what bathroom scales actually read! They do NOT magically read your true mass or true weight m g. Scales read the NORMAL contact force N pushing up on your feet!
+
+LUCAS: Take up as positive. The two forces on the person are normal force N upwards, and weight m g downwards. So Newton's second law reads: N minus m g equals m a, or N equals m times bracket g plus a!
+
+SOFIA: Part a: the lift accelerates UPWARDS at one point five metres per second squared. Then a is plus one point five! N equals seventy times bracket nine point eight one plus one point five, which equals seven hundred and ninety two newtons. You feel heavier because the floor has to support your weight AND push you upward!
+
+LUCAS: Part b—here's the sneaky trap! Suppose the lift is moving DOWNWARDS, and slowing down at one point five metres per second squared! What do the scales read?
+
+SOFIA: Careful! Velocity is downward, and the speed is DECREASING—so the acceleration points UPWARDS! a is still PLUS one point five metres per second squared! Plug it into the exact same equation: N equals seven hundred and ninety two newtons! Scales only care about ACCELERATION, never which way you're travelling!
+
+LUCAS: Part c: what if the lift cable snaps and the lift falls freely? Then acceleration is downward g, so a equals minus nine point eight one. Plugging in gives N equals m times bracket g minus g, which equals ZERO newtons! That's apparent weightlessness—gravity still pulls on you, the floor just drops out from under you so it can't push up!
+
+SOFIA: Exam tip: always write a free-body diagram first, pick a positive direction (usually the direction of acceleration), sum the forces with signs, and set that equal to m a. Next episode: Newton's third law and the classic book-on-a-table trap!

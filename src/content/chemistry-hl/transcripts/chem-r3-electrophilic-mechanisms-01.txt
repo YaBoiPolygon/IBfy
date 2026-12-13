@@ -1,55 +1,55 @@
-MAYA: At standard level, ethene plus hydrogen bromide gives bromoethane. Simple. Ethene is symmetrical, so it doesn't matter which carbon the hydrogen goes on. But what about propene?
+SOFIA: At standard level, ethene plus hydrogen bromide gives bromoethane. Simple. Ethene is symmetrical, so it doesn't matter which carbon the hydrogen goes on. But what about propene?
 
-JONAH: Propene is C H three, C H, C H two. Three carbons, with the double bond between carbons one and two. Add H Br, and the H could go on carbon one with the bromine on carbon two, giving 2-bromopropane. Or the other way round, giving 1-bromopropane.
+LUCAS: Propene is C H three, C H, C H two. Three carbons, with the double bond between carbons one and two. Add H Br, and the H could go on carbon one with the bromine on carbon two, giving 2-bromopropane. Or the other way round, giving 1-bromopropane.
 
-MAYA: Two possible products. And in practice, you get mostly 2-bromopropane. Over ninety percent. Today we find out why.
+SOFIA: Two possible products. And in practice, you get mostly 2-bromopropane. Over ninety percent. Today we find out why.
 
-JONAH: The rule was spotted by a Russian chemist, Vladimir Markovnikov, in the eighteen-sixties. Markovnikov's rule says: when H X adds to an unsymmetrical alkene, the hydrogen attaches to the carbon that already has more hydrogen atoms.
+LUCAS: The rule was spotted by a Russian chemist, Vladimir Markovnikov, in the eighteen-sixties. Markovnikov's rule says: when H X adds to an unsymmetrical alkene, the hydrogen attaches to the carbon that already has more hydrogen atoms.
 
-MAYA: There's a cheeky way to remember it. "The rich get richer." The carbon that's already rich in hydrogens gets another one.
+SOFIA: There's a cheeky way to remember it. "The rich get richer." The carbon that's already rich in hydrogens gets another one.
 
-JONAH: In propene, carbon one, the C H two end, has two hydrogens. Carbon two, the middle C H, has only one. So the new H goes on carbon one, and bromine goes on carbon two. 2-bromopropane.
+LUCAS: In propene, carbon one, the C H two end, has two hydrogens. Carbon two, the middle C H, has only one. So the new H goes on carbon one, and bromine goes on carbon two. 2-bromopropane.
 
-MAYA: But a rule isn't an explanation. The real reason comes from the mechanism, and specifically from something called carbocation stability.
+SOFIA: But a rule isn't an explanation. The real reason comes from the mechanism, and specifically from something called carbocation stability.
 
-JONAH: Let's walk through the first step of the mechanism. H Br is polar. The hydrogen is delta plus. The electron-rich double bond is attracted to it. A curly arrow goes from the double bond to the hydrogen, and another from the H–Br bond to the bromine. The hydrogen attaches to one carbon, and the bromide ion leaves.
+LUCAS: Let's walk through the first step of the mechanism. H Br is polar. The hydrogen is delta plus. The electron-rich double bond is attracted to it. A curly arrow goes from the double bond to the hydrogen, and another from the H–Br bond to the bromine. The hydrogen attaches to one carbon, and the bromide ion leaves.
 
-MAYA: That leaves the other carbon short of electrons. It's now a carbocation, a carbon with a positive charge and only three bonds.
+SOFIA: That leaves the other carbon short of electrons. It's now a carbocation, a carbon with a positive charge and only three bonds.
 
-JONAH: Now, which carbocation forms depends on where the hydrogen went. If H goes on carbon one, the positive charge ends up on carbon two, the middle carbon. That carbon is attached to two other carbons. We call that a secondary carbocation.
+LUCAS: Now, which carbocation forms depends on where the hydrogen went. If H goes on carbon one, the positive charge ends up on carbon two, the middle carbon. That carbon is attached to two other carbons. We call that a secondary carbocation.
 
-MAYA: If H goes on carbon two, the positive charge ends up on carbon one, the end carbon. That's attached to only one other carbon. A primary carbocation.
+SOFIA: If H goes on carbon two, the positive charge ends up on carbon one, the end carbon. That's attached to only one other carbon. A primary carbocation.
 
-JONAH: And here's the key fact. Secondary carbocations are more stable than primary ones. And tertiary, with three carbons attached, are the most stable of all. Tertiary, then secondary, then primary.
+LUCAS: And here's the key fact. Secondary carbocations are more stable than primary ones. And tertiary, with three carbons attached, are the most stable of all. Tertiary, then secondary, then primary.
 
-MAYA: Why? Because alkyl groups, like methyl groups, are electron-releasing. They push a little electron density towards the positive carbon. That's called the positive inductive effect.
+SOFIA: Why? Because alkyl groups, like methyl groups, are electron-releasing. They push a little electron density towards the positive carbon. That's called the positive inductive effect.
 
-JONAH: Imagine the positive charge as a heavy load. A primary carbocation has one friend helping to carry it. A secondary has two friends. A tertiary has three. The more alkyl groups helping, the more the charge is spread out, and the more stable the ion.
+LUCAS: Imagine the positive charge as a heavy load. A primary carbocation has one friend helping to carry it. A secondary has two friends. A tertiary has three. The more alkyl groups helping, the more the charge is spread out, and the more stable the ion.
 
-MAYA: And a more stable intermediate forms faster, because the transition state leading to it is lower in energy. Lower activation energy, faster reaction. So the secondary carbocation pathway wins, and the major product is 2-bromopropane.
+SOFIA: And a more stable intermediate forms faster, because the transition state leading to it is lower in energy. Lower activation energy, faster reaction. So the secondary carbocation pathway wins, and the major product is 2-bromopropane.
 
-JONAH: Second step: the bromide ion, with its lone pairs, attacks the positive carbon. A curly arrow from a lone pair on bromide to the carbocation. Product formed.
+LUCAS: Second step: the bromide ion, with its lone pairs, attacks the positive carbon. A curly arrow from a lone pair on bromide to the carbocation. Product formed.
 
-MAYA: Let's do a worked example. 2-methylpropene plus H Br. 2-methylpropene is C H two double bond C, with two methyl groups on that second carbon.
+SOFIA: Let's do a worked example. 2-methylpropene plus H Br. 2-methylpropene is C H two double bond C, with two methyl groups on that second carbon.
 
-JONAH: Option one: H adds to the C H two end. The positive charge lands on the central carbon, which is attached to three other carbons. Tertiary carbocation.
+LUCAS: Option one: H adds to the C H two end. The positive charge lands on the central carbon, which is attached to three other carbons. Tertiary carbocation.
 
-MAYA: Option two: H adds to the central carbon. Positive charge on the C H two carbon, attached to only one carbon. Primary carbocation.
+SOFIA: Option two: H adds to the central carbon. Positive charge on the C H two carbon, attached to only one carbon. Primary carbocation.
 
-JONAH: Tertiary is far more stable, so option one dominates. Bromide attacks the central carbon. The major product is 2-bromo-2-methylpropane.
+LUCAS: Tertiary is far more stable, so option one dominates. Bromide attacks the central carbon. The major product is 2-bromo-2-methylpropane.
 
-MAYA: And Markovnikov's rule agrees: the C H two carbon had more hydrogens, so it got the extra one.
+SOFIA: And Markovnikov's rule agrees: the C H two carbon had more hydrogens, so it got the extra one.
 
-JONAH: Misconceptions. One: "the major product is formed because it is more stable." Not quite. It's the carbocation intermediate whose stability matters, because that controls the rate of each pathway. Examiners specifically look for the word intermediate or carbocation.
+LUCAS: Misconceptions. One: "the major product is formed because it is more stable." Not quite. It's the carbocation intermediate whose stability matters, because that controls the rate of each pathway. Examiners specifically look for the word intermediate or carbocation.
 
-MAYA: Two: getting the stability order backwards. Tertiary is most stable. More alkyl groups, more stable.
+SOFIA: Two: getting the stability order backwards. Tertiary is most stable. More alkyl groups, more stable.
 
-JONAH: Three: applying Markovnikov to symmetrical alkenes. If the alkene is symmetrical, like but-2-ene, both carbons are equivalent, and you only get one product.
+LUCAS: Three: applying Markovnikov to symmetrical alkenes. If the alkene is symmetrical, like but-2-ene, both carbons are equivalent, and you only get one product.
 
-MAYA: Four: thinking the minor product doesn't form at all. It does, a little. Markovnikov predicts the major product.
+SOFIA: Four: thinking the minor product doesn't form at all. It does, a little. Markovnikov predicts the major product.
 
-JONAH: Exam tip. A full-mark explanation has four links. One, two possible carbocations can form. Two, name them as primary, secondary or tertiary. Three, the more substituted carbocation is more stable because of the positive inductive effect of alkyl groups. Four, so it forms faster and gives the major product.
+LUCAS: Exam tip. A full-mark explanation has four links. One, two possible carbocations can form. Two, name them as primary, secondary or tertiary. Three, the more substituted carbocation is more stable because of the positive inductive effect of alkyl groups. Four, so it forms faster and gives the major product.
 
-MAYA: Recap. Markovnikov's rule: in H X addition, hydrogen goes to the carbon with more hydrogens. The real reason is carbocation stability: tertiary more stable than secondary, more stable than primary, because alkyl groups push electron density towards the positive charge. The more stable carbocation forms faster and gives the major product.
+SOFIA: Recap. Markovnikov's rule: in H X addition, hydrogen goes to the carbon with more hydrogens. The real reason is carbocation stability: tertiary more stable than secondary, more stable than primary, because alkyl groups push electron density towards the positive charge. The more stable carbocation forms faster and gives the major product.
 
-JONAH: Next time, we draw full curly-arrow mechanisms for H Br, bromine and water adding to alkenes. See you there.
+LUCAS: Next time, we draw full curly-arrow mechanisms for H Br, bromine and water adding to alkenes. See you there.

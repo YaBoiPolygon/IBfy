@@ -1,67 +1,67 @@
-MAYA: Welcome back to IBfy. I'm Maya.
+SOFIA: Welcome back to IBfy. I'm Sofia.
 
-JONAH: And I'm Jonah. Today we are starting one of my favourite topics in the whole course: simple harmonic motion.
+LUCAS: And I'm Lucas. Today we are starting one of my favourite topics in the whole course: simple harmonic motion.
 
-MAYA: Which sounds intimidating, but honestly it's everywhere. A child on a swing. A guitar string. A car bouncing on its suspension after a speed bump. Even the atoms in this table, jiggling back and forth.
+SOFIA: Which sounds intimidating, but honestly it's everywhere. A child on a swing. A guitar string. A car bouncing on its suspension after a speed bump. Even the atoms in this table, jiggling back and forth.
 
-JONAH: Right. All of those are oscillations, things that repeat a motion about a fixed point. But simple harmonic motion, or SHM, is a very particular kind of oscillation. So let's start with the big question. What makes motion simple harmonic?
+LUCAS: Right. All of those are oscillations, things that repeat a motion about a fixed point. But simple harmonic motion, or SHM, is a very particular kind of oscillation. So let's start with the big question. What makes motion simple harmonic?
 
-MAYA: Okay, picture a mass on a spring lying on a frictionless table. When the spring is neither stretched nor squashed, the mass just sits there. We call that the equilibrium position.
+SOFIA: Okay, picture a mass on a spring lying on a frictionless table. When the spring is neither stretched nor squashed, the mass just sits there. We call that the equilibrium position.
 
-JONAH: Now you pull the mass to the right and let go.
+LUCAS: Now you pull the mass to the right and let go.
 
-MAYA: The spring pulls it back to the left. And here's the key idea: the further you pulled it, the harder the spring pulls back. Pull it twice as far, you get twice the force. And that force always points back towards equilibrium.
+SOFIA: The spring pulls it back to the left. And here's the key idea: the further you pulled it, the harder the spring pulls back. Pull it twice as far, you get twice the force. And that force always points back towards equilibrium.
 
-JONAH: That's what we call a restoring force. It "restores" the system back to the middle.
+LUCAS: That's what we call a restoring force. It "restores" the system back to the middle.
 
-MAYA: So here is the defining condition, and I want everyone to be able to say this in their sleep. Motion is simple harmonic when the acceleration is proportional to the displacement from equilibrium, and directed in the opposite direction to the displacement. Or equivalently, always towards the equilibrium position.
+SOFIA: So here is the defining condition, and I want everyone to be able to say this in their sleep. Motion is simple harmonic when the acceleration is proportional to the displacement from equilibrium, and directed in the opposite direction to the displacement. Or equivalently, always towards the equilibrium position.
 
-JONAH: Two parts. Proportional. And opposite. If you only say one of them in an exam, you lose a mark.
+LUCAS: Two parts. Proportional. And opposite. If you only say one of them in an exam, you lose a mark.
 
-MAYA: And in symbols, the data booklet writes it as a equals minus omega squared x. The a is acceleration, x is displacement from equilibrium, and omega squared is just a positive constant for that particular oscillator. The minus sign is doing the "opposite direction" job.
+SOFIA: And in symbols, the data booklet writes it as a equals minus omega squared x. The a is acceleration, x is displacement from equilibrium, and omega squared is just a positive constant for that particular oscillator. The minus sign is doing the "opposite direction" job.
 
-JONAH: I like to think of it like a very strict parent at a playground. The further the kid wanders away, the louder the parent shouts "come back here". Wander a little, gentle call. Wander a lot, full volume. And the shouting is always aimed back at the bench.
+LUCAS: I like to think of it like a very strict parent at a playground. The further the kid wanders away, the louder the parent shouts "come back here". Wander a little, gentle call. Wander a lot, full volume. And the shouting is always aimed back at the bench.
 
-MAYA: That's a good one. So now let's walk through one full cycle, because the intuition here is really important. The mass is pulled out to its maximum displacement. We call that distance the amplitude, x nought.
+SOFIA: That's a good one. So now let's walk through one full cycle, because the intuition here is really important. The mass is pulled out to its maximum displacement. We call that distance the amplitude, x nought.
 
-JONAH: At that instant, the mass is momentarily at rest. Speed is zero.
+LUCAS: At that instant, the mass is momentarily at rest. Speed is zero.
 
-MAYA: But the acceleration is at its maximum, because displacement is at its maximum. Students often find that weird. How can something have zero velocity but the biggest acceleration?
+SOFIA: But the acceleration is at its maximum, because displacement is at its maximum. Students often find that weird. How can something have zero velocity but the biggest acceleration?
 
-JONAH: Think of throwing a ball straight up. At the very top it's stopped for an instant, but gravity is still pulling it down at nine point eight one metres per second squared. Zero velocity does not mean zero acceleration.
+LUCAS: Think of throwing a ball straight up. At the very top it's stopped for an instant, but gravity is still pulling it down at nine point eight one metres per second squared. Zero velocity does not mean zero acceleration.
 
-MAYA: Exactly. So the mass starts accelerating back towards the middle. As it gets closer to equilibrium, the displacement shrinks, so the restoring force shrinks, so the acceleration shrinks. But it's still speeding up the whole way in.
+SOFIA: Exactly. So the mass starts accelerating back towards the middle. As it gets closer to equilibrium, the displacement shrinks, so the restoring force shrinks, so the acceleration shrinks. But it's still speeding up the whole way in.
 
-JONAH: Then it passes through equilibrium. Displacement zero, force zero, acceleration zero. And this is where it is moving fastest.
+LUCAS: Then it passes through equilibrium. Displacement zero, force zero, acceleration zero. And this is where it is moving fastest.
 
-MAYA: And it doesn't stop there, because it has momentum. It overshoots, the spring now squashes and pushes it back, it slows down, stops at the other extreme, and the whole thing repeats.
+SOFIA: And it doesn't stop there, because it has momentum. It overshoots, the spring now squashes and pushes it back, it slows down, stops at the other extreme, and the whole thing repeats.
 
-JONAH: So the summary pattern is: at the extremes, speed is zero and acceleration is maximum. At the centre, speed is maximum and acceleration is zero.
+LUCAS: So the summary pattern is: at the extremes, speed is zero and acceleration is maximum. At the centre, speed is maximum and acceleration is zero.
 
-MAYA: Let's do a quick talked-through example so this feels concrete. Suppose an oscillator obeys a equals minus four hundred x, with x in metres. The mass is released from a displacement of three centimetres. What is the acceleration at the moment of release?
+SOFIA: Let's do a quick talked-through example so this feels concrete. Suppose an oscillator obeys a equals minus four hundred x, with x in metres. The mass is released from a displacement of three centimetres. What is the acceleration at the moment of release?
 
-JONAH: Okay, so x is zero point zero three metres. Acceleration equals minus four hundred times zero point zero three, which is minus twelve metres per second squared.
+LUCAS: Okay, so x is zero point zero three metres. Acceleration equals minus four hundred times zero point zero three, which is minus twelve metres per second squared.
 
-MAYA: And the minus sign tells us what?
+SOFIA: And the minus sign tells us what?
 
-JONAH: That the acceleration points back towards equilibrium. If the displacement was positive, to the right, the acceleration is to the left.
+LUCAS: That the acceleration points back towards equilibrium. If the displacement was positive, to the right, the acceleration is to the left.
 
-MAYA: And when the mass is at displacement minus one centimetre, on the other side?
+SOFIA: And when the mass is at displacement minus one centimetre, on the other side?
 
-JONAH: Minus four hundred times minus zero point zero one is plus four metres per second squared. Pointing back towards the middle again. The sign always flips relative to x.
+LUCAS: Minus four hundred times minus zero point zero one is plus four metres per second squared. Pointing back towards the middle again. The sign always flips relative to x.
 
-MAYA: Perfect. Now, a big misconception. People think every oscillation is simple harmonic. It isn't. A bouncing ball, for example, repeats its motion, but the force on it is basically constant gravity while it's in the air, then a huge sudden force at the bounce. The force is not proportional to displacement. So it oscillates, but not simple harmonically.
+SOFIA: Perfect. Now, a big misconception. People think every oscillation is simple harmonic. It isn't. A bouncing ball, for example, repeats its motion, but the force on it is basically constant gravity while it's in the air, then a huge sudden force at the bounce. The force is not proportional to displacement. So it oscillates, but not simple harmonically.
 
-JONAH: And a pendulum is only approximately simple harmonic, and only for small angles. We'll come back to that in a later episode.
+LUCAS: And a pendulum is only approximately simple harmonic, and only for small angles. We'll come back to that in a later episode.
 
-MAYA: Another misconception is about the word "simple". It doesn't mean easy. It means the motion follows one single, pure sine or cosine shape over time. That's where "harmonic" comes from, like a pure musical tone.
+SOFIA: Another misconception is about the word "simple". It doesn't mean easy. It means the motion follows one single, pure sine or cosine shape over time. That's where "harmonic" comes from, like a pure musical tone.
 
-JONAH: One exam tip before we wrap. If a question shows you a graph of acceleration against displacement and asks whether the motion is simple harmonic, look for two things. Is it a straight line through the origin? That's "proportional". And does it have a negative gradient? That's "opposite direction". Both together means SHM, and the gradient is minus omega squared.
+LUCAS: One exam tip before we wrap. If a question shows you a graph of acceleration against displacement and asks whether the motion is simple harmonic, look for two things. Is it a straight line through the origin? That's "proportional". And does it have a negative gradient? That's "opposite direction". Both together means SHM, and the gradient is minus omega squared.
 
-MAYA: And if they ask you to "state the defining condition", write the full sentence, both parts, with the words "displacement from equilibrium". Don't just write the equation without saying what the symbols mean.
+SOFIA: And if they ask you to "state the defining condition", write the full sentence, both parts, with the words "displacement from equilibrium". Don't just write the equation without saying what the symbols mean.
 
-JONAH: Quick recap then. SHM happens when there's a restoring force proportional to displacement. Acceleration equals minus omega squared x. Maximum acceleration at the extremes, maximum speed in the middle. And not every oscillation is SHM.
+LUCAS: Quick recap then. SHM happens when there's a restoring force proportional to displacement. Acceleration equals minus omega squared x. Maximum acceleration at the extremes, maximum speed in the middle. And not every oscillation is SHM.
 
-MAYA: Next time we'll dig into omega itself, what it really means, and how it connects to period and frequency.
+SOFIA: Next time we'll dig into omega itself, what it really means, and how it connects to period and frequency.
 
-JONAH: See you there.
+LUCAS: See you there.

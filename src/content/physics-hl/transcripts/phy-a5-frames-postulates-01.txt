@@ -1,73 +1,73 @@
-MAYA: Jonah, quick question. Right now, as you sit in that chair, how fast are you moving?
+SOFIA: Lucas, quick question. Right now, as you sit in that chair, how fast are you moving?
 
-JONAH: Zero. I'm sitting still. I'm very committed to sitting still.
+LUCAS: Zero. I'm sitting still. I'm very committed to sitting still.
 
-MAYA: Relative to the chair, sure. But the Earth spins, and it orbits the Sun at about thirty kilometres per second.
+SOFIA: Relative to the chair, sure. But the Earth spins, and it orbits the Sun at about thirty kilometres per second.
 
-JONAH: Okay, so "how fast am I moving" doesn't have one answer.
+LUCAS: Okay, so "how fast am I moving" doesn't have one answer.
 
-MAYA: Exactly. And that's the doorway into relativity. Every measurement of position, velocity or time is made relative to something. That something is called a reference frame.
+SOFIA: Exactly. And that's the doorway into relativity. Every measurement of position, velocity or time is made relative to something. That something is called a reference frame.
 
-JONAH: So what exactly is a reference frame? It sounds abstract.
+LUCAS: So what exactly is a reference frame? It sounds abstract.
 
-MAYA: Think of it as a set of rulers and synchronised clocks, all at rest relative to one observer. The rulers tell you where an event happens, the clocks tell you when. An event happens at one place at one instant, like a camera flash, and gets four numbers: x, y, z and t.
+SOFIA: Think of it as a set of rulers and synchronised clocks, all at rest relative to one observer. The rulers tell you where an event happens, the clocks tell you when. An event happens at one place at one instant, like a camera flash, and gets four numbers: x, y, z and t.
 
-JONAH: And different observers carry different rulers and clocks.
+LUCAS: And different observers carry different rulers and clocks.
 
-MAYA: Right. Picture this: you're standing on a station platform. I'm on a train gliding past at a steady thirty metres per second. You have your frame, the platform frame. I have mine, the train frame.
+SOFIA: Right. Picture this: you're standing on a station platform. I'm on a train gliding past at a steady thirty metres per second. You have your frame, the platform frame. I have mine, the train frame.
 
-JONAH: And in my frame, you're moving. In yours, I'm moving backwards.
+LUCAS: And in my frame, you're moving. In yours, I'm moving backwards.
 
-MAYA: Yes. And here's the beautiful bit. If the train is perfectly smooth, moving in a straight line at constant speed, with the blinds down, is there any experiment I can do inside the carriage to tell that I'm moving?
+SOFIA: Yes. And here's the beautiful bit. If the train is perfectly smooth, moving in a straight line at constant speed, with the blinds down, is there any experiment I can do inside the carriage to tell that I'm moving?
 
-JONAH: Hmm. Dropped keys fall straight down. Poured coffee lands in the cup.
+LUCAS: Hmm. Dropped keys fall straight down. Poured coffee lands in the cup.
 
-MAYA: Everything works as if you were parked. That's Galileo's insight: the laws of mechanics are the same in every frame moving at constant velocity. There's no experiment that reveals absolute motion.
+SOFIA: Everything works as if you were parked. That's Galileo's insight: the laws of mechanics are the same in every frame moving at constant velocity. There's no experiment that reveals absolute motion.
 
-JONAH: But what if the train brakes?
+LUCAS: But what if the train brakes?
 
-MAYA: Then your coffee sloshes forward and objects seem to accelerate with no force pushing them. An accelerating frame like that is called non-inertial. A frame where Newton's first law holds, where an object with no resultant force stays at rest or keeps moving in a straight line at constant speed, is called an inertial frame.
+SOFIA: Then your coffee sloshes forward and objects seem to accelerate with no force pushing them. An accelerating frame like that is called non-inertial. A frame where Newton's first law holds, where an object with no resultant force stays at rest or keeps moving in a straight line at constant speed, is called an inertial frame.
 
-JONAH: So the smooth train and the platform are both inertial frames. The braking train isn't.
+LUCAS: So the smooth train and the platform are both inertial frames. The braking train isn't.
 
-MAYA: Correct. And a rotating merry-go-round isn't either, even at constant spin, because it's constantly changing direction. That catches a lot of students out.
+SOFIA: Correct. And a rotating merry-go-round isn't either, even at constant spin, because it's constantly changing direction. That catches a lot of students out.
 
-JONAH: Let's do a worked example. How do we translate between frames?
+LUCAS: Let's do a worked example. How do we translate between frames?
 
-MAYA: In Galilean relativity, it's common sense. Your platform frame is S. My train frame is S prime. The train moves in the positive x direction at speed v. At the instant our origins line up, we both start our clocks at zero.
+SOFIA: In Galilean relativity, it's common sense. Your platform frame is S. My train frame is S prime. The train moves in the positive x direction at speed v. At the instant our origins line up, we both start our clocks at zero.
 
-JONAH: So for an event at position x and time t in my frame, where is it in yours?
+LUCAS: So for an event at position x and time t in my frame, where is it in yours?
 
-MAYA: During time t, my origin has moved forward a distance v t. So the position I measure is x prime equals x minus v t. And because Galileo assumed time is universal, t prime equals t.
+SOFIA: During time t, my origin has moved forward a distance v t. So the position I measure is x prime equals x minus v t. And because Galileo assumed time is universal, t prime equals t.
 
-JONAH: Numbers please.
+LUCAS: Numbers please.
 
-MAYA: The train moves at thirty metres per second. Twenty seconds after the origins line up, a lamp flashes three hundred metres along the track in your frame, the platform frame. Where is it in the train frame?
+SOFIA: The train moves at thirty metres per second. Twenty seconds after the origins line up, a lamp flashes three hundred metres along the track in your frame, the platform frame. Where is it in the train frame?
 
-JONAH: x prime equals x minus v t. Three hundred minus thirty times twenty, which is three hundred minus six hundred. Minus three hundred metres.
+LUCAS: x prime equals x minus v t. Three hundred minus thirty times twenty, which is three hundred minus six hundred. Minus three hundred metres.
 
-MAYA: Perfect. The flash is three hundred metres behind the train's origin, and the time is still twenty seconds for both of us.
+SOFIA: Perfect. The flash is three hundred metres behind the train's origin, and the time is still twenty seconds for both of us.
 
-JONAH: And velocities follow the same logic?
+LUCAS: And velocities follow the same logic?
 
-MAYA: Yes. If a ball moves at u in your frame, I measure u prime equals u minus v. A ball rolling forward at thirty-five metres per second on the platform looks like five metres per second to me on the train.
+SOFIA: Yes. If a ball moves at u in your frame, I measure u prime equals u minus v. A ball rolling forward at thirty-five metres per second on the platform looks like five metres per second to me on the train.
 
-JONAH: That all seems totally reasonable. Where's the catch?
+LUCAS: That all seems totally reasonable. Where's the catch?
 
-MAYA: Light. Maxwell's equations of electromagnetism predict the speed of light in a vacuum, about three times ten to the eight metres per second, from two constants of nature, with no mention of who's measuring or how the source moves.
+SOFIA: Light. Maxwell's equations of electromagnetism predict the speed of light in a vacuum, about three times ten to the eight metres per second, from two constants of nature, with no mention of who's measuring or how the source moves.
 
-JONAH: So if I'm on a train and switch on a torch, Galileo says someone on the platform should see the light go at c plus thirty?
+LUCAS: So if I'm on a train and switch on a torch, Galileo says someone on the platform should see the light go at c plus thirty?
 
-MAYA: That's what Galilean addition predicts. But experiments kept finding the same value of c for everyone. Either Maxwell or Galileo has to give way.
+SOFIA: That's what Galilean addition predicts. But experiments kept finding the same value of c for everyone. Either Maxwell or Galileo has to give way.
 
-JONAH: And Einstein chose to keep Maxwell.
+LUCAS: And Einstein chose to keep Maxwell.
 
-MAYA: He did, with two postulates. First, the laws of physics, all of them, mechanics and electromagnetism, are the same in every inertial frame. Second, the speed of light in a vacuum is the same for all inertial observers, regardless of how the source or the observer is moving.
+SOFIA: He did, with two postulates. First, the laws of physics, all of them, mechanics and electromagnetism, are the same in every inertial frame. Second, the speed of light in a vacuum is the same for all inertial observers, regardless of how the source or the observer is moving.
 
-JONAH: And the price of keeping both is that time and space become relative.
+LUCAS: And the price of keeping both is that time and space become relative.
 
-MAYA: That's the next few episodes. Exam tip before we go: if a question asks you to state the postulates, write both, and say "inertial" frames and "in a vacuum". Those words carry the marks.
+SOFIA: That's the next few episodes. Exam tip before we go: if a question asks you to state the postulates, write both, and say "inertial" frames and "in a vacuum". Those words carry the marks.
 
-JONAH: Recap. A reference frame is a set of rulers and clocks. Inertial frames are not accelerating, and Newton's first law holds in them. Galilean transformations are x prime equals x minus v t, t prime equals t, and u prime equals u minus v. Those break for light. Einstein's two postulates fix it.
+LUCAS: Recap. A reference frame is a set of rulers and clocks. Inertial frames are not accelerating, and Newton's first law holds in them. Galilean transformations are x prime equals x minus v t, t prime equals t, and u prime equals u minus v. Those break for light. Einstein's two postulates fix it.
 
-MAYA: Beautifully summarised. See you in the next frame.
+SOFIA: Beautifully summarised. See you in the next frame.

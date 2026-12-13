@@ -1,63 +1,63 @@
-MAYA: Welcome back to IBfy. I'm Maya.
+SOFIA: Welcome back to IBfy. I'm Sofia.
 
-JONAH: And I'm Jonah. Today, a favourite exam question type. Expansions where one part has a positive power of x and the other has a negative power of x.
+LUCAS: And I'm Lucas. Today, a favourite exam question type. Expansions where one part has a positive power of x and the other has a negative power of x.
 
-MAYA: Something like x squared plus two over x, all to the power six. And the question says: find the term independent of x.
+SOFIA: Something like x squared plus two over x, all to the power six. And the question says: find the term independent of x.
 
-JONAH: Which sounds fancy, but it just means the constant term. The term with no x in it at all. x to the power zero.
+LUCAS: Which sounds fancy, but it just means the constant term. The term with no x in it at all. x to the power zero.
 
-MAYA: Here's the intuition. In each term, some of the brackets give you x squared, which pushes the power up, and the others give you two over x, which pulls the power down. It's a tug of war. For the right number of each, they cancel exactly, and you're left with no x.
+SOFIA: Here's the intuition. In each term, some of the brackets give you x squared, which pushes the power up, and the others give you two over x, which pulls the power down. It's a tug of war. For the right number of each, they cancel exactly, and you're left with no x.
 
-JONAH: So we need to track the power of x carefully. And the tool for that is the general term from last episode.
+LUCAS: So we need to track the power of x carefully. And the tool for that is the general term from last episode.
 
-MAYA: Let's set it up. a is x squared, b is two over x, n is six. Before anything else, rewrite two over x as two x to the power negative one. It makes the power rules much easier.
+SOFIA: Let's set it up. a is x squared, b is two over x, n is six. Before anything else, rewrite two over x as two x to the power negative one. It makes the power rules much easier.
 
-JONAH: General term: six choose r, times x squared to the power six minus r, times two x to the negative one, to the power r.
+LUCAS: General term: six choose r, times x squared to the power six minus r, times two x to the negative one, to the power r.
 
-MAYA: Now just look at the x parts. x squared to the six minus r gives x to the power twelve minus two r. Power of a power, multiply.
+SOFIA: Now just look at the x parts. x squared to the six minus r gives x to the power twelve minus two r. Power of a power, multiply.
 
-JONAH: And x to the negative one, to the r, gives x to the negative r. Multiplying those two together, you add the powers: twelve minus two r minus r, which is twelve minus three r.
+LUCAS: And x to the negative one, to the r, gives x to the negative r. Multiplying those two together, you add the powers: twelve minus two r minus r, which is twelve minus three r.
 
-MAYA: So every term in this expansion has x to the power twelve minus three r. That one expression is everything. It tells you which powers of x exist and which r gives each one.
+SOFIA: So every term in this expansion has x to the power twelve minus three r. That one expression is everything. It tells you which powers of x exist and which r gives each one.
 
-JONAH: For the constant term, set twelve minus three r equal to zero. So r is four.
+LUCAS: For the constant term, set twelve minus three r equal to zero. So r is four.
 
-MAYA: Now substitute r equals four into the number parts. Six choose four, times two to the power four. Six choose four is fifteen. Two to the four is sixteen. Fifteen times sixteen is two hundred and forty.
+SOFIA: Now substitute r equals four into the number parts. Six choose four, times two to the power four. Six choose four is fifteen. Two to the four is sixteen. Fifteen times sixteen is two hundred and forty.
 
-JONAH: So the term independent of x is two hundred and forty.
+LUCAS: So the term independent of x is two hundred and forty.
 
-MAYA: Let's milk the same expansion. What's the term in x cubed?
+SOFIA: Let's milk the same expansion. What's the term in x cubed?
 
-JONAH: Twelve minus three r equals three. So three r equals nine, r equals three. Then six choose three is twenty, two cubed is eight, so the term is one hundred and sixty x cubed.
+LUCAS: Twelve minus three r equals three. So three r equals nine, r equals three. Then six choose three is twenty, two cubed is eight, so the term is one hundred and sixty x cubed.
 
-MAYA: Now here's a cheeky one. What's the coefficient of x squared?
+SOFIA: Now here's a cheeky one. What's the coefficient of x squared?
 
-JONAH: Twelve minus three r equals two. Three r equals ten. r equals ten thirds.
+LUCAS: Twelve minus three r equals two. Three r equals ten. r equals ten thirds.
 
-MAYA: And that's not a whole number. r counts how many brackets give you the b. You can't choose three and a third brackets. So there is no x squared term. The coefficient is zero.
+SOFIA: And that's not a whole number. r counts how many brackets give you the b. You can't choose three and a third brackets. So there is no x squared term. The coefficient is zero.
 
-JONAH: Let's do a harder one with a negative sign. Find the constant term in three x minus one over x squared, all to the power nine.
+LUCAS: Let's do a harder one with a negative sign. Find the constant term in three x minus one over x squared, all to the power nine.
 
-MAYA: a is three x. b is negative x to the negative two. Keep that minus sign glued to the b.
+SOFIA: a is three x. b is negative x to the negative two. Keep that minus sign glued to the b.
 
-JONAH: General term: nine choose r, times three x to the nine minus r, times negative x to the negative two, to the r.
+LUCAS: General term: nine choose r, times three x to the nine minus r, times negative x to the negative two, to the r.
 
-MAYA: Power of x: from the first bracket, nine minus r. From the second, negative two r. Total: nine minus three r. Constant term: nine minus three r equals zero, so r equals three.
+SOFIA: Power of x: from the first bracket, nine minus r. From the second, negative two r. Total: nine minus three r. Constant term: nine minus three r equals zero, so r equals three.
 
-JONAH: Now the number parts. Nine choose three is eighty four. Three to the power six, which is seven hundred and twenty nine. And negative one to the power three, which is negative one.
+LUCAS: Now the number parts. Nine choose three is eighty four. Three to the power six, which is seven hundred and twenty nine. And negative one to the power three, which is negative one.
 
-MAYA: So eighty four times seven hundred and twenty nine times negative one. Eighty four times seven hundred is fifty eight thousand eight hundred. Eighty four times twenty nine is two thousand four hundred and thirty six. Together that's sixty one thousand two hundred and thirty six. Negative.
+SOFIA: So eighty four times seven hundred and twenty nine times negative one. Eighty four times seven hundred is fifty eight thousand eight hundred. Eighty four times twenty nine is two thousand four hundred and thirty six. Together that's sixty one thousand two hundred and thirty six. Negative.
 
-JONAH: The constant term is negative sixty one thousand two hundred and thirty six.
+LUCAS: The constant term is negative sixty one thousand two hundred and thirty six.
 
-MAYA: Another classic mistake: the power of x on the fraction. One over x squared is x to the negative two, so raising it to the r gives x to the negative two r, not negative r squared, and not negative two plus r.
+SOFIA: Another classic mistake: the power of x on the fraction. One over x squared is x to the negative two, so raising it to the r gives x to the negative two r, not negative r squared, and not negative two plus r.
 
-JONAH: Exam tip. When the question says "term independent of x", "constant term", or "term not containing x", it's always the same thing: set the power of x equal to zero. And show the line "twelve minus three r equals zero", because that's usually a method mark.
+LUCAS: Exam tip. When the question says "term independent of x", "constant term", or "term not containing x", it's always the same thing: set the power of x equal to zero. And show the line "twelve minus three r equals zero", because that's usually a method mark.
 
-MAYA: And if they ask you to show that there is no term in some power of x, you show that r is not a non negative integer. That's the proof.
+SOFIA: And if they ask you to show that there is no term in some power of x, you show that r is not a non negative integer. That's the proof.
 
-JONAH: Recap. Rewrite fractions as negative powers. Write the general term and simplify the x part to a single power in terms of r. Set that equal to the power you want, zero for the constant term. If r is a whole number between zero and n, substitute it. If not, the term doesn't exist.
+LUCAS: Recap. Rewrite fractions as negative powers. Write the general term and simplify the x part to a single power in terms of r. Set that equal to the power you want, zero for the constant term. If r is a whole number between zero and n, substitute it. If not, the term doesn't exist.
 
-MAYA: Next episode, two brackets multiplied together and unknown constants hiding in the expansion.
+SOFIA: Next episode, two brackets multiplied together and unknown constants hiding in the expansion.
 
-JONAH: See you then.
+LUCAS: See you then.

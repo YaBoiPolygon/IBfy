@@ -1,49 +1,49 @@
-MAYA: Final episode of the normal distribution playlist. Exam strategy. Let's make sure every mark you've earned in your head actually lands on the paper.
+SOFIA: Final episode of the normal distribution playlist. Exam strategy. Let's make sure every mark you've earned in your head actually lands on the paper.
 
-JONAH: Let's start with where the normal distribution shows up. Almost always on paper two, with a calculator. Sometimes on paper one as a symmetry question, no calculator needed. And very often as the backbone of a long Section B question.
+LUCAS: Let's start with where the normal distribution shows up. Almost always on paper two, with a calculator. Sometimes on paper one as a symmetry question, no calculator needed. And very often as the backbone of a long Section B question.
 
-MAYA: Habit one: define your variable. Write "let M be the mass of an apple in grams", then "M is distributed normally with mean mu and variance sigma squared". It costs five seconds and it makes everything that follows readable.
+SOFIA: Habit one: define your variable. Write "let M be the mass of an apple in grams", then "M is distributed normally with mean mu and variance sigma squared". It costs five seconds and it makes everything that follows readable.
 
-JONAH: Habit two: write probability statements, not just numbers. P of M less than one hundred and forty equals zero point one five. Examiners mark method, and the probability statement is your method when the calculator is doing the arithmetic.
+LUCAS: Habit two: write probability statements, not just numbers. P of M less than one hundred and forty equals zero point one five. Examiners mark method, and the probability statement is your method when the calculator is doing the arithmetic.
 
-MAYA: Habit three: sketch. A tiny bell curve with the mean, the values and the shaded region. It catches wrong tails, and on some questions the sketch is literally worth a mark.
+SOFIA: Habit three: sketch. A tiny bell curve with the mean, the values and the shaded region. It catches wrong tails, and on some questions the sketch is literally worth a mark.
 
-JONAH: Habit four: accuracy. The IB wants final answers to three significant figures unless the question says otherwise. But intermediate values should be kept to full calculator accuracy. Store them. If you round early, your final answer can drift, and that can cost an accuracy mark.
+LUCAS: Habit four: accuracy. The IB wants final answers to three significant figures unless the question says otherwise. But intermediate values should be kept to full calculator accuracy. Store them. If you round early, your final answer can drift, and that can cost an accuracy mark.
 
-MAYA: Habit five: calculator language. Don't write calculator syntax like "normalcdf open bracket" as your working. Write proper notation, like P of X greater than fifteen equals zero point zero seven four three. It's fine to mention the inputs, but the maths notation is what's being assessed.
+SOFIA: Habit five: calculator language. Don't write calculator syntax like "normalcdf open bracket" as your working. Write proper notation, like P of X greater than fifteen equals zero point zero seven four three. It's fine to mention the inputs, but the maths notation is what's being assessed.
 
-JONAH: Now let's walk through a full Section B style problem to tie the playlist together. Apple masses are normal. Fifteen percent are small, under one hundred and forty grams. Twenty five percent are large, over one hundred and eighty five grams. The rest are medium.
+LUCAS: Now let's walk through a full Section B style problem to tie the playlist together. Apple masses are normal. Fifteen percent are small, under one hundred and forty grams. Twenty five percent are large, over one hundred and eighty five grams. The rest are medium.
 
-MAYA: Part a: find the mean and standard deviation. That's the two-unknowns technique. P of A less than one hundred and forty is zero point one five, so the z value is minus one point zero three six. P of A less than one hundred and eighty five is zero point seven five, so z is zero point six seven four five.
+SOFIA: Part a: find the mean and standard deviation. That's the two-unknowns technique. P of A less than one hundred and forty is zero point one five, so the z value is minus one point zero three six. P of A less than one hundred and eighty five is zero point seven five, so z is zero point six seven four five.
 
-JONAH: Equations: mu minus one point zero three six sigma equals one hundred and forty, and mu plus zero point six seven four five sigma equals one hundred and eighty five. Solving gives sigma about twenty six point three and mu about one hundred and sixty seven point three grams.
+LUCAS: Equations: mu minus one point zero three six sigma equals one hundred and forty, and mu plus zero point six seven four five sigma equals one hundred and eighty five. Solving gives sigma about twenty six point three and mu about one hundred and sixty seven point three grams.
 
-MAYA: Part b: small, medium and large apples sell for twenty, thirty five and fifty cents. Expected price? That's a discrete random variable, built from the normal probabilities. Zero point two times zero point one five, plus zero point three five times zero point six, plus zero point five times zero point two five. That's thirty six and a half cents.
+SOFIA: Part b: small, medium and large apples sell for twenty, thirty five and fifty cents. Expected price? That's a discrete random variable, built from the normal probabilities. Zero point two times zero point one five, plus zero point three five times zero point six, plus zero point five times zero point two five. That's thirty six and a half cents.
 
-JONAH: Part c: in a box of twelve, probability that exactly three are large. Binomial with n twelve and p a quarter. Binomial pdf at three gives zero point two five eight.
+LUCAS: Part c: in a box of twelve, probability that exactly three are large. Binomial with n twelve and p a quarter. Binomial pdf at three gives zero point two five eight.
 
-MAYA: Part d: an apple is not small. Probability it's large? Conditional: zero point two five over zero point eight five, which is five seventeenths, about zero point two nine four.
+SOFIA: Part d: an apple is not small. Probability it's large? Conditional: zero point two five over zero point eight five, which is five seventeenths, about zero point two nine four.
 
-JONAH: One context, four topics: normal, discrete expectation, binomial and conditional probability. That's exactly how the IB builds these questions.
+LUCAS: One context, four topics: normal, discrete expectation, binomial and conditional probability. That's exactly how the IB builds these questions.
 
-MAYA: Let's list the classic errors that examiners see every year.
+SOFIA: Let's list the classic errors that examiners see every year.
 
-JONAH: Error one: variance instead of standard deviation in the calculator. If the question gives N of fifty comma sixteen, sigma is four.
+LUCAS: Error one: variance instead of standard deviation in the calculator. If the question gives N of fifty comma sixteen, sigma is four.
 
-MAYA: Error two: wrong tail on inverse normal. "Top ten percent" means area zero point nine to the left. "All but the lightest five percent" means area zero point zero five to the left.
+SOFIA: Error two: wrong tail on inverse normal. "Top ten percent" means area zero point nine to the left. "All but the lightest five percent" means area zero point zero five to the left.
 
-JONAH: Error three: positive z for a value below the mean. Always check: below the mean, negative z.
+LUCAS: Error three: positive z for a value below the mean. Always check: below the mean, negative z.
 
-MAYA: Error four: treating "at least" and "more than" carelessly when the normal feeds into a binomial. For the normal, less than and less than or equal are the same. For the binomial they are not.
+SOFIA: Error four: treating "at least" and "more than" carelessly when the normal feeds into a binomial. For the normal, less than and less than or equal are the same. For the binomial they are not.
 
-JONAH: Error five: not answering the question asked. If it says "expected number", multiply by n. If it says "percentage", convert. If it asks for a value in grams, don't give a probability.
+LUCAS: Error five: not answering the question asked. If it says "expected number", multiply by n. If it says "percentage", convert. If it asks for a value in grams, don't give a probability.
 
-MAYA: And a mindset tip. Before you calculate, estimate. Use the sixty eight, ninety five, ninety nine point seven rule. If your estimate says around fifteen percent and the calculator says eighty five percent, you've shaded the wrong side.
+SOFIA: And a mindset tip. Before you calculate, estimate. Use the sixty eight, ninety five, ninety nine point seven rule. If your estimate says around fifteen percent and the calculator says eighty five percent, you've shaded the wrong side.
 
-JONAH: For time management: normal distribution parts are usually quick once you're fluent. Don't let a tricky earlier part stop you. Later parts often give you a value you can use, like "show that sigma equals eight point four eight", so you can keep going even if you got stuck.
+LUCAS: For time management: normal distribution parts are usually quick once you're fluent. Don't let a tricky earlier part stop you. Later parts often give you a value you can use, like "show that sigma equals eight point four eight", so you can keep going even if you got stuck.
 
-MAYA: Big recap of the playlist. The normal curve is symmetric, centred at the mean, spread by the standard deviation, and probabilities are areas. Normal cdf finds probabilities. Inverse normal finds values from probabilities. The z score, x minus mu over sigma, compares across distributions and unlocks unknown parameters. And in multi-stage questions, the normal gives p, the binomial counts, and conditional probability divides.
+SOFIA: Big recap of the playlist. The normal curve is symmetric, centred at the mean, spread by the standard deviation, and probabilities are areas. Normal cdf finds probabilities. Inverse normal finds values from probabilities. The z score, x minus mu over sigma, compares across distributions and unlocks unknown parameters. And in multi-stage questions, the normal gives p, the binomial counts, and conditional probability divides.
 
-JONAH: Now head to the question bank. Start with the GDC warm-ups, then try the apple question at the end. If you can do that one, you're ready for the real thing.
+LUCAS: Now head to the question bank. Start with the GDC warm-ups, then try the apple question at the end. If you can do that one, you're ready for the real thing.
 
-MAYA: Thanks for listening to IBfy.
+SOFIA: Thanks for listening to IBfy.

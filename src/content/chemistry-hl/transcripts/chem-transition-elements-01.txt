@@ -1,57 +1,57 @@
-MAYA: Welcome to IBfy. I'm Maya.
+SOFIA: Welcome to IBfy. I'm Sofia.
 
-JONAH: And I'm Jonah. Today we're heading into the middle of the periodic table, the d block, to answer a deceptively simple question. What actually makes a metal a transition element?
+LUCAS: And I'm Lucas. Today we're heading into the middle of the periodic table, the d block, to answer a deceptively simple question. What actually makes a metal a transition element?
 
-MAYA: Because it's tempting to say "anything in the middle chunk of the table". And that's almost right, but not quite, and the exam loves the "not quite".
+SOFIA: Because it's tempting to say "anything in the middle chunk of the table". And that's almost right, but not quite, and the exam loves the "not quite".
 
-JONAH: Let's start with the definition you need to know. A transition element is an element that has an incomplete d sublevel, either in its atoms or in one of its common ions.
+LUCAS: Let's start with the definition you need to know. A transition element is an element that has an incomplete d sublevel, either in its atoms or in one of its common ions.
 
-MAYA: Incomplete d sublevel. That's the key phrase. A d sublevel can hold ten electrons. If it has somewhere between one and nine, it's incomplete.
+SOFIA: Incomplete d sublevel. That's the key phrase. A d sublevel can hold ten electrons. If it has somewhere between one and nine, it's incomplete.
 
-JONAH: And that incomplete d sublevel is the source of all their superpowers. Variable oxidation states, coloured compounds, complex ions, catalytic activity, magnetic behaviour. Every one of those traces back to those partly filled d orbitals.
+LUCAS: And that incomplete d sublevel is the source of all their superpowers. Variable oxidation states, coloured compounds, complex ions, catalytic activity, magnetic behaviour. Every one of those traces back to those partly filled d orbitals.
 
-MAYA: So let's build some configurations, because you need to be fluent at this. Take iron, atomic number twenty-six. Square bracket argon, then three d six, four s two.
+SOFIA: So let's build some configurations, because you need to be fluent at this. Take iron, atomic number twenty-six. Square bracket argon, then three d six, four s two.
 
-JONAH: And remember, for the first row of the d block, the four s sublevel fills before the three d, because when they're empty, four s is slightly lower in energy. So potassium and calcium fill four s, and then from scandium onwards the electrons go into three d.
+LUCAS: And remember, for the first row of the d block, the four s sublevel fills before the three d, because when they're empty, four s is slightly lower in energy. So potassium and calcium fill four s, and then from scandium onwards the electrons go into three d.
 
-MAYA: There are two famous exceptions in the first row. Chromium is argon, three d five, four s one, not three d four, four s two. And copper is argon, three d ten, four s one.
+SOFIA: There are two famous exceptions in the first row. Chromium is argon, three d five, four s one, not three d four, four s two. And copper is argon, three d ten, four s one.
 
-JONAH: Both of those come from the extra stability of a half-filled or completely filled d sublevel. Just learn them, they come up constantly.
+LUCAS: Both of those come from the extra stability of a half-filled or completely filled d sublevel. Just learn them, they come up constantly.
 
-MAYA: Now here's the plot twist, and it's the most common error in this whole topic. When a transition metal forms an ion, which electrons leave first?
+SOFIA: Now here's the plot twist, and it's the most common error in this whole topic. When a transition metal forms an ion, which electrons leave first?
 
-JONAH: You'd think, last in, first out. The three d electrons went in last, so they should leave first.
+LUCAS: You'd think, last in, first out. The three d electrons went in last, so they should leave first.
 
-MAYA: But no. The four s electrons are removed first. Once the three d orbitals are occupied, the four s electrons are the outermost ones, and they're lost before the three d electrons.
+SOFIA: But no. The four s electrons are removed first. Once the three d orbitals are occupied, the four s electrons are the outermost ones, and they're lost before the three d electrons.
 
-JONAH: My metaphor here is a house with a front porch. The four s sublevel is the porch. You walked across it first to get into the house, the three d rooms. But when guests leave, they still exit through the porch first. The porch is on the outside.
+LUCAS: My metaphor here is a house with a front porch. The four s sublevel is the porch. You walked across it first to get into the house, the three d rooms. But when guests leave, they still exit through the porch first. The porch is on the outside.
 
-MAYA: So let's do a worked example. Write the configuration of the iron two plus ion and the iron three plus ion.
+SOFIA: So let's do a worked example. Write the configuration of the iron two plus ion and the iron three plus ion.
 
-JONAH: Iron atom: argon, three d six, four s two. Iron two plus loses two electrons, both from four s. So it's argon, three d six.
+LUCAS: Iron atom: argon, three d six, four s two. Iron two plus loses two electrons, both from four s. So it's argon, three d six.
 
-MAYA: Iron three plus loses one more, and since four s is now empty, it comes from three d. So argon, three d five.
+SOFIA: Iron three plus loses one more, and since four s is now empty, it comes from three d. So argon, three d five.
 
-JONAH: And now you can see why iron three plus is a fairly stable ion. Three d five, five electrons, one in each d orbital. Half filled.
+LUCAS: And now you can see why iron three plus is a fairly stable ion. Three d five, five electrons, one in each d orbital. Half filled.
 
-MAYA: Okay, now the edge cases. Let's start with zinc. Zinc is argon, three d ten, four s two. Its only common ion is zinc two plus, which is argon, three d ten.
+SOFIA: Okay, now the edge cases. Let's start with zinc. Zinc is argon, three d ten, four s two. Its only common ion is zinc two plus, which is argon, three d ten.
 
-JONAH: So in the atom, the d sublevel is full. In the ion, the d sublevel is full. Never incomplete. So by the definition, zinc is not a transition element, even though it sits in the d block.
+LUCAS: So in the atom, the d sublevel is full. In the ion, the d sublevel is full. Never incomplete. So by the definition, zinc is not a transition element, even though it sits in the d block.
 
-MAYA: And you can see it in its chemistry. Zinc compounds are white, zinc solutions are colourless, and zinc has only one oxidation state, plus two. It doesn't behave like a transition element because it isn't one.
+SOFIA: And you can see it in its chemistry. Zinc compounds are white, zinc solutions are colourless, and zinc has only one oxidation state, plus two. It doesn't behave like a transition element because it isn't one.
 
-JONAH: Now scandium. That's a trickier one. Scandium is argon, three d one, four s two. Its only common ion is scandium three plus, which is just argon, no d electrons at all.
+LUCAS: Now scandium. That's a trickier one. Scandium is argon, three d one, four s two. Its only common ion is scandium three plus, which is just argon, no d electrons at all.
 
-MAYA: So the ion has an empty d sublevel, which isn't "incomplete" in the useful sense. But the atom has three d one. That's incomplete.
+SOFIA: So the ion has an empty d sublevel, which isn't "incomplete" in the useful sense. But the atom has three d one. That's incomplete.
 
-JONAH: So by the IB definition, atom or common ion, scandium counts as a transition element. But in practice, its compounds are colourless and it only shows one oxidation state, because the ion has no d electrons to do anything interesting with.
+LUCAS: So by the IB definition, atom or common ion, scandium counts as a transition element. But in practice, its compounds are colourless and it only shows one oxidation state, because the ion has no d electrons to do anything interesting with.
 
-MAYA: Which is a lovely exam question, actually. Explain why scandium is classified as a transition element but its compounds are colourless. Two marks. The atom has an incomplete three d sublevel, so it fits the definition. The scandium three plus ion has no d electrons, so no electron transitions between d orbitals can happen, and no visible light is absorbed.
+SOFIA: Which is a lovely exam question, actually. Explain why scandium is classified as a transition element but its compounds are colourless. Two marks. The atom has an incomplete three d sublevel, so it fits the definition. The scandium three plus ion has no d electrons, so no electron transitions between d orbitals can happen, and no visible light is absorbed.
 
-JONAH: So the misconceptions to avoid. One: "all d-block elements are transition elements". Zinc says no. Two: "remove the three d electrons first because they went in last". Four s leaves first. Three: forgetting chromium and copper.
+LUCAS: So the misconceptions to avoid. One: "all d-block elements are transition elements". Zinc says no. Two: "remove the three d electrons first because they went in last". Four s leaves first. Three: forgetting chromium and copper.
 
-MAYA: Exam tip. When you're asked for the configuration of a transition metal ion, write the atom first, then remove electrons from four s, then from three d. It takes five extra seconds and it saves a mark almost every time.
+SOFIA: Exam tip. When you're asked for the configuration of a transition metal ion, write the atom first, then remove electrons from four s, then from three d. It takes five extra seconds and it saves a mark almost every time.
 
-JONAH: Quick recap. A transition element has an incomplete d sublevel in its atom or a common ion. Four s fills before three d, but four s also empties first. Chromium and copper are the configuration exceptions. Zinc isn't a transition element because its d sublevel is always full. Scandium is one, but its three plus ion has no d electrons, so its compounds are colourless.
+LUCAS: Quick recap. A transition element has an incomplete d sublevel in its atom or a common ion. Four s fills before three d, but four s also empties first. Chromium and copper are the configuration exceptions. Zinc isn't a transition element because its d sublevel is always full. Scandium is one, but its three plus ion has no d electrons, so its compounds are colourless.
 
-MAYA: Next track, we'll see why the closeness in energy of four s and three d lets these elements show so many oxidation states. See you there.
+SOFIA: Next track, we'll see why the closeness in energy of four s and three d lets these elements show so many oxidation states. See you there.

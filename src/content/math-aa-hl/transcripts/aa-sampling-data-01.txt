@@ -1,65 +1,65 @@
-MAYA: Welcome back to IBfy. Today we are starting the statistics topic, and I want to begin with a question that sounds almost too simple. Jonah, when someone tells you "sixty percent of students prefer online homework", what is the first thing you should ask?
+SOFIA: Welcome back to IBfy. Today we are starting the statistics topic, and I want to begin with a question that sounds almost too simple. Lucas, when someone tells you "sixty percent of students prefer online homework", what is the first thing you should ask?
 
-JONAH: Sixty percent of which students?
+LUCAS: Sixty percent of which students?
 
-MAYA: Exactly. Who did you actually ask? Because every statistic in the world is built on that answer.
+SOFIA: Exactly. Who did you actually ask? Because every statistic in the world is built on that answer.
 
-JONAH: Okay, so let's set up the vocabulary. The population is the entire group you want to know about. If the question is about students at your school, the population is every single student at your school.
+LUCAS: Okay, so let's set up the vocabulary. The population is the entire group you want to know about. If the question is about students at your school, the population is every single student at your school.
 
-MAYA: And a sample is the smaller group you actually collect data from. You measure the sample because measuring the whole population is usually too expensive, too slow, or just impossible.
+SOFIA: And a sample is the smaller group you actually collect data from. You measure the sample because measuring the whole population is usually too expensive, too slow, or just impossible.
 
-JONAH: Impossible how?
+LUCAS: Impossible how?
 
-MAYA: Think of a factory testing how long light bulbs last. If they test every bulb until it burns out, they have nothing left to sell. Or think of a chef tasting soup. The population is the whole pot. The sample is one spoonful. You do not drink the whole pot to decide whether it needs salt.
+SOFIA: Think of a factory testing how long light bulbs last. If they test every bulb until it burns out, they have nothing left to sell. Or think of a chef tasting soup. The population is the whole pot. The sample is one spoonful. You do not drink the whole pot to decide whether it needs salt.
 
-JONAH: I like that, because it also shows what can go wrong. If the chef only skims the top of the pot, and all the salt has sunk to the bottom, the spoonful lies.
+LUCAS: I like that, because it also shows what can go wrong. If the chef only skims the top of the pot, and all the salt has sunk to the bottom, the spoonful lies.
 
-MAYA: That is bias in one sentence. A sample is only useful if it represents the population. And the best general way to make that happen is a random sample.
+SOFIA: That is bias in one sentence. A sample is only useful if it represents the population. And the best general way to make that happen is a random sample.
 
-JONAH: Which means what, precisely? Because people use "random" to mean "whatever".
+LUCAS: Which means what, precisely? Because people use "random" to mean "whatever".
 
-MAYA: In statistics, a simple random sample means every member of the population has the same chance of being chosen, and in fact every possible group of that size is equally likely. So you need a list of the whole population, called a sampling frame, you number everyone, and you let a random number generator choose.
+SOFIA: In statistics, a simple random sample means every member of the population has the same chance of being chosen, and in fact every possible group of that size is equally likely. So you need a list of the whole population, called a sampling frame, you number everyone, and you let a random number generator choose.
 
-JONAH: Not "I picked whoever looked friendly".
+LUCAS: Not "I picked whoever looked friendly".
 
-MAYA: Definitely not. That is convenience sampling, and we will do a whole episode on the different techniques later in this playlist. Today I want to focus on one more big idea: types of data.
+SOFIA: Definitely not. That is convenience sampling, and we will do a whole episode on the different techniques later in this playlist. Today I want to focus on one more big idea: types of data.
 
-JONAH: Discrete and continuous.
+LUCAS: Discrete and continuous.
 
-MAYA: Right. Discrete data can only take separate, specific values. Usually it comes from counting. Number of siblings, number of goals in a match, number of cars in a car park.
+SOFIA: Right. Discrete data can only take separate, specific values. Usually it comes from counting. Number of siblings, number of goals in a match, number of cars in a car park.
 
-JONAH: And continuous data comes from measuring. Height, mass, time, temperature. Between any two possible values there is always another possible value.
+LUCAS: And continuous data comes from measuring. Height, mass, time, temperature. Between any two possible values there is always another possible value.
 
-MAYA: Here is the trap. Students often think discrete means whole numbers. But shoe sizes go six, six and a half, seven. They are discrete, because nothing in between is allowed, even though some of them are halves.
+SOFIA: Here is the trap. Students often think discrete means whole numbers. But shoe sizes go six, six and a half, seven. They are discrete, because nothing in between is allowed, even though some of them are halves.
 
-JONAH: And the reverse trap. If I measure height to the nearest centimetre, my data looks like whole numbers, one hundred and sixty-two, one hundred and seventy. But height is still continuous. The rounding is just a limitation of my ruler.
+LUCAS: And the reverse trap. If I measure height to the nearest centimetre, my data looks like whole numbers, one hundred and sixty-two, one hundred and seventy. But height is still continuous. The rounding is just a limitation of my ruler.
 
-MAYA: So the test is not "does it have decimals". The test is "is it counted or measured", or better, "could a value in between exist".
+SOFIA: So the test is not "does it have decimals". The test is "is it counted or measured", or better, "could a value in between exist".
 
-JONAH: Let's do a quick example out loud. A café owner wants to know how long customers wait for their coffee. She times the first thirty customers on Tuesday morning. Population, sample, data type, and anything suspicious?
+LUCAS: Let's do a quick example out loud. A café owner wants to know how long customers wait for their coffee. She times the first thirty customers on Tuesday morning. Population, sample, data type, and anything suspicious?
 
-MAYA: Population: all customers of the café, at all times of day and all days. Sample: the first thirty customers on one Tuesday morning. Data type: waiting time, which is measured, so continuous.
+SOFIA: Population: all customers of the café, at all times of day and all days. Sample: the first thirty customers on one Tuesday morning. Data type: waiting time, which is measured, so continuous.
 
-JONAH: And the suspicious part?
+LUCAS: And the suspicious part?
 
-MAYA: The sample is not random at all. Early morning on a Tuesday might be quiet, or might be the commuter rush. Either way, the waiting times are likely to be systematically different from a typical time. So the sample is probably biased, and the average she calculates may not describe her customers in general.
+SOFIA: The sample is not random at all. Early morning on a Tuesday might be quiet, or might be the commuter rush. Either way, the waiting times are likely to be systematically different from a typical time. So the sample is probably biased, and the average she calculates may not describe her customers in general.
 
-JONAH: How would you fix it?
+LUCAS: How would you fix it?
 
-MAYA: Spread the sample out. Choose random times across different days of the week. Or, if she knows that the morning rush and the afternoon are very different, split the day into periods and sample from each one in proportion to how many customers come then. That is stratified sampling, and it is coming up in track three.
+SOFIA: Spread the sample out. Choose random times across different days of the week. Or, if she knows that the morning rush and the afternoon are very different, split the day into periods and sample from each one in proportion to how many customers come then. That is stratified sampling, and it is coming up in track three.
 
-JONAH: One more word before we wrap: reliability.
+LUCAS: One more word before we wrap: reliability.
 
-MAYA: Ask who collected the data, how, and why. A sugary drinks company surveying whether sugar is harmful? Treat it with caution. Missing values, or only people who cared enough replying, also make data unreliable.
+SOFIA: Ask who collected the data, how, and why. A sugary drinks company surveying whether sugar is harmful? Treat it with caution. Missing values, or only people who cared enough replying, also make data unreliable.
 
-JONAH: Self-selection. The online poll where only the angriest people vote.
+LUCAS: Self-selection. The online poll where only the angriest people vote.
 
-MAYA: Exactly. Exam tip time. When a question asks you to explain why a sample might be biased, always connect your answer to the context. Do not just write "it is not random". Say who is over-represented, who is missing, and which direction that pushes the result.
+SOFIA: Exactly. Exam tip time. When a question asks you to explain why a sample might be biased, always connect your answer to the context. Do not just write "it is not random". Say who is over-represented, who is missing, and which direction that pushes the result.
 
-JONAH: Like "people leaving a gym exercise more than average, so the estimate of exercise time will be too high".
+LUCAS: Like "people leaving a gym exercise more than average, so the estimate of exercise time will be too high".
 
-MAYA: Perfect. Quick recap. The population is everyone you care about. The sample is who you actually measure. A simple random sample gives every possible group the same chance of being picked. Discrete data is counted, with separate possible values. Continuous data is measured, and rounding does not change that. And a biased sample gives a confident answer to the wrong question.
+SOFIA: Perfect. Quick recap. The population is everyone you care about. The sample is who you actually measure. A simple random sample gives every possible group the same chance of being picked. Discrete data is counted, with separate possible values. Continuous data is measured, and rounding does not change that. And a biased sample gives a confident answer to the wrong question.
 
-JONAH: Next time: five ways to pick a sample, and how to tell them apart in one sentence each.
+LUCAS: Next time: five ways to pick a sample, and how to tell them apart in one sentence each.
 
-MAYA: See you there.
+SOFIA: See you there.

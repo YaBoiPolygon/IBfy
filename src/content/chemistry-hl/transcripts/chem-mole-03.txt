@@ -1,65 +1,65 @@
-JONAH: Welcome back to the mole series. So far we have the mole as a count, and relative masses as a comparison to carbon twelve. Today we join them together.
+LUCAS: Welcome back to the mole series. So far we have the mole as a count, and relative masses as a comparison to carbon twelve. Today we join them together.
 
-MAYA: The bridge between the two is called molar mass. Molar mass, capital M, is the mass of one mole of a substance. Its units are grams per mole, written g mol to the minus one.
+SOFIA: The bridge between the two is called molar mass. Molar mass, capital M, is the mass of one mole of a substance. Its units are grams per mole, written g mol to the minus one.
 
-JONAH: And the beautiful part is that the number is the same as the relative formula mass. Water has a relative formula mass of eighteen point oh two, so its molar mass is eighteen point oh two grams per mole.
+LUCAS: And the beautiful part is that the number is the same as the relative formula mass. Water has a relative formula mass of eighteen point oh two, so its molar mass is eighteen point oh two grams per mole.
 
-MAYA: Same number, but now with units. That's the only difference, and it matters. Relative mass, no units. Molar mass, grams per mole.
+SOFIA: Same number, but now with units. That's the only difference, and it matters. Relative mass, no units. Molar mass, grams per mole.
 
-JONAH: Which gives us the most used equation in the whole course. Little n equals little m divided by capital M. Amount in moles equals mass in grams divided by molar mass in grams per mole.
+LUCAS: Which gives us the most used equation in the whole course. Little n equals little m divided by capital M. Amount in moles equals mass in grams divided by molar mass in grams per mole.
 
-MAYA: A lot of students draw it as a triangle, with m on top and n and M underneath. Cover the one you want and the triangle tells you what to do.
+SOFIA: A lot of students draw it as a triangle, with m on top and n and M underneath. Cover the one you want and the triangle tells you what to do.
 
-JONAH: I like the triangle, but I like checking units even more. If you divide grams by grams per mole, the grams cancel and you're left with moles. If your units don't come out right, your arrangement is wrong.
+LUCAS: I like the triangle, but I like checking units even more. If you divide grams by grams per mole, the grams cancel and you're left with moles. If your units don't come out right, your arrangement is wrong.
 
-MAYA: Let's think of an everyday version. Imagine buying apples by weight. A bag of apples weighs one point five kilograms, and an average apple weighs one hundred and fifty grams. How many apples?
+SOFIA: Let's think of an everyday version. Imagine buying apples by weight. A bag of apples weighs one point five kilograms, and an average apple weighs one hundred and fifty grams. How many apples?
 
-JONAH: One thousand five hundred grams divided by one hundred and fifty grams per apple. Ten apples. You just did n equals m over M with fruit.
+LUCAS: One thousand five hundred grams divided by one hundred and fifty grams per apple. Ten apples. You just did n equals m over M with fruit.
 
-MAYA: Exactly. Now let's do the real thing. Worked example one. How many moles are in twelve point five grams of calcium carbonate, C a C O three?
+SOFIA: Exactly. Now let's do the real thing. Worked example one. How many moles are in twelve point five grams of calcium carbonate, C a C O three?
 
-JONAH: Step one, molar mass. Calcium forty point oh eight, carbon twelve point oh one, three oxygens forty-eight point oh oh. Total one hundred point oh nine grams per mole.
+LUCAS: Step one, molar mass. Calcium forty point oh eight, carbon twelve point oh one, three oxygens forty-eight point oh oh. Total one hundred point oh nine grams per mole.
 
-MAYA: Step two, divide. Twelve point five divided by one hundred point oh nine. That's zero point one two four nine, which to three significant figures is zero point one two five moles.
+SOFIA: Step two, divide. Twelve point five divided by one hundred point oh nine. That's zero point one two four nine, which to three significant figures is zero point one two five moles.
 
-JONAH: Why three significant figures?
+LUCAS: Why three significant figures?
 
-MAYA: Because the mass, twelve point five grams, was given to three significant figures. Your answer can't be more precise than your least precise data.
+SOFIA: Because the mass, twelve point five grams, was given to three significant figures. Your answer can't be more precise than your least precise data.
 
-JONAH: Worked example two, going the other way. What's the mass of zero point oh three five oh moles of aluminium oxide, A l two O three?
+LUCAS: Worked example two, going the other way. What's the mass of zero point oh three five oh moles of aluminium oxide, A l two O three?
 
-MAYA: Molar mass first. Two aluminiums at twenty-six point nine eight is fifty-three point nine six. Three oxygens is forty-eight. Total one hundred and one point nine six grams per mole.
+SOFIA: Molar mass first. Two aluminiums at twenty-six point nine eight is fifty-three point nine six. Three oxygens is forty-eight. Total one hundred and one point nine six grams per mole.
 
-JONAH: Then rearrange. Mass equals amount times molar mass. Zero point oh three five oh times one hundred and one point nine six equals three point five six eight six. So three point five seven grams.
+LUCAS: Then rearrange. Mass equals amount times molar mass. Zero point oh three five oh times one hundred and one point nine six equals three point five six eight six. So three point five seven grams.
 
-MAYA: And worked example three, the detective version. A zero point two oh oh mole sample of an unknown gas has a mass of seven point three oh grams. Calculate its molar mass and suggest its identity.
+SOFIA: And worked example three, the detective version. A zero point two oh oh mole sample of an unknown gas has a mass of seven point three oh grams. Calculate its molar mass and suggest its identity.
 
-JONAH: Molar mass equals mass divided by amount. Seven point three oh divided by zero point two oh oh gives thirty-six point five grams per mole.
+LUCAS: Molar mass equals mass divided by amount. Seven point three oh divided by zero point two oh oh gives thirty-six point five grams per mole.
 
-MAYA: And what gas has a molar mass around thirty-six point five?
+SOFIA: And what gas has a molar mass around thirty-six point five?
 
-JONAH: Hydrogen chloride. One point oh one plus thirty-five point four five is thirty-six point four six. That's a match.
+LUCAS: Hydrogen chloride. One point oh one plus thirty-five point four five is thirty-six point four six. That's a match.
 
-MAYA: Lovely. So that same little equation lets you go from mass to moles, moles to mass, or mass and moles to identity.
+SOFIA: Lovely. So that same little equation lets you go from mass to moles, moles to mass, or mass and moles to identity.
 
-JONAH: Now let's talk misconceptions, because this is where students drop marks they absolutely shouldn't.
+LUCAS: Now let's talk misconceptions, because this is where students drop marks they absolutely shouldn't.
 
-MAYA: Misconception one. Using the molar mass of the element when the substance is a molecule. Say you have sixteen grams of oxygen gas. Oxygen gas is O two, so the molar mass is thirty-two, not sixteen. Sixteen grams is zero point five moles of O two molecules.
+SOFIA: Misconception one. Using the molar mass of the element when the substance is a molecule. Say you have sixteen grams of oxygen gas. Oxygen gas is O two, so the molar mass is thirty-two, not sixteen. Sixteen grams is zero point five moles of O two molecules.
 
-JONAH: But it's one mole of oxygen atoms. Both statements are true. The question tells you which one it wants.
+LUCAS: But it's one mole of oxygen atoms. Both statements are true. The question tells you which one it wants.
 
-MAYA: Misconception two. Forgetting to convert units. If a question gives you a mass in kilograms or milligrams, convert to grams first. Two point five kilograms is two thousand five hundred grams.
+SOFIA: Misconception two. Forgetting to convert units. If a question gives you a mass in kilograms or milligrams, convert to grams first. Two point five kilograms is two thousand five hundred grams.
 
-JONAH: And misconception three, my favourite. Thinking that equal masses mean equal amounts. Ten grams of hydrogen gas and ten grams of carbon dioxide do not contain the same number of molecules. Hydrogen gas has a molar mass of about two, so ten grams is about five moles. Carbon dioxide is forty-four, so ten grams is about zero point two three moles.
+LUCAS: And misconception three, my favourite. Thinking that equal masses mean equal amounts. Ten grams of hydrogen gas and ten grams of carbon dioxide do not contain the same number of molecules. Hydrogen gas has a molar mass of about two, so ten grams is about five moles. Carbon dioxide is forty-four, so ten grams is about zero point two three moles.
 
-MAYA: More than twenty times as many hydrogen molecules. Light particles mean many particles per gram.
+SOFIA: More than twenty times as many hydrogen molecules. Light particles mean many particles per gram.
 
-JONAH: Exam tip. In Paper 2, a molar mass calculation is often the first mark in a long stoichiometry question. Write it out explicitly, with the working, even if it feels obvious. If you make a slip later, the examiner can still award the earlier marks, which is called error carried forward.
+LUCAS: Exam tip. In Paper 2, a molar mass calculation is often the first mark in a long stoichiometry question. Write it out explicitly, with the working, even if it feels obvious. If you make a slip later, the examiner can still award the earlier marks, which is called error carried forward.
 
-MAYA: And keep unrounded values in your calculator between steps. Only round the final answer.
+SOFIA: And keep unrounded values in your calculator between steps. Only round the final answer.
 
-JONAH: Recap. Molar mass is the mass of one mole, in grams per mole, numerically equal to the relative formula mass. n equals m over M. Check your units cancel, check whether you're dealing with atoms or molecules, and keep your significant figures honest.
+LUCAS: Recap. Molar mass is the mass of one mole, in grams per mole, numerically equal to the relative formula mass. n equals m over M. Check your units cancel, check whether you're dealing with atoms or molecules, and keep your significant figures honest.
 
-MAYA: Next episode, we go inside the formula. Atoms inside molecules, ions inside lattices, and water hiding in crystals.
+SOFIA: Next episode, we go inside the formula. Atoms inside molecules, ions inside lattices, and water hiding in crystals.
 
-JONAH: Catch you there.
+LUCAS: Catch you there.

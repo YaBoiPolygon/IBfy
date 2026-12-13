@@ -1,61 +1,61 @@
-MAYA: Welcome to IBfy. I'm Maya.
+SOFIA: Welcome to IBfy. I'm Sofia.
 
-JONAH: And I'm Jonah. Today we're opening the detective casebook. Spectroscopy, the set of techniques chemists use to work out the structure of a molecule they can't possibly see.
+LUCAS: And I'm Lucas. Today we're opening the detective casebook. Spectroscopy, the set of techniques chemists use to work out the structure of a molecule they can't possibly see.
 
-MAYA: Because molecules are absurdly small. You will never look through a microscope and see an ethanol molecule waving at you. So how do chemists actually know that ethanol is C H three, C H two, O H?
+SOFIA: Because molecules are absurdly small. You will never look through a microscope and see an ethanol molecule waving at you. So how do chemists actually know that ethanol is C H three, C H two, O H?
 
-JONAH: They interrogate it. They hit it with energy and watch how it responds. And each technique asks a different question.
+LUCAS: They interrogate it. They hit it with energy and watch how it responds. And each technique asks a different question.
 
-MAYA: I love thinking of it as a crime scene with four detectives, each with a specialism. Let's meet the team.
+SOFIA: I love thinking of it as a crime scene with four detectives, each with a specialism. Let's meet the team.
 
-JONAH: Detective one is actually just a calculation, not an instrument. The index of hydrogen deficiency, or I H D. You take the molecular formula and work out how many rings and pi bonds the molecule must contain.
+LUCAS: Detective one is actually just a calculation, not an instrument. The index of hydrogen deficiency, or I H D. You take the molecular formula and work out how many rings and pi bonds the molecule must contain.
 
-MAYA: So it's like the detective who reads the suspect's file before the interview. Before you look at any spectrum, you know if you're dealing with something saturated, or something with a double bond, or a benzene ring.
+SOFIA: So it's like the detective who reads the suspect's file before the interview. Before you look at any spectrum, you know if you're dealing with something saturated, or something with a double bond, or a benzene ring.
 
-JONAH: The formula is in the data booklet. I H D equals two C plus two, plus N, minus H, minus X, all over two. C is carbons, N is nitrogens, H is hydrogens, X is halogens. Oxygen doesn't appear at all.
+LUCAS: The formula is in the data booklet. I H D equals two C plus two, plus N, minus H, minus X, all over two. C is carbons, N is nitrogens, H is hydrogens, X is halogens. Oxygen doesn't appear at all.
 
-MAYA: Quick example. Ethanoic acid, C two H four O two. Two times two plus two is six, minus four hydrogens is two, divided by two is one. I H D of one. That one is the C double bond O.
+SOFIA: Quick example. Ethanoic acid, C two H four O two. Two times two plus two is six, minus four hydrogens is two, divided by two is one. I H D of one. That one is the C double bond O.
 
-JONAH: Detective two, the mass spectrometer. This one asks: how heavy is the molecule, and what pieces does it break into?
+LUCAS: Detective two, the mass spectrometer. This one asks: how heavy is the molecule, and what pieces does it break into?
 
-MAYA: The molecule is ionized, usually by being hit with high energy electrons. That knocks out an electron and makes a positive ion called the molecular ion. Its mass to charge ratio gives you the molar mass of the compound.
+SOFIA: The molecule is ionized, usually by being hit with high energy electrons. That knocks out an electron and makes a positive ion called the molecular ion. Its mass to charge ratio gives you the molar mass of the compound.
 
-JONAH: But the molecular ion is often unstable, so it breaks into fragments. The positively charged fragments are detected, and the pattern of fragments is like a fingerprint. A peak fifteen less than the molecular ion means you lost a methyl group. A peak at forty-five can mean C O O H.
+LUCAS: But the molecular ion is often unstable, so it breaks into fragments. The positively charged fragments are detected, and the pattern of fragments is like a fingerprint. A peak fifteen less than the molecular ion means you lost a methyl group. A peak at forty-five can mean C O O H.
 
-MAYA: It's like dropping a vase and working out its shape from the pieces.
+SOFIA: It's like dropping a vase and working out its shape from the pieces.
 
-JONAH: Detective three, infrared spectroscopy. This one asks: which bonds are present?
+LUCAS: Detective three, infrared spectroscopy. This one asks: which bonds are present?
 
-MAYA: Covalent bonds are not rigid sticks. They behave more like springs. They stretch and bend, and each type of bond vibrates at its own characteristic frequency. When infrared radiation of exactly that frequency hits the molecule, the bond absorbs it.
+SOFIA: Covalent bonds are not rigid sticks. They behave more like springs. They stretch and bend, and each type of bond vibrates at its own characteristic frequency. When infrared radiation of exactly that frequency hits the molecule, the bond absorbs it.
 
-JONAH: And we plot that absorption against wavenumber, measured in reciprocal centimetres. The data booklet lists the ranges. C double bond O absorbs around seventeen hundred to seventeen fifty. O H in an alcohol gives a broad band around thirty-two hundred to thirty-six hundred.
+LUCAS: And we plot that absorption against wavenumber, measured in reciprocal centimetres. The data booklet lists the ranges. C double bond O absorbs around seventeen hundred to seventeen fifty. O H in an alcohol gives a broad band around thirty-two hundred to thirty-six hundred.
 
-MAYA: There's a nice detail here. For a bond to absorb infrared, its vibration must change the molecule's dipole moment. That's why polar bonds like C double bond O give such strong absorptions.
+SOFIA: There's a nice detail here. For a bond to absorb infrared, its vibration must change the molecule's dipole moment. That's why polar bonds like C double bond O give such strong absorptions.
 
-JONAH: And detective four, the star of the show for structure: proton nuclear magnetic resonance, or proton N M R.
+LUCAS: And detective four, the star of the show for structure: proton nuclear magnetic resonance, or proton N M R.
 
-MAYA: This one asks: how many different kinds of hydrogen atoms are there, how many of each, and who are their neighbours?
+SOFIA: This one asks: how many different kinds of hydrogen atoms are there, how many of each, and who are their neighbours?
 
-JONAH: The sample is placed in a strong magnetic field and hit with radio waves. Hydrogen nuclei in different chemical environments absorb at slightly different frequencies, which we report as chemical shift, in parts per million, relative to a reference compound called T M S, tetramethylsilane.
+LUCAS: The sample is placed in a strong magnetic field and hit with radio waves. Hydrogen nuclei in different chemical environments absorb at slightly different frequencies, which we report as chemical shift, in parts per million, relative to a reference compound called T M S, tetramethylsilane.
 
-MAYA: So each signal is a group of equivalent hydrogens. The area under the signal, the integration, tells you how many hydrogens are in that group. And at high resolution, the splitting pattern tells you how many hydrogens are on the neighbouring carbon.
+SOFIA: So each signal is a group of equivalent hydrogens. The area under the signal, the integration, tells you how many hydrogens are in that group. And at high resolution, the splitting pattern tells you how many hydrogens are on the neighbouring carbon.
 
-JONAH: Let's do a mini case. You have a compound, C two H six O. Two possible suspects: ethanol, C H three C H two O H, or methoxymethane, C H three O C H three.
+LUCAS: Let's do a mini case. You have a compound, C two H six O. Two possible suspects: ethanol, C H three C H two O H, or methoxymethane, C H three O C H three.
 
-MAYA: I H D first. Two times two plus two is six, minus six hydrogens is zero. So zero. Saturated, no rings. Doesn't separate them yet.
+SOFIA: I H D first. Two times two plus two is six, minus six hydrogens is zero. So zero. Saturated, no rings. Doesn't separate them yet.
 
-JONAH: Infrared. If you see a broad absorption around thirty-two hundred to thirty-six hundred, that's an O H. Ethanol has one. Methoxymethane doesn't.
+LUCAS: Infrared. If you see a broad absorption around thirty-two hundred to thirty-six hundred, that's an O H. Ethanol has one. Methoxymethane doesn't.
 
-MAYA: And N M R confirms it. Methoxymethane is symmetrical, all six hydrogens are equivalent, so you see just one signal. Ethanol has three environments, C H three, C H two and O H, in a ratio of three to two to one.
+SOFIA: And N M R confirms it. Methoxymethane is symmetrical, all six hydrogens are equivalent, so you see just one signal. Ethanol has three environments, C H three, C H two and O H, in a ratio of three to two to one.
 
-JONAH: Case closed. Now the misconceptions. One: in mass spec, thinking neutral fragments show up. They don't. Only positive ions are detected.
+LUCAS: Case closed. Now the misconceptions. One: in mass spec, thinking neutral fragments show up. They don't. Only positive ions are detected.
 
-MAYA: Two: in N M R, counting hydrogen atoms rather than hydrogen environments. Propanone has six hydrogens but one signal.
+SOFIA: Two: in N M R, counting hydrogen atoms rather than hydrogen environments. Propanone has six hydrogens but one signal.
 
-JONAH: Three: thinking one technique is enough. Usually it isn't. The skill being tested is combining clues.
+LUCAS: Three: thinking one technique is enough. Usually it isn't. The skill being tested is combining clues.
 
-MAYA: Exam tip. In a combined question, always go in the same order. I H D from the formula. Then I R for functional groups. Then mass spec for molar mass and fragments. Then N M R to place the hydrogens. Write a short conclusion after each step, so even if your final structure is wrong, you pick up method marks.
+SOFIA: Exam tip. In a combined question, always go in the same order. I H D from the formula. Then I R for functional groups. Then mass spec for molar mass and fragments. Then N M R to place the hydrogens. Write a short conclusion after each step, so even if your final structure is wrong, you pick up method marks.
 
-JONAH: Quick recap. I H D counts rings and pi bonds. Mass spec gives molar mass and fragments. Infrared identifies bonds through their vibrations. Proton N M R maps the hydrogen environments, their numbers and their neighbours.
+LUCAS: Quick recap. I H D counts rings and pi bonds. Mass spec gives molar mass and fragments. Infrared identifies bonds through their vibrations. Proton N M R maps the hydrogen environments, their numbers and their neighbours.
 
-MAYA: Next track, we'll get really good at that first step, the index of hydrogen deficiency. See you there.
+SOFIA: Next track, we'll get really good at that first step, the index of hydrogen deficiency. See you there.

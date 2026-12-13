@@ -1,63 +1,63 @@
-JONAH: Welcome back to IBfy. Today, the two celebrities of simple harmonic motion. The mass on a spring, and the simple pendulum.
+LUCAS: Welcome back to IBfy. Today, the two celebrities of simple harmonic motion. The mass on a spring, and the simple pendulum.
 
-MAYA: These two show up in almost every SHM exam question, so let's really understand them, not just memorise formulas.
+SOFIA: These two show up in almost every SHM exam question, so let's really understand them, not just memorise formulas.
 
-JONAH: Let's start with the spring. A mass m is attached to a spring with spring constant k. The spring force is minus k x, Hooke's law, with the minus sign meaning it pulls back towards equilibrium.
+LUCAS: Let's start with the spring. A mass m is attached to a spring with spring constant k. The spring force is minus k x, Hooke's law, with the minus sign meaning it pulls back towards equilibrium.
 
-MAYA: Newton's second law says force equals mass times acceleration. So m a equals minus k x. Divide both sides by m and you get a equals minus k over m times x.
+SOFIA: Newton's second law says force equals mass times acceleration. So m a equals minus k x. Divide both sides by m and you get a equals minus k over m times x.
 
-JONAH: And compare that with a equals minus omega squared x. It's the same shape! So omega squared equals k over m.
+LUCAS: And compare that with a equals minus omega squared x. It's the same shape! So omega squared equals k over m.
 
-MAYA: Which is a lovely moment. The spring system is automatically simple harmonic, and the physics tells us what omega is.
+SOFIA: Which is a lovely moment. The spring system is automatically simple harmonic, and the physics tells us what omega is.
 
-JONAH: Then, since T equals two pi over omega, the period is T equals two pi root m over k. That's the formula in the data booklet.
+LUCAS: Then, since T equals two pi over omega, the period is T equals two pi root m over k. That's the formula in the data booklet.
 
-MAYA: Let's build intuition for it. Heavier mass, longer period. That makes sense, a heavy mass is sluggish, harder to accelerate. Stiffer spring, bigger k, shorter period. A stiff spring snaps the mass back quickly.
+SOFIA: Let's build intuition for it. Heavier mass, longer period. That makes sense, a heavy mass is sluggish, harder to accelerate. Stiffer spring, bigger k, shorter period. A stiff spring snaps the mass back quickly.
 
-JONAH: Think of a car's suspension. A heavily loaded van bounces slowly. A sports car with stiff springs bounces fast and tight.
+LUCAS: Think of a car's suspension. A heavily loaded van bounces slowly. A sports car with stiff springs bounces fast and tight.
 
-MAYA: Quick example. A zero point five kilogram mass on a spring with k equals forty newtons per metre. Period?
+SOFIA: Quick example. A zero point five kilogram mass on a spring with k equals forty newtons per metre. Period?
 
-JONAH: Two pi times the square root of zero point five over forty. Zero point five over forty is zero point zero one two five. Square root of that is about zero point one one two. Times two pi is about zero point seven zero seconds.
+LUCAS: Two pi times the square root of zero point five over forty. Zero point five over forty is zero point zero one two five. Square root of that is about zero point one one two. Times two pi is about zero point seven zero seconds.
 
-MAYA: Now, a sneaky but really common question: what if the spring hangs vertically? Does gravity change the period?
+SOFIA: Now, a sneaky but really common question: what if the spring hangs vertically? Does gravity change the period?
 
-JONAH: It doesn't. Gravity just shifts the equilibrium position downward, where the spring is already stretched enough to hold the weight. Oscillations happen about that new equilibrium, and the restoring force is still k times the extra displacement. Same period.
+LUCAS: It doesn't. Gravity just shifts the equilibrium position downward, where the spring is already stretched enough to hold the weight. Oscillations happen about that new equilibrium, and the restoring force is still k times the extra displacement. Same period.
 
-MAYA: There's also a neat trick there. If hanging a mass stretches the spring by a static extension, call it e, then k e equals m g, so m over k equals e over g. So the period is also two pi root e over g. You can find the period just from how far the spring sags!
+SOFIA: There's also a neat trick there. If hanging a mass stretches the spring by a static extension, call it e, then k e equals m g, so m over k equals e over g. So the period is also two pi root e over g. You can find the period just from how far the spring sags!
 
-JONAH: Okay, the pendulum. A small bob on a light string of length l, swinging under gravity.
+LUCAS: Okay, the pendulum. A small bob on a light string of length l, swinging under gravity.
 
-MAYA: When the bob is pulled aside by an angle theta, the restoring force along its path is the component of weight, m g sine theta. Now, that's not proportional to displacement in general, because of the sine.
+SOFIA: When the bob is pulled aside by an angle theta, the restoring force along its path is the component of weight, m g sine theta. Now, that's not proportional to displacement in general, because of the sine.
 
-JONAH: But for small angles, sine theta is roughly equal to theta in radians. And the displacement along the arc is l times theta. So the restoring force becomes approximately m g over l times the displacement.
+LUCAS: But for small angles, sine theta is roughly equal to theta in radians. And the displacement along the arc is l times theta. So the restoring force becomes approximately m g over l times the displacement.
 
-MAYA: Which gives omega squared equals g over l, and the period T equals two pi root l over g.
+SOFIA: Which gives omega squared equals g over l, and the period T equals two pi root l over g.
 
-JONAH: Notice what's missing. Mass! The period of a simple pendulum doesn't depend on the mass of the bob.
+LUCAS: Notice what's missing. Mass! The period of a simple pendulum doesn't depend on the mass of the bob.
 
-MAYA: Intuitively, a heavier bob gets a bigger pull from gravity, but it's also harder to accelerate, by exactly the same factor. Those cancel. It's the same reason a heavy and a light ball fall together.
+SOFIA: Intuitively, a heavier bob gets a bigger pull from gravity, but it's also harder to accelerate, by exactly the same factor. Those cancel. It's the same reason a heavy and a light ball fall together.
 
-JONAH: Example. A one metre pendulum on Earth.
+LUCAS: Example. A one metre pendulum on Earth.
 
-MAYA: Two pi times root of one over nine point eight one. That comes to about two point zero one seconds. Which is roughly a "seconds pendulum", each single swing takes about one second.
+SOFIA: Two pi times root of one over nine point eight one. That comes to about two point zero one seconds. Which is roughly a "seconds pendulum", each single swing takes about one second.
 
-JONAH: And on the Moon, where g is about one point six two, the same pendulum would have a much longer period, around four point nine seconds. Weaker gravity, slower swing.
+LUCAS: And on the Moon, where g is about one point six two, the same pendulum would have a much longer period, around four point nine seconds. Weaker gravity, slower swing.
 
-MAYA: Let's talk about the small-angle condition, because it's tested. If the amplitude is large, say forty degrees, the approximation sine theta equals theta isn't good anymore. The motion is still periodic, but not exactly simple harmonic, and the real period is a bit longer than the formula predicts.
+SOFIA: Let's talk about the small-angle condition, because it's tested. If the amplitude is large, say forty degrees, the approximation sine theta equals theta isn't good anymore. The motion is still periodic, but not exactly simple harmonic, and the real period is a bit longer than the formula predicts.
 
-JONAH: Typically, under about ten degrees the formula is excellent.
+LUCAS: Typically, under about ten degrees the formula is excellent.
 
-MAYA: Misconceptions. One: thinking a longer swing amplitude gives a longer period. In true SHM, no. Two: thinking a heavier pendulum swings faster. No, mass doesn't appear. Three: using the length of the string to the top of the bob instead of to the centre of the bob. The length l is measured to the bob's centre of mass.
+SOFIA: Misconceptions. One: thinking a longer swing amplitude gives a longer period. In true SHM, no. Two: thinking a heavier pendulum swings faster. No, mass doesn't appear. Three: using the length of the string to the top of the bob instead of to the centre of the bob. The length l is measured to the bob's centre of mass.
 
-JONAH: And for springs, a classic error is forgetting to convert grams to kilograms. A two hundred gram mass is zero point two kilograms.
+LUCAS: And for springs, a classic error is forgetting to convert grams to kilograms. A two hundred gram mass is zero point two kilograms.
 
-MAYA: Experiment tip, because Paper 2 likes data questions. To find g with a pendulum, measure T for several lengths and plot T squared against l. From T equals two pi root l over g, squaring gives T squared equals four pi squared over g times l.
+SOFIA: Experiment tip, because Paper 2 likes data questions. To find g with a pendulum, measure T for several lengths and plot T squared against l. From T equals two pi root l over g, squaring gives T squared equals four pi squared over g times l.
 
-JONAH: So it's a straight line through the origin with gradient four pi squared over g. Then g equals four pi squared divided by the gradient.
+LUCAS: So it's a straight line through the origin with gradient four pi squared over g. Then g equals four pi squared divided by the gradient.
 
-MAYA: And time twenty oscillations rather than one, to cut down on reaction-time uncertainty.
+SOFIA: And time twenty oscillations rather than one, to cut down on reaction-time uncertainty.
 
-JONAH: Recap. Spring: T equals two pi root m over k, mass matters, gravity doesn't. Pendulum: T equals two pi root l over g, mass doesn't matter, small angles only. And both come from matching the restoring force to a equals minus omega squared x.
+LUCAS: Recap. Spring: T equals two pi root m over k, mass matters, gravity doesn't. Pendulum: T equals two pi root l over g, mass doesn't matter, small angles only. And both come from matching the restoring force to a equals minus omega squared x.
 
-MAYA: Next episode, energy, and how it sloshes between kinetic and potential during an oscillation.
+SOFIA: Next episode, energy, and how it sloshes between kinetic and potential during an oscillation.

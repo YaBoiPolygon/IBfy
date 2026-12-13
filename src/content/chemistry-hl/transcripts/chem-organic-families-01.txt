@@ -1,59 +1,59 @@
-MAYA: Welcome to IBfy. I'm Maya.
+SOFIA: Welcome to IBfy. I'm Sofia.
 
-JONAH: And I'm Jonah. Today we're starting organic chemistry, which, let's be honest, is the bit of the course that makes some people nervous.
+LUCAS: And I'm Lucas. Today we're starting organic chemistry, which, let's be honest, is the bit of the course that makes some people nervous.
 
-MAYA: Because it looks like there are millions of compounds to memorise.
+SOFIA: Because it looks like there are millions of compounds to memorise.
 
-JONAH: And there are millions of compounds. Tens of millions of known carbon compounds, far more than for all the other elements put together.
+LUCAS: And there are millions of compounds. Tens of millions of known carbon compounds, far more than for all the other elements put together.
 
-MAYA: But here's the good news. You don't memorise compounds. You learn a small set of building rules and a small set of families, and then every molecule is just a combination of pieces you already know.
+SOFIA: But here's the good news. You don't memorise compounds. You learn a small set of building rules and a small set of families, and then every molecule is just a combination of pieces you already know.
 
-JONAH: So the first question. Why carbon? Why does one element get its own branch of chemistry?
+LUCAS: So the first question. Why carbon? Why does one element get its own branch of chemistry?
 
-MAYA: Two reasons. First, carbon forms four covalent bonds. It has four valence electrons, so it shares four more to complete its octet. Four bonds means it can branch in lots of directions.
+SOFIA: Two reasons. First, carbon forms four covalent bonds. It has four valence electrons, so it shares four more to complete its octet. Four bonds means it can branch in lots of directions.
 
-JONAH: Second, carbon bonds really well to itself. Carbon to carbon single bonds are strong, so carbon atoms can link into long chains, branched chains and rings. That ability to form chains is called catenation.
+LUCAS: Second, carbon bonds really well to itself. Carbon to carbon single bonds are strong, so carbon atoms can link into long chains, branched chains and rings. That ability to form chains is called catenation.
 
-MAYA: My favourite way to picture it is Lego. Carbon is the four-stud brick. It can connect to four other pieces, and it connects beautifully to other carbon bricks. Hydrogen is the one-stud piece that caps the ends. Oxygen is a two-stud piece, nitrogen a three-stud piece.
+SOFIA: My favourite way to picture it is Lego. Carbon is the four-stud brick. It can connect to four other pieces, and it connects beautifully to other carbon bricks. Hydrogen is the one-stud piece that caps the ends. Oxygen is a two-stud piece, nitrogen a three-stud piece.
 
-JONAH: And that's actually a great way to check structures. Carbon four bonds, nitrogen three, oxygen two, hydrogen and the halogens one. If a carbon in your drawing has five bonds, something is wrong.
+LUCAS: And that's actually a great way to check structures. Carbon four bonds, nitrogen three, oxygen two, hydrogen and the halogens one. If a carbon in your drawing has five bonds, something is wrong.
 
-MAYA: So with just those bricks you can build an enormous variety. But chemists noticed something. The carbon-hydrogen skeleton is fairly unreactive. The interesting chemistry happens at one particular spot on the molecule.
+SOFIA: So with just those bricks you can build an enormous variety. But chemists noticed something. The carbon-hydrogen skeleton is fairly unreactive. The interesting chemistry happens at one particular spot on the molecule.
 
-JONAH: And that spot is the functional group. An atom or group of atoms that's responsible for the characteristic chemical reactions of a molecule.
+LUCAS: And that spot is the functional group. An atom or group of atoms that's responsible for the characteristic chemical reactions of a molecule.
 
-MAYA: I like to think of it as the molecule's personality. The hydrocarbon chain is the body, and the functional group is the personality that decides how it behaves at a party.
+SOFIA: I like to think of it as the molecule's personality. The hydrocarbon chain is the body, and the functional group is the personality that decides how it behaves at a party.
 
-JONAH: So, ethane, C two H six, is just a hydrocarbon. Swap one hydrogen for an O H group, and you get ethanol, C two H five O H. Suddenly it mixes with water, it can be oxidised, it reacts with acids to make esters.
+LUCAS: So, ethane, C two H six, is just a hydrocarbon. Swap one hydrogen for an O H group, and you get ethanol, C two H five O H. Suddenly it mixes with water, it can be oxidised, it reacts with acids to make esters.
 
-MAYA: Same body, new personality. And molecules with the same functional group behave in similar ways, which is what lets us group them into families.
+SOFIA: Same body, new personality. And molecules with the same functional group behave in similar ways, which is what lets us group them into families.
 
-JONAH: Let's do a quick tour of the families, and we'll go deeper in track three. Alkanes are just single bonds, C and H. Alkenes have a carbon carbon double bond. Alkynes a triple bond.
+LUCAS: Let's do a quick tour of the families, and we'll go deeper in track three. Alkanes are just single bonds, C and H. Alkenes have a carbon carbon double bond. Alkynes a triple bond.
 
-MAYA: Then alcohols, with the hydroxyl group, O H. Halogenoalkanes, with a halogen like chlorine or bromine attached. Aldehydes and ketones both have a carbonyl group, C double bond O. In aldehydes it's at the end of the chain, in ketones it's in the middle.
+SOFIA: Then alcohols, with the hydroxyl group, O H. Halogenoalkanes, with a halogen like chlorine or bromine attached. Aldehydes and ketones both have a carbonyl group, C double bond O. In aldehydes it's at the end of the chain, in ketones it's in the middle.
 
-JONAH: Carboxylic acids have the carboxyl group, C O O H. Esters have C O O with carbon on both sides. Ethers have an oxygen bridging two carbons, the alkoxy group. Amines have an amino group, N H two. Amides have the amido group, a nitrogen attached directly to a carbonyl carbon.
+LUCAS: Carboxylic acids have the carboxyl group, C O O H. Esters have C O O with carbon on both sides. Ethers have an oxygen bridging two carbons, the alkoxy group. Amines have an amino group, N H two. Amides have the amido group, a nitrogen attached directly to a carbonyl carbon.
 
-MAYA: And then the phenyl group, a benzene ring attached to the rest of the molecule.
+SOFIA: And then the phenyl group, a benzene ring attached to the rest of the molecule.
 
-JONAH: Let's do a worked example. Here's a molecule: C H three, C H two, C O O H. What family is it?
+LUCAS: Let's do a worked example. Here's a molecule: C H three, C H two, C O O H. What family is it?
 
-MAYA: Scan for the functional group. The end of the molecule is C O O H. That's a carbon double bonded to one oxygen, and single bonded to an O H. So it's a carboxyl group, and the molecule is a carboxylic acid. Three carbons, so it's propanoic acid.
+SOFIA: Scan for the functional group. The end of the molecule is C O O H. That's a carbon double bonded to one oxygen, and single bonded to an O H. So it's a carboxyl group, and the molecule is a carboxylic acid. Three carbons, so it's propanoic acid.
 
-JONAH: Now change one thing. C H three, C H two, C O O, C H three. What now?
+LUCAS: Now change one thing. C H three, C H two, C O O, C H three. What now?
 
-MAYA: Same C O O, but the second oxygen is attached to a carbon, not a hydrogen. That's an ester. Methyl propanoate.
+SOFIA: Same C O O, but the second oxygen is attached to a carbon, not a hydrogen. That's an ester. Methyl propanoate.
 
-JONAH: And that's misconception number one. Seeing C O O and shouting "acid". Always check what's on the far side of that oxygen. Hydrogen means acid, carbon means ester.
+LUCAS: And that's misconception number one. Seeing C O O and shouting "acid". Always check what's on the far side of that oxygen. Hydrogen means acid, carbon means ester.
 
-MAYA: Misconception two: confusing alcohols with hydroxides. Sodium hydroxide contains the hydroxide ion, O H minus, which is ionic. The O H in ethanol is covalently bonded. Ethanol is not a base, and its solution is not alkaline.
+SOFIA: Misconception two: confusing alcohols with hydroxides. Sodium hydroxide contains the hydroxide ion, O H minus, which is ionic. The O H in ethanol is covalently bonded. Ethanol is not a base, and its solution is not alkaline.
 
-JONAH: Misconception three: thinking aldehydes and ketones have different functional groups. They both contain the carbonyl group. The difference is position. End of the chain, aldehyde. Middle, ketone.
+LUCAS: Misconception three: thinking aldehydes and ketones have different functional groups. They both contain the carbonyl group. The difference is position. End of the chain, aldehyde. Middle, ketone.
 
-MAYA: Exam tip. IB questions often give you a big, real molecule, like a drug or a flavour compound, and ask you to identify functional groups. Go slowly around the molecule, atom by atom, and look especially at every oxygen and every nitrogen. Those are where the functional groups live.
+SOFIA: Exam tip. IB questions often give you a big, real molecule, like a drug or a flavour compound, and ask you to identify functional groups. Go slowly around the molecule, atom by atom, and look especially at every oxygen and every nitrogen. Those are where the functional groups live.
 
-JONAH: And use the exact names from the syllabus. Hydroxyl, not "alcohol group". Carbonyl, carboxyl, alkoxy, amino, amido, ester, phenyl, halogeno.
+LUCAS: And use the exact names from the syllabus. Hydroxyl, not "alcohol group". Carbonyl, carboxyl, alkoxy, amino, amido, ester, phenyl, halogeno.
 
-MAYA: Quick recap. Carbon forms four bonds and bonds strongly to itself, so it builds chains and rings, which is catenation. The functional group is the reactive part that decides a molecule's chemistry. Molecules with the same functional group form families, and we name and classify them by that group.
+SOFIA: Quick recap. Carbon forms four bonds and bonds strongly to itself, so it builds chains and rings, which is catenation. The functional group is the reactive part that decides a molecule's chemistry. Molecules with the same functional group form families, and we name and classify them by that group.
 
-JONAH: Next track, we'll look at all the different ways to actually draw these molecules on paper. See you there.
+LUCAS: Next track, we'll look at all the different ways to actually draw these molecules on paper. See you there.

@@ -1,65 +1,65 @@
-MAYA: Welcome back to IBfy. Today in our simple harmonic motion series, we're following the energy.
+SOFIA: Welcome back to IBfy. Today in our simple harmonic motion series, we're following the energy.
 
-JONAH: Because an oscillator is basically an energy ping-pong match. Energy bounces back and forth between kinetic and potential, over and over.
+LUCAS: Because an oscillator is basically an energy ping-pong match. Energy bounces back and forth between kinetic and potential, over and over.
 
-MAYA: Let's use the horizontal spring again. Mass on a frictionless table, attached to a spring. Pull it out to the amplitude and hold it still.
+SOFIA: Let's use the horizontal spring again. Mass on a frictionless table, attached to a spring. Pull it out to the amplitude and hold it still.
 
-JONAH: At that moment, the mass isn't moving, so the kinetic energy is zero. But the spring is stretched, so it stores elastic potential energy. All of the energy is potential.
+LUCAS: At that moment, the mass isn't moving, so the kinetic energy is zero. But the spring is stretched, so it stores elastic potential energy. All of the energy is potential.
 
-MAYA: Let go. The spring accelerates the mass towards the centre. Potential energy is converting into kinetic energy.
+SOFIA: Let go. The spring accelerates the mass towards the centre. Potential energy is converting into kinetic energy.
 
-JONAH: At equilibrium, the spring is at its natural length. No stretch, so no elastic potential energy. Everything is kinetic, and that's why the speed is maximum there.
+LUCAS: At equilibrium, the spring is at its natural length. No stretch, so no elastic potential energy. Everything is kinetic, and that's why the speed is maximum there.
 
-MAYA: Then it overshoots, squashes the spring, kinetic turns back into potential, and at the other extreme it's all potential again.
+SOFIA: Then it overshoots, squashes the spring, kinetic turns back into potential, and at the other extreme it's all potential again.
 
-JONAH: And the crucial point. If there's no friction or air resistance, the total energy stays constant the whole time. Kinetic plus potential equals a fixed number.
+LUCAS: And the crucial point. If there's no friction or air resistance, the total energy stays constant the whole time. Kinetic plus potential equals a fixed number.
 
-MAYA: So if you were to draw a graph of energy against displacement, what would it look like?
+SOFIA: So if you were to draw a graph of energy against displacement, what would it look like?
 
-JONAH: The potential energy is a U-shaped curve, a parabola, because elastic potential energy is one half k x squared. It's zero in the middle and maximum at the two extremes.
+LUCAS: The potential energy is a U-shaped curve, a parabola, because elastic potential energy is one half k x squared. It's zero in the middle and maximum at the two extremes.
 
-MAYA: The kinetic energy is an upside-down parabola. Maximum in the middle, zero at the extremes.
+SOFIA: The kinetic energy is an upside-down parabola. Maximum in the middle, zero at the extremes.
 
-JONAH: And the total energy is a flat horizontal line sitting on top. At every displacement, the two curves add up to that line.
+LUCAS: And the total energy is a flat horizontal line sitting on top. At every displacement, the two curves add up to that line.
 
-MAYA: I like picturing a skateboarder in a half-pipe. At the lip of the ramp, they're stopped for a split second, all height energy. At the bottom, they're flying, all movement energy. Same story.
+SOFIA: I like picturing a skateboarder in a half-pipe. At the lip of the ramp, they're stopped for a split second, all height energy. At the bottom, they're flying, all movement energy. Same story.
 
-JONAH: Now, what about energy against time? That's the one that catches people out.
+LUCAS: Now, what about energy against time? That's the one that catches people out.
 
-MAYA: Displacement goes like a sine curve. Potential energy depends on displacement squared. So potential energy goes up and down, but it never goes negative, and it hits a maximum twice per oscillation. Once at each extreme.
+SOFIA: Displacement goes like a sine curve. Potential energy depends on displacement squared. So potential energy goes up and down, but it never goes negative, and it hits a maximum twice per oscillation. Once at each extreme.
 
-JONAH: So the energy graphs against time oscillate at twice the frequency of the displacement. If the oscillator has a period of one second, the kinetic energy peaks every half second.
+LUCAS: So the energy graphs against time oscillate at twice the frequency of the displacement. If the oscillator has a period of one second, the kinetic energy peaks every half second.
 
-MAYA: That's a classic multiple-choice trap. They'll ask for the period of the variation of kinetic energy, and the answer is half the period of the oscillation.
+SOFIA: That's a classic multiple-choice trap. They'll ask for the period of the variation of kinetic energy, and the answer is half the period of the oscillation.
 
-JONAH: Let's put numbers in. A two hundred gram mass on a spring of constant eighty newtons per metre, oscillating with amplitude three centimetres. Find the total energy and the maximum speed.
+LUCAS: Let's put numbers in. A two hundred gram mass on a spring of constant eighty newtons per metre, oscillating with amplitude three centimetres. Find the total energy and the maximum speed.
 
-MAYA: Total energy is the potential energy at the extreme, where the mass is momentarily at rest. One half k x squared, so one half times eighty times zero point zero three squared.
+SOFIA: Total energy is the potential energy at the extreme, where the mass is momentarily at rest. One half k x squared, so one half times eighty times zero point zero three squared.
 
-JONAH: Zero point zero three squared is zero point zero zero zero nine. Times forty gives zero point zero three six joules.
+LUCAS: Zero point zero three squared is zero point zero zero zero nine. Times forty gives zero point zero three six joules.
 
-MAYA: At the centre, all of that is kinetic. So one half m v squared equals zero point zero three six. With m equals zero point two, v squared equals zero point three six, so v equals zero point six metres per second.
+SOFIA: At the centre, all of that is kinetic. So one half m v squared equals zero point zero three six. With m equals zero point two, v squared equals zero point three six, so v equals zero point six metres per second.
 
-JONAH: Now a nice follow-up. What's the speed when the displacement is half the amplitude, one point five centimetres?
+LUCAS: Now a nice follow-up. What's the speed when the displacement is half the amplitude, one point five centimetres?
 
-MAYA: The potential energy there is one half times eighty times zero point zero one five squared. That's nine thousandths of a joule, zero point zero zero nine joules.
+SOFIA: The potential energy there is one half times eighty times zero point zero one five squared. That's nine thousandths of a joule, zero point zero zero nine joules.
 
-JONAH: Which is exactly a quarter of the total. Makes sense, half the displacement, and energy goes with displacement squared, so one quarter.
+LUCAS: Which is exactly a quarter of the total. Makes sense, half the displacement, and energy goes with displacement squared, so one quarter.
 
-MAYA: So the kinetic energy is the other three quarters, zero point zero two seven joules. Solve one half times zero point two times v squared equals zero point zero two seven. v squared is zero point two seven, so v is about zero point five two metres per second.
+SOFIA: So the kinetic energy is the other three quarters, zero point zero two seven joules. Solve one half times zero point two times v squared equals zero point zero two seven. v squared is zero point two seven, so v is about zero point five two metres per second.
 
-JONAH: And notice something cool. At half the amplitude, the speed is already about eighty seven percent of the maximum. The mass spends most of its journey moving fairly quickly, and slows down sharply near the ends.
+LUCAS: And notice something cool. At half the amplitude, the speed is already about eighty seven percent of the maximum. The mass spends most of its journey moving fairly quickly, and slows down sharply near the ends.
 
-MAYA: Which is why, if you take a photo of a pendulum at a random moment, you're more likely to catch it near the extremes. It lingers there.
+SOFIA: Which is why, if you take a photo of a pendulum at a random moment, you're more likely to catch it near the extremes. It lingers there.
 
-JONAH: Now, what if there is friction? That's damping, which we'll cover properly with resonance. But the energy picture is: some energy is transferred to the surroundings as thermal energy every cycle, so the total energy line slowly drops, and the amplitude shrinks.
+LUCAS: Now, what if there is friction? That's damping, which we'll cover properly with resonance. But the energy picture is: some energy is transferred to the surroundings as thermal energy every cycle, so the total energy line slowly drops, and the amplitude shrinks.
 
-MAYA: Misconceptions. First, saying potential energy is maximum at equilibrium. For a spring, it's minimum there. Second, thinking the total energy changes during an undamped oscillation. It doesn't. Third, drawing the kinetic energy against time graph going negative. Kinetic energy can never be negative.
+SOFIA: Misconceptions. First, saying potential energy is maximum at equilibrium. For a spring, it's minimum there. Second, thinking the total energy changes during an undamped oscillation. It doesn't. Third, drawing the kinetic energy against time graph going negative. Kinetic energy can never be negative.
 
-JONAH: And for a pendulum, the potential energy is gravitational, it's highest at the ends of the swing where the bob is raised, and lowest at the bottom. Same pattern.
+LUCAS: And for a pendulum, the potential energy is gravitational, it's highest at the ends of the swing where the bob is raised, and lowest at the bottom. Same pattern.
 
-MAYA: Exam tip. When you're asked for maximum speed, think energy first. Total energy equals one half k times amplitude squared, which equals one half m v max squared. It's quick, and it avoids needing any extra formulas.
+SOFIA: Exam tip. When you're asked for maximum speed, think energy first. Total energy equals one half k times amplitude squared, which equals one half m v max squared. It's quick, and it avoids needing any extra formulas.
 
-JONAH: Recap. Energy swaps between kinetic and potential twice each cycle. Total energy is constant without damping. Potential energy is a U-shape against displacement, kinetic is an upside-down U. And energy-time graphs have half the period of the motion.
+LUCAS: Recap. Energy swaps between kinetic and potential twice each cycle. Total energy is constant without damping. Potential energy is a U-shape against displacement, kinetic is an upside-down U. And energy-time graphs have half the period of the motion.
 
-MAYA: Next time, a whole episode of worked examples to lock all of this in.
+SOFIA: Next time, a whole episode of worked examples to lock all of this in.

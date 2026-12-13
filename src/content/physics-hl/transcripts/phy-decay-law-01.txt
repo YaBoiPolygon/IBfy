@@ -1,55 +1,55 @@
-JONAH: Welcome to IBfy. This is the higher level decay playlist, and today we meet the decay constant.
+LUCAS: Welcome to IBfy. This is the higher level decay playlist, and today we meet the decay constant.
 
-MAYA: Let's start with a slightly strange fact. Radioactive decay is completely random. If you stare at one particular nucleus of carbon-14, you have absolutely no way of knowing when it will decay. It might be in the next second. It might be in twenty thousand years.
+SOFIA: Let's start with a slightly strange fact. Radioactive decay is completely random. If you stare at one particular nucleus of carbon-14, you have absolutely no way of knowing when it will decay. It might be in the next second. It might be in twenty thousand years.
 
-JONAH: And it's not that we just don't know enough. It's fundamentally unpredictable. Quantum mechanics says there's no hidden clock inside the nucleus.
+LUCAS: And it's not that we just don't know enough. It's fundamentally unpredictable. Quantum mechanics says there's no hidden clock inside the nucleus.
 
-MAYA: And yet, a lump of carbon-14 decays in an incredibly predictable way. Its half-life is five thousand seven hundred and thirty years, and you can measure that precisely. How can random events give a predictable result?
+SOFIA: And yet, a lump of carbon-14 decays in an incredibly predictable way. Its half-life is five thousand seven hundred and thirty years, and you can measure that precisely. How can random events give a predictable result?
 
-JONAH: Think about tossing coins. One coin, you can't predict heads or tails. But toss a million coins, and you can be extremely confident that about half will land heads. The randomness averages out.
+LUCAS: Think about tossing coins. One coin, you can't predict heads or tails. But toss a million coins, and you can be extremely confident that about half will land heads. The randomness averages out.
 
-MAYA: A tiny speck of radioactive material contains billions of billions of nuclei. So even though each one is random, the overall behaviour is beautifully smooth.
+SOFIA: A tiny speck of radioactive material contains billions of billions of nuclei. So even though each one is random, the overall behaviour is beautifully smooth.
 
-JONAH: The key idea is this. Every nucleus of a given isotope has the same, constant probability of decaying in each second. It doesn't matter how old the nucleus is. Nuclei don't age. A uranium nucleus that's been around for four billion years is exactly as likely to decay in the next second as one that was just formed.
+LUCAS: The key idea is this. Every nucleus of a given isotope has the same, constant probability of decaying in each second. It doesn't matter how old the nucleus is. Nuclei don't age. A uranium nucleus that's been around for four billion years is exactly as likely to decay in the next second as one that was just formed.
 
-MAYA: That probability per unit time is the decay constant, written with the Greek letter lambda. Units: per second, or per year, or per day. Inverse time.
+SOFIA: That probability per unit time is the decay constant, written with the Greek letter lambda. Units: per second, or per year, or per day. Inverse time.
 
-JONAH: So if lambda is zero point zero one per second, each nucleus has a one percent chance of decaying in the next second. Roughly speaking. That's a good intuition as long as lambda times the time interval is small.
+LUCAS: So if lambda is zero point zero one per second, each nucleus has a one percent chance of decaying in the next second. Roughly speaking. That's a good intuition as long as lambda times the time interval is small.
 
-MAYA: Now here's the consequence. If you have N nuclei, and each has a probability lambda of decaying per second, then the number decaying per second is lambda times N.
+SOFIA: Now here's the consequence. If you have N nuclei, and each has a probability lambda of decaying per second, then the number decaying per second is lambda times N.
 
-JONAH: And the number decaying per second is called the activity, A. So A equals lambda N. That's in the data booklet. Activity is measured in becquerels, where one becquerel is one decay per second.
+LUCAS: And the number decaying per second is called the activity, A. So A equals lambda N. That's in the data booklet. Activity is measured in becquerels, where one becquerel is one decay per second.
 
-MAYA: This is the key equation. It says the rate of decay is proportional to how many nuclei are left. Lots of nuclei, fast decay. Few nuclei, slow decay.
+SOFIA: This is the key equation. It says the rate of decay is proportional to how many nuclei are left. Lots of nuclei, fast decay. Few nuclei, slow decay.
 
-JONAH: And any quantity whose rate of decrease is proportional to how much there is follows an exponential decay. The same maths as a cooling cup of coffee, or a capacitor discharging, or a loan being paid off at a fixed percentage.
+LUCAS: And any quantity whose rate of decrease is proportional to how much there is follows an exponential decay. The same maths as a cooling cup of coffee, or a capacitor discharging, or a loan being paid off at a fixed percentage.
 
-MAYA: So the number of undecayed nuclei is N equals N nought times e to the minus lambda t. N nought is the number at the start. And the activity follows the same shape. A equals lambda N nought e to the minus lambda t.
+SOFIA: So the number of undecayed nuclei is N equals N nought times e to the minus lambda t. N nought is the number at the start. And the activity follows the same shape. A equals lambda N nought e to the minus lambda t.
 
-JONAH: Now let's link lambda to half-life. After one half-life, N is half of N nought. So a half equals e to the minus lambda T half. Take natural logs of both sides. Minus ln two equals minus lambda T half.
+LUCAS: Now let's link lambda to half-life. After one half-life, N is half of N nought. So a half equals e to the minus lambda T half. Take natural logs of both sides. Minus ln two equals minus lambda T half.
 
-MAYA: So T half equals ln two over lambda. Or lambda equals ln two over T half. Ln two is about zero point six nine three.
+SOFIA: So T half equals ln two over lambda. Or lambda equals ln two over T half. Ln two is about zero point six nine three.
 
-JONAH: Which makes sense. A big decay constant, high probability per second, means a short half-life. A tiny decay constant means a long half-life.
+LUCAS: Which makes sense. A big decay constant, high probability per second, means a short half-life. A tiny decay constant means a long half-life.
 
-MAYA: Worked example. Iodine-131, used in medicine, has a half-life of eight point zero days. Find its decay constant, and the fraction remaining after twenty days.
+SOFIA: Worked example. Iodine-131, used in medicine, has a half-life of eight point zero days. Find its decay constant, and the fraction remaining after twenty days.
 
-JONAH: Lambda equals ln two over eight. Zero point six nine three over eight is about zero point zero eight six seven per day.
+LUCAS: Lambda equals ln two over eight. Zero point six nine three over eight is about zero point zero eight six seven per day.
 
-MAYA: Fraction remaining is N over N nought equals e to the minus lambda t. Lambda t is zero point zero eight six seven times twenty, which is about one point seven three. E to the minus one point seven three is about zero point one seven seven.
+SOFIA: Fraction remaining is N over N nought equals e to the minus lambda t. Lambda t is zero point zero eight six seven times twenty, which is about one point seven three. E to the minus one point seven three is about zero point one seven seven.
 
-JONAH: So about eighteen percent remains after twenty days. Check: twenty days is two and a half half-lives. A half to the power two point five is about zero point one seven seven. Matches.
+LUCAS: So about eighteen percent remains after twenty days. Check: twenty days is two and a half half-lives. A half to the power two point five is about zero point one seven seven. Matches.
 
-MAYA: Nice. And that check is really useful in exams. Twenty days isn't a whole number of half-lives, so you can't just halve repeatedly. That's exactly when you need the exponential.
+SOFIA: Nice. And that check is really useful in exams. Twenty days isn't a whole number of half-lives, so you can't just halve repeatedly. That's exactly when you need the exponential.
 
-JONAH: Misconceptions. One: thinking after two half-lives everything has decayed. No, a quarter is left. Half of a half. Two: thinking the half-life gets shorter as the sample gets smaller. The half-life is constant. Only the activity drops.
+LUCAS: Misconceptions. One: thinking after two half-lives everything has decayed. No, a quarter is left. Half of a half. Two: thinking the half-life gets shorter as the sample gets smaller. The half-life is constant. Only the activity drops.
 
-MAYA: Three: unit mismatches. If lambda is per year, t must be in years. And if you want activity in becquerels, lambda must be in per second.
+SOFIA: Three: unit mismatches. If lambda is per year, t must be in years. And if you want activity in becquerels, lambda must be in per second.
 
-JONAH: Four: thinking a nucleus is "due" to decay because it's been around a long time. No memory. The probability is constant.
+LUCAS: Four: thinking a nucleus is "due" to decay because it's been around a long time. No memory. The probability is constant.
 
-MAYA: Exam tip. When solving for time from an exponential, always rearrange to t equals one over lambda times ln of N nought over N. Putting the bigger number on top of the log keeps everything positive and avoids a sign slip.
+SOFIA: Exam tip. When solving for time from an exponential, always rearrange to t equals one over lambda times ln of N nought over N. Putting the bigger number on top of the log keeps everything positive and avoids a sign slip.
 
-JONAH: Recap. Decay of one nucleus is random, but each has a constant probability per second, the decay constant lambda. Activity A equals lambda N. That gives exponential decay, N equals N nought e to the minus lambda t. And lambda equals ln two over the half-life.
+LUCAS: Recap. Decay of one nucleus is random, but each has a constant probability per second, the decay constant lambda. Activity A equals lambda N. That gives exponential decay, N equals N nought e to the minus lambda t. And lambda equals ln two over the half-life.
 
-MAYA: Next episode, we'll get fluent with the exponential, logs, and straight-line graphs.
+SOFIA: Next episode, we'll get fluent with the exponential, logs, and straight-line graphs.

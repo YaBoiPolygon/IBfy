@@ -1,59 +1,59 @@
-MAYA: Welcome back to IBfy. I'm Maya.
+SOFIA: Welcome back to IBfy. I'm Sofia.
 
-JONAH: And I'm Jonah. Today is the most explosive episode in the whole of Structure Three, literally. Group one metals meeting water.
+LUCAS: And I'm Lucas. Today is the most explosive episode in the whole of Structure Three, literally. Group one metals meeting water.
 
-MAYA: If you've ever seen the classic demonstration, a teacher drops a tiny piece of sodium into a trough of water and it zooms around the surface, fizzing, like a little motorboat.
+SOFIA: If you've ever seen the classic demonstration, a teacher drops a tiny piece of sodium into a trough of water and it zooms around the surface, fizzing, like a little motorboat.
 
-JONAH: And then they drop in potassium and it catches fire with a lilac flame. And everyone wants to see rubidium, and the teacher says absolutely not.
+LUCAS: And then they drop in potassium and it catches fire with a lilac flame. And everyone wants to see rubidium, and the teacher says absolutely not.
 
-MAYA: So the question for today is simple. Why do these metals get more violent as you go down the group? And how do you write about it in an exam?
+SOFIA: So the question for today is simple. Why do these metals get more violent as you go down the group? And how do you write about it in an exam?
 
-JONAH: Let's start with what they have in common. Lithium, sodium, potassium, rubidium, caesium. Every one of them has a single electron in its outer s sublevel. Lithium is two comma one, sodium is two eight one, potassium is two eight eight one.
+LUCAS: Let's start with what they have in common. Lithium, sodium, potassium, rubidium, caesium. Every one of them has a single electron in its outer s sublevel. Lithium is two comma one, sodium is two eight one, potassium is two eight eight one.
 
-MAYA: And that single outer electron is the whole story. When a group one metal reacts, it loses that electron to become a plus-one ion. Sodium becomes N A plus. Potassium becomes K plus.
+SOFIA: And that single outer electron is the whole story. When a group one metal reacts, it loses that electron to become a plus-one ion. Sodium becomes N A plus. Potassium becomes K plus.
 
-JONAH: So the reaction with water. Let's write it for sodium. Two N A, solid, plus two H two O, liquid, gives two N A O H, aqueous, plus H two, gas.
+LUCAS: So the reaction with water. Let's write it for sodium. Two N A, solid, plus two H two O, liquid, gives two N A O H, aqueous, plus H two, gas.
 
-MAYA: So the products are always a metal hydroxide, which dissolves to make an alkaline solution, and hydrogen gas. That's why these are called the alkali metals.
+SOFIA: So the products are always a metal hydroxide, which dissolves to make an alkaline solution, and hydrogen gas. That's why these are called the alkali metals.
 
-JONAH: Let's talk observations, because examiners are really strict here. What do you actually see when sodium hits the water?
+LUCAS: Let's talk observations, because examiners are really strict here. What do you actually see when sodium hits the water?
 
-MAYA: The metal floats, because it's less dense than water. It melts into a shiny ball, because the reaction releases heat and sodium has a low melting point. It moves around on the surface. There's fizzing or effervescence. And it gets smaller until it disappears.
+SOFIA: The metal floats, because it's less dense than water. It melts into a shiny ball, because the reaction releases heat and sodium has a low melting point. It moves around on the surface. There's fizzing or effervescence. And it gets smaller until it disappears.
 
-JONAH: And if you add universal indicator to the water first, it turns blue or purple as the hydroxide forms.
+LUCAS: And if you add universal indicator to the water first, it turns blue or purple as the hydroxide forms.
 
-MAYA: Now, the misconception. Students write "hydrogen gas is given off" as an observation. But you can't see that something is hydrogen. What you see is bubbles. Hydrogen is a conclusion.
+SOFIA: Now, the misconception. Students write "hydrogen gas is given off" as an observation. But you can't see that something is hydrogen. What you see is bubbles. Hydrogen is a conclusion.
 
-JONAH: Same with "sodium hydroxide forms". That's not an observation, it's chemistry you've deduced. Observation means eyes and ears.
+LUCAS: Same with "sodium hydroxide forms". That's not an observation, it's chemistry you've deduced. Observation means eyes and ears.
 
-MAYA: Okay, the big why. Why is potassium more reactive than sodium?
+SOFIA: Okay, the big why. Why is potassium more reactive than sodium?
 
-JONAH: Here's my metaphor. Imagine the nucleus is a parent holding a child's hand at a crowded festival. In lithium, the child is right next to the parent, holding tightly. In potassium, the child is three people away, and there's a crowd of other people in between. It's much easier for that child to wander off.
+LUCAS: Here's my metaphor. Imagine the nucleus is a parent holding a child's hand at a crowded festival. In lithium, the child is right next to the parent, holding tightly. In potassium, the child is three people away, and there's a crowd of other people in between. It's much easier for that child to wander off.
 
-MAYA: So in chemistry language, going down the group, each element has one more occupied energy level. The outer electron is further from the nucleus. And there are more inner electrons shielding it from the nuclear charge.
+SOFIA: So in chemistry language, going down the group, each element has one more occupied energy level. The outer electron is further from the nucleus. And there are more inner electrons shielding it from the nuclear charge.
 
-JONAH: But wait, doesn't the nuclear charge go up? Potassium has nineteen protons and sodium only eleven.
+LUCAS: But wait, doesn't the nuclear charge go up? Potassium has nineteen protons and sodium only eleven.
 
-MAYA: It does, and that's exactly the trap. The nuclear charge does increase, but the extra shielding from the inner electrons cancels most of it. The dominant effect is distance. So the attraction on the outer electron gets weaker, the first ionization energy gets lower, and the electron is lost more easily.
+SOFIA: It does, and that's exactly the trap. The nuclear charge does increase, but the extra shielding from the inner electrons cancels most of it. The dominant effect is distance. So the attraction on the outer electron gets weaker, the first ionization energy gets lower, and the electron is lost more easily.
 
-JONAH: And easier electron loss means faster, more vigorous reaction with water.
+LUCAS: And easier electron loss means faster, more vigorous reaction with water.
 
-MAYA: Let's put numbers on it. From the data booklet, the first ionization energy of lithium is five hundred and twenty kilojoules per mole, sodium is four hundred and ninety-six, and potassium is four hundred and nineteen. Steadily falling.
+SOFIA: Let's put numbers on it. From the data booklet, the first ionization energy of lithium is five hundred and twenty kilojoules per mole, sodium is four hundred and ninety-six, and potassium is four hundred and nineteen. Steadily falling.
 
-JONAH: Let's do a full worked exam answer. Question: explain why rubidium reacts more vigorously with water than potassium. Two marks.
+LUCAS: Let's do a full worked exam answer. Question: explain why rubidium reacts more vigorously with water than potassium. Two marks.
 
-MAYA: Answer. Rubidium has its outer electron in the fifth energy level, one level further from the nucleus than potassium's, with more shielding by inner electrons. So the outer electron is less strongly attracted and is lost more easily, giving a lower ionization energy.
+SOFIA: Answer. Rubidium has its outer electron in the fifth energy level, one level further from the nucleus than potassium's, with more shielding by inner electrons. So the outer electron is less strongly attracted and is lost more easily, giving a lower ionization energy.
 
-JONAH: That's two clean marks. Point one, bigger atom, more shielding. Point two, weaker attraction, so electron lost more easily.
+LUCAS: That's two clean marks. Point one, bigger atom, more shielding. Point two, weaker attraction, so electron lost more easily.
 
-MAYA: And then the equation. For rubidium, two R B plus two H two O gives two R B O H plus H two. Same pattern every time. If you can write it for sodium, you can write it for any of them.
+SOFIA: And then the equation. For rubidium, two R B plus two H two O gives two R B O H plus H two. Same pattern every time. If you can write it for sodium, you can write it for any of them.
 
-JONAH: One more twist worth knowing. When we say "more reactive" here, we mean the reaction is faster and more vigorous. That's about how quickly the electron can be lost, which is exactly the ionization energy argument. Keep your explanation focused on that.
+LUCAS: One more twist worth knowing. When we say "more reactive" here, we mean the reaction is faster and more vigorous. That's about how quickly the electron can be lost, which is exactly the ionization energy argument. Keep your explanation focused on that.
 
-MAYA: Exam tip. Always include state symbols in these equations. The metal is solid, water is liquid, hydroxide is aqueous, hydrogen is gas. They cost nothing and they often carry the mark.
+SOFIA: Exam tip. Always include state symbols in these equations. The metal is solid, water is liquid, hydroxide is aqueous, hydrogen is gas. They cost nothing and they often carry the mark.
 
-JONAH: And never say the reaction makes an "oxide". With water, group one metals make hydroxides. The oxides form when they burn in air, which is a different reaction.
+LUCAS: And never say the reaction makes an "oxide". With water, group one metals make hydroxides. The oxides form when they burn in air, which is a different reaction.
 
-MAYA: Quick recap. Group one metals all have one outer s electron, which they lose to form plus-one ions. With water they form a hydroxide and hydrogen gas. Reactivity increases down the group because the outer electron is further away and more shielded, so it's lost more easily. And observations are what you see: floating, fizzing, melting, moving, disappearing.
+SOFIA: Quick recap. Group one metals all have one outer s electron, which they lose to form plus-one ions. With water they form a hydroxide and hydrogen gas. Reactivity increases down the group because the outer electron is further away and more shielded, so it's lost more easily. And observations are what you see: floating, fizzing, melting, moving, disappearing.
 
-JONAH: Next time, we flip to the other side of the table, where the trend runs the opposite way. Halogens. See you there.
+LUCAS: Next time, we flip to the other side of the table, where the trend runs the opposite way. Halogens. See you there.

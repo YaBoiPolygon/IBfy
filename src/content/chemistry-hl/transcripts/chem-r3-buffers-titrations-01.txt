@@ -1,53 +1,53 @@
-JONAH: Your blood has a pH of about seven point four. If it drops to seven point zero, or rises to seven point eight, you're in serious medical trouble. And yet every second, your cells are pumping acids like carbon dioxide and lactic acid into it.
+LUCAS: Your blood has a pH of about seven point four. If it drops to seven point zero, or rises to seven point eight, you're in serious medical trouble. And yet every second, your cells are pumping acids like carbon dioxide and lactic acid into it.
 
-MAYA: So how does your blood stay so steady? It's buffered. A buffer is a solution that resists changes in pH when small amounts of acid or alkali are added.
+SOFIA: So how does your blood stay so steady? It's buffered. A buffer is a solution that resists changes in pH when small amounts of acid or alkali are added.
 
-JONAH: I like to think of a buffer like a car's shock absorbers. You hit a bump, the absorber soaks it up, and the car body barely moves. A buffer soaks up added H plus or O H minus, and the pH barely moves.
+LUCAS: I like to think of a buffer like a car's shock absorbers. You hit a bump, the absorber soaks it up, and the car body barely moves. A buffer soaks up added H plus or O H minus, and the pH barely moves.
 
-MAYA: The key word is "resists". A buffer doesn't keep the pH perfectly constant, and it can be overwhelmed if you add too much. But small additions cause only tiny changes.
+SOFIA: The key word is "resists". A buffer doesn't keep the pH perfectly constant, and it can be overwhelmed if you add too much. But small additions cause only tiny changes.
 
-JONAH: So what's inside a buffer? Two ingredients. A weak acid and its conjugate base. Or a weak base and its conjugate acid. And crucially, both in reasonably large amounts.
+LUCAS: So what's inside a buffer? Two ingredients. A weak acid and its conjugate base. Or a weak base and its conjugate acid. And crucially, both in reasonably large amounts.
 
-MAYA: The classic acidic buffer is ethanoic acid mixed with sodium ethanoate. Ethanoic acid is the weak acid. Sodium ethanoate supplies lots of ethanoate ions, the conjugate base.
+SOFIA: The classic acidic buffer is ethanoic acid mixed with sodium ethanoate. Ethanoic acid is the weak acid. Sodium ethanoate supplies lots of ethanoate ions, the conjugate base.
 
-JONAH: The classic basic buffer is ammonia mixed with ammonium chloride. Ammonia is the weak base, ammonium is its conjugate acid.
+LUCAS: The classic basic buffer is ammonia mixed with ammonium chloride. Ammonia is the weak base, ammonium is its conjugate acid.
 
-MAYA: Now let's see how it works, step by step. Ethanoic acid buffer. The equilibrium is C H three C O O H, in equilibrium with C H three C O O minus plus H plus.
+SOFIA: Now let's see how it works, step by step. Ethanoic acid buffer. The equilibrium is C H three C O O H, in equilibrium with C H three C O O minus plus H plus.
 
-JONAH: Because we added lots of sodium ethanoate, there's a big reservoir of ethanoate ions. And because ethanoic acid is weak, there's also a big reservoir of undissociated acid molecules. Only a small amount of H plus.
+LUCAS: Because we added lots of sodium ethanoate, there's a big reservoir of ethanoate ions. And because ethanoic acid is weak, there's also a big reservoir of undissociated acid molecules. Only a small amount of H plus.
 
-MAYA: Now add a little acid, some H plus. What happens? The ethanoate ions mop it up. C H three C O O minus plus H plus goes to C H three C O O H. The added H plus is converted into weak acid molecules, which hardly dissociate.
+SOFIA: Now add a little acid, some H plus. What happens? The ethanoate ions mop it up. C H three C O O minus plus H plus goes to C H three C O O H. The added H plus is converted into weak acid molecules, which hardly dissociate.
 
-JONAH: So the H plus concentration barely changes, and the pH barely changes. The conjugate base is the "acid sponge".
+LUCAS: So the H plus concentration barely changes, and the pH barely changes. The conjugate base is the "acid sponge".
 
-MAYA: Now add a little alkali, some O H minus. This time the ethanoic acid molecules deal with it. C H three C O O H plus O H minus goes to C H three C O O minus plus H two O. The hydroxide is neutralised, and turned into ethanoate and water.
+SOFIA: Now add a little alkali, some O H minus. This time the ethanoic acid molecules deal with it. C H three C O O H plus O H minus goes to C H three C O O minus plus H two O. The hydroxide is neutralised, and turned into ethanoate and water.
 
-JONAH: So the weak acid is the "alkali sponge". Two sponges, one for each direction. That's why you need both components in large amounts. Now a worked example with an alkaline buffer, because examiners like those too. Ammonia and ammonium chloride. Write equations to show how it responds to added acid and to added alkali.
+LUCAS: So the weak acid is the "alkali sponge". Two sponges, one for each direction. That's why you need both components in large amounts. Now a worked example with an alkaline buffer, because examiners like those too. Ammonia and ammonium chloride. Write equations to show how it responds to added acid and to added alkali.
 
-MAYA: Added acid: ammonia accepts the proton. N H three plus H plus goes to N H four plus.
+SOFIA: Added acid: ammonia accepts the proton. N H three plus H plus goes to N H four plus.
 
-JONAH: Added alkali: ammonium donates a proton to hydroxide. N H four plus plus O H minus goes to N H three plus H two O.
+LUCAS: Added alkali: ammonium donates a proton to hydroxide. N H four plus plus O H minus goes to N H three plus H two O.
 
-MAYA: And notice the pattern. In both buffers, the weak acid form handles added O H minus, and the base form handles added H plus.
+SOFIA: And notice the pattern. In both buffers, the weak acid form handles added O H minus, and the base form handles added H plus.
 
-JONAH: There's another way to make a buffer, which comes up a lot in titration questions. Take a weak acid, and add some strong base, but not enough to neutralise it all. Say, ethanoic acid with half as many moles of sodium hydroxide.
+LUCAS: There's another way to make a buffer, which comes up a lot in titration questions. Take a weak acid, and add some strong base, but not enough to neutralise it all. Say, ethanoic acid with half as many moles of sodium hydroxide.
 
-MAYA: The sodium hydroxide converts some of the ethanoic acid into ethanoate. What's left is a mixture of ethanoic acid and ethanoate. That's a buffer! Made by partial neutralisation.
+SOFIA: The sodium hydroxide converts some of the ethanoic acid into ethanoate. What's left is a mixture of ethanoic acid and ethanoate. That's a buffer! Made by partial neutralisation.
 
-JONAH: Which is exactly what's going on in the flat middle region of a weak acid titration curve. We'll come back to that in episode three.
+LUCAS: Which is exactly what's going on in the flat middle region of a weak acid titration curve. We'll come back to that in episode three.
 
-MAYA: And your blood? Its main buffer is carbonic acid and hydrogencarbonate. H two C O three and H C O three minus. Same principle.
+SOFIA: And your blood? Its main buffer is carbonic acid and hydrogencarbonate. H two C O three and H C O three minus. Same principle.
 
-JONAH: Misconceptions. One: "a buffer keeps pH completely constant." No, it minimises changes. And it has a limited capacity. Add enough acid, and you'll use up all the conjugate base.
+LUCAS: Misconceptions. One: "a buffer keeps pH completely constant." No, it minimises changes. And it has a limited capacity. Add enough acid, and you'll use up all the conjugate base.
 
-MAYA: Two: "a strong acid and its salt makes a buffer." No. Hydrochloric acid and sodium chloride won't work, because chloride ions are such a weak base that they won't mop up added H plus.
+SOFIA: Two: "a strong acid and its salt makes a buffer." No. Hydrochloric acid and sodium chloride won't work, because chloride ions are such a weak base that they won't mop up added H plus.
 
-JONAH: Three: "a buffer has pH seven." Buffers can be made at almost any pH, depending on the weak acid or base you choose. The ethanoic acid buffer is around pH four or five. The ammonia buffer is around nine.
+LUCAS: Three: "a buffer has pH seven." Buffers can be made at almost any pH, depending on the weak acid or base you choose. The ethanoic acid buffer is around pH four or five. The ammonia buffer is around nine.
 
-MAYA: Four: writing H plus plus O H minus goes to water as the buffering equation. The equation must involve a buffer component.
+SOFIA: Four: writing H plus plus O H minus goes to water as the buffering equation. The equation must involve a buffer component.
 
-JONAH: Exam tip. A full-mark "explain how a buffer works" answer has two equations, one for added acid and one for added alkali, each involving a buffer component. Plus one sentence saying the large reservoirs of weak acid and conjugate base mean the ratio, and so the pH, changes only slightly.
+LUCAS: Exam tip. A full-mark "explain how a buffer works" answer has two equations, one for added acid and one for added alkali, each involving a buffer component. Plus one sentence saying the large reservoirs of weak acid and conjugate base mean the ratio, and so the pH, changes only slightly.
 
-MAYA: Recap. A buffer resists pH change on adding small amounts of acid or alkali. It contains a weak acid and its conjugate base, or a weak base and its conjugate acid, both in large amounts. The base component removes added H plus, the acid component removes added O H minus.
+SOFIA: Recap. A buffer resists pH change on adding small amounts of acid or alkali. It contains a weak acid and its conjugate base, or a weak base and its conjugate acid, both in large amounts. The base component removes added H plus, the acid component removes added O H minus.
 
-JONAH: Next time, we calculate the pH of a buffer, and see what dilution does. See you there.
+LUCAS: Next time, we calculate the pH of a buffer, and see what dilution does. See you there.

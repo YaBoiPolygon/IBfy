@@ -1,67 +1,67 @@
-MAYA: Welcome back to IBfy. Jonah, have you ever thrown salt into a gas flame?
+SOFIA: Welcome back to IBfy. Lucas, have you ever thrown salt into a gas flame?
 
-JONAH: Accidentally, while cooking pasta. The flame went bright orange.
+LUCAS: Accidentally, while cooking pasta. The flame went bright orange.
 
-MAYA: That orange is sodium. And it's the starting point for today's episode, which is about emission spectra. Light that atoms give out, and what it tells us about where electrons live.
+SOFIA: That orange is sodium. And it's the starting point for today's episode, which is about emission spectra. Light that atoms give out, and what it tells us about where electrons live.
 
-JONAH: Let's start with something familiar. White light, like sunlight, passed through a prism. You get a rainbow. Red, orange, yellow, green, blue, violet, all blending smoothly into each other.
+LUCAS: Let's start with something familiar. White light, like sunlight, passed through a prism. You get a rainbow. Red, orange, yellow, green, blue, violet, all blending smoothly into each other.
 
-MAYA: That's called a continuous spectrum. Every wavelength in the visible range is present. No gaps.
+SOFIA: That's called a continuous spectrum. Every wavelength in the visible range is present. No gaps.
 
-JONAH: Now take a tube of hydrogen gas, pass electricity through it so it glows, and look at that light through a prism or a spectroscope.
+LUCAS: Now take a tube of hydrogen gas, pass electricity through it so it glows, and look at that light through a prism or a spectroscope.
 
-MAYA: And instead of a rainbow, you see a black background with a few sharp coloured lines. A red line, a blue-green line, and a couple of violet lines. That's a line spectrum, specifically a line emission spectrum.
+SOFIA: And instead of a rainbow, you see a black background with a few sharp coloured lines. A red line, a blue-green line, and a couple of violet lines. That's a line spectrum, specifically a line emission spectrum.
 
-JONAH: And every element has its own unique pattern of lines. It's like a barcode or a fingerprint. Sodium has its famous pair of yellow-orange lines. Neon has lots of red lines, which is why neon signs are red.
+LUCAS: And every element has its own unique pattern of lines. It's like a barcode or a fingerprint. Sodium has its famous pair of yellow-orange lines. Neon has lots of red lines, which is why neon signs are red.
 
-MAYA: This is actually how we know what distant stars are made of. Astronomers look at the lines in starlight and match them to elements. Helium was discovered in the Sun's spectrum before anyone found it on Earth.
+SOFIA: This is actually how we know what distant stars are made of. Astronomers look at the lines in starlight and match them to elements. Helium was discovered in the Sun's spectrum before anyone found it on Earth.
 
-JONAH: Okay, so why lines? Why doesn't hydrogen just glow with every colour?
+LUCAS: Okay, so why lines? Why doesn't hydrogen just glow with every colour?
 
-MAYA: This is the big idea. Electrons in atoms can only have certain fixed amounts of energy. We call these energy levels. An electron can be in level one, or level two, or level three, but never in between.
+SOFIA: This is the big idea. Electrons in atoms can only have certain fixed amounts of energy. We call these energy levels. An electron can be in level one, or level two, or level three, but never in between.
 
-JONAH: The analogy I like is a staircase versus a ramp. On a ramp, you can stand at any height. On a staircase, you can only stand on the steps. Electrons in atoms are on a staircase.
+LUCAS: The analogy I like is a staircase versus a ramp. On a ramp, you can stand at any height. On a staircase, you can only stand on the steps. Electrons in atoms are on a staircase.
 
-MAYA: Now, when you heat atoms or pass electricity through a gas, electrons absorb energy and jump up to higher levels. We say the atom is excited.
+SOFIA: Now, when you heat atoms or pass electricity through a gas, electrons absorb energy and jump up to higher levels. We say the atom is excited.
 
-JONAH: But excited states don't last. The electron falls back down to a lower level, and when it does, it gives out the energy difference as a single packet of light, called a photon.
+LUCAS: But excited states don't last. The electron falls back down to a lower level, and when it does, it gives out the energy difference as a single packet of light, called a photon.
 
-MAYA: And because the energy levels are fixed, the energy gaps between them are fixed. So only certain photon energies can be emitted.
+SOFIA: And because the energy levels are fixed, the energy gaps between them are fixed. So only certain photon energies can be emitted.
 
-JONAH: And photon energy is linked to the frequency of light, and so to its colour. Higher energy means higher frequency and shorter wavelength. Violet and ultraviolet photons are high energy. Red and infrared are low energy.
+LUCAS: And photon energy is linked to the frequency of light, and so to its colour. Higher energy means higher frequency and shorter wavelength. Violet and ultraviolet photons are high energy. Red and infrared are low energy.
 
-MAYA: So each line in the spectrum is one specific jump between two specific energy levels. Fixed energy, fixed frequency, fixed colour. That's why we see lines.
+SOFIA: So each line in the spectrum is one specific jump between two specific energy levels. Fixed energy, fixed frequency, fixed colour. That's why we see lines.
 
-JONAH: Let's do a worked example, talking it through. Suppose an atom has energy levels one, two, three, four. An electron is excited all the way up to level four. In how many different ways can it fall back down, and how many lines could we see?
+LUCAS: Let's do a worked example, talking it through. Suppose an atom has energy levels one, two, three, four. An electron is excited all the way up to level four. In how many different ways can it fall back down, and how many lines could we see?
 
-MAYA: It could fall directly from four to one. Or four to two, then two to one. Or four to three, three to two, two to one. Let's just list all the possible single jumps between pairs of levels.
+SOFIA: It could fall directly from four to one. Or four to two, then two to one. Or four to three, three to two, two to one. Let's just list all the possible single jumps between pairs of levels.
 
-JONAH: Four to three, four to two, four to one. Three to two, three to one. Two to one.
+LUCAS: Four to three, four to two, four to one. Three to two, three to one. Two to one.
 
-MAYA: That's six different jumps, so up to six different lines. Different atoms in the sample fall in different ways, so you see all six at once.
+SOFIA: That's six different jumps, so up to six different lines. Different atoms in the sample fall in different ways, so you see all six at once.
 
-JONAH: And which jump produces the highest energy photon?
+LUCAS: And which jump produces the highest energy photon?
 
-MAYA: The biggest drop. Four to one. And here's an important detail: the gaps between levels are not equal. They get smaller as you go up. The gap from one to two is huge, two to three is smaller, three to four smaller still.
+SOFIA: The biggest drop. Four to one. And here's an important detail: the gaps between levels are not equal. They get smaller as you go up. The gap from one to two is huge, two to three is smaller, three to four smaller still.
 
-JONAH: Like a staircase where the steps get shallower the higher you climb.
+LUCAS: Like a staircase where the steps get shallower the higher you climb.
 
-MAYA: Which means the lines in a spectrum get closer together at higher energy. They converge. We'll unpack that properly in the next episode on hydrogen.
+SOFIA: Which means the lines in a spectrum get closer together at higher energy. They converge. We'll unpack that properly in the next episode on hydrogen.
 
-JONAH: Let's hit the misconceptions. Number one. Thinking that the electron gives out light when it moves up. No. Absorbing energy moves it up. Emitting light happens when it falls down.
+LUCAS: Let's hit the misconceptions. Number one. Thinking that the electron gives out light when it moves up. No. Absorbing energy moves it up. Emitting light happens when it falls down.
 
-MAYA: Number two. Thinking that the colour comes from the electron itself being coloured. The colour is the photon's energy, which is set by the size of the energy gap.
+SOFIA: Number two. Thinking that the colour comes from the electron itself being coloured. The colour is the photon's energy, which is set by the size of the energy gap.
 
-JONAH: Number three. Mixing up continuous and line spectra. Hot solids, like a filament in an old light bulb, give a continuous spectrum. Excited gaseous atoms give line spectra.
+LUCAS: Number three. Mixing up continuous and line spectra. Hot solids, like a filament in an old light bulb, give a continuous spectrum. Excited gaseous atoms give line spectra.
 
-MAYA: Number four. Thinking lines are evenly spaced. They aren't, they converge at high energy, because the energy levels themselves converge.
+SOFIA: Number four. Thinking lines are evenly spaced. They aren't, they converge at high energy, because the energy levels themselves converge.
 
-JONAH: Exam tip. If a question asks you to "explain" why an emission spectrum consists of lines, there are usually three marking points. Electrons are in discrete energy levels. Electrons fall from higher to lower levels and emit photons. The photon energy equals the energy difference, so only certain frequencies are emitted. Hit all three.
+LUCAS: Exam tip. If a question asks you to "explain" why an emission spectrum consists of lines, there are usually three marking points. Electrons are in discrete energy levels. Electrons fall from higher to lower levels and emit photons. The photon energy equals the energy difference, so only certain frequencies are emitted. Hit all three.
 
-MAYA: And use the word "photon" and the word "discrete". Examiners love both.
+SOFIA: And use the word "photon" and the word "discrete". Examiners love both.
 
-JONAH: Recap. A continuous spectrum contains all wavelengths. A line emission spectrum contains only specific wavelengths. Electrons occupy discrete energy levels. When they fall to a lower level, they emit a photon whose energy matches the gap. Each element has a unique line spectrum, and the lines converge at higher energy.
+LUCAS: Recap. A continuous spectrum contains all wavelengths. A line emission spectrum contains only specific wavelengths. Electrons occupy discrete energy levels. When they fall to a lower level, they emit a photon whose energy matches the gap. Each element has a unique line spectrum, and the lines converge at higher energy.
 
-MAYA: Next episode, we decode the hydrogen spectrum line by line.
+SOFIA: Next episode, we decode the hydrogen spectrum line by line.
 
-JONAH: See you there.
+LUCAS: See you there.

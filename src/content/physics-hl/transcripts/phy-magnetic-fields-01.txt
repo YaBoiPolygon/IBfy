@@ -1,57 +1,57 @@
-MAYA: Welcome to IBfy. Today we're drawing magnetic fields. Around magnets, around wires, and around coils.
+SOFIA: Welcome to IBfy. Today we're drawing magnetic fields. Around magnets, around wires, and around coils.
 
-JONAH: And this is one of those topics where a good mental picture is worth more than any equation. So let's build some pictures.
+LUCAS: And this is one of those topics where a good mental picture is worth more than any equation. So let's build some pictures.
 
-MAYA: First, what is a magnetic field? It's a region where a magnetic pole, or a moving charge, or a current, experiences a force. We represent it with field lines.
+SOFIA: First, what is a magnetic field? It's a region where a magnetic pole, or a moving charge, or a current, experiences a force. We represent it with field lines.
 
-JONAH: The rules for magnetic field lines. They point from north to south outside a magnet. The direction of a field line at any point is the direction a tiny compass needle's north pole would point. They never cross. And where they're closer together, the field is stronger.
+LUCAS: The rules for magnetic field lines. They point from north to south outside a magnet. The direction of a field line at any point is the direction a tiny compass needle's north pole would point. They never cross. And where they're closer together, the field is stronger.
 
-MAYA: And one rule that's special to magnetism. Magnetic field lines always form closed loops. They don't start or end anywhere. Outside a bar magnet they go north to south, and inside the magnet they carry on, south to north, completing the loop.
+SOFIA: And one rule that's special to magnetism. Magnetic field lines always form closed loops. They don't start or end anywhere. Outside a bar magnet they go north to south, and inside the magnet they carry on, south to north, completing the loop.
 
-JONAH: That's different from electric field lines, which start on positive charges and end on negative charges. There are no magnetic "charges", no isolated north or south poles. Snap a bar magnet in half and you just get two smaller magnets, each with a north and a south.
+LUCAS: That's different from electric field lines, which start on positive charges and end on negative charges. There are no magnetic "charges", no isolated north or south poles. Snap a bar magnet in half and you just get two smaller magnets, each with a north and a south.
 
-MAYA: Okay, bar magnet field. Lines come out of the north pole, curve round, and go into the south pole. Dense near the poles, where the field is strongest. Spread out at the sides.
+SOFIA: Okay, bar magnet field. Lines come out of the north pole, curve round, and go into the south pole. Dense near the poles, where the field is strongest. Spread out at the sides.
 
-JONAH: Now the really important discovery, from Hans Christian Oersted, around eighteen twenty. He noticed a compass needle twitch when he switched on a current in a nearby wire. Electric currents create magnetic fields.
+LUCAS: Now the really important discovery, from Hans Christian Oersted, around eighteen twenty. He noticed a compass needle twitch when he switched on a current in a nearby wire. Electric currents create magnetic fields.
 
-MAYA: So, a long straight wire carrying a current. What does its field look like?
+SOFIA: So, a long straight wire carrying a current. What does its field look like?
 
-JONAH: Circles. Concentric circles around the wire, in planes at right angles to it. Like the rings on a target, with the wire going straight through the bullseye.
+LUCAS: Circles. Concentric circles around the wire, in planes at right angles to it. Like the rings on a target, with the wire going straight through the bullseye.
 
-MAYA: And the circles get further apart as you go out, because the field gets weaker with distance from the wire.
+SOFIA: And the circles get further apart as you go out, because the field gets weaker with distance from the wire.
 
-JONAH: Which way round do the circles go? Use the right-hand grip rule. Grab the wire with your right hand, thumb pointing in the direction of the current. Your fingers curl in the direction of the field lines.
+LUCAS: Which way round do the circles go? Use the right-hand grip rule. Grab the wire with your right hand, thumb pointing in the direction of the current. Your fingers curl in the direction of the field lines.
 
-MAYA: So for a current flowing upwards, out of the floor towards the ceiling, the field circles anticlockwise when you look down from above.
+SOFIA: So for a current flowing upwards, out of the floor towards the ceiling, the field circles anticlockwise when you look down from above.
 
-JONAH: Now, IB loves 2D diagrams of this, with dots and crosses. A dot means the current is coming out of the page towards you. Think of seeing the point of an arrow coming at you. A cross means the current is going into the page, away from you. Like seeing the feathers on the tail of an arrow.
+LUCAS: Now, IB loves 2D diagrams of this, with dots and crosses. A dot means the current is coming out of the page towards you. Think of seeing the point of an arrow coming at you. A cross means the current is going into the page, away from you. Like seeing the feathers on the tail of an arrow.
 
-MAYA: So a dot inside a circle: current out of the page. Use your right thumb pointing at your face, and your fingers curl anticlockwise. Cross: clockwise.
+SOFIA: So a dot inside a circle: current out of the page. Use your right thumb pointing at your face, and your fingers curl anticlockwise. Cross: clockwise.
 
-JONAH: Next, a flat circular coil. Each little bit of the wire makes its own circles, and inside the coil they all add up, pointing the same way through the middle.
+LUCAS: Next, a flat circular coil. Each little bit of the wire makes its own circles, and inside the coil they all add up, pointing the same way through the middle.
 
-MAYA: And then the solenoid, a long coil with many turns. Here, the fields from all the turns combine to make something beautiful. Inside the solenoid, the field lines are straight, parallel and evenly spaced. A strong uniform field.
+SOFIA: And then the solenoid, a long coil with many turns. Here, the fields from all the turns combine to make something beautiful. Inside the solenoid, the field lines are straight, parallel and evenly spaced. A strong uniform field.
 
-JONAH: And outside, the field looks exactly like the field of a bar magnet. One end of the solenoid acts as a north pole, the other as a south.
+LUCAS: And outside, the field looks exactly like the field of a bar magnet. One end of the solenoid acts as a north pole, the other as a south.
 
-MAYA: To find which end is north, use the right-hand grip rule again, but this time the other way round. Curl your right-hand fingers in the direction the current flows around the turns. Your thumb points towards the north end.
+SOFIA: To find which end is north, use the right-hand grip rule again, but this time the other way round. Curl your right-hand fingers in the direction the current flows around the turns. Your thumb points towards the north end.
 
-JONAH: This is the principle of electromagnets. Wrap a coil round an iron core, switch on the current, and you have a magnet you can turn on and off. Scrapyard cranes, door locks, MRI scanners.
+LUCAS: This is the principle of electromagnets. Wrap a coil round an iron core, switch on the current, and you have a magnet you can turn on and off. Scrapyard cranes, door locks, MRI scanners.
 
-MAYA: What increases the field inside a solenoid? More current, more turns per unit length, and an iron core.
+SOFIA: What increases the field inside a solenoid? More current, more turns per unit length, and an iron core.
 
-JONAH: Let's do a quick worked reasoning example, since this topic is mostly about directions. A long wire runs vertically, with current flowing downwards. A compass is placed due east of the wire. Which way does the compass point?
+LUCAS: Let's do a quick worked reasoning example, since this topic is mostly about directions. A long wire runs vertically, with current flowing downwards. A compass is placed due east of the wire. Which way does the compass point?
 
-MAYA: Current downwards. Point your right thumb down. Looking from above, your fingers curl clockwise.
+SOFIA: Current downwards. Point your right thumb down. Looking from above, your fingers curl clockwise.
 
-JONAH: Clockwise seen from above. At a point due east of the wire, a clockwise circle is heading south. So the compass needle points south, assuming the wire's field is much stronger than Earth's field.
+LUCAS: Clockwise seen from above. At a point due east of the wire, a clockwise circle is heading south. So the compass needle points south, assuming the wire's field is much stronger than Earth's field.
 
-MAYA: Misconceptions. One: drawing field lines around a straight wire as radiating out like spokes. They're circles. Two: drawing field lines crossing. Never. Three: forgetting the arrows on the field lines. A field line without an arrow loses the mark.
+SOFIA: Misconceptions. One: drawing field lines around a straight wire as radiating out like spokes. They're circles. Two: drawing field lines crossing. Never. Three: forgetting the arrows on the field lines. A field line without an arrow loses the mark.
 
-JONAH: Four: drawing a solenoid's internal field as curved or weak. It's strong, straight and uniform in the middle. Five: using your left hand for the grip rule. Grip rule is always the right hand.
+LUCAS: Four: drawing a solenoid's internal field as curved or weak. It's strong, straight and uniform in the middle. Five: using your left hand for the grip rule. Grip rule is always the right hand.
 
-MAYA: Exam tip. When sketching field patterns, examiners look for specific features. For a wire: circles, increasing spacing, correct direction. For a solenoid: straight, evenly spaced lines inside, bar-magnet shape outside, lines forming closed loops, and arrows consistent with the current.
+SOFIA: Exam tip. When sketching field patterns, examiners look for specific features. For a wire: circles, increasing spacing, correct direction. For a solenoid: straight, evenly spaced lines inside, bar-magnet shape outside, lines forming closed loops, and arrows consistent with the current.
 
-JONAH: Recap. Magnetic field lines go from north to south outside a magnet and form closed loops. A straight wire makes circular field lines, direction from the right-hand grip rule. A solenoid makes a uniform field inside, and acts like a bar magnet outside.
+LUCAS: Recap. Magnetic field lines go from north to south outside a magnet and form closed loops. A straight wire makes circular field lines, direction from the right-hand grip rule. A solenoid makes a uniform field inside, and acts like a bar magnet outside.
 
-MAYA: Next episode, what happens when you put a current inside a magnetic field. The motor effect.
+SOFIA: Next episode, what happens when you put a current inside a magnetic field. The motor effect.

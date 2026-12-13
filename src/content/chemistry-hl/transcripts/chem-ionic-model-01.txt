@@ -1,57 +1,57 @@
-MAYA: Welcome back to IBfy Chemistry. I'm Maya.
+SOFIA: Welcome back to IBfy Chemistry. I'm Sofia.
 
-JONAH: And I'm Jonah. Today we're starting Structure 2, bonding, and we're opening with the ionic model. Which, Maya, is basically a story about theft.
+LUCAS: And I'm Lucas. Today we're starting Structure 2, bonding, and we're opening with the ionic model. Which, Sofia, is basically a story about theft.
 
-MAYA: Let's call it a handover. Picture a sodium atom. Eleven protons, eleven electrons, and the electron arrangement is two, eight, one. That single outer electron is sitting far from the nucleus, heavily shielded by the ten inner electrons. Sodium barely holds on to it.
+SOFIA: Let's call it a handover. Picture a sodium atom. Eleven protons, eleven electrons, and the electron arrangement is two, eight, one. That single outer electron is sitting far from the nucleus, heavily shielded by the ten inner electrons. Sodium barely holds on to it.
 
-JONAH: So the first ionization energy of sodium is low.
+LUCAS: So the first ionization energy of sodium is low.
 
-MAYA: Exactly. Now picture a chlorine atom next to it. Two, eight, seven. Chlorine's outer shell is one electron short of eight, and its nucleus has seventeen protons pulling on that outer shell. So chlorine is very happy to accept an electron.
+SOFIA: Exactly. Now picture a chlorine atom next to it. Two, eight, seven. Chlorine's outer shell is one electron short of eight, and its nucleus has seventeen protons pulling on that outer shell. So chlorine is very happy to accept an electron.
 
-JONAH: So the electron goes from sodium to chlorine. Sodium becomes a sodium ion, Na plus, with arrangement two, eight. Chlorine becomes a chloride ion, Cl minus, with two, eight, eight.
+LUCAS: So the electron goes from sodium to chlorine. Sodium becomes a sodium ion, Na plus, with arrangement two, eight. Chlorine becomes a chloride ion, Cl minus, with two, eight, eight.
 
-MAYA: And here's the bit people skip. The transfer itself isn't what makes the compound stable. What really pays off is what happens next: you now have a positive ion and a negative ion, and opposite charges attract. Massively.
+SOFIA: And here's the bit people skip. The transfer itself isn't what makes the compound stable. What really pays off is what happens next: you now have a positive ion and a negative ion, and opposite charges attract. Massively.
 
-JONAH: That's the ionic bond. The syllabus wording is worth memorising: an ionic bond is the electrostatic attraction between oppositely charged ions.
+LUCAS: That's the ionic bond. The syllabus wording is worth memorising: an ionic bond is the electrostatic attraction between oppositely charged ions.
 
-MAYA: Notice the word electrostatic. Not "sharing", not "giving". The bond is the attraction, not the transfer.
+SOFIA: Notice the word electrostatic. Not "sharing", not "giving". The bond is the attraction, not the transfer.
 
-JONAH: Okay, so how do I know what charge an ion will have without drawing out every atom?
+LUCAS: Okay, so how do I know what charge an ion will have without drawing out every atom?
 
-MAYA: Use the group number. Metals on the left lose electrons to reach the electron arrangement of the previous noble gas. Group one loses one, so plus one. Group two loses two, so plus two. Group thirteen, like aluminium, loses three, so plus three.
+SOFIA: Use the group number. Metals on the left lose electrons to reach the electron arrangement of the previous noble gas. Group one loses one, so plus one. Group two loses two, so plus two. Group thirteen, like aluminium, loses three, so plus three.
 
-JONAH: And non-metals on the right gain electrons to reach the next noble gas. Group seventeen gains one, so minus one, like fluoride and chloride. Group sixteen gains two, so oxide is O two minus and sulfide is S two minus. Group fifteen gains three, so nitride is N three minus.
+LUCAS: And non-metals on the right gain electrons to reach the next noble gas. Group seventeen gains one, so minus one, like fluoride and chloride. Group sixteen gains two, so oxide is O two minus and sulfide is S two minus. Group fifteen gains three, so nitride is N three minus.
 
-MAYA: Notice the naming too. The metal keeps its name; the non-metal ion takes the ending "ide".
+SOFIA: Notice the naming too. The metal keeps its name; the non-metal ion takes the ending "ide".
 
-JONAH: What about transition metals? Iron doesn't have a neat group number rule.
+LUCAS: What about transition metals? Iron doesn't have a neat group number rule.
 
-MAYA: Right, transition metals can form ions with different charges. Iron forms iron two plus and iron three plus. Copper forms copper one plus and copper two plus. That's why we put a Roman numeral in the name. Iron three oxide, written iron, then Roman numeral three in brackets, oxide, tells you the iron ion is three plus.
+SOFIA: Right, transition metals can form ions with different charges. Iron forms iron two plus and iron three plus. Copper forms copper one plus and copper two plus. That's why we put a Roman numeral in the name. Iron three oxide, written iron, then Roman numeral three in brackets, oxide, tells you the iron ion is three plus.
 
-JONAH: Let's do a full worked example. Aluminium oxide. Talk me through it.
+LUCAS: Let's do a full worked example. Aluminium oxide. Talk me through it.
 
-MAYA: Step one: ions. Aluminium is in group thirteen, so A L three plus. Oxygen is group sixteen, so O two minus. Step two: balance the charges so the total is zero. Three plus and two minus. The lowest common multiple of three and two is six. So I need two aluminium ions, giving plus six, and three oxide ions, giving minus six.
+SOFIA: Step one: ions. Aluminium is in group thirteen, so A L three plus. Oxygen is group sixteen, so O two minus. Step two: balance the charges so the total is zero. Three plus and two minus. The lowest common multiple of three and two is six. So I need two aluminium ions, giving plus six, and three oxide ions, giving minus six.
 
-JONAH: So the formula is A L two O three.
+LUCAS: So the formula is A L two O three.
 
-MAYA: Exactly. And a quick shortcut people use is the "swap and drop": the number of the charge on one ion becomes the subscript on the other. Just make sure you simplify at the end. For magnesium oxide, swap and drop gives Mg two O two, which you simplify to Mg O.
+SOFIA: Exactly. And a quick shortcut people use is the "swap and drop": the number of the charge on one ion becomes the subscript on the other. Just make sure you simplify at the end. For magnesium oxide, swap and drop gives Mg two O two, which you simplify to Mg O.
 
-JONAH: Because an ionic formula is always the simplest ratio. There is no molecule of magnesium oxide.
+LUCAS: Because an ionic formula is always the simplest ratio. There is no molecule of magnesium oxide.
 
-MAYA: That's a big conceptual point. Ionic compounds form a giant three-dimensional lattice. In sodium chloride, every sodium ion is surrounded by six chloride ions, and every chloride ion by six sodium ions, repeating in every direction. The formula Na Cl just tells you the ratio is one to one. We call it a formula unit, not a molecule.
+SOFIA: That's a big conceptual point. Ionic compounds form a giant three-dimensional lattice. In sodium chloride, every sodium ion is surrounded by six chloride ions, and every chloride ion by six sodium ions, repeating in every direction. The formula Na Cl just tells you the ratio is one to one. We call it a formula unit, not a molecule.
 
-JONAH: Let me throw in a misconception I hear a lot. "Sodium gives its electron to chlorine, so sodium is only bonded to that one chlorine."
+LUCAS: Let me throw in a misconception I hear a lot. "Sodium gives its electron to chlorine, so sodium is only bonded to that one chlorine."
 
-MAYA: Very common, and wrong. Once the ions exist, the attraction acts in all directions. Each ion attracts all its oppositely charged neighbours. Ionic bonding is non-directional. That's exactly why you get a lattice rather than little pairs.
+SOFIA: Very common, and wrong. Once the ions exist, the attraction acts in all directions. Each ion attracts all its oppositely charged neighbours. Ionic bonding is non-directional. That's exactly why you get a lattice rather than little pairs.
 
-JONAH: Second misconception: "The ions want a full shell, so the reaction happens because noble gas configurations are stable."
+LUCAS: Second misconception: "The ions want a full shell, so the reaction happens because noble gas configurations are stable."
 
-MAYA: Partly true but incomplete. Actually forming Na plus from a sodium atom costs energy, and adding an electron to chlorine releases less than that. The overall process is favourable mainly because of the huge energy released when the gaseous ions come together to form the lattice. That's the lattice enthalpy story, which we'll unpack in a later track.
+SOFIA: Partly true but incomplete. Actually forming Na plus from a sodium atom costs energy, and adding an electron to chlorine releases less than that. The overall process is favourable mainly because of the huge energy released when the gaseous ions come together to form the lattice. That's the lattice enthalpy story, which we'll unpack in a later track.
 
-JONAH: Exam tip time.
+LUCAS: Exam tip time.
 
-MAYA: When a question says "describe ionic bonding", examiners want two ideas: one, electron transfer from metal to non-metal forming positive and negative ions; two, electrostatic attraction between oppositely charged ions in a lattice. Use the phrase "oppositely charged ions". And when writing ion formulas, the charge goes top right with the number before the sign: two plus, not plus two.
+SOFIA: When a question says "describe ionic bonding", examiners want two ideas: one, electron transfer from metal to non-metal forming positive and negative ions; two, electrostatic attraction between oppositely charged ions in a lattice. Use the phrase "oppositely charged ions". And when writing ion formulas, the charge goes top right with the number before the sign: two plus, not plus two.
 
-MAYA: Quick recap. Metals lose electrons, non-metals gain them. The charge comes from the group: plus one, plus two, plus three on the left, minus three, minus two, minus one on the right. Transition metals get Roman numerals. The ionic bond is the electrostatic attraction between oppositely charged ions, acting in all directions, building a giant lattice. And formulas are simplest ratios that make the total charge zero.
+SOFIA: Quick recap. Metals lose electrons, non-metals gain them. The charge comes from the group: plus one, plus two, plus three on the left, minus three, minus two, minus one on the right. Transition metals get Roman numerals. The ionic bond is the electrostatic attraction between oppositely charged ions, acting in all directions, building a giant lattice. And formulas are simplest ratios that make the total charge zero.
 
-JONAH: Next track, we tackle names and formulas, including those polyatomic ions everyone forgets. See you there.
+LUCAS: Next track, we tackle names and formulas, including those polyatomic ions everyone forgets. See you there.

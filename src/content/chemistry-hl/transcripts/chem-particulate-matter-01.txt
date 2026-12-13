@@ -1,71 +1,71 @@
-MAYA: Welcome to IBfy chemistry. I'm Maya.
+SOFIA: Welcome to IBfy chemistry. I'm Sofia.
 
-JONAH: And I'm Jonah. And this is the very first episode of Structure one, which means we're starting at the very bottom. What is stuff actually made of?
+LUCAS: And I'm Lucas. And this is the very first episode of Structure one, which means we're starting at the very bottom. What is stuff actually made of?
 
-MAYA: The answer chemistry gives is: particles. Everything you can touch, breathe or drink is made of tiny particles. Atoms, molecules or ions. And the whole of chemistry is basically explaining what we see in terms of what those particles are doing.
+SOFIA: The answer chemistry gives is: particles. Everything you can touch, breathe or drink is made of tiny particles. Atoms, molecules or ions. And the whole of chemistry is basically explaining what we see in terms of what those particles are doing.
 
-JONAH: That's the big idea of this unit. The particulate nature of matter. Matter is lumpy, not smooth, if you zoom in far enough.
+LUCAS: That's the big idea of this unit. The particulate nature of matter. Matter is lumpy, not smooth, if you zoom in far enough.
 
-MAYA: So let's zoom in on your kitchen cupboard, because I think it's the best way to meet the three kinds of stuff. Elements, compounds and mixtures.
+SOFIA: So let's zoom in on your kitchen cupboard, because I think it's the best way to meet the three kinds of stuff. Elements, compounds and mixtures.
 
-JONAH: Okay, I'm opening my cupboard. There's a roll of aluminium foil.
+LUCAS: Okay, I'm opening my cupboard. There's a roll of aluminium foil.
 
-MAYA: That's an element. An element is a substance made of only one kind of atom. Every atom in that foil has thirteen protons. That's what makes it aluminium. You can't break an element down into anything simpler by a chemical reaction.
+SOFIA: That's an element. An element is a substance made of only one kind of atom. Every atom in that foil has thirteen protons. That's what makes it aluminium. You can't break an element down into anything simpler by a chemical reaction.
 
-JONAH: Next to it, a bag of sugar.
+LUCAS: Next to it, a bag of sugar.
 
-MAYA: Sugar, sucrose, is a compound. A compound contains two or more different elements chemically combined in a fixed ratio. Sucrose is always C twelve H twenty-two O eleven. Twelve carbons, twenty-two hydrogens, eleven oxygens, bonded together in every single molecule.
+SOFIA: Sugar, sucrose, is a compound. A compound contains two or more different elements chemically combined in a fixed ratio. Sucrose is always C twelve H twenty-two O eleven. Twelve carbons, twenty-two hydrogens, eleven oxygens, bonded together in every single molecule.
 
-JONAH: And the fixed ratio part is crucial. You can't have sucrose with a bit more oxygen today. If the ratio changes, it's a different compound.
+LUCAS: And the fixed ratio part is crucial. You can't have sucrose with a bit more oxygen today. If the ratio changes, it's a different compound.
 
-MAYA: Exactly. And here's the other key feature. A compound has properties that are completely different from the elements it's made from. Table salt, sodium chloride, is made from sodium, a soft metal that explodes in water, and chlorine, a toxic green gas. Together they make something you sprinkle on chips.
+SOFIA: Exactly. And here's the other key feature. A compound has properties that are completely different from the elements it's made from. Table salt, sodium chloride, is made from sodium, a soft metal that explodes in water, and chlorine, a toxic green gas. Together they make something you sprinkle on chips.
 
-JONAH: Okay, last item. A bottle of salad dressing. Oil and vinegar, with some herbs floating in it.
+LUCAS: Okay, last item. A bottle of salad dressing. Oil and vinegar, with some herbs floating in it.
 
-MAYA: That's a mixture. A mixture contains two or more substances that are not chemically combined. The components keep their own properties, and the composition can vary. You could make your dressing with more vinegar or less.
+SOFIA: That's a mixture. A mixture contains two or more substances that are not chemically combined. The components keep their own properties, and the composition can vary. You could make your dressing with more vinegar or less.
 
-JONAH: And mixtures come in two flavours, don't they? Homogeneous and heterogeneous.
+LUCAS: And mixtures come in two flavours, don't they? Homogeneous and heterogeneous.
 
-MAYA: Right. A homogeneous mixture has a uniform composition throughout. Every sample is the same, and you can't see separate parts. Salt dissolved in water is a good example. So is air, or an alloy like brass.
+SOFIA: Right. A homogeneous mixture has a uniform composition throughout. Every sample is the same, and you can't see separate parts. Salt dissolved in water is a good example. So is air, or an alloy like brass.
 
-JONAH: And heterogeneous means you can see different parts or phases. Like my salad dressing, where the oil sits on top of the vinegar. Or sand in water.
+LUCAS: And heterogeneous means you can see different parts or phases. Like my salad dressing, where the oil sits on top of the vinegar. Or sand in water.
 
-MAYA: Let's do a worked example, the kind of thing you'd see in Paper 1. Classify these four: oxygen gas, carbon dioxide, air, and sea water.
+SOFIA: Let's do a worked example, the kind of thing you'd see in Paper 1. Classify these four: oxygen gas, carbon dioxide, air, and sea water.
 
-JONAH: Oxygen gas, O two. Only one kind of atom, oxygen, even though the atoms are paired up into molecules. So it's an element.
+LUCAS: Oxygen gas, O two. Only one kind of atom, oxygen, even though the atoms are paired up into molecules. So it's an element.
 
-MAYA: Good, and that's a common trap. Molecules don't automatically mean compound. O two is a molecule of an element.
+SOFIA: Good, and that's a common trap. Molecules don't automatically mean compound. O two is a molecule of an element.
 
-JONAH: Carbon dioxide, C O two. Two different elements, chemically bonded, fixed one to two ratio. Compound.
+LUCAS: Carbon dioxide, C O two. Two different elements, chemically bonded, fixed one to two ratio. Compound.
 
-MAYA: Air?
+SOFIA: Air?
 
-JONAH: Mixture. Mostly nitrogen and oxygen, plus argon, carbon dioxide, water vapour, and the proportions vary a bit, for example humidity changes. And it's homogeneous, because the gases are mixed at the particle level.
+LUCAS: Mixture. Mostly nitrogen and oxygen, plus argon, carbon dioxide, water vapour, and the proportions vary a bit, for example humidity changes. And it's homogeneous, because the gases are mixed at the particle level.
 
-MAYA: And sea water?
+SOFIA: And sea water?
 
-JONAH: Also a mixture. Water with dissolved salts. If it's clear, it's homogeneous. If you scoop some up with sand in it, heterogeneous.
+LUCAS: Also a mixture. Water with dissolved salts. If it's clear, it's homogeneous. If you scoop some up with sand in it, heterogeneous.
 
-MAYA: Lovely. Now, how would you actually prove something is a mixture rather than a compound? The classic demonstration is iron and sulfur.
+SOFIA: Lovely. Now, how would you actually prove something is a mixture rather than a compound? The classic demonstration is iron and sulfur.
 
-JONAH: Oh, I love this one. If you stir iron filings and yellow sulfur powder together, you can still pull the iron out with a magnet. It's a mixture. The iron still behaves like iron.
+LUCAS: Oh, I love this one. If you stir iron filings and yellow sulfur powder together, you can still pull the iron out with a magnet. It's a mixture. The iron still behaves like iron.
 
-MAYA: But heat that mixture, and it glows and reacts to form iron two sulfide, F e S. A grey-black solid. Now the magnet does nothing. The iron atoms are chemically bonded to sulfur. New substance, new properties, fixed ratio.
+SOFIA: But heat that mixture, and it glows and reacts to form iron two sulfide, F e S. A grey-black solid. Now the magnet does nothing. The iron atoms are chemically bonded to sulfur. New substance, new properties, fixed ratio.
 
-JONAH: So the tests are: can you separate it by physical means? Does it keep the properties of its components? Is the ratio fixed or variable?
+LUCAS: So the tests are: can you separate it by physical means? Does it keep the properties of its components? Is the ratio fixed or variable?
 
-MAYA: Let's do misconceptions. Number one, thinking "pure" means "natural" or "healthy". In chemistry, pure means a single substance. Pure orange juice is, chemically, a very impure mixture.
+SOFIA: Let's do misconceptions. Number one, thinking "pure" means "natural" or "healthy". In chemistry, pure means a single substance. Pure orange juice is, chemically, a very impure mixture.
 
-JONAH: Number two, thinking that dissolving is a chemical reaction. When salt dissolves in water, the ions separate and get surrounded by water molecules, but no new substance forms. Evaporate the water, and you get your salt back. That's a physical change.
+LUCAS: Number two, thinking that dissolving is a chemical reaction. When salt dissolves in water, the ions separate and get surrounded by water molecules, but no new substance forms. Evaporate the water, and you get your salt back. That's a physical change.
 
-MAYA: Number three, thinking alloys are compounds. Brass looks uniform, but the ratio of copper to zinc can vary. It's a homogeneous mixture.
+SOFIA: Number three, thinking alloys are compounds. Brass looks uniform, but the ratio of copper to zinc can vary. It's a homogeneous mixture.
 
-JONAH: Exam tip. When you're asked to "distinguish" between two things, you need to state a difference for both, in a parallel way. Don't just describe a compound. Say "a compound has a fixed composition, whereas a mixture has a variable composition".
+LUCAS: Exam tip. When you're asked to "distinguish" between two things, you need to state a difference for both, in a parallel way. Don't just describe a compound. Say "a compound has a fixed composition, whereas a mixture has a variable composition".
 
-MAYA: That word "whereas" is your best friend in distinguish questions.
+SOFIA: That word "whereas" is your best friend in distinguish questions.
 
-JONAH: Quick recap. All matter is made of particles. An element contains one kind of atom. A compound contains different elements chemically combined in a fixed ratio, with new properties. A mixture contains substances that are not chemically combined, can be separated physically and has variable composition. Mixtures can be homogeneous or heterogeneous.
+LUCAS: Quick recap. All matter is made of particles. An element contains one kind of atom. A compound contains different elements chemically combined in a fixed ratio, with new properties. A mixture contains substances that are not chemically combined, can be separated physically and has variable composition. Mixtures can be homogeneous or heterogeneous.
 
-MAYA: Next time, we use those differences in properties to pull mixtures apart. Filtration, distillation, chromatography and more.
+SOFIA: Next time, we use those differences in properties to pull mixtures apart. Filtration, distillation, chromatography and more.
 
-JONAH: See you then.
+LUCAS: See you then.

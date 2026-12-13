@@ -1,57 +1,57 @@
-MAYA: Welcome to IBfy. Today we're starting Theme D, fields, with the force that shapes the whole universe. Gravity.
+SOFIA: Welcome to IBfy. Today we're starting Theme D, fields, with the force that shapes the whole universe. Gravity.
 
-JONAH: And the big idea that Isaac Newton had, which was genuinely revolutionary at the time, is that the force pulling an apple to the ground is the same force that keeps the Moon in orbit.
+LUCAS: And the big idea that Isaac Newton had, which was genuinely revolutionary at the time, is that the force pulling an apple to the ground is the same force that keeps the Moon in orbit.
 
-MAYA: Before Newton, people thought the heavens and the Earth followed completely different rules. Newton said no. One law, everywhere. That's why it's called the universal law of gravitation.
+SOFIA: Before Newton, people thought the heavens and the Earth followed completely different rules. Newton said no. One law, everywhere. That's why it's called the universal law of gravitation.
 
-JONAH: Here's the law in words. Every point mass attracts every other point mass with a force that is directly proportional to the product of their masses, and inversely proportional to the square of the distance between them.
+LUCAS: Here's the law in words. Every point mass attracts every other point mass with a force that is directly proportional to the product of their masses, and inversely proportional to the square of the distance between them.
 
-MAYA: In symbols, F equals G M m over r squared. Capital M and little m are the two masses. r is the distance between their centres. And G is the universal gravitational constant.
+SOFIA: In symbols, F equals G M m over r squared. Capital M and little m are the two masses. r is the distance between their centres. And G is the universal gravitational constant.
 
-JONAH: G is tiny. Six point six seven times ten to the minus eleven newton metres squared per kilogram squared. That tiny number is why gravity feels so weak between everyday objects.
+LUCAS: G is tiny. Six point six seven times ten to the minus eleven newton metres squared per kilogram squared. That tiny number is why gravity feels so weak between everyday objects.
 
-MAYA: Let's test that. You and a friend, say seventy kilograms each, sitting one metre apart. What's the gravitational force between you?
+SOFIA: Let's test that. You and a friend, say seventy kilograms each, sitting one metre apart. What's the gravitational force between you?
 
-JONAH: Six point six seven times ten to the minus eleven, times seventy, times seventy, over one squared. Seventy times seventy is four thousand nine hundred. Times six point six seven times ten to the minus eleven gives about three point three times ten to the minus seven newtons.
+LUCAS: Six point six seven times ten to the minus eleven, times seventy, times seventy, over one squared. Seventy times seventy is four thousand nine hundred. Times six point six seven times ten to the minus eleven gives about three point three times ten to the minus seven newtons.
 
-MAYA: A third of a millionth of a newton. That's about the weight of a grain of dust. You'd never notice it.
+SOFIA: A third of a millionth of a newton. That's about the weight of a grain of dust. You'd never notice it.
 
-JONAH: But make one of the masses a planet, six times ten to the twenty four kilograms, and suddenly the force is hundreds of newtons. Gravity is weak, but planets are enormous.
+LUCAS: But make one of the masses a planet, six times ten to the twenty four kilograms, and suddenly the force is hundreds of newtons. Gravity is weak, but planets are enormous.
 
-MAYA: Now let's understand the shape of the law. The product of the masses part is intuitive. Double either mass, double the force.
+SOFIA: Now let's understand the shape of the law. The product of the masses part is intuitive. Double either mass, double the force.
 
-JONAH: The inverse square part is more interesting. Double the distance, the force drops to a quarter. Triple the distance, a ninth. Ten times the distance, a hundredth.
+LUCAS: The inverse square part is more interesting. Double the distance, the force drops to a quarter. Triple the distance, a ninth. Ten times the distance, a hundredth.
 
-MAYA: Here's a lovely picture for why it's inverse square. Imagine the gravitational influence spreading out from a mass like paint sprayed evenly in all directions. At distance r, the paint is spread over the surface of a sphere, with area four pi r squared. Double the distance, and the sphere has four times the area, so the paint is four times thinner.
+SOFIA: Here's a lovely picture for why it's inverse square. Imagine the gravitational influence spreading out from a mass like paint sprayed evenly in all directions. At distance r, the paint is spread over the surface of a sphere, with area four pi r squared. Double the distance, and the sphere has four times the area, so the paint is four times thinner.
 
-JONAH: It's the same reason a light bulb looks four times dimmer when you're twice as far away. Anything that spreads out evenly from a point in three dimensions follows an inverse square law.
+LUCAS: It's the same reason a light bulb looks four times dimmer when you're twice as far away. Anything that spreads out evenly from a point in three dimensions follows an inverse square law.
 
-MAYA: Now, a really important detail about r. It's measured centre to centre. Newton showed that a uniform sphere attracts things outside it as if all its mass were concentrated at its centre.
+SOFIA: Now, a really important detail about r. It's measured centre to centre. Newton showed that a uniform sphere attracts things outside it as if all its mass were concentrated at its centre.
 
-JONAH: So for a satellite four hundred kilometres above the Earth, r is not four hundred kilometres. It's the Earth's radius, about six thousand three hundred and seventy one kilometres, plus four hundred. About six thousand seven hundred and seventy one kilometres.
+LUCAS: So for a satellite four hundred kilometres above the Earth, r is not four hundred kilometres. It's the Earth's radius, about six thousand three hundred and seventy one kilometres, plus four hundred. About six thousand seven hundred and seventy one kilometres.
 
-MAYA: Getting that wrong is the single most common mistake in this topic.
+SOFIA: Getting that wrong is the single most common mistake in this topic.
 
-JONAH: Let's do a worked example. What's the gravitational force on a one thousand kilogram satellite at an altitude of four hundred kilometres? Earth's mass is five point nine seven times ten to the twenty four kilograms.
+LUCAS: Let's do a worked example. What's the gravitational force on a one thousand kilogram satellite at an altitude of four hundred kilometres? Earth's mass is five point nine seven times ten to the twenty four kilograms.
 
-MAYA: r is six point three seven one times ten to the six plus zero point four times ten to the six, which is six point seven seven one times ten to the six metres.
+SOFIA: r is six point three seven one times ten to the six plus zero point four times ten to the six, which is six point seven seven one times ten to the six metres.
 
-JONAH: F equals G M m over r squared. Top line: six point six seven times ten to the minus eleven, times five point nine seven times ten to the twenty four, times one thousand. That's about three point nine eight times ten to the seventeen.
+LUCAS: F equals G M m over r squared. Top line: six point six seven times ten to the minus eleven, times five point nine seven times ten to the twenty four, times one thousand. That's about three point nine eight times ten to the seventeen.
 
-MAYA: Bottom line: six point seven seven one times ten to the six, squared, is about four point five eight times ten to the thirteen.
+SOFIA: Bottom line: six point seven seven one times ten to the six, squared, is about four point five eight times ten to the thirteen.
 
-JONAH: Divide, and you get roughly eight thousand seven hundred newtons.
+LUCAS: Divide, and you get roughly eight thousand seven hundred newtons.
 
-MAYA: Compare that with the weight on the ground, which would be about nine thousand eight hundred newtons. So at the height of the space station, gravity is still nearly ninety percent as strong as on the surface.
+SOFIA: Compare that with the weight on the ground, which would be about nine thousand eight hundred newtons. So at the height of the space station, gravity is still nearly ninety percent as strong as on the surface.
 
-JONAH: Which kills a big misconception. Astronauts aren't weightless because there's no gravity up there. There's loads of gravity. They feel weightless because they're in free fall, continuously falling around the Earth. That's for the orbits episode.
+LUCAS: Which kills a big misconception. Astronauts aren't weightless because there's no gravity up there. There's loads of gravity. They feel weightless because they're in free fall, continuously falling around the Earth. That's for the orbits episode.
 
-MAYA: Another key idea. Newton's third law applies. The Earth pulls the satellite with eight thousand seven hundred newtons, and the satellite pulls the Earth with exactly the same force. The Earth just doesn't noticeably accelerate, because it's so massive.
+SOFIA: Another key idea. Newton's third law applies. The Earth pulls the satellite with eight thousand seven hundred newtons, and the satellite pulls the Earth with exactly the same force. The Earth just doesn't noticeably accelerate, because it's so massive.
 
-JONAH: Misconceptions. One: using the altitude instead of the distance from the centre. Two: thinking the heavier object exerts a bigger force. Third law, equal forces. Three: forgetting to square r. Four: thinking there's no gravity in space.
+LUCAS: Misconceptions. One: using the altitude instead of the distance from the centre. Two: thinking the heavier object exerts a bigger force. Third law, equal forces. Three: forgetting to square r. Four: thinking there's no gravity in space.
 
-MAYA: Exam tip. In ratio questions, don't plug in numbers. If they say the distance is halved and one mass is tripled, just think: three times, and two squared, four times. Twelve times the force. It's quicker and avoids calculator slips.
+SOFIA: Exam tip. In ratio questions, don't plug in numbers. If they say the distance is halved and one mass is tripled, just think: three times, and two squared, four times. Twelve times the force. It's quicker and avoids calculator slips.
 
-JONAH: Recap. F equals G M m over r squared. Proportional to both masses, inverse square with distance, r centre to centre. G is tiny, so gravity is only noticeable when at least one mass is huge. And the forces on the two masses are always equal and opposite.
+LUCAS: Recap. F equals G M m over r squared. Proportional to both masses, inverse square with distance, r centre to centre. G is tiny, so gravity is only noticeable when at least one mass is huge. And the forces on the two masses are always equal and opposite.
 
-MAYA: Next time, we turn this force into a field, with g equals G M over r squared.
+SOFIA: Next time, we turn this force into a field, with g equals G M over r squared.

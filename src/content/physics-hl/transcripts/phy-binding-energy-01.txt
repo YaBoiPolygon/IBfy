@@ -1,61 +1,61 @@
-JONAH: Welcome to IBfy. Today, a mystery. Missing mass.
+LUCAS: Welcome to IBfy. Today, a mystery. Missing mass.
 
-MAYA: Here's the puzzle. Take a helium-4 nucleus. Two protons and two neutrons. Now, look up the mass of a proton and the mass of a neutron, add up two of each, and compare with the measured mass of the helium nucleus.
+SOFIA: Here's the puzzle. Take a helium-4 nucleus. Two protons and two neutrons. Now, look up the mass of a proton and the mass of a neutron, add up two of each, and compare with the measured mass of the helium nucleus.
 
-JONAH: They don't match. The helium nucleus is lighter than the four particles it's made from. About zero point seven five percent lighter.
+LUCAS: They don't match. The helium nucleus is lighter than the four particles it's made from. About zero point seven five percent lighter.
 
-MAYA: Which seems impossible at first. Like weighing four bricks separately, then cementing them together and finding the wall weighs less.
+SOFIA: Which seems impossible at first. Like weighing four bricks separately, then cementing them together and finding the wall weighs less.
 
-JONAH: That difference has a name. The mass defect. The difference between the total mass of the separate nucleons and the mass of the nucleus.
+LUCAS: That difference has a name. The mass defect. The difference between the total mass of the separate nucleons and the mass of the nucleus.
 
-MAYA: And the explanation is Einstein's famous equation. E equals m c squared. Mass and energy are equivalent. Mass is a form of energy.
+SOFIA: And the explanation is Einstein's famous equation. E equals m c squared. Mass and energy are equivalent. Mass is a form of energy.
 
-JONAH: When protons and neutrons come together to form a nucleus, the strong nuclear force pulls them in, and energy is released. Just like when a ball falls into a hole, it gives out energy as it drops in.
+LUCAS: When protons and neutrons come together to form a nucleus, the strong nuclear force pulls them in, and energy is released. Just like when a ball falls into a hole, it gives out energy as it drops in.
 
-MAYA: That released energy carries away mass. So the bound nucleus has less energy, and therefore less mass, than the separate parts. The "missing" mass left as energy.
+SOFIA: That released energy carries away mass. So the bound nucleus has less energy, and therefore less mass, than the separate parts. The "missing" mass left as energy.
 
-JONAH: And if you want to pull the nucleus apart again, you have to put that energy back in. That energy is called the binding energy. The energy needed to completely separate a nucleus into its individual protons and neutrons.
+LUCAS: And if you want to pull the nucleus apart again, you have to put that energy back in. That energy is called the binding energy. The energy needed to completely separate a nucleus into its individual protons and neutrons.
 
-MAYA: And binding energy equals mass defect times c squared.
+SOFIA: And binding energy equals mass defect times c squared.
 
-JONAH: One quick point on language. A bigger binding energy means a more tightly bound nucleus. It does not mean the nucleus contains more energy. It's actually the opposite. A tightly bound nucleus has lost more energy, and it's harder to pull apart.
+LUCAS: One quick point on language. A bigger binding energy means a more tightly bound nucleus. It does not mean the nucleus contains more energy. It's actually the opposite. A tightly bound nucleus has lost more energy, and it's harder to pull apart.
 
-MAYA: Let's do a worked example, with helium-4. We need some data. Mass of a proton, one point zero zero seven two seven six atomic mass units. Mass of a neutron, one point zero zero eight six six five u. Mass of a helium-4 nucleus, four point zero zero one five zero six u.
+SOFIA: Let's do a worked example, with helium-4. We need some data. Mass of a proton, one point zero zero seven two seven six atomic mass units. Mass of a neutron, one point zero zero eight six six five u. Mass of a helium-4 nucleus, four point zero zero one five zero six u.
 
-JONAH: And the atomic mass unit, u, is one twelfth of the mass of a carbon-12 atom. About one point six six times ten to the minus twenty seven kilograms.
+LUCAS: And the atomic mass unit, u, is one twelfth of the mass of a carbon-12 atom. About one point six six times ten to the minus twenty seven kilograms.
 
-MAYA: Step one. Add up the parts. Two protons: two point zero one four five five two. Two neutrons: two point zero one seven three three. Total: four point zero three one eight eight two u.
+SOFIA: Step one. Add up the parts. Two protons: two point zero one four five five two. Two neutrons: two point zero one seven three three. Total: four point zero three one eight eight two u.
 
-JONAH: Step two. Mass defect. Four point zero three one eight eight two minus four point zero zero one five zero six. That's zero point zero three zero three seven six u.
+LUCAS: Step two. Mass defect. Four point zero three one eight eight two minus four point zero zero one five zero six. That's zero point zero three zero three seven six u.
 
-MAYA: Step three. Convert to energy. Here's the really useful shortcut from the data booklet. One u is equivalent to nine hundred and thirty one point five mega electronvolts. So we just multiply.
+SOFIA: Step three. Convert to energy. Here's the really useful shortcut from the data booklet. One u is equivalent to nine hundred and thirty one point five mega electronvolts. So we just multiply.
 
-JONAH: Zero point zero three zero three seven six times nine thirty one point five. That's about twenty eight point three MeV. That's the binding energy of helium-4.
+LUCAS: Zero point zero three zero three seven six times nine thirty one point five. That's about twenty eight point three MeV. That's the binding energy of helium-4.
 
-MAYA: And per nucleon, divide by four. About seven point zero seven MeV per nucleon.
+SOFIA: And per nucleon, divide by four. About seven point zero seven MeV per nucleon.
 
-JONAH: How big is that? A chemical bond is a few electronvolts. This is millions of electronvolts. Nuclear binding is about a million times stronger than chemical bonding, which is why nuclear fuels are so incredibly energy-dense.
+LUCAS: How big is that? A chemical bond is a few electronvolts. This is millions of electronvolts. Nuclear binding is about a million times stronger than chemical bonding, which is why nuclear fuels are so incredibly energy-dense.
 
-MAYA: Now, you can also do it in joules. Convert the mass defect to kilograms, then multiply by c squared. Zero point zero three zero three seven six times one point six six times ten to the minus twenty seven gives about five point zero four times ten to the minus twenty nine kilograms.
+SOFIA: Now, you can also do it in joules. Convert the mass defect to kilograms, then multiply by c squared. Zero point zero three zero three seven six times one point six six times ten to the minus twenty seven gives about five point zero four times ten to the minus twenty nine kilograms.
 
-JONAH: Times nine times ten to the sixteen, which is c squared. About four point five times ten to the minus twelve joules. And if you divide by one point six times ten to the minus thirteen, the number of joules in one MeV, you get back to about twenty eight MeV. Same answer.
+LUCAS: Times nine times ten to the sixteen, which is c squared. About four point five times ten to the minus twelve joules. And if you divide by one point six times ten to the minus thirteen, the number of joules in one MeV, you get back to about twenty eight MeV. Same answer.
 
-MAYA: That MeV shortcut is so much quicker though. Use nine three one point five whenever the masses are in u.
+SOFIA: That MeV shortcut is so much quicker though. Use nine three one point five whenever the masses are in u.
 
-JONAH: Now, the most important idea for the next episode. The binding energy per nucleon is a measure of stability. The higher it is, the more tightly each nucleon is held, and the more stable the nucleus.
+LUCAS: Now, the most important idea for the next episode. The binding energy per nucleon is a measure of stability. The higher it is, the more tightly each nucleon is held, and the more stable the nucleus.
 
-MAYA: It rises steeply for light nuclei, peaks around iron-56 at about eight point eight MeV per nucleon, and then slowly falls for heavier nuclei.
+SOFIA: It rises steeply for light nuclei, peaks around iron-56 at about eight point eight MeV per nucleon, and then slowly falls for heavier nuclei.
 
-JONAH: And that one curve explains why both fusion of light nuclei and fission of heavy nuclei release energy. Both move nuclei up the curve, towards iron.
+LUCAS: And that one curve explains why both fusion of light nuclei and fission of heavy nuclei release energy. Both move nuclei up the curve, towards iron.
 
-MAYA: Misconceptions. One: saying the nucleus weighs more than its parts. It weighs less. Two: saying binding energy is energy stored in the nucleus. It's the energy you'd need to supply to break it up.
+SOFIA: Misconceptions. One: saying the nucleus weighs more than its parts. It weighs less. Two: saying binding energy is energy stored in the nucleus. It's the energy you'd need to supply to break it up.
 
-JONAH: Three: mixing atomic and nuclear masses. Atomic masses include the electrons. If a question gives atomic masses, you need to account for that. A common approach is to use the mass of a hydrogen atom instead of a proton, so the electrons cancel.
+LUCAS: Three: mixing atomic and nuclear masses. Atomic masses include the electrons. If a question gives atomic masses, you need to account for that. A common approach is to use the mass of a hydrogen atom instead of a proton, so the electrons cancel.
 
-MAYA: Four: forgetting to multiply by the number of protons and neutrons. Helium has two of each. Uranium-235 has ninety two protons and one hundred and forty three neutrons.
+SOFIA: Four: forgetting to multiply by the number of protons and neutrons. Helium has two of each. Uranium-235 has ninety two protons and one hundred and forty three neutrons.
 
-JONAH: Exam tip. Lay out binding energy calculations in four lines. Mass of parts. Mass defect. Binding energy in MeV, using nine three one point five. Binding energy per nucleon. Each line usually carries a mark.
+LUCAS: Exam tip. Lay out binding energy calculations in four lines. Mass of parts. Mass defect. Binding energy in MeV, using nine three one point five. Binding energy per nucleon. Each line usually carries a mark.
 
-MAYA: Recap. A nucleus has less mass than its separate nucleons. The difference is the mass defect. Binding energy equals mass defect times c squared, and one u is nine three one point five MeV. Higher binding energy per nucleon means a more stable nucleus.
+SOFIA: Recap. A nucleus has less mass than its separate nucleons. The difference is the mass defect. Binding energy equals mass defect times c squared, and one u is nine three one point five MeV. Higher binding energy per nucleon means a more stable nucleus.
 
-JONAH: Next episode, the binding energy per nucleon curve in detail.
+LUCAS: Next episode, the binding energy per nucleon curve in detail.

@@ -1,67 +1,67 @@
-JONAH: Welcome to IBfy. Maya, I want to start with a mystery. If I leave a hot coffee on my desk, it cools down to room temperature. Every single time.
+LUCAS: Welcome to IBfy. Sofia, I want to start with a mystery. If I leave a hot coffee on my desk, it cools down to room temperature. Every single time.
 
-MAYA: Sounds about right.
+SOFIA: Sounds about right.
 
-JONAH: But I have never once seen a cold coffee spontaneously heat itself up by pulling energy out of the room. And yet, as far as I can tell, that wouldn't break the first law. Energy would still be conserved.
+LUCAS: But I have never once seen a cold coffee spontaneously heat itself up by pulling energy out of the room. And yet, as far as I can tell, that wouldn't break the first law. Energy would still be conserved.
 
-MAYA: That's exactly the right mystery, and it's the doorway into the second law of thermodynamics. The first law tells you energy is conserved. It says nothing about which direction things go. The second law is the law of direction.
+SOFIA: That's exactly the right mystery, and it's the doorway into the second law of thermodynamics. The first law tells you energy is conserved. It says nothing about which direction things go. The second law is the law of direction.
 
-JONAH: So the first law is the accountant, and the second law is... the traffic cop?
+LUCAS: So the first law is the accountant, and the second law is... the traffic cop?
 
-MAYA: I love that. The second law has a few equivalent statements, and IB wants you to know two of them. The first is the Clausius statement: thermal energy cannot spontaneously flow from a colder body to a hotter body.
+SOFIA: I love that. The second law has a few equivalent statements, and IB wants you to know two of them. The first is the Clausius statement: thermal energy cannot spontaneously flow from a colder body to a hotter body.
 
-JONAH: Spontaneously being the key word, because my fridge does move heat from cold to hot.
+LUCAS: Spontaneously being the key word, because my fridge does move heat from cold to hot.
 
-MAYA: Right, but your fridge needs a power cable. It requires work to be done. Without that work, the flow only ever goes from hot to cold. The second is the Kelvin Planck statement: no engine working in a cycle can take thermal energy from a hot reservoir and convert it entirely into work.
+SOFIA: Right, but your fridge needs a power cable. It requires work to be done. Without that work, the flow only ever goes from hot to cold. The second is the Kelvin Planck statement: no engine working in a cycle can take thermal energy from a hot reservoir and convert it entirely into work.
 
-JONAH: So you always have to throw some energy away.
+LUCAS: So you always have to throw some energy away.
 
-MAYA: Always. Every car engine, power station and jet turbine has to dump some energy into a colder reservoir, usually the surroundings. That's not bad engineering; it's a law of nature.
+SOFIA: Always. Every car engine, power station and jet turbine has to dump some energy into a colder reservoir, usually the surroundings. That's not bad engineering; it's a law of nature.
 
-JONAH: Why though? What's the deeper reason?
+LUCAS: Why though? What's the deeper reason?
 
-MAYA: That's where entropy comes in. Here's my favourite analogy. Take a brand-new deck of cards, perfectly in order: ace to king, suit by suit. Now shuffle it once. What's the chance it ends up in perfect order again?
+SOFIA: That's where entropy comes in. Here's my favourite analogy. Take a brand-new deck of cards, perfectly in order: ace to king, suit by suit. Now shuffle it once. What's the chance it ends up in perfect order again?
 
-JONAH: Basically zero.
+LUCAS: Basically zero.
 
-MAYA: Basically zero. And why? Not because some force forbids it, but because there's exactly one perfectly ordered arrangement and an astronomically huge number of jumbled ones. Shuffling is overwhelmingly likely to produce one of the jumbled ones.
+SOFIA: Basically zero. And why? Not because some force forbids it, but because there's exactly one perfectly ordered arrangement and an astronomically huge number of jumbled ones. Shuffling is overwhelmingly likely to produce one of the jumbled ones.
 
-JONAH: So disorder wins just by numbers.
+LUCAS: So disorder wins just by numbers.
 
-MAYA: Exactly. Physicists call each specific arrangement of particles and energies a microstate. Entropy, S, measures how many microstates are consistent with what you see. The formula is S equals k B times the natural log of omega, where omega is the number of microstates.
+SOFIA: Exactly. Physicists call each specific arrangement of particles and energies a microstate. Entropy, S, measures how many microstates are consistent with what you see. The formula is S equals k B times the natural log of omega, where omega is the number of microstates.
 
-JONAH: And with molecules, instead of fifty-two cards, we have something like ten to the twenty-three particles.
+LUCAS: And with molecules, instead of fifty-two cards, we have something like ten to the twenty-three particles.
 
-MAYA: Which makes the odds unimaginably lopsided. When the coffee cools, energy spreads out from the coffee into the room, and the number of ways to share that energy among all the molecules goes up enormously. The reverse isn't impossible in principle; it's just so improbable that you'd wait far longer than the age of the universe to see it.
+SOFIA: Which makes the odds unimaginably lopsided. When the coffee cools, energy spreads out from the coffee into the room, and the number of ways to share that energy among all the molecules goes up enormously. The reverse isn't impossible in principle; it's just so improbable that you'd wait far longer than the age of the universe to see it.
 
-JONAH: That's actually a bit mind-blowing. So the second law is really a statement about probability.
+LUCAS: That's actually a bit mind-blowing. So the second law is really a statement about probability.
 
-MAYA: Yes. And the formal version is: the total entropy of an isolated system never decreases. In any real, irreversible process, it increases.
+SOFIA: Yes. And the formal version is: the total entropy of an isolated system never decreases. In any real, irreversible process, it increases.
 
-JONAH: Is there a way to calculate entropy changes without counting microstates?
+LUCAS: Is there a way to calculate entropy changes without counting microstates?
 
-MAYA: There is, and this is the one you'll use most. When thermal energy delta Q is transferred to something at temperature T in kelvin, its entropy changes by delta S equals delta Q over T.
+SOFIA: There is, and this is the one you'll use most. When thermal energy delta Q is transferred to something at temperature T in kelvin, its entropy changes by delta S equals delta Q over T.
 
-JONAH: Let me try the coffee. Say a thousand joules flows out of coffee at three hundred and fifty kelvin into a room at three hundred kelvin.
+LUCAS: Let me try the coffee. Say a thousand joules flows out of coffee at three hundred and fifty kelvin into a room at three hundred kelvin.
 
-MAYA: Go for it.
+SOFIA: Go for it.
 
-JONAH: The coffee loses a thousand joules at three fifty, so its entropy change is minus a thousand over three fifty, about minus two point eight six joules per kelvin. The room gains a thousand at three hundred, so plus a thousand over three hundred, about plus three point three three.
+LUCAS: The coffee loses a thousand joules at three fifty, so its entropy change is minus a thousand over three fifty, about minus two point eight six joules per kelvin. The room gains a thousand at three hundred, so plus a thousand over three hundred, about plus three point three three.
 
-MAYA: And the total?
+SOFIA: And the total?
 
-JONAH: Plus zero point four seven joules per kelvin. It's positive!
+LUCAS: Plus zero point four seven joules per kelvin. It's positive!
 
-MAYA: And it always will be for heat flowing from hot to cold, because the same energy divided by a smaller temperature gives a bigger number. Now run it backwards, heat flowing from the cold room into the hot coffee, and the total comes out negative. That's forbidden for an isolated system. So the Clausius statement falls straight out of entropy.
+SOFIA: And it always will be for heat flowing from hot to cold, because the same energy divided by a smaller temperature gives a bigger number. Now run it backwards, heat flowing from the cold room into the hot coffee, and the total comes out negative. That's forbidden for an isolated system. So the Clausius statement falls straight out of entropy.
 
-JONAH: That's really elegant.
+LUCAS: That's really elegant.
 
-MAYA: One misconception to watch: students write "entropy always increases". Not quite. The entropy of one part of a system can decrease, like the coffee's did, or water freezing in a freezer. It's the total entropy of an isolated system that can't decrease.
+SOFIA: One misconception to watch: students write "entropy always increases". Not quite. The entropy of one part of a system can decrease, like the coffee's did, or water freezing in a freezer. It's the total entropy of an isolated system that can't decrease.
 
-JONAH: And exam tip?
+LUCAS: And exam tip?
 
-MAYA: Two. First, temperature must be in kelvin in delta S equals delta Q over T, and in the Carnot efficiency formula. Second, when asked to explain why a process is irreversible, link it to entropy: the total entropy of the isolated system increases, so the reverse process would require a decrease, which the second law forbids.
+SOFIA: Two. First, temperature must be in kelvin in delta S equals delta Q over T, and in the Carnot efficiency formula. Second, when asked to explain why a process is irreversible, link it to entropy: the total entropy of the isolated system increases, so the reverse process would require a decrease, which the second law forbids.
 
-JONAH: Recap time. The second law gives processes a direction. Clausius: heat doesn't flow cold to hot on its own. Kelvin Planck: no cyclic engine converts heat entirely into work. Entropy counts microstates, S equals k B ln omega, and delta S equals delta Q over T. The total entropy of an isolated system never decreases.
+LUCAS: Recap time. The second law gives processes a direction. Clausius: heat doesn't flow cold to hot on its own. Kelvin Planck: no cyclic engine converts heat entirely into work. Entropy counts microstates, S equals k B ln omega, and delta S equals delta Q over T. The total entropy of an isolated system never decreases.
 
-MAYA: Perfect. Next episode, we get properly into counting microstates. See you then.
+SOFIA: Perfect. Next episode, we get properly into counting microstates. See you then.

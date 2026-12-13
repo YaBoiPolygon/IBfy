@@ -1,67 +1,67 @@
-MAYA: Welcome to IBfy. I'm Maya.
+SOFIA: Welcome to IBfy. I'm Sofia.
 
-JONAH: I'm Jonah. Today: implicit differentiation. For curves where y refuses to stand alone.
+LUCAS: I'm Lucas. Today: implicit differentiation. For curves where y refuses to stand alone.
 
-MAYA: So far, every curve we've differentiated was written as y equals something in x. That's called explicit. But lots of curves aren't like that.
+SOFIA: So far, every curve we've differentiated was written as y equals something in x. That's called explicit. But lots of curves aren't like that.
 
-JONAH: The simplest example: a circle. x squared plus y squared equals twenty five. That's a circle of radius five centred at the origin.
+LUCAS: The simplest example: a circle. x squared plus y squared equals twenty five. That's a circle of radius five centred at the origin.
 
-MAYA: You could try to make y the subject. y equals plus or minus the square root of twenty five minus x squared. But now you've got two functions, a top half and a bottom half, and square roots to differentiate. Messy.
+SOFIA: You could try to make y the subject. y equals plus or minus the square root of twenty five minus x squared. But now you've got two functions, a top half and a bottom half, and square roots to differentiate. Messy.
 
-JONAH: And some curves are worse. Try making y the subject of x cubed plus x y plus y squared equals seven. Or e to the x y plus y equals two. It's either horrible or impossible.
+LUCAS: And some curves are worse. Try making y the subject of x cubed plus x y plus y squared equals seven. Or e to the x y plus y equals two. It's either horrible or impossible.
 
-MAYA: So instead, we differentiate the equation exactly as it stands. Every term, with respect to x. That's implicit differentiation.
+SOFIA: So instead, we differentiate the equation exactly as it stands. Every term, with respect to x. That's implicit differentiation.
 
-JONAH: The one key idea: y is secretly a function of x. Even though we can't write it out, y depends on x. So when we differentiate anything involving y, we need the chain rule.
+LUCAS: The one key idea: y is secretly a function of x. Even though we can't write it out, y depends on x. So when we differentiate anything involving y, we need the chain rule.
 
-MAYA: Think of y as a box with x hidden inside. The derivative of y squared with respect to x isn't just two y. It's two y, times the derivative of the box, which is d y by d x.
+SOFIA: Think of y as a box with x hidden inside. The derivative of y squared with respect to x isn't just two y. It's two y, times the derivative of the box, which is d y by d x.
 
-JONAH: That's the rule of thumb: differentiate the y term as if it were x, and then multiply by d y by d x.
+LUCAS: That's the rule of thumb: differentiate the y term as if it were x, and then multiply by d y by d x.
 
-MAYA: So, derivative of y cubed is three y squared d y by d x. Derivative of sine y is cos y d y by d x. Derivative of e to the y is e to the y d y by d x.
+SOFIA: So, derivative of y cubed is three y squared d y by d x. Derivative of sine y is cos y d y by d x. Derivative of e to the y is e to the y d y by d x.
 
-JONAH: Let's do the circle. x squared plus y squared equals twenty five. Differentiate each term with respect to x.
+LUCAS: Let's do the circle. x squared plus y squared equals twenty five. Differentiate each term with respect to x.
 
-MAYA: x squared becomes two x. y squared becomes two y d y by d x. Twenty five is a constant, so it becomes zero.
+SOFIA: x squared becomes two x. y squared becomes two y d y by d x. Twenty five is a constant, so it becomes zero.
 
-JONAH: So two x plus two y d y by d x equals zero. Now solve for d y by d x, just like solving a linear equation. Two y d y by d x equals minus two x, so d y by d x equals minus x over y.
+LUCAS: So two x plus two y d y by d x equals zero. Now solve for d y by d x, just like solving a linear equation. Two y d y by d x equals minus two x, so d y by d x equals minus x over y.
 
-MAYA: Now find the gradient at the point three, four. Minus three over four.
+SOFIA: Now find the gradient at the point three, four. Minus three over four.
 
-JONAH: And here's a nice check. The radius from the centre to three, four has gradient four over three. The tangent to a circle is perpendicular to the radius. And minus three over four is the negative reciprocal of four over three. Perfect.
+LUCAS: And here's a nice check. The radius from the centre to three, four has gradient four over three. The tangent to a circle is perpendicular to the radius. And minus three over four is the negative reciprocal of four over three. Perfect.
 
-MAYA: Notice that the answer has both x and y in it. That's normal for implicit differentiation. To get a number, you need both coordinates of the point.
+SOFIA: Notice that the answer has both x and y in it. That's normal for implicit differentiation. To get a number, you need both coordinates of the point.
 
-JONAH: Now the full worked example with a product. x cubed plus x y plus y squared equals seven. Find the gradient at the point one, two.
+LUCAS: Now the full worked example with a product. x cubed plus x y plus y squared equals seven. Find the gradient at the point one, two.
 
-MAYA: First, check the point is on the curve. One plus two plus four is seven. Good.
+SOFIA: First, check the point is on the curve. One plus two plus four is seven. Good.
 
-JONAH: Differentiate term by term. x cubed: three x squared.
+LUCAS: Differentiate term by term. x cubed: three x squared.
 
-MAYA: x y: this is a product of x and y, so we need the product rule. Derivative of x is one, times y, gives y. Plus x times the derivative of y, which is d y by d x. So y plus x d y by d x.
+SOFIA: x y: this is a product of x and y, so we need the product rule. Derivative of x is one, times y, gives y. Plus x times the derivative of y, which is d y by d x. So y plus x d y by d x.
 
-JONAH: y squared: two y d y by d x. And seven: zero.
+LUCAS: y squared: two y d y by d x. And seven: zero.
 
-MAYA: So three x squared plus y plus x d y by d x plus two y d y by d x equals zero.
+SOFIA: So three x squared plus y plus x d y by d x plus two y d y by d x equals zero.
 
-JONAH: Now the collecting step. Move everything without a d y by d x to the other side. Factor out d y by d x. That gives d y by d x times x plus two y, equals minus three x squared minus y.
+LUCAS: Now the collecting step. Move everything without a d y by d x to the other side. Factor out d y by d x. That gives d y by d x times x plus two y, equals minus three x squared minus y.
 
-MAYA: So d y by d x equals minus three x squared plus y, all over x plus two y.
+SOFIA: So d y by d x equals minus three x squared plus y, all over x plus two y.
 
-JONAH: Substitute one, two. Top: three plus two is five. Bottom: one plus four is five. So minus five over five, minus one.
+LUCAS: Substitute one, two. Top: three plus two is five. Bottom: one plus four is five. So minus five over five, minus one.
 
-MAYA: Common mistakes. Number one: forgetting the d y by d x on y terms. Every time you differentiate something with a y in it, a d y by d x must appear.
+SOFIA: Common mistakes. Number one: forgetting the d y by d x on y terms. Every time you differentiate something with a y in it, a d y by d x must appear.
 
-JONAH: Number two: differentiating x y as just d y by d x, or as one times d y by d x. It's a product. Two terms.
+LUCAS: Number two: differentiating x y as just d y by d x, or as one times d y by d x. It's a product. Two terms.
 
-MAYA: Number three: forgetting that constants differentiate to zero. The seven on the right side doesn't stay seven.
+SOFIA: Number three: forgetting that constants differentiate to zero. The seven on the right side doesn't stay seven.
 
-JONAH: Number four: substituting the point too early, before differentiating. If you substitute x equals one first, then x is no longer a variable, and the whole thing falls apart. Differentiate first, substitute after.
+LUCAS: Number four: substituting the point too early, before differentiating. If you substitute x equals one first, then x is no longer a variable, and the whole thing falls apart. Differentiate first, substitute after.
 
-MAYA: Exam tip. Many questions follow up with the tangent or normal at a point. Once you have the gradient, it's exactly the same routine as always: point, gradient, y minus y one equals m times x minus x one.
+SOFIA: Exam tip. Many questions follow up with the tangent or normal at a point. Once you have the gradient, it's exactly the same routine as always: point, gradient, y minus y one equals m times x minus x one.
 
-JONAH: And a second tip: you can substitute the numbers right after differentiating, before rearranging. That way you're solving a simple linear equation in d y by d x with numbers, rather than rearranging a messy algebraic expression. It's often faster and less error-prone.
+LUCAS: And a second tip: you can substitute the numbers right after differentiating, before rearranging. That way you're solving a simple linear equation in d y by d x with numbers, rather than rearranging a messy algebraic expression. It's often faster and less error-prone.
 
-MAYA: Recap. Implicit differentiation means differentiating both sides with respect to x without making y the subject. Every y term picks up a d y by d x from the chain rule. Products like x y need the product rule. Collect the d y by d x terms, factor, and solve. Then substitute the point.
+SOFIA: Recap. Implicit differentiation means differentiating both sides with respect to x without making y the subject. Every y term picks up a d y by d x from the chain rule. Products like x y need the product rule. Collect the d y by d x terms, factor, and solve. Then substitute the point.
 
-JONAH: Next episode, we tackle exponentials and trig of mixed terms. See you there.
+LUCAS: Next episode, we tackle exponentials and trig of mixed terms. See you there.

@@ -1,61 +1,61 @@
-MAYA: Welcome to IBfy. I'm Maya.
+SOFIA: Welcome to IBfy. I'm Sofia.
 
-JONAH: And I'm Jonah. Today, naming organic molecules. And I want to start by saying this is a superpower, not a chore.
+LUCAS: And I'm Lucas. Today, naming organic molecules. And I want to start by saying this is a superpower, not a chore.
 
-MAYA: Because an IUPAC name isn't just a label, like a person's name. It's an instruction manual. If I tell you a name, you should be able to draw the molecule, and if you see a molecule, you should be able to say its name. One name, one structure.
+SOFIA: Because an IUPAC name isn't just a label, like a person's name. It's an instruction manual. If I tell you a name, you should be able to draw the molecule, and if you see a molecule, you should be able to say its name. One name, one structure.
 
-JONAH: IUPAC, by the way, is the International Union of Pure and Applied Chemistry. They're the people who make sure a chemist in Tokyo and a chemist in Lima draw the same thing when they read "butan-2-ol".
+LUCAS: IUPAC, by the way, is the International Union of Pure and Applied Chemistry. They're the people who make sure a chemist in Tokyo and a chemist in Lima draw the same thing when they read "butan-2-ol".
 
-MAYA: So let's break a name into its three parts. Stem, then the bit in the middle, then the suffix. Plus prefixes at the front for any branches or substituents.
+SOFIA: So let's break a name into its three parts. Stem, then the bit in the middle, then the suffix. Plus prefixes at the front for any branches or substituents.
 
-JONAH: The stem tells you how many carbons are in the longest chain. Meth is one, eth is two, prop is three, but is four, pent is five, hex is six.
+LUCAS: The stem tells you how many carbons are in the longest chain. Meth is one, eth is two, prop is three, but is four, pent is five, hex is six.
 
-MAYA: There's a classic memory trick: Monkeys Eat Peeled Bananas. Meth, eth, prop, but. After that it's just Greek-style counting, pent, hex.
+SOFIA: There's a classic memory trick: Monkeys Eat Peeled Bananas. Meth, eth, prop, but. After that it's just Greek-style counting, pent, hex.
 
-JONAH: Then the middle part tells you about the carbon carbon bonds. "An" means all single bonds. "En" means there's a carbon carbon double bond. "Yn" means a triple bond.
+LUCAS: Then the middle part tells you about the carbon carbon bonds. "An" means all single bonds. "En" means there's a carbon carbon double bond. "Yn" means a triple bond.
 
-MAYA: And the suffix tells you the main functional group. A plain "e" ending for hydrocarbons, like propane or propene. "Ol" for alcohols. "Al" for aldehydes. "One" for ketones. "Oic acid" for carboxylic acids. "Amine" for amines.
+SOFIA: And the suffix tells you the main functional group. A plain "e" ending for hydrocarbons, like propane or propene. "Ol" for alcohols. "Al" for aldehydes. "One" for ketones. "Oic acid" for carboxylic acids. "Amine" for amines.
 
-JONAH: And some groups are always prefixes instead. Halogens become chloro, bromo, iodo, fluoro. Alkyl branches become methyl, ethyl and so on.
+LUCAS: And some groups are always prefixes instead. Halogens become chloro, bromo, iodo, fluoro. Alkyl branches become methyl, ethyl and so on.
 
-MAYA: Okay, let's decode one. Butan-2-ol.
+SOFIA: Okay, let's decode one. Butan-2-ol.
 
-JONAH: "But" means four carbons. "An" means only single bonds between them. "Ol" means there's an O H group. And the number two tells you which carbon the O H is attached to.
+LUCAS: "But" means four carbons. "An" means only single bonds between them. "Ol" means there's an O H group. And the number two tells you which carbon the O H is attached to.
 
-MAYA: So you draw four carbons in a chain, single bonds, and put the O H on the second carbon. Fill every carbon up to four bonds with hydrogens. You get C H three, C H O H, C H two, C H three.
+SOFIA: So you draw four carbons in a chain, single bonds, and put the O H on the second carbon. Fill every carbon up to four bonds with hydrogens. You get C H three, C H O H, C H two, C H three.
 
-JONAH: Now let's go the other way, which is harder. Here's a structure. C H three, C H with a C H three branch hanging off it, then C H two, C H three. Name it.
+LUCAS: Now let's go the other way, which is harder. Here's a structure. C H three, C H with a C H three branch hanging off it, then C H two, C H three. Name it.
 
-MAYA: Step one, find the longest continuous carbon chain. And here's the first trap. The chain doesn't have to be the one drawn in a straight line. Follow every path. The longest one here has four carbons. So the stem is "but".
+SOFIA: Step one, find the longest continuous carbon chain. And here's the first trap. The chain doesn't have to be the one drawn in a straight line. Follow every path. The longest one here has four carbons. So the stem is "but".
 
-JONAH: Step two, all single bonds, so it's butane.
+LUCAS: Step two, all single bonds, so it's butane.
 
-MAYA: Step three, the branch. There's one extra C H three, a methyl group. Which carbon is it on?
+SOFIA: Step three, the branch. There's one extra C H three, a methyl group. Which carbon is it on?
 
-JONAH: Number from the end that gives the branch the lowest number. From the left, it's on carbon two. From the right, it's on carbon three. So we choose two.
+LUCAS: Number from the end that gives the branch the lowest number. From the left, it's on carbon two. From the right, it's on carbon three. So we choose two.
 
-MAYA: So the name is two-methylbutane. Written as the digit two, a hyphen, then methylbutane as one word.
+SOFIA: So the name is two-methylbutane. Written as the digit two, a hyphen, then methylbutane as one word.
 
-JONAH: Let's do one with a functional group. C H three, C H two, C H two, C H O. What is it?
+LUCAS: Let's do one with a functional group. C H three, C H two, C H two, C H O. What is it?
 
-MAYA: Four carbons including the one in the C H O. All single carbon carbon bonds. And C H O at the end is the aldehyde group, suffix "al". Butanal.
+SOFIA: Four carbons including the one in the C H O. All single carbon carbon bonds. And C H O at the end is the aldehyde group, suffix "al". Butanal.
 
-JONAH: Why no number?
+LUCAS: Why no number?
 
-MAYA: Because an aldehyde group can only be at the end of a chain, so it's always on carbon one. Same with carboxylic acids. The number is understood, so we leave it out.
+SOFIA: Because an aldehyde group can only be at the end of a chain, so it's always on carbon one. Same with carboxylic acids. The number is understood, so we leave it out.
 
-JONAH: Okay, misconceptions. Number one: forgetting to count the carbon inside the functional group. C H three C O O H is ethanoic acid, two carbons, not methanoic acid. The carbon in C O O H is part of the chain.
+LUCAS: Okay, misconceptions. Number one: forgetting to count the carbon inside the functional group. C H three C O O H is ethanoic acid, two carbons, not methanoic acid. The carbon in C O O H is part of the chain.
 
-MAYA: Number two: numbering from the wrong end. The rule is lowest numbers for the main functional group first, then for multiple bonds, then for substituents. So pent-1-ene, not pent-4-ene.
+SOFIA: Number two: numbering from the wrong end. The rule is lowest numbers for the main functional group first, then for multiple bonds, then for substituents. So pent-1-ene, not pent-4-ene.
 
-JONAH: Number three: calling a branch part of the chain. If you find a longer path through a "branch", that path becomes your main chain. Students sometimes name a molecule as "1-methylbutane", which can't exist. A methyl on carbon one just extends the chain, so it's actually pentane.
+LUCAS: Number three: calling a branch part of the chain. If you find a longer path through a "branch", that path becomes your main chain. Students sometimes name a molecule as "1-methylbutane", which can't exist. A methyl on carbon one just extends the chain, so it's actually pentane.
 
-MAYA: Number four, formatting. Numbers are separated from letters by hyphens, and numbers from each other by commas. Two comma two dash dimethylpropane. And when there are two identical branches, you use di. Three, tri.
+SOFIA: Number four, formatting. Numbers are separated from letters by hyphens, and numbers from each other by commas. Two comma two dash dimethylpropane. And when there are two identical branches, you use di. Three, tri.
 
-JONAH: Exam tip. After you've written a name, redraw the molecule from your name and compare it with the original. If you can't get back to the same structure, your name is wrong. It takes twenty seconds and it's the best self-check there is.
+LUCAS: Exam tip. After you've written a name, redraw the molecule from your name and compare it with the original. If you can't get back to the same structure, your name is wrong. It takes twenty seconds and it's the best self-check there is.
 
-MAYA: And count carbons in your answer. If the original had five carbons and your name adds up to six, you've double-counted a branch.
+SOFIA: And count carbons in your answer. If the original had five carbons and your name adds up to six, you've double-counted a branch.
 
-JONAH: Quick recap. A name has a stem for the chain length, a part for the bond type, a suffix for the main functional group, and prefixes for branches and halogens. Find the longest chain, number it to give the lowest locants, and format with hyphens and commas.
+LUCAS: Quick recap. A name has a stem for the chain length, a part for the bond type, a suffix for the main functional group, and prefixes for branches and halogens. Find the longest chain, number it to give the lowest locants, and format with hyphens and commas.
 
-MAYA: And remember, a name is a set of drawing instructions. Next time, we'll see how one molecular formula can hide several different molecules. Structural isomers. See you there.
+SOFIA: And remember, a name is a set of drawing instructions. Next time, we'll see how one molecular formula can hide several different molecules. Structural isomers. See you there.

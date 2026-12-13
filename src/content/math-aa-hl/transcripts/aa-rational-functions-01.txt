@@ -1,61 +1,61 @@
-MAYA: Welcome to IBfy. I'm Maya.
+SOFIA: Welcome to IBfy. I'm Sofia.
 
-JONAH: And I'm Jonah. Today we're meeting a graph with a split personality: the reciprocal function, y equals one over x.
+LUCAS: And I'm Lucas. Today we're meeting a graph with a split personality: the reciprocal function, y equals one over x.
 
-MAYA: Let's build it with an everyday scenario. You've got a pizza, and you're sharing it equally between x people. How much does each person get?
+SOFIA: Let's build it with an everyday scenario. You've got a pizza, and you're sharing it equally between x people. How much does each person get?
 
-JONAH: One over x of a pizza. With one person, you get the whole thing. Two people, half each. Four people, a quarter. A hundred people, a tiny sliver.
+LUCAS: One over x of a pizza. With one person, you get the whole thing. Two people, half each. Four people, a quarter. A hundred people, a tiny sliver.
 
-MAYA: So as x gets bigger, one over x gets smaller and smaller. It gets closer and closer to zero, but it never actually reaches zero. Even with a billion people, everyone gets a tiny crumb.
+SOFIA: So as x gets bigger, one over x gets smaller and smaller. It gets closer and closer to zero, but it never actually reaches zero. Even with a billion people, everyone gets a tiny crumb.
 
-JONAH: And going the other way, what if you share between a half a person? That doesn't quite make sense with pizza, but mathematically one over a half is two. One over a tenth is ten. One over a millionth is a million.
+LUCAS: And going the other way, what if you share between a half a person? That doesn't quite make sense with pizza, but mathematically one over a half is two. One over a tenth is ten. One over a millionth is a million.
 
-MAYA: So as x shrinks towards zero from the positive side, one over x shoots up towards infinity.
+SOFIA: So as x shrinks towards zero from the positive side, one over x shoots up towards infinity.
 
-JONAH: And at x equals zero exactly, one over zero is undefined. You can't divide by zero. So the graph has a gap there.
+LUCAS: And at x equals zero exactly, one over zero is undefined. You can't divide by zero. So the graph has a gap there.
 
-MAYA: Now let's look at negative x. One over negative two is negative a half. One over negative a tenth is negative ten. So the graph does the same thing, but flipped into the bottom left.
+SOFIA: Now let's look at negative x. One over negative two is negative a half. One over negative a tenth is negative ten. So the graph does the same thing, but flipped into the bottom left.
 
-JONAH: So the graph of y equals one over x has two separate pieces, called branches. One in the top right quadrant, one in the bottom left. That shape is called a rectangular hyperbola.
+LUCAS: So the graph of y equals one over x has two separate pieces, called branches. One in the top right quadrant, one in the bottom left. That shape is called a rectangular hyperbola.
 
-MAYA: And it has two lines it gets closer and closer to without ever touching. Those are asymptotes. The vertical asymptote is x equals zero, the y axis, and the horizontal asymptote is y equals zero, the x axis.
+SOFIA: And it has two lines it gets closer and closer to without ever touching. Those are asymptotes. The vertical asymptote is x equals zero, the y axis, and the horizontal asymptote is y equals zero, the x axis.
 
-JONAH: Let's list the key features. Domain: all real x except zero. Range: all real y except zero. No intercepts at all, since it never touches either axis.
+LUCAS: Let's list the key features. Domain: all real x except zero. Range: all real y except zero. No intercepts at all, since it never touches either axis.
 
-MAYA: Now here's a lovely property. The graph is symmetric in the line y equals x. If you reflect it in that diagonal line, you get exactly the same graph.
+SOFIA: Now here's a lovely property. The graph is symmetric in the line y equals x. If you reflect it in that diagonal line, you get exactly the same graph.
 
-JONAH: And reflecting in y equals x is what an inverse function does. So the inverse of one over x is one over x itself. It's a self inverse function.
+LUCAS: And reflecting in y equals x is what an inverse function does. So the inverse of one over x is one over x itself. It's a self inverse function.
 
-MAYA: Now, the real exam action is with transformations of this graph. Let's look at y equals one over x minus three, plus two.
+SOFIA: Now, the real exam action is with transformations of this graph. Let's look at y equals one over x minus three, plus two.
 
-JONAH: Using what we know about transformations, the minus three inside means shift three units right. The plus two outside means shift two units up.
+LUCAS: Using what we know about transformations, the minus three inside means shift three units right. The plus two outside means shift two units up.
 
-MAYA: And the asymptotes move with the graph. The vertical asymptote moves from x equals zero to x equals three. The horizontal asymptote moves from y equals zero to y equals two.
+SOFIA: And the asymptotes move with the graph. The vertical asymptote moves from x equals zero to x equals three. The horizontal asymptote moves from y equals zero to y equals two.
 
-JONAH: That's the quickest way to find asymptotes for this kind of function. The vertical asymptote is where the denominator is zero, x minus three equals zero. The horizontal asymptote is the constant being added, two.
+LUCAS: That's the quickest way to find asymptotes for this kind of function. The vertical asymptote is where the denominator is zero, x minus three equals zero. The horizontal asymptote is the constant being added, two.
 
-MAYA: And the range is now all real numbers except two, the horizontal asymptote.
+SOFIA: And the range is now all real numbers except two, the horizontal asymptote.
 
-JONAH: Let's find the intercepts too. y intercept: put x equals zero. One over negative three plus two, which is negative a third plus two, five thirds.
+LUCAS: Let's find the intercepts too. y intercept: put x equals zero. One over negative three plus two, which is negative a third plus two, five thirds.
 
-MAYA: x intercept: set y equals zero. One over x minus three plus two equals zero. So one over x minus three equals negative two. Flip both sides: x minus three equals negative a half. So x equals two and a half.
+SOFIA: x intercept: set y equals zero. One over x minus three plus two equals zero. So one over x minus three equals negative two. Flip both sides: x minus three equals negative a half. So x equals two and a half.
 
-JONAH: So the graph crosses the axes at zero, five thirds, and two and a half, zero. With asymptotes at x equals three and y equals two.
+LUCAS: So the graph crosses the axes at zero, five thirds, and two and a half, zero. With asymptotes at x equals three and y equals two.
 
-MAYA: And to sketch, think about which quadrants relative to the new centre point, three, two, the branches are in. Since the one is positive, like the original, the branches are top right and bottom left of the point where the asymptotes cross.
+SOFIA: And to sketch, think about which quadrants relative to the new centre point, three, two, the branches are in. Since the one is positive, like the original, the branches are top right and bottom left of the point where the asymptotes cross.
 
-JONAH: Common mistakes. First, drawing the graph touching or crossing the asymptote near the vertical one. Near a vertical asymptote, the graph must shoot off towards infinity, getting closer and closer but never touching.
+LUCAS: Common mistakes. First, drawing the graph touching or crossing the asymptote near the vertical one. Near a vertical asymptote, the graph must shoot off towards infinity, getting closer and closer but never touching.
 
-MAYA: Second, forgetting to state the asymptotes as equations. Not "three", but "x equals three". Examiners want equations of lines.
+SOFIA: Second, forgetting to state the asymptotes as equations. Not "three", but "x equals three". Examiners want equations of lines.
 
-JONAH: Third, drawing the branches curling back away from the asymptote. A good sketch has each branch hugging both asymptotes.
+LUCAS: Third, drawing the branches curling back away from the asymptote. A good sketch has each branch hugging both asymptotes.
 
-MAYA: Fourth, getting the sign wrong on the horizontal shift. One over x minus three shifts right, not left.
+SOFIA: Fourth, getting the sign wrong on the horizontal shift. One over x minus three shifts right, not left.
 
-JONAH: Exam tip. When sketching, draw the asymptotes first as dashed lines and label them with their equations. Then plot the intercepts. Then draw the branches, making them approach the dashed lines. That order makes it almost impossible to get the shape wrong.
+LUCAS: Exam tip. When sketching, draw the asymptotes first as dashed lines and label them with their equations. Then plot the intercepts. Then draw the branches, making them approach the dashed lines. That order makes it almost impossible to get the shape wrong.
 
-MAYA: Recap. y equals one over x is a hyperbola with two branches, asymptotes x equals zero and y equals zero, domain and range all reals except zero. It's self inverse and odd. For one over x minus h plus k, the asymptotes are x equals h and y equals k, and the range excludes k. Find intercepts by setting x or y to zero.
+SOFIA: Recap. y equals one over x is a hyperbola with two branches, asymptotes x equals zero and y equals zero, domain and range all reals except zero. It's self inverse and odd. For one over x minus h plus k, the asymptotes are x equals h and y equals k, and the range excludes k. Find intercepts by setting x or y to zero.
 
-JONAH: Next time, rational functions of the form a x plus b over c x plus d, and how to find their asymptotes in seconds.
+LUCAS: Next time, rational functions of the form a x plus b over c x plus d, and how to find their asymptotes in seconds.
 
-MAYA: See you there.
+SOFIA: See you there.

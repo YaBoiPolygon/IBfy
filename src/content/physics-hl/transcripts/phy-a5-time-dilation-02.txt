@@ -1,75 +1,75 @@
-JONAH: Today we derive the time dilation formula ourselves.
+LUCAS: Today we derive the time dilation formula ourselves.
 
-MAYA: All you need is the light clock, Pythagoras, and the second postulate. Picture two parallel mirrors facing each other, one on the floor of a spaceship, one on the ceiling. The gap between them is L. A pulse of light bounces up and down. One tick is one round trip: up and back.
+SOFIA: All you need is the light clock, Pythagoras, and the second postulate. Picture two parallel mirrors facing each other, one on the floor of a spaceship, one on the ceiling. The gap between them is L. A pulse of light bounces up and down. One tick is one round trip: up and back.
 
-JONAH: Fine. Let's start in the spaceship.
+LUCAS: Fine. Let's start in the spaceship.
 
-MAYA: In the spaceship frame, the clock is at rest. The light goes straight up a distance L and straight down a distance L. Total distance two L, at speed c. So the time for one tick, which I'll call delta t naught, is two L over c.
+SOFIA: In the spaceship frame, the clock is at rest. The light goes straight up a distance L and straight down a distance L. Total distance two L, at speed c. So the time for one tick, which I'll call delta t naught, is two L over c.
 
-JONAH: And that's the proper time, because the start and end of the tick happen at the same place, the bottom mirror, which isn't moving in this frame.
+LUCAS: And that's the proper time, because the start and end of the tick happen at the same place, the bottom mirror, which isn't moving in this frame.
 
-MAYA: Exactly right. Now switch frames. You're on Earth, and the spaceship moves past horizontally at speed v.
+SOFIA: Exactly right. Now switch frames. You're on Earth, and the spaceship moves past horizontally at speed v.
 
-JONAH: So while the light goes up, the top mirror slides sideways.
+LUCAS: So while the light goes up, the top mirror slides sideways.
 
-MAYA: Right. Let's call the time for one tick in your frame delta t. Then the upward half takes delta t over two. During that half, the spaceship moves sideways by v times delta t over two. So the light travels along the hypotenuse of a right-angled triangle.
+SOFIA: Right. Let's call the time for one tick in your frame delta t. Then the upward half takes delta t over two. During that half, the spaceship moves sideways by v times delta t over two. So the light travels along the hypotenuse of a right-angled triangle.
 
-JONAH: Let me draw it. Horizontal side, v delta t over two. Vertical side, L. Hypotenuse, the light's path.
+LUCAS: Let me draw it. Horizontal side, v delta t over two. Vertical side, L. Hypotenuse, the light's path.
 
-MAYA: And how long is the hypotenuse? Here's the crucial step. In your frame, the light still travels at c. So in time delta t over two it covers a distance c times delta t over two.
+SOFIA: And how long is the hypotenuse? Here's the crucial step. In your frame, the light still travels at c. So in time delta t over two it covers a distance c times delta t over two.
 
-JONAH: So Pythagoras says: c delta t over two, all squared, equals L squared plus v delta t over two, all squared.
+LUCAS: So Pythagoras says: c delta t over two, all squared, equals L squared plus v delta t over two, all squared.
 
-MAYA: Beautiful. Now solve for delta t. Move the v term to the left: c squared minus v squared, times delta t squared over four, equals L squared.
+SOFIA: Beautiful. Now solve for delta t. Move the v term to the left: c squared minus v squared, times delta t squared over four, equals L squared.
 
-JONAH: So delta t squared equals four L squared over c squared minus v squared.
+LUCAS: So delta t squared equals four L squared over c squared minus v squared.
 
-MAYA: Now pull c squared out of the bottom. Four L squared over c squared, all divided by one minus v squared over c squared. Take the square root.
+SOFIA: Now pull c squared out of the bottom. Four L squared over c squared, all divided by one minus v squared over c squared. Take the square root.
 
-JONAH: Delta t equals two L over c, divided by the square root of one minus v squared over c squared.
+LUCAS: Delta t equals two L over c, divided by the square root of one minus v squared over c squared.
 
-MAYA: And what's two L over c?
+SOFIA: And what's two L over c?
 
-JONAH: That's delta t naught, the proper time! So delta t equals delta t naught over the square root of one minus v squared over c squared. Which is gamma times delta t naught.
+LUCAS: That's delta t naught, the proper time! So delta t equals delta t naught over the square root of one minus v squared over c squared. Which is gamma times delta t naught.
 
-MAYA: There it is. Delta t equals gamma delta t naught, from nothing but a triangle and the constancy of c.
+SOFIA: There it is. Delta t equals gamma delta t naught, from nothing but a triangle and the constancy of c.
 
-JONAH: Satisfying. But why is the vertical side still L in my frame? Doesn't the spaceship shrink?
+LUCAS: Satisfying. But why is the vertical side still L in my frame? Doesn't the spaceship shrink?
 
-MAYA: Length contraction only happens along the direction of motion. The mirror separation is perpendicular to the motion, so both observers agree it's L.
+SOFIA: Length contraction only happens along the direction of motion. The mirror separation is perpendicular to the motion, so both observers agree it's L.
 
-JONAH: Okay. Worked example?
+LUCAS: Okay. Worked example?
 
-MAYA: A light clock has its mirrors one point two metres apart. It's on a spaceship moving at zero point six c. First, what's the proper tick?
+SOFIA: A light clock has its mirrors one point two metres apart. It's on a spaceship moving at zero point six c. First, what's the proper tick?
 
-JONAH: Two L over c. Two point four metres over three times ten to the eight. That's eight times ten to the minus nine seconds, eight nanoseconds.
+LUCAS: Two L over c. Two point four metres over three times ten to the eight. That's eight times ten to the minus nine seconds, eight nanoseconds.
 
-MAYA: And the tick time measured from Earth?
+SOFIA: And the tick time measured from Earth?
 
-JONAH: Gamma at zero point six c is one point two five. One point two five times eight nanoseconds is ten nanoseconds.
+LUCAS: Gamma at zero point six c is one point two five. One point two five times eight nanoseconds is ten nanoseconds.
 
-MAYA: Now check it with the triangle. The upward half takes five nanoseconds in the Earth frame. How far does the ship move sideways in that time?
+SOFIA: Now check it with the triangle. The upward half takes five nanoseconds in the Earth frame. How far does the ship move sideways in that time?
 
-JONAH: Zero point six times three times ten to the eight is one point eight times ten to the eight metres per second. Times five times ten to the minus nine. That's zero point nine metres.
+LUCAS: Zero point six times three times ten to the eight is one point eight times ten to the eight metres per second. Times five times ten to the minus nine. That's zero point nine metres.
 
-MAYA: Vertical side?
+SOFIA: Vertical side?
 
-JONAH: One point two metres. So the hypotenuse is the square root of zero point nine squared plus one point two squared. Zero point eight one plus one point four four is two point two five. Square root: one point five metres.
+LUCAS: One point two metres. So the hypotenuse is the square root of zero point nine squared plus one point two squared. Zero point eight one plus one point four four is two point two five. Square root: one point five metres.
 
-MAYA: And how far does light travel in five nanoseconds?
+SOFIA: And how far does light travel in five nanoseconds?
 
-JONAH: Three times ten to the eight times five times ten to the minus nine. One point five metres. It matches perfectly!
+LUCAS: Three times ten to the eight times five times ten to the minus nine. One point five metres. It matches perfectly!
 
-MAYA: That's the whole idea: same light, same speed, longer path, so more time per tick.
+SOFIA: That's the whole idea: same light, same speed, longer path, so more time per tick.
 
-JONAH: Misconceptions?
+LUCAS: Misconceptions?
 
-MAYA: Two. First, students sometimes think the light gets a sideways boost and travels faster. No, it's c in both frames. That's the whole point. Second, people think this only applies to light clocks. In fact every clock, and every process, slows by the same factor.
+SOFIA: Two. First, students sometimes think the light gets a sideways boost and travels faster. No, it's c in both frames. That's the whole point. Second, people think this only applies to light clocks. In fact every clock, and every process, slows by the same factor.
 
-JONAH: Exam tip?
+LUCAS: Exam tip?
 
-MAYA: A "show that" or "derive" question on this usually wants three things: the proper time as two L over c, the diagonal path with Pythagoras using c delta t over two as the hypotenuse, and the algebra leading to gamma. Draw the triangle and label every side. Marks are often given for the labelled diagram alone.
+SOFIA: A "show that" or "derive" question on this usually wants three things: the proper time as two L over c, the diagonal path with Pythagoras using c delta t over two as the hypotenuse, and the algebra leading to gamma. Draw the triangle and label every side. Marks are often given for the labelled diagram alone.
 
-JONAH: Recap. Light clock at rest: proper tick is two L over c. Light clock moving: the light zigzags along a longer diagonal, but still at c. Pythagoras gives delta t equals gamma delta t naught. Perpendicular lengths don't change. And all clocks must slow together.
+LUCAS: Recap. Light clock at rest: proper tick is two L over c. Light clock moving: the light zigzags along a longer diagonal, but still at c. Pythagoras gives delta t equals gamma delta t naught. Perpendicular lengths don't change. And all clocks must slow together.
 
-MAYA: Next episode: proper time itself, and how to identify it in any question, even the sneaky ones.
+SOFIA: Next episode: proper time itself, and how to identify it in any question, even the sneaky ones.

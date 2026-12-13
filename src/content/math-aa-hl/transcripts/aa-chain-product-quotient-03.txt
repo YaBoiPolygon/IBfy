@@ -1,63 +1,63 @@
-MAYA: Welcome back to IBfy. I'm Maya.
+SOFIA: Welcome back to IBfy. I'm Sofia.
 
-JONAH: I'm Jonah. Today: the product rule. What do you do when two functions are multiplied together?
+LUCAS: I'm Lucas. Today: the product rule. What do you do when two functions are multiplied together?
 
-MAYA: Like x squared times e to the x. Or x times sine x. Or e to the two x times cos three x.
+SOFIA: Like x squared times e to the x. Or x times sine x. Or e to the two x times cos three x.
 
-JONAH: And I want to start with the mistake, because it's so tempting. You might think the derivative of a product is the product of the derivatives. So the derivative of x squared times x cubed would be two x times three x squared, which is six x cubed.
+LUCAS: And I want to start with the mistake, because it's so tempting. You might think the derivative of a product is the product of the derivatives. So the derivative of x squared times x cubed would be two x times three x squared, which is six x cubed.
 
-MAYA: But x squared times x cubed is x to the fifth, and its derivative is five x to the fourth. Not six x cubed. So that idea is just wrong.
+SOFIA: But x squared times x cubed is x to the fifth, and its derivative is five x to the fourth. Not six x cubed. So that idea is just wrong.
 
-JONAH: Here's the right picture. Imagine a rectangle. The width is u and the height is v, and both are growing over time. The area is u times v.
+LUCAS: Here's the right picture. Imagine a rectangle. The width is u and the height is v, and both are growing over time. The area is u times v.
 
-MAYA: Now let a tiny bit of time pass. The width grows by a tiny amount, call it delta u. The height grows by a tiny delta v. How much extra area do we get?
+SOFIA: Now let a tiny bit of time pass. The width grows by a tiny amount, call it delta u. The height grows by a tiny delta v. How much extra area do we get?
 
-JONAH: There's a thin strip along the side, which is delta u times v. A thin strip along the top, which is u times delta v. And a tiny corner square, delta u times delta v.
+LUCAS: There's a thin strip along the side, which is delta u times v. A thin strip along the top, which is u times delta v. And a tiny corner square, delta u times delta v.
 
-MAYA: And that corner piece is a tiny number times a tiny number, so it's ridiculously small. As the time step shrinks, it vanishes compared to the strips.
+SOFIA: And that corner piece is a tiny number times a tiny number, so it's ridiculously small. As the time step shrinks, it vanishes compared to the strips.
 
-JONAH: So the change in area is basically v times the change in u, plus u times the change in v. And that's the product rule. The derivative of u v is u dash v plus u v dash.
+LUCAS: So the change in area is basically v times the change in u, plus u times the change in v. And that's the product rule. The derivative of u v is u dash v plus u v dash.
 
-MAYA: In words: derivative of the first times the second, plus the first times derivative of the second. Each factor gets its turn to be differentiated, while the other one watches.
+SOFIA: In words: derivative of the first times the second, plus the first times derivative of the second. Each factor gets its turn to be differentiated, while the other one watches.
 
-JONAH: Let's do a full worked example. y equals x squared e to the minus x. Find d y by d x and find where the gradient is zero.
+LUCAS: Let's do a full worked example. y equals x squared e to the minus x. Find d y by d x and find where the gradient is zero.
 
-MAYA: Let u be x squared and v be e to the minus x. Then u dash is two x. And v dash, using the chain rule, is minus e to the minus x.
+SOFIA: Let u be x squared and v be e to the minus x. Then u dash is two x. And v dash, using the chain rule, is minus e to the minus x.
 
-JONAH: Product rule: u dash v plus u v dash. That's two x e to the minus x, plus x squared times minus e to the minus x.
+LUCAS: Product rule: u dash v plus u v dash. That's two x e to the minus x, plus x squared times minus e to the minus x.
 
-MAYA: Which is two x e to the minus x minus x squared e to the minus x.
+SOFIA: Which is two x e to the minus x minus x squared e to the minus x.
 
-JONAH: Now, the exam move that separates good answers from great ones: factorise. Both terms have x and e to the minus x in common. So d y by d x equals x e to the minus x times two minus x.
+LUCAS: Now, the exam move that separates good answers from great ones: factorise. Both terms have x and e to the minus x in common. So d y by d x equals x e to the minus x times two minus x.
 
-MAYA: And now finding where the gradient is zero is easy. A product is zero when one of the factors is zero. x equals zero, or two minus x equals zero so x equals two.
+SOFIA: And now finding where the gradient is zero is easy. A product is zero when one of the factors is zero. x equals zero, or two minus x equals zero so x equals two.
 
-JONAH: What about e to the minus x equals zero?
+LUCAS: What about e to the minus x equals zero?
 
-MAYA: Never happens. An exponential is always positive. So you can just divide it out. The stationary points are at x equals zero and x equals two.
+SOFIA: Never happens. An exponential is always positive. So you can just divide it out. The stationary points are at x equals zero and x equals two.
 
-JONAH: Let's do a quicker one. x sine x.
+LUCAS: Let's do a quicker one. x sine x.
 
-MAYA: u is x, u dash is one. v is sine x, v dash is cos x. So one times sine x plus x times cos x. Sine x plus x cos x.
+SOFIA: u is x, u dash is one. v is sine x, v dash is cos x. So one times sine x plus x times cos x. Sine x plus x cos x.
 
-JONAH: And one with the chain rule tucked inside both factors. e to the two x times cos three x.
+LUCAS: And one with the chain rule tucked inside both factors. e to the two x times cos three x.
 
-MAYA: u is e to the two x, u dash is two e to the two x. v is cos three x, v dash is minus three sine three x.
+SOFIA: u is e to the two x, u dash is two e to the two x. v is cos three x, v dash is minus three sine three x.
 
-JONAH: So two e to the two x cos three x, minus three e to the two x sine three x. Factorise: e to the two x times two cos three x minus three sine three x.
+LUCAS: So two e to the two x cos three x, minus three e to the two x sine three x. Factorise: e to the two x times two cos three x minus three sine three x.
 
-MAYA: Common mistakes. Number one is the one we opened with: multiplying the derivatives. Never.
+SOFIA: Common mistakes. Number one is the one we opened with: multiplying the derivatives. Never.
 
-JONAH: Number two: forgetting the chain rule inside one of the factors. In e to the two x times cos three x, people often lose the two or the three.
+LUCAS: Number two: forgetting the chain rule inside one of the factors. In e to the two x times cos three x, people often lose the two or the three.
 
-MAYA: Number three: sign errors when one derivative is negative. Write every piece in brackets before you simplify.
+SOFIA: Number three: sign errors when one derivative is negative. Write every piece in brackets before you simplify.
 
-JONAH: Number four, and this is sneaky: using the product rule when one factor is just a constant. Five sine x is not a product rule question. Constants just multiply through.
+LUCAS: Number four, and this is sneaky: using the product rule when one factor is just a constant. Five sine x is not a product rule question. Constants just multiply through.
 
-MAYA: Exam tip. When a question says "find the x coordinates of the stationary points" after a product rule derivative, it's almost always designed to factorise nicely. If your derivative doesn't factorise, check your working before you reach for anything harder.
+SOFIA: Exam tip. When a question says "find the x coordinates of the stationary points" after a product rule derivative, it's almost always designed to factorise nicely. If your derivative doesn't factorise, check your working before you reach for anything harder.
 
-JONAH: And second tip: write u, u dash, v and v dash as a little list in the margin before you combine them. It takes ten seconds and it's where examiners award the method mark.
+LUCAS: And second tip: write u, u dash, v and v dash as a little list in the margin before you combine them. It takes ten seconds and it's where examiners award the method mark.
 
-MAYA: Quick recap. The derivative of u v is u dash v plus u v dash. Picture a growing rectangle: two strips, and a corner too small to matter. Use the chain rule inside each factor when you need it. Then factorise, and remember exponentials are never zero.
+SOFIA: Quick recap. The derivative of u v is u dash v plus u v dash. Picture a growing rectangle: two strips, and a corner too small to matter. Use the chain rule inside each factor when you need it. Then factorise, and remember exponentials are never zero.
 
-JONAH: Next episode: the quotient rule, for fractions. Bring your favourite mnemonic.
+LUCAS: Next episode: the quotient rule, for fractions. Bring your favourite mnemonic.

@@ -1,63 +1,63 @@
-MAYA: Welcome to IBfy. Today, one of the most recognisable sounds in physics.
+SOFIA: Welcome to IBfy. Today, one of the most recognisable sounds in physics.
 
-JONAH: Neee-yowww. An ambulance or a race car going past.
+LUCAS: Neee-yowww. An ambulance or a race car going past.
 
-MAYA: Exactly. As it comes towards you, the siren sounds high-pitched. The instant it passes, the pitch drops. That's the Doppler effect.
+SOFIA: Exactly. As it comes towards you, the siren sounds high-pitched. The instant it passes, the pitch drops. That's the Doppler effect.
 
-JONAH: And here's the important thing to realise straight away. The siren itself isn't changing. The driver hears the same note the whole time. It's only you, standing at the side of the road, who hears it change.
+LUCAS: And here's the important thing to realise straight away. The siren itself isn't changing. The driver hears the same note the whole time. It's only you, standing at the side of the road, who hears it change.
 
-MAYA: So the Doppler effect is the change in observed frequency, and wavelength, of a wave when there's relative motion between the source and the observer.
+SOFIA: So the Doppler effect is the change in observed frequency, and wavelength, of a wave when there's relative motion between the source and the observer.
 
-JONAH: Let's build the picture. Imagine a stationary source in still air, beeping steadily. Each beep sends out a spherical wavefront, an expanding bubble. Since the source isn't moving, all the bubbles are centred on the same point. Neat concentric circles, evenly spaced.
+LUCAS: Let's build the picture. Imagine a stationary source in still air, beeping steadily. Each beep sends out a spherical wavefront, an expanding bubble. Since the source isn't moving, all the bubbles are centred on the same point. Neat concentric circles, evenly spaced.
 
-MAYA: Anyone standing anywhere hears the same frequency, because the wavefronts arrive at the same rate everywhere.
+SOFIA: Anyone standing anywhere hears the same frequency, because the wavefronts arrive at the same rate everywhere.
 
-JONAH: Now let the source move to the right. It emits a wavefront, then moves forward a bit, then emits the next one from a new position. So each new circle is centred a little further to the right.
+LUCAS: Now let the source move to the right. It emits a wavefront, then moves forward a bit, then emits the next one from a new position. So each new circle is centred a little further to the right.
 
-MAYA: In front of the source, on the right, the circles get bunched up. The source is chasing its own waves. The wavefronts are closer together, so the wavelength is shorter.
+SOFIA: In front of the source, on the right, the circles get bunched up. The source is chasing its own waves. The wavefronts are closer together, so the wavelength is shorter.
 
-JONAH: Behind the source, on the left, the circles are spread out. The source is running away from those waves. Longer wavelength.
+LUCAS: Behind the source, on the left, the circles are spread out. The source is running away from those waves. Longer wavelength.
 
-MAYA: And here's the key. The speed of sound doesn't change. It's set by the air, not by the source. So if the wavelength in front is shorter, and the speed is the same, then by v equals f lambda the frequency must be higher. More wavefronts arrive at your ear per second. Higher pitch.
+SOFIA: And here's the key. The speed of sound doesn't change. It's set by the air, not by the source. So if the wavelength in front is shorter, and the speed is the same, then by v equals f lambda the frequency must be higher. More wavefronts arrive at your ear per second. Higher pitch.
 
-JONAH: Behind the source, longer wavelength, same speed, so lower frequency. Lower pitch.
+LUCAS: Behind the source, longer wavelength, same speed, so lower frequency. Lower pitch.
 
-MAYA: There's a great analogy with a bug in a puddle. A water bug sitting still, tapping the surface, makes perfect circular ripples. If it swims forward while tapping, the ripples in front of it get crowded together, and behind it they get stretched out.
+SOFIA: There's a great analogy with a bug in a puddle. A water bug sitting still, tapping the surface, makes perfect circular ripples. If it swims forward while tapping, the ripples in front of it get crowded together, and behind it they get stretched out.
 
-JONAH: And what if instead the source is stationary and you, the observer, move? Say you're driving towards a stationary alarm.
+LUCAS: And what if instead the source is stationary and you, the observer, move? Say you're driving towards a stationary alarm.
 
-MAYA: Then the wavefronts in the air are evenly spaced. The wavelength in the air doesn't change at all. But you're rushing towards them, so you meet them more often. You run into more wavefronts per second, so you hear a higher frequency.
+SOFIA: Then the wavefronts in the air are evenly spaced. The wavelength in the air doesn't change at all. But you're rushing towards them, so you meet them more often. You run into more wavefronts per second, so you hear a higher frequency.
 
-JONAH: Different mechanism, same kind of result. Moving towards each other, higher frequency. Moving apart, lower frequency.
+LUCAS: Different mechanism, same kind of result. Moving towards each other, higher frequency. Moving apart, lower frequency.
 
-MAYA: For SL, you need to be able to describe and explain this qualitatively, including drawing those wavefront diagrams. And there's one SL equation, which is for light and other electromagnetic waves.
+SOFIA: For SL, you need to be able to describe and explain this qualitatively, including drawing those wavefront diagrams. And there's one SL equation, which is for light and other electromagnetic waves.
 
-JONAH: Because light shows the Doppler effect too. If a star or galaxy is moving away from us, the light we receive has a longer wavelength. It's shifted towards the red end of the spectrum. We call that redshift.
+LUCAS: Because light shows the Doppler effect too. If a star or galaxy is moving away from us, the light we receive has a longer wavelength. It's shifted towards the red end of the spectrum. We call that redshift.
 
-MAYA: And if it's moving towards us, the light is shifted to shorter wavelengths, a blueshift.
+SOFIA: And if it's moving towards us, the light is shifted to shorter wavelengths, a blueshift.
 
-JONAH: For speeds much smaller than the speed of light, the shift is given by delta f over f equals delta lambda over lambda, which is approximately v over c. The fractional change in wavelength equals the speed divided by the speed of light.
+LUCAS: For speeds much smaller than the speed of light, the shift is given by delta f over f equals delta lambda over lambda, which is approximately v over c. The fractional change in wavelength equals the speed divided by the speed of light.
 
-MAYA: Worked example. A spectral line that's at five hundred nanometres in the lab is observed at five hundred and one nanometres in the light from a galaxy. How fast is the galaxy moving, and which way?
+SOFIA: Worked example. A spectral line that's at five hundred nanometres in the lab is observed at five hundred and one nanometres in the light from a galaxy. How fast is the galaxy moving, and which way?
 
-JONAH: Delta lambda is one nanometre. Delta lambda over lambda is one over five hundred, which is zero point zero zero two.
+LUCAS: Delta lambda is one nanometre. Delta lambda over lambda is one over five hundred, which is zero point zero zero two.
 
-MAYA: So v equals zero point zero zero two times c. Zero point zero zero two times three times ten to the eight is six times ten to the five metres per second. Six hundred kilometres per second.
+SOFIA: So v equals zero point zero zero two times c. Zero point zero zero two times three times ten to the eight is six times ten to the five metres per second. Six hundred kilometres per second.
 
-JONAH: And the wavelength got longer, so it's a redshift. The galaxy is moving away from us.
+LUCAS: And the wavelength got longer, so it's a redshift. The galaxy is moving away from us.
 
-MAYA: Edwin Hubble and others found that almost all distant galaxies are redshifted, and the further away they are, the bigger the redshift. That was the key evidence for the expanding universe.
+SOFIA: Edwin Hubble and others found that almost all distant galaxies are redshifted, and the further away they are, the bigger the redshift. That was the key evidence for the expanding universe.
 
-JONAH: Misconceptions time. One: saying the source's frequency changes. It doesn't. Only the observed frequency changes.
+LUCAS: Misconceptions time. One: saying the source's frequency changes. It doesn't. Only the observed frequency changes.
 
-MAYA: Two: thinking the speed of the sound changes. It doesn't, when the source moves. The air sets the speed.
+SOFIA: Two: thinking the speed of the sound changes. It doesn't, when the source moves. The air sets the speed.
 
-JONAH: Three: thinking the pitch gradually rises as the ambulance gets closer. If it's coming straight at you at constant speed, the pitch you hear is constant and high. It then drops suddenly as it passes. The increasing loudness is what makes people think the pitch is rising.
+LUCAS: Three: thinking the pitch gradually rises as the ambulance gets closer. If it's coming straight at you at constant speed, the pitch you hear is constant and high. It then drops suddenly as it passes. The increasing loudness is what makes people think the pitch is rising.
 
-MAYA: Four: thinking redshift means the object actually looks red. A blue star that's redshifted doesn't become red. All its spectral lines just shift slightly towards longer wavelengths.
+SOFIA: Four: thinking redshift means the object actually looks red. A blue star that's redshifted doesn't become red. All its spectral lines just shift slightly towards longer wavelengths.
 
-JONAH: Exam tip. When drawing wavefront diagrams for a moving source, draw circles that are not concentric. The centres should shift in the direction of motion, the circles crowded in front and spread behind, and each circle should be smaller the more recently it was emitted.
+LUCAS: Exam tip. When drawing wavefront diagrams for a moving source, draw circles that are not concentric. The centres should shift in the direction of motion, the circles crowded in front and spread behind, and each circle should be smaller the more recently it was emitted.
 
-MAYA: Recap. The Doppler effect is a change in observed frequency due to relative motion. Source moving towards you: wavefronts bunched, shorter wavelength, higher frequency. Moving away: the reverse. The wave speed is unchanged. And for light, delta lambda over lambda is approximately v over c.
+SOFIA: Recap. The Doppler effect is a change in observed frequency due to relative motion. Source moving towards you: wavefronts bunched, shorter wavelength, higher frequency. Moving away: the reverse. The wave speed is unchanged. And for light, delta lambda over lambda is approximately v over c.
 
-JONAH: Next episode, redshift and the expanding universe in more depth.
+LUCAS: Next episode, redshift and the expanding universe in more depth.

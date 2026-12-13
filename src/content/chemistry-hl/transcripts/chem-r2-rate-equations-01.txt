@@ -1,55 +1,55 @@
-MAYA: At standard level, we talked about rate in words. More concentrated, faster. Hotter, faster. Today we make it precise. We're going to write an actual equation for how fast a reaction goes.
+SOFIA: At standard level, we talked about rate in words. More concentrated, faster. Hotter, faster. Today we make it precise. We're going to write an actual equation for how fast a reaction goes.
 
-JONAH: It's called the rate equation, and it looks like this. Rate equals k, times the concentration of A raised to the power m, times the concentration of B raised to the power n.
+LUCAS: It's called the rate equation, and it looks like this. Rate equals k, times the concentration of A raised to the power m, times the concentration of B raised to the power n.
 
-MAYA: Let's unpack each part. The square brackets mean concentration in moles per decimetre cubed. So concentration of A, concentration of B.
+SOFIA: Let's unpack each part. The square brackets mean concentration in moles per decimetre cubed. So concentration of A, concentration of B.
 
-JONAH: The powers, m and n, are the orders of reaction with respect to each reactant. They tell you how sensitive the rate is to that reactant's concentration.
+LUCAS: The powers, m and n, are the orders of reaction with respect to each reactant. They tell you how sensitive the rate is to that reactant's concentration.
 
-MAYA: And k is the rate constant. It's a number that's fixed for a given reaction at a given temperature. Change the temperature, or add a catalyst, and k changes. Change the concentrations, and k stays exactly the same.
+SOFIA: And k is the rate constant. It's a number that's fixed for a given reaction at a given temperature. Change the temperature, or add a catalyst, and k changes. Change the concentrations, and k stays exactly the same.
 
-JONAH: Let me give you a feel for orders with an analogy. Imagine a café, and the rate is how fast coffees get served.
+LUCAS: Let me give you a feel for orders with an analogy. Imagine a café, and the rate is how fast coffees get served.
 
-MAYA: If the number of baristas doubles and the serving rate doubles, the rate is first order in baristas. Directly proportional.
+SOFIA: If the number of baristas doubles and the serving rate doubles, the rate is first order in baristas. Directly proportional.
 
-JONAH: If the number of customers in the queue doubles but the rate doesn't change at all, because the baristas are already flat out, then the rate is zero order in customers. Adding more doesn't help.
+LUCAS: If the number of customers in the queue doubles but the rate doesn't change at all, because the baristas are already flat out, then the rate is zero order in customers. Adding more doesn't help.
 
-MAYA: And second order would be something where doubling it makes the rate four times as fast. Two squared is four.
+SOFIA: And second order would be something where doubling it makes the rate four times as fast. Two squared is four.
 
-JONAH: So the pattern is: when you multiply a concentration by some factor, the rate gets multiplied by that factor raised to the power of the order. Double the concentration, first order, rate times two. Second order, times four. Zero order, times one, no change.
+LUCAS: So the pattern is: when you multiply a concentration by some factor, the rate gets multiplied by that factor raised to the power of the order. Double the concentration, first order, rate times two. Second order, times four. Zero order, times one, no change.
 
-MAYA: The overall order is just the sum of the individual orders. So if rate equals k times A squared times B, the overall order is two plus one, three.
+SOFIA: The overall order is just the sum of the individual orders. So if rate equals k times A squared times B, the overall order is two plus one, three.
 
-JONAH: Now here's the single most important fact about rate equations. The orders come from experiments. You cannot read them off the balanced equation.
+LUCAS: Now here's the single most important fact about rate equations. The orders come from experiments. You cannot read them off the balanced equation.
 
-MAYA: This is the big trap. Students look at two N O plus O two, and write rate equals k times N O squared times O two, just copying the coefficients. Sometimes that happens to be right. Often it isn't. Let's do a worked example with an initial rates table. Reaction A plus B gives products. Experiment one: A is zero point one zero, B is zero point one zero, rate is two point zero times ten to the minus four.
+SOFIA: This is the big trap. Students look at two N O plus O two, and write rate equals k times N O squared times O two, just copying the coefficients. Sometimes that happens to be right. Often it isn't. Let's do a worked example with an initial rates table. Reaction A plus B gives products. Experiment one: A is zero point one zero, B is zero point one zero, rate is two point zero times ten to the minus four.
 
-JONAH: Experiment two: A is doubled to zero point two zero, B stays at zero point one zero, and the rate is eight point zero times ten to the minus four.
+LUCAS: Experiment two: A is doubled to zero point two zero, B stays at zero point one zero, and the rate is eight point zero times ten to the minus four.
 
-MAYA: So A doubled and the rate went up by a factor of four. Two to the power of what gives four? Two. So the reaction is second order with respect to A.
+SOFIA: So A doubled and the rate went up by a factor of four. Two to the power of what gives four? Two. So the reaction is second order with respect to A.
 
-JONAH: Experiment three: A back to zero point one zero, B tripled to zero point three zero, rate six point zero times ten to the minus four.
+LUCAS: Experiment three: A back to zero point one zero, B tripled to zero point three zero, rate six point zero times ten to the minus four.
 
-MAYA: B tripled, and the rate tripled. Three to the power one is three. So first order in B.
+SOFIA: B tripled, and the rate tripled. Three to the power one is three. So first order in B.
 
-JONAH: So the rate equation is rate equals k times A squared times B. Overall third order.
+LUCAS: So the rate equation is rate equals k times A squared times B. Overall third order.
 
-MAYA: Now find k. Rearrange: k equals rate divided by A squared times B. Using experiment one, that's two point zero times ten to the minus four, divided by zero point one zero squared, times zero point one zero. Zero point one squared is zero point zero one, times zero point one is zero point zero zero one.
+SOFIA: Now find k. Rearrange: k equals rate divided by A squared times B. Using experiment one, that's two point zero times ten to the minus four, divided by zero point one zero squared, times zero point one zero. Zero point one squared is zero point zero one, times zero point one is zero point zero zero one.
 
-JONAH: Two times ten to the minus four divided by one times ten to the minus three. That's zero point two zero.
+LUCAS: Two times ten to the minus four divided by one times ten to the minus three. That's zero point two zero.
 
-MAYA: And the units. This is where many people lose a mark. Rate has units of moles per decimetre cubed per second. Divide by concentration cubed, because overall order is three. That leaves decimetres to the six, per mole squared, per second.
+SOFIA: And the units. This is where many people lose a mark. Rate has units of moles per decimetre cubed per second. Divide by concentration cubed, because overall order is three. That leaves decimetres to the six, per mole squared, per second.
 
-JONAH: A trick for units: the general pattern is moles to the power one minus overall order, decimetres cubed to the power overall order minus one, per second. For first order, it's just per second. For second order, decimetres cubed per mole per second. For third, decimetres to the six per mole squared per second.
+LUCAS: A trick for units: the general pattern is moles to the power one minus overall order, decimetres cubed to the power overall order minus one, per second. For first order, it's just per second. For second order, decimetres cubed per mole per second. For third, decimetres to the six per mole squared per second.
 
-MAYA: Misconceptions. One: copying orders from the balanced equation. Never, unless the question tells you the reaction is a single elementary step.
+SOFIA: Misconceptions. One: copying orders from the balanced equation. Never, unless the question tells you the reaction is a single elementary step.
 
-JONAH: Two: thinking k changes when you change concentration. It doesn't. The rate changes, k doesn't. Only temperature and catalysts change k.
+LUCAS: Two: thinking k changes when you change concentration. It doesn't. The rate changes, k doesn't. Only temperature and catalysts change k.
 
-MAYA: Three: when comparing experiments, changing two concentrations at once and trying to read the order. Always find a pair of experiments where only one concentration changes. If no such pair exists, use the order you already know to cancel out the other effect.
+SOFIA: Three: when comparing experiments, changing two concentrations at once and trying to read the order. Always find a pair of experiments where only one concentration changes. If no such pair exists, use the order you already know to cancel out the other effect.
 
-JONAH: Exam tip. In initial-rate tables, write the factor change next to each pair, like "A times two, rate times four, so order two". Examiners want to see that reasoning, and it takes seconds.
+LUCAS: Exam tip. In initial-rate tables, write the factor change next to each pair, like "A times two, rate times four, so order two". Examiners want to see that reasoning, and it takes seconds.
 
-MAYA: Recap. Rate equals k times concentrations raised to their orders. Orders come only from experiment. Overall order is the sum. k depends only on temperature and catalysts, and its units depend on the overall order.
+SOFIA: Recap. Rate equals k times concentrations raised to their orders. Orders come only from experiment. Overall order is the sum. k depends only on temperature and catalysts, and its units depend on the overall order.
 
-JONAH: Next time we'll see what zero, first and second order look like as graphs, so you can spot the order at a glance. See you there.
+LUCAS: Next time we'll see what zero, first and second order look like as graphs, so you can spot the order at a glance. See you there.

@@ -1,63 +1,63 @@
-MAYA: Welcome to IBfy. I'm Maya.
+SOFIA: Welcome to IBfy. I'm Sofia.
 
-JONAH: I'm Jonah. Today: integration by substitution. The integration version of the chain rule.
+LUCAS: I'm Lucas. Today: integration by substitution. The integration version of the chain rule.
 
-MAYA: Here's the motivation. Differentiation has rules for everything. Product, quotient, chain. Integration doesn't. There's no product rule for integrals. So we need techniques that transform a hard integral into an easy one.
+SOFIA: Here's the motivation. Differentiation has rules for everything. Product, quotient, chain. Integration doesn't. There's no product rule for integrals. So we need techniques that transform a hard integral into an easy one.
 
-JONAH: And substitution is the first and most common technique. The idea: change the variable, and the integral looks completely different. Ideally, much simpler.
+LUCAS: And substitution is the first and most common technique. The idea: change the variable, and the integral looks completely different. Ideally, much simpler.
 
-MAYA: Think of it like changing your camera angle. A messy-looking object might look like a simple shape from a different direction. Substitution is choosing a new viewpoint.
+SOFIA: Think of it like changing your camera angle. A messy-looking object might look like a simple shape from a different direction. Substitution is choosing a new viewpoint.
 
-JONAH: There are four moves. One: choose u, usually the inside of something awkward. Two: find d u in terms of d x. Three: rewrite the whole integral in terms of u, and integrate. Four: put x back.
+LUCAS: There are four moves. One: choose u, usually the inside of something awkward. Two: find d u in terms of d x. Three: rewrite the whole integral in terms of u, and integrate. Four: put x back.
 
-MAYA: Let's do a classic. Integral of x times x squared plus one, all to the power three, d x.
+SOFIA: Let's do a classic. Integral of x times x squared plus one, all to the power three, d x.
 
-JONAH: Move one: choose u. The awkward part is the bracket to the power three. So let u equal x squared plus one.
+LUCAS: Move one: choose u. The awkward part is the bracket to the power three. So let u equal x squared plus one.
 
-MAYA: Move two: differentiate. d u by d x equals two x. Rearranging, d u equals two x d x, or x d x equals a half d u.
+SOFIA: Move two: differentiate. d u by d x equals two x. Rearranging, d u equals two x d x, or x d x equals a half d u.
 
-JONAH: And this is where you see why the substitution works. The integral has an x d x in it, which is exactly what d u gives us. The derivative of the inside is sitting right there outside the bracket.
+LUCAS: And this is where you see why the substitution works. The integral has an x d x in it, which is exactly what d u gives us. The derivative of the inside is sitting right there outside the bracket.
 
-MAYA: Move three: rewrite. The bracket becomes u cubed, and x d x becomes a half d u. So the integral becomes a half times the integral of u cubed d u.
+SOFIA: Move three: rewrite. The bracket becomes u cubed, and x d x becomes a half d u. So the integral becomes a half times the integral of u cubed d u.
 
-JONAH: That's easy. A half times u to the fourth over four. Which is u to the fourth over eight, plus c.
+LUCAS: That's easy. A half times u to the fourth over four. Which is u to the fourth over eight, plus c.
 
-MAYA: Move four: put x back. x squared plus one, to the power four, over eight, plus c.
+SOFIA: Move four: put x back. x squared plus one, to the power four, over eight, plus c.
 
-JONAH: And check by differentiating. Chain rule: four times the bracket cubed, times two x, over eight. Four times two over eight is one. So x times the bracket cubed. Perfect.
+LUCAS: And check by differentiating. Chain rule: four times the bracket cubed, times two x, over eight. Four times two over eight is one. So x times the bracket cubed. Perfect.
 
-MAYA: Now a trickier one, where the derivative doesn't appear so neatly. Integral of x times the square root of x minus one, d x.
+SOFIA: Now a trickier one, where the derivative doesn't appear so neatly. Integral of x times the square root of x minus one, d x.
 
-JONAH: Let u equal x minus one, the inside of the root. Then d u equals d x. Easy.
+LUCAS: Let u equal x minus one, the inside of the root. Then d u equals d x. Easy.
 
-MAYA: But now there's a leftover x outside the root. And we can't integrate with a mix of x and u. So we use the substitution backwards: if u equals x minus one, then x equals u plus one.
+SOFIA: But now there's a leftover x outside the root. And we can't integrate with a mix of x and u. So we use the substitution backwards: if u equals x minus one, then x equals u plus one.
 
-JONAH: So the integral becomes u plus one, times the square root of u, d u. Expand: u to the three halves, plus u to the half.
+LUCAS: So the integral becomes u plus one, times the square root of u, d u. Expand: u to the three halves, plus u to the half.
 
-MAYA: Integrate each. u to the five halves over five halves, which is two fifths u to the five halves. Plus u to the three halves over three halves, which is two thirds u to the three halves.
+SOFIA: Integrate each. u to the five halves over five halves, which is two fifths u to the five halves. Plus u to the three halves over three halves, which is two thirds u to the three halves.
 
-JONAH: Put x back: two fifths of x minus one to the five halves, plus two thirds of x minus one to the three halves, plus c.
+LUCAS: Put x back: two fifths of x minus one to the five halves, plus two thirds of x minus one to the three halves, plus c.
 
-MAYA: That's the key lesson: after substituting, every single x must be gone. If there's an x left over, express it in terms of u.
+SOFIA: That's the key lesson: after substituting, every single x must be gone. If there's an x left over, express it in terms of u.
 
-JONAH: How do you choose u? A few rules of thumb. Look for a function inside another function, like inside a bracket, a root, an exponent or a log. Look for a function whose derivative also appears in the integral. And in the IB, quite often the question tells you which substitution to use.
+LUCAS: How do you choose u? A few rules of thumb. Look for a function inside another function, like inside a bracket, a root, an exponent or a log. Look for a function whose derivative also appears in the integral. And in the IB, quite often the question tells you which substitution to use.
 
-MAYA: Some quick examples. Integral of cos x times e to the sine x. Let u be sine x, because cos x is its derivative.
+SOFIA: Some quick examples. Integral of cos x times e to the sine x. Let u be sine x, because cos x is its derivative.
 
-JONAH: Integral of ln x over x. Let u be ln x, because one over x is its derivative. You get the integral of u d u, which is u squared over two. So ln x squared, over two.
+LUCAS: Integral of ln x over x. Let u be ln x, because one over x is its derivative. You get the integral of u d u, which is u squared over two. So ln x squared, over two.
 
-MAYA: Common mistakes. Number one: forgetting to convert d x. You can't just replace x by u and leave d x. The d x has to become something times d u.
+SOFIA: Common mistakes. Number one: forgetting to convert d x. You can't just replace x by u and leave d x. The d x has to become something times d u.
 
-JONAH: Number two: leaving stray x's in the u integral. As we said, every x must go.
+LUCAS: Number two: leaving stray x's in the u integral. As we said, every x must go.
 
-MAYA: Number three: forgetting to substitute back at the end. An answer in u is not an answer to a question about x.
+SOFIA: Number three: forgetting to substitute back at the end. An answer in u is not an answer to a question about x.
 
-JONAH: Number four: losing the constant factor. In our first example, the half from x d x equals a half d u is easy to drop.
+LUCAS: Number four: losing the constant factor. In our first example, the half from x d x equals a half d u is easy to drop.
 
-MAYA: Exam tip. When the question says "use the substitution u equals something", write the substitution, the d u line, and the transformed integral as three separate lines. Each one is usually a method mark, even if you make a slip in the integration afterwards.
+SOFIA: Exam tip. When the question says "use the substitution u equals something", write the substitution, the d u line, and the transformed integral as three separate lines. Each one is usually a method mark, even if you make a slip in the integration afterwards.
 
-JONAH: And for definite integrals, you can change the limits into u values, which means you never have to substitute back. That's the next episode.
+LUCAS: And for definite integrals, you can change the limits into u values, which means you never have to substitute back. That's the next episode.
 
-MAYA: Recap. Substitution is the reverse of the chain rule. Choose u, find d u, rewrite everything in terms of u, integrate, and substitute back. Look for an inside function whose derivative is also present. And make sure every x is gone.
+SOFIA: Recap. Substitution is the reverse of the chain rule. Choose u, find d u, rewrite everything in terms of u, integrate, and substitute back. Look for an inside function whose derivative is also present. And make sure every x is gone.
 
-JONAH: See you next time for definite integrals by substitution.
+LUCAS: See you next time for definite integrals by substitution.

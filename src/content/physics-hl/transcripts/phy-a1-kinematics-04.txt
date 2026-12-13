@@ -1,0 +1,67 @@
+SOFIA: Welcome back to IBfy. Today, falling. Free fall first, and then what really happens when air gets in the way.
+
+LUCAS: Near the Earth's surface, if air resistance is negligible, every object falls with the same acceleration. The acceleration of free fall, g. About nine point eight one metres per second squared, downwards.
+
+SOFIA: Same for a hammer and a feather. The famous demonstration is the Apollo fifteen astronaut on the Moon, dropping both at once. With no air, they landed together.
+
+LUCAS: On Earth the feather floats down slowly, but only because of air resistance. Take the air away, in a vacuum tube, and it drops like a stone.
+
+SOFIA: So free fall is just SUVAT with a equal to g. The only thing to be careful with is direction. Choose up or down as positive, and then stick to it.
+
+LUCAS: Let's do a classic exam problem. A stone is thrown vertically upwards at twelve metres per second, from a bridge twenty five metres above a river. Air resistance is negligible. Find the maximum height above the river.
+
+SOFIA: Take up as positive. So u is plus twelve, and a is minus nine point eight one, the whole time, going up and coming down.
+
+LUCAS: At the top, the velocity is zero. We don't know the time and don't need it, so use v squared equals u squared plus two a s. Zero equals one hundred and forty four, minus two times nine point eight one times s.
+
+SOFIA: So s is one hundred and forty four divided by nineteen point six two, about seven point three four metres above the bridge.
+
+LUCAS: Add the twenty five metres of bridge. Thirty two point three metres above the river. And notice the step people miss. Add the height of the bridge!
+
+SOFIA: Now, how long until it hits the water? The water is twenty five metres below the bridge. So with up as positive, the displacement is minus twenty five.
+
+LUCAS: Use s equals u t plus one half a t squared. Minus twenty five equals twelve t, minus four point nine zero five t squared.
+
+SOFIA: Rearrange into a quadratic. Four point nine zero five t squared, minus twelve t, minus twenty five, equals zero. Use the quadratic formula, and the positive root comes out at about three point seven nine seconds.
+
+LUCAS: The negative root is a time before the stone was thrown, so we reject it.
+
+SOFIA: And here's the elegant part. You don't need to split the motion into "going up" and "coming down". One equation does the whole flight, because the acceleration is constant the whole time, even at the top.
+
+LUCAS: And the speed as it hits the water? v squared equals u squared plus two a s. One hundred and forty four, plus two times minus nine point eight one times minus twenty five. That's six hundred and thirty four point five. Square root, about twenty five metres per second.
+
+SOFIA: Now let's bring air back in. Fluid resistance, or drag, is a force that opposes motion through a fluid, like air or water. And crucially, it gets bigger as the speed gets bigger.
+
+LUCAS: So let's follow a skydiver. Mass eighty kilograms. At the very instant she leaves the helicopter, her speed is zero. So there's no air resistance yet. The only force is her weight.
+
+SOFIA: So her acceleration at that instant is just g. Nine point eight one metres per second squared, downwards.
+
+LUCAS: As she speeds up, drag grows. The resultant force is weight minus drag, and that gets smaller. So by a equals F over m, her acceleration decreases. She's still speeding up, just less and less quickly.
+
+SOFIA: Eventually drag grows until it equals her weight. Now the resultant force is zero. Zero acceleration. She falls at a constant speed. That's terminal velocity.
+
+LUCAS: On a velocity–time graph, it's a curve. It starts steep, with gradient g, and gradually flattens out until it's horizontal at the terminal speed.
+
+SOFIA: Let's put numbers on it. Suppose drag is modelled as k v squared, and her terminal speed is fifty five metres per second. Find k.
+
+LUCAS: At terminal speed, drag equals weight. k times fifty five squared equals eighty times nine point eight one. That's seven hundred and eighty four point eight newtons. Fifty five squared is three thousand and twenty five.
+
+SOFIA: So k is seven hundred and eighty four point eight over three thousand and twenty five. About zero point two six. And the unit is kilograms per metre, because newtons divided by metres squared per second squared works out to kilograms per metre.
+
+LUCAS: Now, what's her acceleration at thirty metres per second? Drag is zero point two five nine times nine hundred. About two hundred and thirty three newtons. Resultant force is seven eighty five minus two thirty three. About five hundred and fifty two newtons.
+
+SOFIA: Divide by eighty kilograms. About six point nine metres per second squared, still downwards.
+
+LUCAS: And then she opens her parachute. What happens?
+
+SOFIA: The parachute massively increases the drag at her current speed. Now drag is bigger than weight. So the resultant force points upwards. She decelerates.
+
+LUCAS: But she doesn't go up! That's the classic misconception. Her velocity is still downwards. Only her acceleration points upwards. As she slows, drag drops, until it equals her weight again at a new, much lower terminal speed. Slow enough to land safely.
+
+SOFIA: Misconceptions. One: heavier objects fall faster in a vacuum. They don't. Two: at terminal velocity there's no force. Wrong, there are two forces, they're just balanced. Three: SUVAT works with air resistance. It doesn't, because the acceleration isn't constant.
+
+LUCAS: Exam tip. Whenever you explain terminal velocity, use the chain. Speed increases, so drag increases, so resultant force decreases, so acceleration decreases, until drag equals weight and acceleration is zero. Each link is a marking point.
+
+SOFIA: Recap. Free fall: a equals g, same for all objects, with SUVAT. With air resistance, drag grows with speed until it balances weight, giving terminal velocity. Opening a parachute means upward acceleration, not upward motion.
+
+LUCAS: Next episode, an exam strategy clinic for the whole of kinematics.

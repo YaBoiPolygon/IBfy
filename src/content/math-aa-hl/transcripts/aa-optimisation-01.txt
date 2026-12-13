@@ -1,55 +1,55 @@
-MAYA: Welcome to IBfy. I'm Maya.
+SOFIA: Welcome to IBfy. I'm Sofia.
 
-JONAH: I'm Jonah. Today we take calculus out of the textbook and into the real world. Optimisation: finding the best possible value of something.
+LUCAS: I'm Lucas. Today we take calculus out of the textbook and into the real world. Optimisation: finding the best possible value of something.
 
-MAYA: The biggest area. The smallest cost. The shortest time. The most profit. Businesses, engineers and designers solve these problems all the time.
+SOFIA: The biggest area. The smallest cost. The shortest time. The most profit. Businesses, engineers and designers solve these problems all the time.
 
-JONAH: And the reason calculus helps is beautifully simple. At the very top of a hill, the ground is flat. At the very bottom of a valley, the ground is flat. So the best value usually happens where the derivative is zero.
+LUCAS: And the reason calculus helps is beautifully simple. At the very top of a hill, the ground is flat. At the very bottom of a valley, the ground is flat. So the best value usually happens where the derivative is zero.
 
-MAYA: Let's go through the routine with a classic example. A farmer has sixty metres of fencing. She wants to fence off a rectangular field next to a long straight wall, so she only needs fencing on three sides. What dimensions give the biggest area?
+SOFIA: Let's go through the routine with a classic example. A farmer has sixty metres of fencing. She wants to fence off a rectangular field next to a long straight wall, so she only needs fencing on three sides. What dimensions give the biggest area?
 
-JONAH: Step one: draw a picture and name things. Let the two sides coming out from the wall each have length x. The side parallel to the wall, call it y.
+LUCAS: Step one: draw a picture and name things. Let the two sides coming out from the wall each have length x. The side parallel to the wall, call it y.
 
-MAYA: Step two: write down what you want to maximise. The area. A equals x times y.
+SOFIA: Step two: write down what you want to maximise. The area. A equals x times y.
 
-JONAH: But there are two variables, and calculus here needs just one. That brings us to step three: use the constraint.
+LUCAS: But there are two variables, and calculus here needs just one. That brings us to step three: use the constraint.
 
-MAYA: The constraint is the fencing. Two sides of x plus one side of y uses all sixty metres. So two x plus y equals sixty, which means y equals sixty minus two x.
+SOFIA: The constraint is the fencing. Two sides of x plus one side of y uses all sixty metres. So two x plus y equals sixty, which means y equals sixty minus two x.
 
-JONAH: Substitute into the area. A equals x times sixty minus two x. So A equals sixty x minus two x squared.
+LUCAS: Substitute into the area. A equals x times sixty minus two x. So A equals sixty x minus two x squared.
 
-MAYA: This step, building a one-variable function, is the hardest part of every optimisation problem. Once you've got it, the rest is routine.
+SOFIA: This step, building a one-variable function, is the hardest part of every optimisation problem. Once you've got it, the rest is routine.
 
-JONAH: Step four: differentiate and set equal to zero. d A by d x equals sixty minus four x. Setting that to zero, four x equals sixty, so x equals fifteen.
+LUCAS: Step four: differentiate and set equal to zero. d A by d x equals sixty minus four x. Setting that to zero, four x equals sixty, so x equals fifteen.
 
-MAYA: Step five: check it's actually a maximum. The second derivative is minus four, which is negative, so it's concave down. A maximum.
+SOFIA: Step five: check it's actually a maximum. The second derivative is minus four, which is negative, so it's concave down. A maximum.
 
-JONAH: And step six, which people forget: answer the actual question. It asked for the dimensions. So x is fifteen metres, and y is sixty minus thirty, which is thirty metres. The maximum area is fifteen times thirty, four hundred and fifty square metres.
+LUCAS: And step six, which people forget: answer the actual question. It asked for the dimensions. So x is fifteen metres, and y is sixty minus thirty, which is thirty metres. The maximum area is fifteen times thirty, four hundred and fifty square metres.
 
-MAYA: Notice something nice. The side along the wall is exactly twice the other sides. That kind of pattern often shows up in optimisation answers, and it's a good sanity check.
+SOFIA: Notice something nice. The side along the wall is exactly twice the other sides. That kind of pattern often shows up in optimisation answers, and it's a good sanity check.
 
-JONAH: Let me recap the routine as a list. One: diagram and variables. Two: the quantity to optimise. Three: use the constraint to get it in terms of one variable. Four: differentiate and solve equals zero. Five: justify max or min. Six: answer the question asked.
+LUCAS: Let me recap the routine as a list. One: diagram and variables. Two: the quantity to optimise. Three: use the constraint to get it in terms of one variable. Four: differentiate and solve equals zero. Five: justify max or min. Six: answer the question asked.
 
-MAYA: Now, step five deserves more attention. There are a few ways to justify. The second derivative test, like we just did. Or the first derivative sign test: positive before, negative after means a maximum.
+SOFIA: Now, step five deserves more attention. There are a few ways to justify. The second derivative test, like we just did. Or the first derivative sign test: positive before, negative after means a maximum.
 
-JONAH: And sometimes, a third option: a common sense argument about the domain. In our field, x has to be between zero and thirty. At either end, the area is zero. So a single stationary point in between with a positive area must be the maximum.
+LUCAS: And sometimes, a third option: a common sense argument about the domain. In our field, x has to be between zero and thirty. At either end, the area is zero. So a single stationary point in between with a positive area must be the maximum.
 
-MAYA: Which brings up endpoints. In some problems the best value isn't at a stationary point at all. It's at the edge of the allowed range. So in any problem with a restricted domain, check the endpoints too.
+SOFIA: Which brings up endpoints. In some problems the best value isn't at a stationary point at all. It's at the edge of the allowed range. So in any problem with a restricted domain, check the endpoints too.
 
-JONAH: Think about a shop that sells up to a hundred items a day. If profit keeps increasing all the way up to a hundred, the best is at the endpoint, not at a stationary point.
+LUCAS: Think about a shop that sells up to a hundred items a day. If profit keeps increasing all the way up to a hundred, the best is at the endpoint, not at a stationary point.
 
-MAYA: Common mistakes. Number one: trying to differentiate a function of two variables. Always eliminate one using the constraint first.
+SOFIA: Common mistakes. Number one: trying to differentiate a function of two variables. Always eliminate one using the constraint first.
 
-JONAH: Number two: stopping at x equals fifteen. The question wanted dimensions and the maximum area. Read the last line of the question again before you finish.
+LUCAS: Number two: stopping at x equals fifteen. The question wanted dimensions and the maximum area. Read the last line of the question again before you finish.
 
-MAYA: Number three: not stating the domain. If x is a length, it's positive. If you cut squares from a sheet, x can't be more than half the sheet. Stating the domain helps you reject silly solutions.
+SOFIA: Number three: not stating the domain. If x is a length, it's positive. If you cut squares from a sheet, x can't be more than half the sheet. Stating the domain helps you reject silly solutions.
 
-JONAH: Number four: forgetting units. Metres, square metres, cubic centimetres. Real-world answers need units.
+LUCAS: Number four: forgetting units. Metres, square metres, cubic centimetres. Real-world answers need units.
 
-MAYA: Exam tip. Many IB optimisation questions start with a "show that" part. Like "show that the area is sixty x minus two x squared". That's the examiner giving you the hardest step for free. Even if you can't do the show that, use the given expression for the rest of the question. You can still get all the later marks.
+SOFIA: Exam tip. Many IB optimisation questions start with a "show that" part. Like "show that the area is sixty x minus two x squared". That's the examiner giving you the hardest step for free. Even if you can't do the show that, use the given expression for the rest of the question. You can still get all the later marks.
 
-JONAH: Second exam tip. On Paper 2, you can find the maximum with the graphing calculator, but you should still write down the function you're maximising and state that you used the calculator. A bare number gets limited credit.
+LUCAS: Second exam tip. On Paper 2, you can find the maximum with the graphing calculator, but you should still write down the function you're maximising and state that you used the calculator. A bare number gets limited credit.
 
-MAYA: Recap. Optimisation means finding the best value. The best value is usually where the derivative is zero, so: build a one-variable function using the constraint, differentiate, solve, justify, check endpoints, and answer the actual question with units.
+SOFIA: Recap. Optimisation means finding the best value. The best value is usually where the derivative is zero, so: build a one-variable function using the constraint, differentiate, solve, justify, check endpoints, and answer the actual question with units.
 
-JONAH: Next episode, we'll practise building that function from tricky wording. See you there.
+LUCAS: Next episode, we'll practise building that function from tricky wording. See you there.

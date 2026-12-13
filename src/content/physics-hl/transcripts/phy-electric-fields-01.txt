@@ -1,59 +1,59 @@
-JONAH: Welcome to IBfy. Today, electric charge and Coulomb's law.
+LUCAS: Welcome to IBfy. Today, electric charge and Coulomb's law.
 
-MAYA: Let's start with something you've definitely done. Rub a balloon on your hair, and your hair stands up and follows the balloon. Or you walk across a carpet, touch a door handle, and zap.
+SOFIA: Let's start with something you've definitely done. Rub a balloon on your hair, and your hair stands up and follows the balloon. Or you walk across a carpet, touch a door handle, and zap.
 
-JONAH: That's electric charge at work. And the first thing to know is that there are two types. We call them positive and negative, which were honestly just arbitrary labels chosen by Benjamin Franklin.
+LUCAS: That's electric charge at work. And the first thing to know is that there are two types. We call them positive and negative, which were honestly just arbitrary labels chosen by Benjamin Franklin.
 
-MAYA: And the rule everyone knows: like charges repel, unlike charges attract. Two positives push apart. Two negatives push apart. A positive and a negative pull together.
+SOFIA: And the rule everyone knows: like charges repel, unlike charges attract. Two positives push apart. Two negatives push apart. A positive and a negative pull together.
 
-JONAH: Where does charge come from? It's carried by particles in atoms. Protons in the nucleus are positive. Electrons around the outside are negative. And they carry exactly equal and opposite amounts of charge.
+LUCAS: Where does charge come from? It's carried by particles in atoms. Protons in the nucleus are positive. Electrons around the outside are negative. And they carry exactly equal and opposite amounts of charge.
 
-MAYA: That amount is called the elementary charge, e. One point six zero times ten to the minus nineteen coulombs. A proton is plus e, an electron is minus e.
+SOFIA: That amount is called the elementary charge, e. One point six zero times ten to the minus nineteen coulombs. A proton is plus e, an electron is minus e.
 
-JONAH: The coulomb, by the way, is a huge unit. One coulomb is about six times ten to the eighteen electrons' worth of charge. In static electricity, we usually deal with nanocoulombs or microcoulombs.
+LUCAS: The coulomb, by the way, is a huge unit. One coulomb is about six times ten to the eighteen electrons' worth of charge. In static electricity, we usually deal with nanocoulombs or microcoulombs.
 
-MAYA: Two really important principles about charge. First, charge is conserved. It can't be created or destroyed, only moved around. When you rub a balloon on your hair, electrons are transferred from your hair to the balloon. The balloon gets negative, your hair gets an equal positive charge. The total stays zero.
+SOFIA: Two really important principles about charge. First, charge is conserved. It can't be created or destroyed, only moved around. When you rub a balloon on your hair, electrons are transferred from your hair to the balloon. The balloon gets negative, your hair gets an equal positive charge. The total stays zero.
 
-JONAH: Second, charge is quantised. It comes in whole-number multiples of e. You can have three e, or minus two hundred e, but never half an e on an object. We'll see how Millikan proved that with tiny oil drops later in this playlist.
+LUCAS: Second, charge is quantised. It comes in whole-number multiples of e. You can have three e, or minus two hundred e, but never half an e on an object. We'll see how Millikan proved that with tiny oil drops later in this playlist.
 
-MAYA: Now, how strong is the force between charges? That's Coulomb's law. The force between two point charges is directly proportional to the product of the charges, and inversely proportional to the square of the distance between them.
+SOFIA: Now, how strong is the force between charges? That's Coulomb's law. The force between two point charges is directly proportional to the product of the charges, and inversely proportional to the square of the distance between them.
 
-JONAH: Which should sound very familiar. It's exactly the same shape as Newton's law of gravitation.
+LUCAS: Which should sound very familiar. It's exactly the same shape as Newton's law of gravitation.
 
-MAYA: In the data booklet it's F equals k q one q two over r squared. And k is the Coulomb constant, eight point nine nine times ten to the nine newton metres squared per coulomb squared.
+SOFIA: In the data booklet it's F equals k q one q two over r squared. And k is the Coulomb constant, eight point nine nine times ten to the nine newton metres squared per coulomb squared.
 
-JONAH: You'll also see k written as one over four pi epsilon nought, where epsilon nought is the permittivity of free space. Same number, just a different way of writing it.
+LUCAS: You'll also see k written as one over four pi epsilon nought, where epsilon nought is the permittivity of free space. Same number, just a different way of writing it.
 
-MAYA: Now compare that k with G in gravity. G is about ten to the minus ten. k is about ten to the ten. That's a difference of around twenty orders of magnitude in the constants alone.
+SOFIA: Now compare that k with G in gravity. G is about ten to the minus ten. k is about ten to the ten. That's a difference of around twenty orders of magnitude in the constants alone.
 
-JONAH: Let's feel that. Two protons in a nucleus. The electric repulsion between them is about ten to the thirty six times stronger than the gravitational attraction. Gravity is pathetically weak in comparison.
+LUCAS: Let's feel that. Two protons in a nucleus. The electric repulsion between them is about ten to the thirty six times stronger than the gravitational attraction. Gravity is pathetically weak in comparison.
 
-MAYA: So why does gravity rule the universe on large scales? Because charge comes in two types that cancel. Big objects are almost exactly neutral. Gravity only has one type, it always attracts, so it just keeps adding up.
+SOFIA: So why does gravity rule the universe on large scales? Because charge comes in two types that cancel. Big objects are almost exactly neutral. Gravity only has one type, it always attracts, so it just keeps adding up.
 
-JONAH: Okay, worked example. Two small spheres each carry a charge of plus two microcoulombs, and they're five centimetres apart. Find the force.
+LUCAS: Okay, worked example. Two small spheres each carry a charge of plus two microcoulombs, and they're five centimetres apart. Find the force.
 
-MAYA: Convert first. Two microcoulombs is two times ten to the minus six coulombs. Five centimetres is zero point zero five metres.
+SOFIA: Convert first. Two microcoulombs is two times ten to the minus six coulombs. Five centimetres is zero point zero five metres.
 
-JONAH: F equals eight point nine nine times ten to the nine, times two times ten to the minus six, times two times ten to the minus six, divided by zero point zero five squared.
+LUCAS: F equals eight point nine nine times ten to the nine, times two times ten to the minus six, times two times ten to the minus six, divided by zero point zero five squared.
 
-MAYA: Top: eight point nine nine times ten to the nine times four times ten to the minus twelve is about zero point zero three six. Bottom: zero point zero five squared is zero point zero zero two five.
+SOFIA: Top: eight point nine nine times ten to the nine times four times ten to the minus twelve is about zero point zero three six. Bottom: zero point zero five squared is zero point zero zero two five.
 
-JONAH: Zero point zero three six divided by zero point zero zero two five is about fourteen point four newtons. Repulsive, since both are positive.
+LUCAS: Zero point zero three six divided by zero point zero zero two five is about fourteen point four newtons. Repulsive, since both are positive.
 
-MAYA: Fourteen newtons from two microcoulombs! That's like the weight of a bag of shopping, from tiny amounts of charge. Electric forces are strong.
+SOFIA: Fourteen newtons from two microcoulombs! That's like the weight of a bag of shopping, from tiny amounts of charge. Electric forces are strong.
 
-JONAH: Now, ratio thinking. If the distance is halved, the force goes up by four. If both charges are tripled, the force goes up by nine. If one charge is doubled and the distance is doubled, the force is halved.
+LUCAS: Now, ratio thinking. If the distance is halved, the force goes up by four. If both charges are tripled, the force goes up by nine. If one charge is doubled and the distance is doubled, the force is halved.
 
-MAYA: Misconceptions. One: thinking the bigger charge feels the bigger force. Newton's third law says both feel exactly the same size force, in opposite directions.
+SOFIA: Misconceptions. One: thinking the bigger charge feels the bigger force. Newton's third law says both feel exactly the same size force, in opposite directions.
 
-JONAH: Two: forgetting to square r. Three: forgetting micro means ten to the minus six, nano ten to the minus nine.
+LUCAS: Two: forgetting to square r. Three: forgetting micro means ten to the minus six, nano ten to the minus nine.
 
-MAYA: Four: plugging the signs of the charges into the formula and then getting confused by a negative force. My advice: use magnitudes to find the size of the force, then decide attractive or repulsive by thinking about the signs.
+SOFIA: Four: plugging the signs of the charges into the formula and then getting confused by a negative force. My advice: use magnitudes to find the size of the force, then decide attractive or repulsive by thinking about the signs.
 
-JONAH: Five: thinking charge is created when you rub things. It's transferred, not created. And it's almost always electrons that move, because protons are locked in the nucleus.
+LUCAS: Five: thinking charge is created when you rub things. It's transferred, not created. And it's almost always electrons that move, because protons are locked in the nucleus.
 
-MAYA: Exam tip. Coulomb's law applies to point charges, or to spheres with charge spread evenly, measured centre to centre. If a question gives you two charged spheres with a gap between their surfaces, add the radii to get r.
+SOFIA: Exam tip. Coulomb's law applies to point charges, or to spheres with charge spread evenly, measured centre to centre. If a question gives you two charged spheres with a gap between their surfaces, add the radii to get r.
 
-JONAH: Recap. Two types of charge, like repel, unlike attract. Charge is conserved and quantised in units of e. F equals k q one q two over r squared, an inverse-square law just like gravity, but enormously stronger.
+LUCAS: Recap. Two types of charge, like repel, unlike attract. Charge is conserved and quantised in units of e. F equals k q one q two over r squared, an inverse-square law just like gravity, but enormously stronger.
 
-MAYA: Next episode, how objects actually get charged, by friction, contact and induction.
+SOFIA: Next episode, how objects actually get charged, by friction, contact and induction.

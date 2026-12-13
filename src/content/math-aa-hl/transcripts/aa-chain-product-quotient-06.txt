@@ -1,55 +1,55 @@
-MAYA: Welcome back to IBfy. I'm Maya.
+SOFIA: Welcome back to IBfy. I'm Sofia.
 
-JONAH: I'm Jonah. Final episode of the chain, product and quotient rule playlist. Today it's all about how these rules turn up in exams, and how to collect every mark.
+LUCAS: I'm Lucas. Final episode of the chain, product and quotient rule playlist. Today it's all about how these rules turn up in exams, and how to collect every mark.
 
-MAYA: Let's start with the question type that catches the most people out: the table of values.
+SOFIA: Let's start with the question type that catches the most people out: the table of values.
 
-JONAH: You get a table. Columns for x, f of x, f dash of x, g of x and g dash of x, at a few values like x equals one, two and three. And then they ask for the derivative of some combination at a specific point.
+LUCAS: You get a table. Columns for x, f of x, f dash of x, g of x and g dash of x, at a few values like x equals one, two and three. And then they ask for the derivative of some combination at a specific point.
 
-MAYA: The trick is that you never know the actual functions. You only know numbers. So you write the rule in function notation first, then substitute.
+SOFIA: The trick is that you never know the actual functions. You only know numbers. So you write the rule in function notation first, then substitute.
 
-JONAH: Worked example. Suppose at x equals one, g of one is two and g dash of one is five. And at x equals two, f dash of two is four. Let k of x equal f of g of x. Find k dash of one.
+LUCAS: Worked example. Suppose at x equals one, g of one is two and g dash of one is five. And at x equals two, f dash of two is four. Let k of x equal f of g of x. Find k dash of one.
 
-MAYA: Chain rule in function notation: k dash of x equals f dash of g of x, times g dash of x.
+SOFIA: Chain rule in function notation: k dash of x equals f dash of g of x, times g dash of x.
 
-JONAH: Now substitute x equals one. f dash of g of one, times g dash of one.
+LUCAS: Now substitute x equals one. f dash of g of one, times g dash of one.
 
-MAYA: And here's the critical step. g of one is two. So it's f dash of two, not f dash of one. f dash of two is four. Times g dash of one, which is five. So k dash of one is twenty.
+SOFIA: And here's the critical step. g of one is two. So it's f dash of two, not f dash of one. f dash of two is four. Times g dash of one, which is five. So k dash of one is twenty.
 
-JONAH: The single most common error on these questions is writing f dash of one instead of f dash of g of one. The outer derivative is always evaluated at the inside value.
+LUCAS: The single most common error on these questions is writing f dash of one instead of f dash of g of one. The outer derivative is always evaluated at the inside value.
 
-MAYA: For a product, h equals f times g, at x equals two: h dash of two equals f dash of two times g of two, plus f of two times g dash of two. Just read four numbers off the table.
+SOFIA: For a product, h equals f times g, at x equals two: h dash of two equals f dash of two times g of two, plus f of two times g dash of two. Just read four numbers off the table.
 
-JONAH: For a quotient, write the full formula first, with the v squared on the bottom, and then substitute. Don't try to do it in your head.
+LUCAS: For a quotient, write the full formula first, with the v squared on the bottom, and then substitute. Don't try to do it in your head.
 
-MAYA: Next question type: the "show that" derivative. The answer is given. Something like "show that f dash of x equals two e to the two x times x squared minus x plus one, all over x squared plus one squared."
+SOFIA: Next question type: the "show that" derivative. The answer is given. Something like "show that f dash of x equals two e to the two x times x squared minus x plus one, all over x squared plus one squared."
 
-JONAH: Two pieces of advice. First, every line of working matters, because the final answer is already on the page. The marks are for the journey. Write the rule, write u, v and their derivatives, write the unsimplified result, then the factorised result.
+LUCAS: Two pieces of advice. First, every line of working matters, because the final answer is already on the page. The marks are for the journey. Write the rule, write u, v and their derivatives, write the unsimplified result, then the factorised result.
 
-MAYA: Second, never fudge it. If you get a different answer, don't just write the given answer at the end hoping nobody notices. Examiners notice. Go back and look for a sign error or a missing chain-rule factor.
+SOFIA: Second, never fudge it. If you get a different answer, don't just write the given answer at the end hoping nobody notices. Examiners notice. Go back and look for a sign error or a missing chain-rule factor.
 
-JONAH: Third question type: the second derivative. Something like: given y equals e to the x sine x, show that the second derivative minus two times the first derivative plus two y equals zero.
+LUCAS: Third question type: the second derivative. Something like: given y equals e to the x sine x, show that the second derivative minus two times the first derivative plus two y equals zero.
 
-MAYA: The strategy is: find the first derivative, simplify it, factorise it. Then differentiate that tidy version. A clean first derivative makes the second derivative far easier.
+SOFIA: The strategy is: find the first derivative, simplify it, factorise it. Then differentiate that tidy version. A clean first derivative makes the second derivative far easier.
 
-JONAH: In that example, the first derivative is e to the x times sine x plus cos x. Differentiate again with the product rule: e to the x times sine x plus cos x, plus e to the x times cos x minus sine x. The sines cancel, and you get two e to the x cos x.
+LUCAS: In that example, the first derivative is e to the x times sine x plus cos x. Differentiate again with the product rule: e to the x times sine x plus cos x, plus e to the x times cos x minus sine x. The sines cancel, and you get two e to the x cos x.
 
-MAYA: Then substitute everything into the expression, and watch it all cancel to zero. Write each substitution separately, so the examiner can follow.
+SOFIA: Then substitute everything into the expression, and watch it all cancel to zero. Write each substitution separately, so the examiner can follow.
 
-JONAH: Fourth question type: tangents and stationary points after a product or quotient. The derivative is a tool, not the final answer. After differentiating, they'll ask for the gradient at a point, the equation of a tangent, or where the gradient is zero.
+LUCAS: Fourth question type: tangents and stationary points after a product or quotient. The derivative is a tool, not the final answer. After differentiating, they'll ask for the gradient at a point, the equation of a tangent, or where the gradient is zero.
 
-MAYA: And here, factorising is everything. If the derivative is x e to the minus x times two minus x, you can read off the stationary points instantly. If you've left it as a messy sum, you'll struggle.
+SOFIA: And here, factorising is everything. If the derivative is x e to the minus x times two minus x, you can read off the stationary points instantly. If you've left it as a messy sum, you'll struggle.
 
-JONAH: Now some speed habits for Paper 1. Know the derivatives of linear insides automatically. e to the five x goes to five e to the five x. Sine of four x goes to four cos four x. ln of three x goes to one over x, because the three cancels.
+LUCAS: Now some speed habits for Paper 1. Know the derivatives of linear insides automatically. e to the five x goes to five e to the five x. Sine of four x goes to four cos four x. ln of three x goes to one over x, because the three cancels.
 
-MAYA: Use index laws before differentiating. One over the square root of x is x to the minus a half. One over two x cubed is a half x to the minus three.
+SOFIA: Use index laws before differentiating. One over the square root of x is x to the minus a half. One over two x cubed is a half x to the minus three.
 
-JONAH: Use log laws before differentiating. ln of x squared times e to the x is two ln x plus x, which differentiates to two over x plus one. No product rule needed.
+LUCAS: Use log laws before differentiating. ln of x squared times e to the x is two ln x plus x, which differentiates to two over x plus one. No product rule needed.
 
-MAYA: And one last habit: check by estimating. If your derivative of e to the x times something is negative everywhere, but the function is clearly growing, something has gone wrong.
+SOFIA: And one last habit: check by estimating. If your derivative of e to the x times something is negative everywhere, but the function is clearly growing, something has gone wrong.
 
-JONAH: Common mistakes, the greatest hits. Outer derivative at the wrong value in table questions. Swapped order in the quotient rule. Missing inner derivatives. And not factorising, which makes follow-up parts impossible.
+LUCAS: Common mistakes, the greatest hits. Outer derivative at the wrong value in table questions. Swapped order in the quotient rule. Missing inner derivatives. And not factorising, which makes follow-up parts impossible.
 
-MAYA: Quick recap of the whole playlist. Sine goes to cos, cos to minus sine, e to the x to itself, ln x to one over x. Chain rule: outside times inside. Product rule: u dash v plus u v dash. Quotient rule: low d high minus high d low over low squared. Identify the outermost layer, simplify first when you can, and factorise at the end.
+SOFIA: Quick recap of the whole playlist. Sine goes to cos, cos to minus sine, e to the x to itself, ln x to one over x. Chain rule: outside times inside. Product rule: u dash v plus u v dash. Quotient rule: low d high minus high d low over low squared. Identify the outermost layer, simplify first when you can, and factorise at the end.
 
-JONAH: That's a wrap on differentiation rules. Go try the question bank for this playlist, especially the table-of-values one. See you in the next playlist.
+LUCAS: That's a wrap on differentiation rules. Go try the question bank for this playlist, especially the table-of-values one. See you in the next playlist.

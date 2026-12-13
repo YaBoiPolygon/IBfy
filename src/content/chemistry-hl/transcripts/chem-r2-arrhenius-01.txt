@@ -1,51 +1,51 @@
-MAYA: Here's a rule of thumb you might have heard: for many reactions, the rate roughly doubles for every ten degree rise in temperature. Today we find out where that comes from, and when it's wrong.
+SOFIA: Here's a rule of thumb you might have heard: for many reactions, the rate roughly doubles for every ten degree rise in temperature. Today we find out where that comes from, and when it's wrong.
 
-JONAH: The answer is the Arrhenius equation. It's in your data booklet, and it looks like this: k equals A times e to the power of minus E a over R T.
+LUCAS: The answer is the Arrhenius equation. It's in your data booklet, and it looks like this: k equals A times e to the power of minus E a over R T.
 
-MAYA: Let's go through every symbol, because each one is a story. k is the rate constant from the rate equation. The thing that sets how fast the reaction is at a given concentration.
+SOFIA: Let's go through every symbol, because each one is a story. k is the rate constant from the rate equation. The thing that sets how fast the reaction is at a given concentration.
 
-JONAH: E a is the activation energy, in joules per mole. Careful: joules, not kilojoules, because R is in joules.
+LUCAS: E a is the activation energy, in joules per mole. Careful: joules, not kilojoules, because R is in joules.
 
-MAYA: R is the gas constant, eight point three one joules per kelvin per mole. And T is the absolute temperature, in kelvin. Never Celsius.
+SOFIA: R is the gas constant, eight point three one joules per kelvin per mole. And T is the absolute temperature, in kelvin. Never Celsius.
 
-JONAH: And A is called the frequency factor, or the pre-exponential factor. It's related to how often particles collide with the right orientation. We'll do a whole episode on it, but for now think of A as the "maximum possible rate constant" if every correctly oriented collision had enough energy.
+LUCAS: And A is called the frequency factor, or the pre-exponential factor. It's related to how often particles collide with the right orientation. We'll do a whole episode on it, but for now think of A as the "maximum possible rate constant" if every correctly oriented collision had enough energy.
 
-MAYA: So the equation has two parts. A is how many collisions are correctly oriented. And the exponential part, e to the minus E a over R T, is the fraction of those collisions that have at least the activation energy.
+SOFIA: So the equation has two parts. A is how many collisions are correctly oriented. And the exponential part, e to the minus E a over R T, is the fraction of those collisions that have at least the activation energy.
 
-JONAH: That exponential fraction is the heart of it. It's essentially the shaded area beyond E a on the Maxwell–Boltzmann curve, turned into a formula.
+LUCAS: That exponential fraction is the heart of it. It's essentially the shaded area beyond E a on the Maxwell–Boltzmann curve, turned into a formula.
 
-MAYA: Now, why does temperature have such a big effect? Because T is in the exponent. Small changes in an exponent cause big changes in the result.
+SOFIA: Now, why does temperature have such a big effect? Because T is in the exponent. Small changes in an exponent cause big changes in the result.
 
-JONAH: Let's do a worked example and see it. Imagine a reaction with an activation energy of seventy-five kilojoules per mole, so seventy-five thousand joules per mole. How much faster does it go at thirty-five degrees than at twenty-five?
+LUCAS: Let's do a worked example and see it. Imagine a reaction with an activation energy of seventy-five kilojoules per mole, so seventy-five thousand joules per mole. How much faster does it go at thirty-five degrees than at twenty-five?
 
-MAYA: First, kelvin. Twenty-five degrees is two hundred and ninety-eight kelvin. Thirty-five is three hundred and eight.
+SOFIA: First, kelvin. Twenty-five degrees is two hundred and ninety-eight kelvin. Thirty-five is three hundred and eight.
 
-JONAH: Since A is the same at both temperatures, the ratio of the rate constants is e to the power of E a over R, times one over T one minus one over T two.
+LUCAS: Since A is the same at both temperatures, the ratio of the rate constants is e to the power of E a over R, times one over T one minus one over T two.
 
-MAYA: E a over R is seventy-five thousand divided by eight point three one, which is about nine thousand and twenty-five.
+SOFIA: E a over R is seventy-five thousand divided by eight point three one, which is about nine thousand and twenty-five.
 
-JONAH: One over two hundred and ninety-eight, minus one over three hundred and eight. That's about one point zero nine times ten to the minus four.
+LUCAS: One over two hundred and ninety-eight, minus one over three hundred and eight. That's about one point zero nine times ten to the minus four.
 
-MAYA: Multiply: nine thousand and twenty-five times one point zero nine times ten to the minus four is about zero point nine eight three.
+SOFIA: Multiply: nine thousand and twenty-five times one point zero nine times ten to the minus four is about zero point nine eight three.
 
-JONAH: And e to the zero point nine eight three is about two point six seven. So the rate constant goes up by a factor of about two point seven, for just a ten degree rise.
+LUCAS: And e to the zero point nine eight three is about two point six seven. So the rate constant goes up by a factor of about two point seven, for just a ten degree rise.
 
-MAYA: There's your "roughly doubles" rule. But notice it depends on E a. A reaction with a bigger activation energy is even more sensitive to temperature. A reaction with a tiny activation energy barely notices.
+SOFIA: There's your "roughly doubles" rule. But notice it depends on E a. A reaction with a bigger activation energy is even more sensitive to temperature. A reaction with a tiny activation energy barely notices.
 
-JONAH: Which makes intuitive sense. If the hill is tiny, most particles get over it anyway, so warming them up doesn't change much. If the hill is enormous, only the very fastest particles make it, and a small boost in temperature dramatically increases how many of those there are. Okay, misconceptions. One: using Celsius. If you put twenty-five into the Arrhenius equation instead of two hundred and ninety-eight, the answer is complete nonsense. Always kelvin.
+LUCAS: Which makes intuitive sense. If the hill is tiny, most particles get over it anyway, so warming them up doesn't change much. If the hill is enormous, only the very fastest particles make it, and a small boost in temperature dramatically increases how many of those there are. Okay, misconceptions. One: using Celsius. If you put twenty-five into the Arrhenius equation instead of two hundred and ninety-eight, the answer is complete nonsense. Always kelvin.
 
-MAYA: Two: mixing kilojoules and joules. If E a is given in kilojoules per mole, multiply by a thousand before dividing by R.
+SOFIA: Two: mixing kilojoules and joules. If E a is given in kilojoules per mole, multiply by a thousand before dividing by R.
 
-JONAH: Three: thinking a catalyst changes A. In the IB, the main effect of a catalyst is to lower E a. That's the whole point. The exponential term gets much bigger.
+LUCAS: Three: thinking a catalyst changes A. In the IB, the main effect of a catalyst is to lower E a. That's the whole point. The exponential term gets much bigger.
 
-MAYA: Four: thinking temperature changes E a. It doesn't. The height of the hill is a property of the reaction pathway. Temperature changes how many particles can climb it.
+SOFIA: Four: thinking temperature changes E a. It doesn't. The height of the hill is a property of the reaction pathway. Temperature changes how many particles can climb it.
 
-JONAH: And five: thinking the Arrhenius equation applies to the rate. It applies to k, the rate constant. Of course, if concentrations stay the same, the rate changes by the same factor as k.
+LUCAS: And five: thinking the Arrhenius equation applies to the rate. It applies to k, the rate constant. Of course, if concentrations stay the same, the rate changes by the same factor as k.
 
-MAYA: Exam tip. Your data booklet gives the Arrhenius equation in two forms. The exponential form, and the log form, ln k equals minus E a over R T plus ln A. For graph questions, use the log form. For "by what factor" questions with two temperatures, use the two-point form. Before you start, write down which form you're using and convert units first.
+SOFIA: Exam tip. Your data booklet gives the Arrhenius equation in two forms. The exponential form, and the log form, ln k equals minus E a over R T plus ln A. For graph questions, use the log form. For "by what factor" questions with two temperatures, use the two-point form. Before you start, write down which form you're using and convert units first.
 
-JONAH: Also, keep plenty of figures in your one over T values. One over three hundred and one over three hundred and ten are very close together, and if you round them too early, the difference, and so your answer, is ruined.
+LUCAS: Also, keep plenty of figures in your one over T values. One over three hundred and one over three hundred and ten are very close together, and if you round them too early, the difference, and so your answer, is ruined.
 
-MAYA: Recap. k equals A e to the minus E a over R T. A is about correctly oriented collisions. The exponential term is the fraction with enough energy. Because T is in the exponent, small temperature changes give big changes in k. And always use kelvin and joules.
+SOFIA: Recap. k equals A e to the minus E a over R T. A is about correctly oriented collisions. The exponential term is the fraction with enough energy. Because T is in the exponent, small temperature changes give big changes in k. And always use kelvin and joules.
 
-JONAH: Next time, we take a closer look at that frequency factor A and what orientation really means. See you there.
+LUCAS: Next time, we take a closer look at that frequency factor A and what orientation really means. See you there.

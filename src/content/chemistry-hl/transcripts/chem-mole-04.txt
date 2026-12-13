@@ -1,67 +1,67 @@
-MAYA: Welcome back. Today's episode is all about one skill that separates a five out of seven from a seven. Reading a chemical formula like a set of nested boxes.
+SOFIA: Welcome back. Today's episode is all about one skill that separates a five out of seven from a seven. Reading a chemical formula like a set of nested boxes.
 
-JONAH: Russian dolls. A formula unit contains ions, ions contain atoms, atoms contain protons, neutrons and electrons. And the mole works at every level.
+LUCAS: Russian dolls. A formula unit contains ions, ions contain atoms, atoms contain protons, neutrons and electrons. And the mole works at every level.
 
-MAYA: Let's start simple. One mole of water molecules. How many moles of hydrogen atoms?
+SOFIA: Let's start simple. One mole of water molecules. How many moles of hydrogen atoms?
 
-JONAH: Two. Each molecule has two hydrogen atoms, so a mole of molecules has two moles of hydrogen atoms. And one mole of oxygen atoms. Three moles of atoms in total.
+LUCAS: Two. Each molecule has two hydrogen atoms, so a mole of molecules has two moles of hydrogen atoms. And one mole of oxygen atoms. Three moles of atoms in total.
 
-MAYA: The subscripts in the formula are your ratios. That's the whole idea. The formula is a recipe, and the mole scales the recipe up from one particle to six point oh two times ten to the twenty-three.
+SOFIA: The subscripts in the formula are your ratios. That's the whole idea. The formula is a recipe, and the mole scales the recipe up from one particle to six point oh two times ten to the twenty-three.
 
-JONAH: Let's make it harder. Iron three sulfate. F e two, open bracket, S O four, close bracket, three. Suppose we have zero point one five oh moles of it.
+LUCAS: Let's make it harder. Iron three sulfate. F e two, open bracket, S O four, close bracket, three. Suppose we have zero point one five oh moles of it.
 
-MAYA: Okay. Let's unpack the boxes. Each formula unit contains two iron three ions and three sulfate ions. So zero point one five oh moles of iron three sulfate contains zero point three oh oh moles of iron three ions.
+SOFIA: Okay. Let's unpack the boxes. Each formula unit contains two iron three ions and three sulfate ions. So zero point one five oh moles of iron three sulfate contains zero point three oh oh moles of iron three ions.
 
-JONAH: And three times zero point one five oh, so zero point four five oh moles of sulfate ions.
+LUCAS: And three times zero point one five oh, so zero point four five oh moles of sulfate ions.
 
-MAYA: Total ions, zero point three oh oh plus zero point four five oh. Zero point seven five oh moles of ions.
+SOFIA: Total ions, zero point three oh oh plus zero point four five oh. Zero point seven five oh moles of ions.
 
-JONAH: And as a number of ions, multiply by the Avogadro constant. Zero point seven five oh times six point oh two times ten to the twenty-three gives four point five two times ten to the twenty-three ions.
+LUCAS: And as a number of ions, multiply by the Avogadro constant. Zero point seven five oh times six point oh two times ten to the twenty-three gives four point five two times ten to the twenty-three ions.
 
-MAYA: Now the deepest box. How many moles of oxygen atoms?
+SOFIA: Now the deepest box. How many moles of oxygen atoms?
 
-JONAH: Each sulfate has four oxygens, and there are three sulfates, so twelve oxygens per formula unit. Twelve times zero point one five oh is one point eight oh moles of oxygen atoms.
+LUCAS: Each sulfate has four oxygens, and there are three sulfates, so twelve oxygens per formula unit. Twelve times zero point one five oh is one point eight oh moles of oxygen atoms.
 
-MAYA: The trick with brackets is to multiply through. The subscript outside the bracket multiplies everything inside it.
+SOFIA: The trick with brackets is to multiply through. The subscript outside the bracket multiplies everything inside it.
 
-JONAH: Here's an analogy I like. A formula is like an online order. Iron three sulfate is "two irons, and three boxes, each box containing one sulfur and four oxygens". If you order zero point one five oh moles of that, the warehouse ships you everything in proportion.
+LUCAS: Here's an analogy I like. A formula is like an online order. Iron three sulfate is "two irons, and three boxes, each box containing one sulfur and four oxygens". If you order zero point one five oh moles of that, the warehouse ships you everything in proportion.
 
-MAYA: Now let's go even deeper. Subatomic particles. How many electrons are in nine point oh oh grams of water?
+SOFIA: Now let's go even deeper. Subatomic particles. How many electrons are in nine point oh oh grams of water?
 
-JONAH: Step one, moles of water. Nine point oh oh divided by eighteen point oh two is zero point four nine nine moles.
+LUCAS: Step one, moles of water. Nine point oh oh divided by eighteen point oh two is zero point four nine nine moles.
 
-MAYA: Step two, electrons per molecule. Hydrogen has one electron each, so two. Oxygen has eight. Total ten electrons per water molecule.
+SOFIA: Step two, electrons per molecule. Hydrogen has one electron each, so two. Oxygen has eight. Total ten electrons per water molecule.
 
-JONAH: So moles of electrons is ten times zero point four nine nine, which is four point nine nine moles. And number of electrons, times six point oh two times ten to the twenty-three, is three point oh one times ten to the twenty-four electrons.
+LUCAS: So moles of electrons is ten times zero point four nine nine, which is four point nine nine moles. And number of electrons, times six point oh two times ten to the twenty-three, is three point oh one times ten to the twenty-four electrons.
 
-MAYA: That's a classic Paper 1 style question. They love asking about protons, neutrons or electrons in a given mass of something.
+SOFIA: That's a classic Paper 1 style question. They love asking about protons, neutrons or electrons in a given mass of something.
 
-JONAH: Now let's do hydrates, because this is where the nested-box idea really pays off. A hydrate is an ionic solid with water molecules locked into the crystal. Hydrated barium chloride is B a C l two, dot, x H two O, and we want to find x.
+LUCAS: Now let's do hydrates, because this is where the nested-box idea really pays off. A hydrate is an ionic solid with water molecules locked into the crystal. Hydrated barium chloride is B a C l two, dot, x H two O, and we want to find x.
 
-MAYA: Here's the experiment. You heat two point four four three grams of the hydrated crystals in a crucible until the mass stops changing. At that point all the water has gone, and you're left with two point oh eight three grams of anhydrous barium chloride.
+SOFIA: Here's the experiment. You heat two point four four three grams of the hydrated crystals in a crucible until the mass stops changing. At that point all the water has gone, and you're left with two point oh eight three grams of anhydrous barium chloride.
 
-JONAH: So the mass of water lost is the difference. Two point four four three minus two point oh eight three is zero point three six oh grams.
+LUCAS: So the mass of water lost is the difference. Two point four four three minus two point oh eight three is zero point three six oh grams.
 
-MAYA: Moles of water. Zero point three six oh divided by eighteen point oh two is zero point oh one nine nine eight moles.
+SOFIA: Moles of water. Zero point three six oh divided by eighteen point oh two is zero point oh one nine nine eight moles.
 
-JONAH: Moles of anhydrous barium chloride. The molar mass is one hundred and thirty-seven point three three plus two times thirty-five point four five, so two hundred and eight point two three. Two point oh eight three divided by that is zero point oh one oh oh oh moles, essentially exactly zero point oh one.
+LUCAS: Moles of anhydrous barium chloride. The molar mass is one hundred and thirty-seven point three three plus two times thirty-five point four five, so two hundred and eight point two three. Two point oh eight three divided by that is zero point oh one oh oh oh moles, essentially exactly zero point oh one.
 
-MAYA: Now the ratio. Water to barium chloride is zero point oh one nine nine eight to zero point oh one oh oh. That's one point nine nine seven, which rounds to two. So x equals two, and the formula is B a C l two dot two H two O.
+SOFIA: Now the ratio. Water to barium chloride is zero point oh one nine nine eight to zero point oh one oh oh. That's one point nine nine seven, which rounds to two. So x equals two, and the formula is B a C l two dot two H two O.
 
-JONAH: And notice why we heat to constant mass. If you stop too early, some water is still in the crystal, the mass lost is too small, and your x comes out too low.
+LUCAS: And notice why we heat to constant mass. If you stop too early, some water is still in the crystal, the mass lost is too small, and your x comes out too low.
 
-MAYA: That's a great evaluation point for an internal assessment, too.
+SOFIA: That's a great evaluation point for an internal assessment, too.
 
-JONAH: Misconception time. One. Treating the dot in a hydrate as multiplication. It isn't. It means "together with". You add the masses.
+LUCAS: Misconception time. One. Treating the dot in a hydrate as multiplication. It isn't. It means "together with". You add the masses.
 
-MAYA: Two. Confusing molecules and atoms. "One mole of chlorine" is ambiguous. One mole of C l two molecules is two moles of chlorine atoms. Always label what you're counting.
+SOFIA: Two. Confusing molecules and atoms. "One mole of chlorine" is ambiguous. One mole of C l two molecules is two moles of chlorine atoms. Always label what you're counting.
 
-JONAH: Three. Forgetting that ionic compounds don't contain molecules. Sodium chloride is made of ions, so one mole of sodium chloride contains one mole of sodium ions and one mole of chloride ions, two moles of ions in total.
+LUCAS: Three. Forgetting that ionic compounds don't contain molecules. Sodium chloride is made of ions, so one mole of sodium chloride contains one mole of sodium ions and one mole of chloride ions, two moles of ions in total.
 
-MAYA: Exam tip. When a question asks for "the number of" something, underline what that something is. Ions, atoms, molecules, electrons, oxygen atoms. Then build a little chain. Mass, to moles of the compound, to moles of the particle, to number of particles. Write each step on its own line.
+SOFIA: Exam tip. When a question asks for "the number of" something, underline what that something is. Ions, atoms, molecules, electrons, oxygen atoms. Then build a little chain. Mass, to moles of the compound, to moles of the particle, to number of particles. Write each step on its own line.
 
-JONAH: Recap. Subscripts are mole ratios. Brackets multiply everything inside them. Hydrates add whole water molecules to the formula. And for any "how many" question, walk down the chain one box at a time.
+LUCAS: Recap. Subscripts are mole ratios. Brackets multiply everything inside them. Hydrates add whole water molecules to the formula. And for any "how many" question, walk down the chain one box at a time.
 
-MAYA: Next episode, the worked-example marathon. Bring a calculator.
+SOFIA: Next episode, the worked-example marathon. Bring a calculator.
 
-JONAH: See you there.
+LUCAS: See you there.

@@ -1,61 +1,61 @@
-MAYA: Welcome to IBfy. I'm Maya.
+SOFIA: Welcome to IBfy. I'm Sofia.
 
-JONAH: I'm Jonah. Today we start one of my favourite techniques in the whole course: integration by parts.
+LUCAS: I'm Lucas. Today we start one of my favourite techniques in the whole course: integration by parts.
 
-MAYA: And it solves a specific problem. How do you integrate a product? Things like x times e to the x, or x times cos x, or x squared times ln x.
+SOFIA: And it solves a specific problem. How do you integrate a product? Things like x times e to the x, or x times cos x, or x squared times ln x.
 
-JONAH: Substitution doesn't help with these. In x e to the x, if you let u be x, nothing simplifies. If you let u be e to the x, you get a leftover x that won't go away. We need something new.
+LUCAS: Substitution doesn't help with these. In x e to the x, if you let u be x, nothing simplifies. If you let u be e to the x, you get a leftover x that won't go away. We need something new.
 
-MAYA: So let's think about where products come from in differentiation. The product rule. The derivative of u times v is u dash v plus u v dash.
+SOFIA: So let's think about where products come from in differentiation. The product rule. The derivative of u times v is u dash v plus u v dash.
 
-JONAH: Now integrate both sides. On the left, integrating a derivative just gives you back the function: u v. On the right, you get the integral of u dash v plus the integral of u v dash.
+LUCAS: Now integrate both sides. On the left, integrating a derivative just gives you back the function: u v. On the right, you get the integral of u dash v plus the integral of u v dash.
 
-MAYA: So u v equals the integral of v times d u by d x, plus the integral of u times d v by d x. Rearrange to make one of those integrals the subject.
+SOFIA: So u v equals the integral of v times d u by d x, plus the integral of u times d v by d x. Rearrange to make one of those integrals the subject.
 
-JONAH: And you get the integration by parts formula. The integral of u times d v by d x, d x, equals u v minus the integral of v times d u by d x, d x.
+LUCAS: And you get the integration by parts formula. The integral of u times d v by d x, d x, equals u v minus the integral of v times d u by d x, d x.
 
-MAYA: It's in the formula booklet. But here's the shorter way to say it: the integral of u d v equals u v minus the integral of v d u.
+SOFIA: It's in the formula booklet. But here's the shorter way to say it: the integral of u d v equals u v minus the integral of v d u.
 
-JONAH: So it's literally the product rule played backwards.
+LUCAS: So it's literally the product rule played backwards.
 
-MAYA: Here's how I think of what it actually does. It's a trade. You give up one integral, and you get a different integral in exchange. The whole skill is making a good trade, where the new integral is easier than the old one.
+SOFIA: Here's how I think of what it actually does. It's a trade. You give up one integral, and you get a different integral in exchange. The whole skill is making a good trade, where the new integral is easier than the old one.
 
-JONAH: Let's do the classic first example in full. The integral of x e to the x, d x.
+LUCAS: Let's do the classic first example in full. The integral of x e to the x, d x.
 
-MAYA: Step one: choose which part is u and which part is d v by d x. The rule: pick u to be the part that gets simpler when you differentiate it. Here, x differentiates to one. That's simpler. And e to the x is easy to integrate. So u equals x, and d v by d x equals e to the x.
+SOFIA: Step one: choose which part is u and which part is d v by d x. The rule: pick u to be the part that gets simpler when you differentiate it. Here, x differentiates to one. That's simpler. And e to the x is easy to integrate. So u equals x, and d v by d x equals e to the x.
 
-JONAH: Step two: make a little table. u equals x, so d u by d x equals one. d v by d x equals e to the x, so v equals e to the x.
+LUCAS: Step two: make a little table. u equals x, so d u by d x equals one. d v by d x equals e to the x, so v equals e to the x.
 
-MAYA: Step three: plug into the formula. u v minus the integral of v d u by d x. That's x e to the x, minus the integral of e to the x times one.
+SOFIA: Step three: plug into the formula. u v minus the integral of v d u by d x. That's x e to the x, minus the integral of e to the x times one.
 
-JONAH: Step four: do the new integral. The integral of e to the x is e to the x. So we get x e to the x minus e to the x, plus c.
+LUCAS: Step four: do the new integral. The integral of e to the x is e to the x. So we get x e to the x minus e to the x, plus c.
 
-MAYA: And you can factorise: e to the x times x minus one, plus c.
+SOFIA: And you can factorise: e to the x times x minus one, plus c.
 
-JONAH: Let's check by differentiating, because that's always a great habit. Product rule on x e to the x: e to the x plus x e to the x. Then subtract the derivative of e to the x, which is e to the x. The e to the x terms cancel, and we're left with x e to the x. Correct.
+LUCAS: Let's check by differentiating, because that's always a great habit. Product rule on x e to the x: e to the x plus x e to the x. Then subtract the derivative of e to the x, which is e to the x. The e to the x terms cancel, and we're left with x e to the x. Correct.
 
-MAYA: Now look at why the trade worked. We started with x times e to the x. After the trade, the x had been differentiated away into a one. The new integral was just e to the x on its own. Much easier. What happens if you choose the other way round? Let u equal e to the x and d v by d x equal x.
+SOFIA: Now look at why the trade worked. We started with x times e to the x. After the trade, the x had been differentiated away into a one. The new integral was just e to the x on its own. Much easier. What happens if you choose the other way round? Let u equal e to the x and d v by d x equal x.
 
-JONAH: Then d u by d x is e to the x, and v is x squared over two. The formula gives x squared over two e to the x, minus the integral of x squared over two times e to the x.
+LUCAS: Then d u by d x is e to the x, and v is x squared over two. The formula gives x squared over two e to the x, minus the integral of x squared over two times e to the x.
 
-MAYA: And the new integral has x squared in it. That's worse than what we started with! A bad trade.
+SOFIA: And the new integral has x squared in it. That's worse than what we started with! A bad trade.
 
-JONAH: So that's mistake number one in integration by parts: choosing u the wrong way round. If the new integral looks harder, stop, swap, and start again.
+LUCAS: So that's mistake number one in integration by parts: choosing u the wrong way round. If the new integral looks harder, stop, swap, and start again.
 
-MAYA: Let's do a second example quickly. The integral of x cos x.
+SOFIA: Let's do a second example quickly. The integral of x cos x.
 
-JONAH: u equals x, because it simplifies. d v by d x equals cos x. So d u by d x is one, and v is sine x.
+LUCAS: u equals x, because it simplifies. d v by d x equals cos x. So d u by d x is one, and v is sine x.
 
-MAYA: u v minus the integral of v d u: x sine x minus the integral of sine x.
+SOFIA: u v minus the integral of v d u: x sine x minus the integral of sine x.
 
-JONAH: And the integral of sine x is minus cos x. So minus minus cos x. Plus cos x.
+LUCAS: And the integral of sine x is minus cos x. So minus minus cos x. Plus cos x.
 
-MAYA: So x sine x plus cos x plus c. And that double negative is mistake number two. Minus the integral of sine x is plus cos x. People drop that sign all the time.
+SOFIA: So x sine x plus cos x plus c. And that double negative is mistake number two. Minus the integral of sine x is plus cos x. People drop that sign all the time.
 
-JONAH: Mistake number three: forgetting to integrate d v by d x to get v. Some people write v equals cos x, just copying the d v by d x. You must integrate it.
+LUCAS: Mistake number three: forgetting to integrate d v by d x to get v. Some people write v equals cos x, just copying the d v by d x. You must integrate it.
 
-MAYA: Exam tip. Always write your u, d u by d x, d v by d x and v as a little four-line table before you use the formula. It makes the method crystal clear to the examiner, and it's usually worth a method mark by itself.
+SOFIA: Exam tip. Always write your u, d u by d x, d v by d x and v as a little four-line table before you use the formula. It makes the method crystal clear to the examiner, and it's usually worth a method mark by itself.
 
-JONAH: Quick recap. Integration by parts is the product rule in reverse. The integral of u d v is u v minus the integral of v d u. It's a trade: pick u to be the part that simplifies when you differentiate it, so the new integral is easier. Use a table, watch the signs, and add plus c.
+LUCAS: Quick recap. Integration by parts is the product rule in reverse. The integral of u d v is u v minus the integral of v d u. It's a trade: pick u to be the part that simplifies when you differentiate it, so the new integral is easier. Use a table, watch the signs, and add plus c.
 
-MAYA: Next episode, we'll talk about how to choose u every single time, with a handy mnemonic. See you there.
+SOFIA: Next episode, we'll talk about how to choose u every single time, with a handy mnemonic. See you there.

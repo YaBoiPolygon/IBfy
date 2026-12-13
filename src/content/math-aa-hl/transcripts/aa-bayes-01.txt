@@ -1,63 +1,63 @@
-MAYA: Jonah, picture this. You take a screening test for a rare condition, and it comes back positive. The test is ninety five percent accurate. How worried should you be?
+SOFIA: Lucas, picture this. You take a screening test for a rare condition, and it comes back positive. The test is ninety five percent accurate. How worried should you be?
 
-JONAH: My gut says ninety five percent worried.
+LUCAS: My gut says ninety five percent worried.
 
-MAYA: And that gut feeling is exactly what Bayes' theorem is here to fix. Today we're learning to flip a tree diagram upside down.
+SOFIA: And that gut feeling is exactly what Bayes' theorem is here to fix. Today we're learning to flip a tree diagram upside down.
 
-JONAH: Let's start with the idea before any formula. Most probability questions go from cause to evidence. If someone has the condition, what's the chance the test is positive? That's the direction the information usually comes in.
+LUCAS: Let's start with the idea before any formula. Most probability questions go from cause to evidence. If someone has the condition, what's the chance the test is positive? That's the direction the information usually comes in.
 
-MAYA: But in real life you see the evidence first. You see the positive result, and you want to work backwards to the cause. What's the chance I actually have the condition, given that I tested positive?
+SOFIA: But in real life you see the evidence first. You see the positive result, and you want to work backwards to the cause. What's the chance I actually have the condition, given that I tested positive?
 
-JONAH: So Bayes is the reverse gear. Probability of cause given evidence, built out of probability of evidence given cause.
+LUCAS: So Bayes is the reverse gear. Probability of cause given evidence, built out of probability of evidence given cause.
 
-MAYA: Let's put numbers on our scenario. The condition affects two percent of people. If you have it, the test is positive ninety five percent of the time. If you don't have it, the test is still positive four percent of the time. Those are the false positives.
+SOFIA: Let's put numbers on our scenario. The condition affects two percent of people. If you have it, the test is positive ninety five percent of the time. If you don't have it, the test is still positive four percent of the time. Those are the false positives.
 
-JONAH: Let me draw the tree out loud. First branch: condition, zero point zero two, or no condition, zero point nine eight. Second branch: positive or negative.
+LUCAS: Let me draw the tree out loud. First branch: condition, zero point zero two, or no condition, zero point nine eight. Second branch: positive or negative.
 
-MAYA: Top path: condition and positive. Zero point zero two times zero point nine five, which is zero point zero one nine.
+SOFIA: Top path: condition and positive. Zero point zero two times zero point nine five, which is zero point zero one nine.
 
-JONAH: Lower path: no condition but positive anyway. Zero point nine eight times zero point zero four, which is zero point zero three nine two.
+LUCAS: Lower path: no condition but positive anyway. Zero point nine eight times zero point zero four, which is zero point zero three nine two.
 
-MAYA: Now look at those two numbers. The false positives, zero point zero three nine two, are about twice the true positives, zero point zero one nine.
+SOFIA: Now look at those two numbers. The false positives, zero point zero three nine two, are about twice the true positives, zero point zero one nine.
 
-JONAH: Wait, so most positive results are wrong?
+LUCAS: Wait, so most positive results are wrong?
 
-MAYA: In this population, yes. The total probability of a positive is zero point zero one nine plus zero point zero three nine two, which is zero point zero five eight two. That's called the law of total probability: you add up every route that leads to the evidence.
+SOFIA: In this population, yes. The total probability of a positive is zero point zero one nine plus zero point zero three nine two, which is zero point zero five eight two. That's called the law of total probability: you add up every route that leads to the evidence.
 
-JONAH: And then the reverse question, condition given positive, is the true-positive path divided by all the positive paths. Zero point zero one nine over zero point zero five eight two.
+LUCAS: And then the reverse question, condition given positive, is the true-positive path divided by all the positive paths. Zero point zero one nine over zero point zero five eight two.
 
-MAYA: Which is about zero point three two six. Roughly a thirty three percent chance. Not ninety five.
+SOFIA: Which is about zero point three two six. Roughly a thirty three percent chance. Not ninety five.
 
-JONAH: That's genuinely surprising. Why does the intuition fail so badly?
+LUCAS: That's genuinely surprising. Why does the intuition fail so badly?
 
-MAYA: Because the gut ignores the base rate. Imagine ten thousand people. Two percent, so two hundred, have the condition, and about a hundred and ninety of them test positive. But nine thousand eight hundred don't have it, and four percent of them is three hundred and ninety two false alarms. So out of roughly five hundred and eighty two positives, only a hundred and ninety are real.
+SOFIA: Because the gut ignores the base rate. Imagine ten thousand people. Two percent, so two hundred, have the condition, and about a hundred and ninety of them test positive. But nine thousand eight hundred don't have it, and four percent of them is three hundred and ninety two false alarms. So out of roughly five hundred and eighty two positives, only a hundred and ninety are real.
 
-JONAH: I love the ten thousand people trick. It turns probabilities into a crowd you can actually picture.
+LUCAS: I love the ten thousand people trick. It turns probabilities into a crowd you can actually picture.
 
-MAYA: Now the formula, as it appears in the formula booklet. P of A given B equals P of A times P of B given A, all divided by P of A times P of B given A, plus P of A prime times P of B given A prime.
+SOFIA: Now the formula, as it appears in the formula booklet. P of A given B equals P of A times P of B given A, all divided by P of A times P of B given A, plus P of A prime times P of B given A prime.
 
-JONAH: And if you read that slowly, the numerator is just one path of the tree, and the denominator is the sum of all the paths that end in B. It's the tree, written in symbols.
+LUCAS: And if you read that slowly, the numerator is just one path of the tree, and the denominator is the sum of all the paths that end in B. It's the tree, written in symbols.
 
-MAYA: For HL you also need the three-event version. Say a phone company buys batteries from three suppliers, A, B and C, and each one has a different fault rate. The denominator just gets a third term: one path through each supplier.
+SOFIA: For HL you also need the three-event version. Say a phone company buys batteries from three suppliers, A, B and C, and each one has a different fault rate. The denominator just gets a third term: one path through each supplier.
 
-JONAH: Let's do it quickly. Suppliers provide fifty, thirty and twenty percent of the batteries. Fault rates are two, three and five percent.
+LUCAS: Let's do it quickly. Suppliers provide fifty, thirty and twenty percent of the batteries. Fault rates are two, three and five percent.
 
-MAYA: Paths to "faulty": zero point five times zero point zero two is zero point zero one. Zero point three times zero point zero three is zero point zero zero nine. Zero point two times zero point zero five is zero point zero one. Total, zero point zero two nine.
+SOFIA: Paths to "faulty": zero point five times zero point zero two is zero point zero one. Zero point three times zero point zero three is zero point zero zero nine. Zero point two times zero point zero five is zero point zero one. Total, zero point zero two nine.
 
-JONAH: So given a battery is faulty, the probability it came from C is zero point zero one over zero point zero two nine. That's ten over twenty nine, about zero point three four five.
+LUCAS: So given a battery is faulty, the probability it came from C is zero point zero one over zero point zero two nine. That's ten over twenty nine, about zero point three four five.
 
-MAYA: Supplier C only makes a fifth of the batteries, but it's responsible for about a third of the faults. That's the kind of conclusion examiners love you to comment on.
+SOFIA: Supplier C only makes a fifth of the batteries, but it's responsible for about a third of the faults. That's the kind of conclusion examiners love you to comment on.
 
-JONAH: Common mistakes. Number one: confusing P of positive given condition with P of condition given positive. They are different numbers, often wildly different.
+LUCAS: Common mistakes. Number one: confusing P of positive given condition with P of condition given positive. They are different numbers, often wildly different.
 
-MAYA: Number two: forgetting a route in the denominator, especially the false-positive route, or the complement branch.
+SOFIA: Number two: forgetting a route in the denominator, especially the false-positive route, or the complement branch.
 
-JONAH: Number three: writing the wrong complement on the tree, like using two percent where you need ninety eight.
+LUCAS: Number three: writing the wrong complement on the tree, like using two percent where you need ninety eight.
 
-MAYA: Exam tip. Always draw the tree, even if the question doesn't ask for it, and label which branches are which. Then circle every path that ends in the evidence you've been given. Your answer is one circled path over the sum of all circled paths.
+SOFIA: Exam tip. Always draw the tree, even if the question doesn't ask for it, and label which branches are which. Then circle every path that ends in the evidence you've been given. Your answer is one circled path over the sum of all circled paths.
 
-JONAH: And on paper one, keep things as fractions. Bayes questions often simplify beautifully, like ten twenty-ninths, if you don't rush to decimals.
+LUCAS: And on paper one, keep things as fractions. Bayes questions often simplify beautifully, like ten twenty-ninths, if you don't rush to decimals.
 
-MAYA: Quick recap. Bayes' theorem reverses a conditional probability. The denominator is the total probability of the evidence, found by adding every path. Base rates matter enormously, so rare things stay fairly unlikely even after one positive test. And the three-event version is the same idea with one more path.
+SOFIA: Quick recap. Bayes' theorem reverses a conditional probability. The denominator is the total probability of the evidence, found by adding every path. Base rates matter enormously, so rare things stay fairly unlikely even after one positive test. And the three-event version is the same idea with one more path.
 
-JONAH: Next time, we zoom in on the law of total probability and how to build that denominator without missing anything.
+LUCAS: Next time, we zoom in on the law of total probability and how to build that denominator without missing anything.

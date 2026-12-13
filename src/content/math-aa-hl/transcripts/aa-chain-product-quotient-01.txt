@@ -1,57 +1,57 @@
-MAYA: Welcome to IBfy. I'm Maya.
+SOFIA: Welcome to IBfy. I'm Sofia.
 
-JONAH: And I'm Jonah. This is the first episode of what I'd call the most important playlist in the whole calculus topic. Chain rule, product rule, quotient rule. But before the rules, we need some new functions to use them on.
+LUCAS: And I'm Lucas. This is the first episode of what I'd call the most important playlist in the whole calculus topic. Chain rule, product rule, quotient rule. But before the rules, we need some new functions to use them on.
 
-MAYA: Four of them. Sine, cosine, e to the x, and the natural log, ln x. Up to now we've only differentiated powers of x. These four open up almost every real-world model you'll meet.
+SOFIA: Four of them. Sine, cosine, e to the x, and the natural log, ln x. Up to now we've only differentiated powers of x. These four open up almost every real-world model you'll meet.
 
-JONAH: Let's start with the star of the show. e to the x. Its derivative is e to the x.
+LUCAS: Let's start with the star of the show. e to the x. Its derivative is e to the x.
 
-MAYA: Itself. It's the only function, apart from zero, that is its own derivative. And that's not an accident, it's basically the definition of the number e.
+SOFIA: Itself. It's the only function, apart from zero, that is its own derivative. And that's not an accident, it's basically the definition of the number e.
 
-JONAH: Think about what it means. The gradient of the curve at any point equals the height of the curve at that point. So when the curve is at height one, it's climbing at gradient one. At height a hundred, it's climbing at gradient a hundred.
+LUCAS: Think about what it means. The gradient of the curve at any point equals the height of the curve at that point. So when the curve is at height one, it's climbing at gradient one. At height a hundred, it's climbing at gradient a hundred.
 
-MAYA: It's like a savings account where the interest you earn each moment equals what you already have. The more you've got, the faster it grows. That's exactly why e to the x shows up in population growth, compound interest and radioactive decay.
+SOFIA: It's like a savings account where the interest you earn each moment equals what you already have. The more you've got, the faster it grows. That's exactly why e to the x shows up in population growth, compound interest and radioactive decay.
 
-JONAH: Next, ln x. The derivative of ln x is one over x.
+LUCAS: Next, ln x. The derivative of ln x is one over x.
 
-MAYA: Let's make that feel sensible. The graph of ln x is steep near x equals zero and then flattens out more and more. At x equals one the gradient is one. At x equals ten the gradient is one tenth. At x equals a thousand, one over a thousand. So the gradient keeps shrinking, which is exactly what one over x does.
+SOFIA: Let's make that feel sensible. The graph of ln x is steep near x equals zero and then flattens out more and more. At x equals one the gradient is one. At x equals ten the gradient is one tenth. At x equals a thousand, one over a thousand. So the gradient keeps shrinking, which is exactly what one over x does.
 
-JONAH: And remember ln x only exists for positive x, so this derivative is for x greater than zero.
+LUCAS: And remember ln x only exists for positive x, so this derivative is for x greater than zero.
 
-MAYA: Now the trig pair. The derivative of sine x is cos x. The derivative of cos x is minus sine x.
+SOFIA: Now the trig pair. The derivative of sine x is cos x. The derivative of cos x is minus sine x.
 
-JONAH: Here's the picture I use. Draw the sine wave. At x equals zero it's climbing as steeply as it ever does, gradient one. And cos of zero is one. Then at pi over two, sine reaches its peak, so the gradient is zero. And cos of pi over two is zero. Then sine starts falling, so its gradient is negative, and cos is negative there too. The cosine curve is literally tracking the slope of the sine curve.
+LUCAS: Here's the picture I use. Draw the sine wave. At x equals zero it's climbing as steeply as it ever does, gradient one. And cos of zero is one. Then at pi over two, sine reaches its peak, so the gradient is zero. And cos of pi over two is zero. Then sine starts falling, so its gradient is negative, and cos is negative there too. The cosine curve is literally tracking the slope of the sine curve.
 
-MAYA: And for cos, at x equals zero cos is at its peak, so its gradient is zero. Then it starts falling, so the gradient becomes negative. That's why the derivative of cos x is minus sine x. The minus sign isn't random. Cosine starts by going downhill.
+SOFIA: And for cos, at x equals zero cos is at its peak, so its gradient is zero. Then it starts falling, so the gradient becomes negative. That's why the derivative of cos x is minus sine x. The minus sign isn't random. Cosine starts by going downhill.
 
-JONAH: A memory trick: differentiating goes round in a cycle of four. Sine goes to cos, cos goes to minus sine, minus sine goes to minus cos, and minus cos goes back to sine. Four derivatives and you're back where you started.
+LUCAS: A memory trick: differentiating goes round in a cycle of four. Sine goes to cos, cos goes to minus sine, minus sine goes to minus cos, and minus cos goes back to sine. Four derivatives and you're back where you started.
 
-MAYA: One crucial condition. These trig derivatives only work when x is in radians. In degrees, extra factors appear and everything breaks. So in calculus, always radians.
+SOFIA: One crucial condition. These trig derivatives only work when x is in radians. In degrees, extra factors appear and everything breaks. So in calculus, always radians.
 
-JONAH: Let's do a worked example combining them. Differentiate y equals four e to the x, minus three cos x, plus five ln x, minus two sine x.
+LUCAS: Let's do a worked example combining them. Differentiate y equals four e to the x, minus three cos x, plus five ln x, minus two sine x.
 
-MAYA: Term by term. Four e to the x stays as four e to the x.
+SOFIA: Term by term. Four e to the x stays as four e to the x.
 
-JONAH: Minus three cos x. The derivative of cos x is minus sine x, so minus three times minus sine x is plus three sine x.
+LUCAS: Minus three cos x. The derivative of cos x is minus sine x, so minus three times minus sine x is plus three sine x.
 
-MAYA: Five ln x becomes five over x.
+SOFIA: Five ln x becomes five over x.
 
-JONAH: And minus two sine x becomes minus two cos x.
+LUCAS: And minus two sine x becomes minus two cos x.
 
-MAYA: So d y by d x equals four e to the x, plus three sine x, plus five over x, minus two cos x.
+SOFIA: So d y by d x equals four e to the x, plus three sine x, plus five over x, minus two cos x.
 
-JONAH: Now find the gradient at x equals pi over two. Careful here, because ln and e don't give nice numbers.
+LUCAS: Now find the gradient at x equals pi over two. Careful here, because ln and e don't give nice numbers.
 
-MAYA: Sine of pi over two is one, cos of pi over two is zero. So we get four e to the pi over two, plus three, plus five over pi over two, which is ten over pi, minus zero. On Paper 1, you'd leave that exact: four e to the pi over two, plus three, plus ten over pi.
+SOFIA: Sine of pi over two is one, cos of pi over two is zero. So we get four e to the pi over two, plus three, plus five over pi over two, which is ten over pi, minus zero. On Paper 1, you'd leave that exact: four e to the pi over two, plus three, plus ten over pi.
 
-JONAH: Let's talk mistakes. Number one: the sign on the derivative of cos. Minus sine. Every time.
+LUCAS: Let's talk mistakes. Number one: the sign on the derivative of cos. Minus sine. Every time.
 
-MAYA: Number two: thinking the derivative of e to the x is x times e to the x minus one, by trying to use the power rule. The power rule is for x to a fixed power. Here x is in the exponent, so different rule.
+SOFIA: Number two: thinking the derivative of e to the x is x times e to the x minus one, by trying to use the power rule. The power rule is for x to a fixed power. Here x is in the exponent, so different rule.
 
-JONAH: Number three: ln of x squared. People write one over x squared. Actually, the derivative of ln x squared is two over x, which we'll see properly with the chain rule next episode. Or use log laws first: ln of x squared is two ln x.
+LUCAS: Number three: ln of x squared. People write one over x squared. Actually, the derivative of ln x squared is two over x, which we'll see properly with the chain rule next episode. Or use log laws first: ln of x squared is two ln x.
 
-MAYA: Exam tip. These four derivatives are in the formula booklet, but you should know them instantly. In a Paper 1 question you don't want to be flipping pages for the derivative of sine. Save the booklet for the less common results.
+SOFIA: Exam tip. These four derivatives are in the formula booklet, but you should know them instantly. In a Paper 1 question you don't want to be flipping pages for the derivative of sine. Save the booklet for the less common results.
 
-JONAH: Quick recap. e to the x differentiates to itself. ln x differentiates to one over x. Sine goes to cos, cos goes to minus sine. Always radians. And watch your signs.
+LUCAS: Quick recap. e to the x differentiates to itself. ln x differentiates to one over x. Sine goes to cos, cos goes to minus sine. Always radians. And watch your signs.
 
-MAYA: Next episode, the chain rule, which lets us differentiate things like e to the three x and sine of x squared. That's where these functions really come alive.
+SOFIA: Next episode, the chain rule, which lets us differentiate things like e to the three x and sine of x squared. That's where these functions really come alive.

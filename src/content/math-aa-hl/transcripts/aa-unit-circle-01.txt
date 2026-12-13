@@ -1,79 +1,79 @@
-MAYA: Welcome to IBfy. Today we're visiting what I like to call trig's home screen: the unit circle.
+SOFIA: Welcome to IBfy. Today we're visiting what I like to call trig's home screen: the unit circle.
 
-JONAH: I've seen it on posters. It's that circle covered in fractions and square roots that looks like a clock exploded.
+LUCAS: I've seen it on posters. It's that circle covered in fractions and square roots that looks like a clock exploded.
 
-MAYA: The poster version is scary. The idea is simple. Let me ask you something first. In a right-angled triangle, what's the sine of a hundred and twenty degrees?
+SOFIA: The poster version is scary. The idea is simple. Let me ask you something first. In a right-angled triangle, what's the sine of a hundred and twenty degrees?
 
-JONAH: You can't have a hundred and twenty degrees in a right-angled triangle. The other two angles have to add to ninety.
+LUCAS: You can't have a hundred and twenty degrees in a right-angled triangle. The other two angles have to add to ninety.
 
-MAYA: Exactly. So with the triangle definition, sine of a hundred and twenty is meaningless. But your calculator happily gives you about zero point eight six six. So there must be a better definition. That's the unit circle.
+SOFIA: Exactly. So with the triangle definition, sine of a hundred and twenty is meaningless. But your calculator happily gives you about zero point eight six six. So there must be a better definition. That's the unit circle.
 
-JONAH: Okay, set it up.
+LUCAS: Okay, set it up.
 
-MAYA: Draw a circle centred at the origin with radius one. That's why it's called the unit circle. Now imagine a point starting at one, zero, on the positive x-axis. It walks anticlockwise around the circle. The angle it has turned through, measured from the positive x-axis, is theta.
+SOFIA: Draw a circle centred at the origin with radius one. That's why it's called the unit circle. Now imagine a point starting at one, zero, on the positive x-axis. It walks anticlockwise around the circle. The angle it has turned through, measured from the positive x-axis, is theta.
 
-JONAH: Like the hand of a clock, but going the other way.
+LUCAS: Like the hand of a clock, but going the other way.
 
-MAYA: Right, anticlockwise is the positive direction. Now here's the definition. Wherever the point is, its x-coordinate is cos theta and its y-coordinate is sine theta.
+SOFIA: Right, anticlockwise is the positive direction. Now here's the definition. Wherever the point is, its x-coordinate is cos theta and its y-coordinate is sine theta.
 
-JONAH: That's it?
+LUCAS: That's it?
 
-MAYA: That's it. Cosine is the across coordinate, sine is the up coordinate. And tan theta is sine over cosine, which is y over x, the gradient of the line from the origin to the point.
+SOFIA: That's it. Cosine is the across coordinate, sine is the up coordinate. And tan theta is sine over cosine, which is y over x, the gradient of the line from the origin to the point.
 
-JONAH: Hang on, does that match SOH CAH TOA?
+LUCAS: Hang on, does that match SOH CAH TOA?
 
-MAYA: Check it. For a small angle in the first quadrant, drop a vertical line from the point down to the x-axis. You get a right triangle with hypotenuse one, because that's the radius. The opposite side is the height, y. So sine is opposite over hypotenuse, which is y over one, just y.
+SOFIA: Check it. For a small angle in the first quadrant, drop a vertical line from the point down to the x-axis. You get a right triangle with hypotenuse one, because that's the radius. The opposite side is the height, y. So sine is opposite over hypotenuse, which is y over one, just y.
 
-JONAH: And adjacent over hypotenuse is x over one, so cos is x. Okay, it agrees. It's the same thing, just extended.
+LUCAS: And adjacent over hypotenuse is x over one, so cos is x. Okay, it agrees. It's the same thing, just extended.
 
-MAYA: Exactly. Now we can answer the one hundred and twenty degree question. Walk the point round to a hundred and twenty degrees. Where is it?
+SOFIA: Exactly. Now we can answer the one hundred and twenty degree question. Walk the point round to a hundred and twenty degrees. Where is it?
 
-JONAH: Past the top of the circle, in the top-left quarter.
+LUCAS: Past the top of the circle, in the top-left quarter.
 
-MAYA: The second quadrant. Its height above the axis is the same as it would be at sixty degrees, because a hundred and twenty is the mirror image of sixty in the y-axis. So sine one twenty equals sine sixty, which is root three over two, about zero point eight six six.
+SOFIA: The second quadrant. Its height above the axis is the same as it would be at sixty degrees, because a hundred and twenty is the mirror image of sixty in the y-axis. So sine one twenty equals sine sixty, which is root three over two, about zero point eight six six.
 
-JONAH: And cos one twenty?
+LUCAS: And cos one twenty?
 
-MAYA: Same distance from the y-axis as at sixty, but on the left, so it's negative. Cos one twenty is negative a half.
+SOFIA: Same distance from the y-axis as at sixty, but on the left, so it's negative. Cos one twenty is negative a half.
 
-JONAH: Oh, that's neat. So the sixty degree angle is like the hidden partner of one twenty.
+LUCAS: Oh, that's neat. So the sixty degree angle is like the hidden partner of one twenty.
 
-MAYA: We call it the reference angle: the acute angle between the radius and the x-axis. Every angle on the circle has one. The reference angle gives you the size of the answer, and the quadrant gives you the sign.
+SOFIA: We call it the reference angle: the acute angle between the radius and the x-axis. Every angle on the circle has one. The reference angle gives you the size of the answer, and the quadrant gives you the sign.
 
-JONAH: Let's do a full worked example then.
+LUCAS: Let's do a full worked example then.
 
-MAYA: Find the exact value of cos of five pi over four.
+SOFIA: Find the exact value of cos of five pi over four.
 
-JONAH: Radians. Five pi over four is pi plus pi over four. So I walk half a turn, then another forty-five degrees. That puts me in the bottom-left, the third quadrant.
+LUCAS: Radians. Five pi over four is pi plus pi over four. So I walk half a turn, then another forty-five degrees. That puts me in the bottom-left, the third quadrant.
 
-MAYA: Reference angle?
+SOFIA: Reference angle?
 
-JONAH: Pi over four. And cos of pi over four is root two over two. In the third quadrant x is negative, so cos five pi over four is negative root two over two.
+LUCAS: Pi over four. And cos of pi over four is root two over two. In the third quadrant x is negative, so cos five pi over four is negative root two over two.
 
-MAYA: Perfect. And sine of five pi over four?
+SOFIA: Perfect. And sine of five pi over four?
 
-JONAH: Also negative root two over two, since y is negative down there. Which means tan is negative over negative, positive one.
+LUCAS: Also negative root two over two, since y is negative down there. Which means tan is negative over negative, positive one.
 
-MAYA: Great. Now there's a memory trick for the signs. In the first quadrant everything is positive. In the second, only sine is positive. In the third, only tan. In the fourth, only cos. Some people say "All Students Take Calculus", going anticlockwise from the first quadrant.
+SOFIA: Great. Now there's a memory trick for the signs. In the first quadrant everything is positive. In the second, only sine is positive. In the third, only tan. In the fourth, only cos. Some people say "All Students Take Calculus", going anticlockwise from the first quadrant.
 
-JONAH: All, Sine, Tan, Cos. I like that.
+LUCAS: All, Sine, Tan, Cos. I like that.
 
-MAYA: But honestly, you don't need the mnemonic if you remember that cos is x and sine is y. Left of the axis means cos is negative. Below the axis means sine is negative.
+SOFIA: But honestly, you don't need the mnemonic if you remember that cos is x and sine is y. Left of the axis means cos is negative. Below the axis means sine is negative.
 
-JONAH: What about angles bigger than two pi, or negative angles?
+LUCAS: What about angles bigger than two pi, or negative angles?
 
-MAYA: The point just keeps walking. Two pi plus theta lands in exactly the same place as theta, so the values repeat. A negative angle means you walk clockwise. Negative pi over six lands in the fourth quadrant.
+SOFIA: The point just keeps walking. Two pi plus theta lands in exactly the same place as theta, so the values repeat. A negative angle means you walk clockwise. Negative pi over six lands in the fourth quadrant.
 
-JONAH: Okay, common mistakes.
+LUCAS: Okay, common mistakes.
 
-MAYA: One, measuring the reference angle from the y-axis. It's always to the nearest part of the x-axis. Two, getting the sign wrong because you used a triangle but forgot which quadrant you're in. Three, mixing up which coordinate is which. Cos is x, sine is y, alphabetical order: c before s, x before y.
+SOFIA: One, measuring the reference angle from the y-axis. It's always to the nearest part of the x-axis. Two, getting the sign wrong because you used a triangle but forgot which quadrant you're in. Three, mixing up which coordinate is which. Cos is x, sine is y, alphabetical order: c before s, x before y.
 
-JONAH: Oh, that's a good one. Exam tip?
+LUCAS: Oh, that's a good one. Exam tip?
 
-MAYA: On Paper 1, you'll have no calculator, so quickly sketch the circle, mark the point, draw the reference triangle, write the sign. It takes ten seconds and catches nearly every sign error.
+SOFIA: On Paper 1, you'll have no calculator, so quickly sketch the circle, mark the point, draw the reference triangle, write the sign. It takes ten seconds and catches nearly every sign error.
 
-JONAH: Recap?
+LUCAS: Recap?
 
-MAYA: The unit circle has radius one. A point at angle theta has coordinates cos theta, sine theta. Tan is sine over cos. The reference angle gives the size, the quadrant gives the sign, and angles repeat every two pi.
+SOFIA: The unit circle has radius one. A point at angle theta has coordinates cos theta, sine theta. Tan is sine over cos. The reference angle gives the size, the quadrant gives the sign, and angles repeat every two pi.
 
-JONAH: Next time, the two little triangles that give you every exact value. See you there.
+LUCAS: Next time, the two little triangles that give you every exact value. See you there.

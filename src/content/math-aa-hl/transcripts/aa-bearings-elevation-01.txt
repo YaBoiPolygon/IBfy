@@ -1,73 +1,73 @@
-JONAH: Welcome to IBfy. Today's episode is about bearings, which is basically how sailors, pilots and hikers say which way to go without arguing about left and right.
+LUCAS: Welcome to IBfy. Today's episode is about bearings, which is basically how sailors, pilots and hikers say which way to go without arguing about left and right.
 
-MAYA: Because left and right depend on which way you're facing. North doesn't.
+SOFIA: Because left and right depend on which way you're facing. North doesn't.
 
-JONAH: Okay, so what exactly is a bearing?
+LUCAS: Okay, so what exactly is a bearing?
 
-MAYA: A bearing is an angle measured clockwise from north, and it's written with three figures. So due east is zero nine zero degrees, due south is one eight zero, due west is two seven zero.
+SOFIA: A bearing is an angle measured clockwise from north, and it's written with three figures. So due east is zero nine zero degrees, due south is one eight zero, due west is two seven zero.
 
-JONAH: Why three figures?
+LUCAS: Why three figures?
 
-MAYA: Clarity. Zero nine zero can't be misheard on a radio, and in the exam three figures are expected.
+SOFIA: Clarity. Zero nine zero can't be misheard on a radio, and in the exam three figures are expected.
 
-JONAH: Okay. Picture time. How should I imagine this?
+LUCAS: Okay. Picture time. How should I imagine this?
 
-MAYA: Imagine standing at a point with a little compass needle pointing straight up the page. That's north. Now sweep your arm clockwise, like the hand of a clock, until you're pointing at your destination. The angle you swept through is the bearing.
+SOFIA: Imagine standing at a point with a little compass needle pointing straight up the page. That's north. Now sweep your arm clockwise, like the hand of a clock, until you're pointing at your destination. The angle you swept through is the bearing.
 
-JONAH: So if I'm pointing north-east, I've swept forty-five degrees, bearing zero four five.
+LUCAS: So if I'm pointing north-east, I've swept forty-five degrees, bearing zero four five.
 
-MAYA: Exactly. Now the most important habit of this whole topic: draw a north line at every point. Not just the starting point. Every point where you change direction or measure from.
+SOFIA: Exactly. Now the most important habit of this whole topic: draw a north line at every point. Not just the starting point. Every point where you change direction or measure from.
 
-JONAH: Why at every point?
+LUCAS: Why at every point?
 
-MAYA: Because bearings are always measured from the north line at the place you're standing. "The bearing of B from A" means stand at A, look north, sweep clockwise to B.
+SOFIA: Because bearings are always measured from the north line at the place you're standing. "The bearing of B from A" means stand at A, look north, sweep clockwise to B.
 
-JONAH: And "the bearing of A from B" means stand at B instead.
+LUCAS: And "the bearing of A from B" means stand at B instead.
 
-MAYA: Yes, and that's called the back bearing. Here's the trick. The two north lines at A and B are parallel. So the back bearing is just the original bearing plus or minus one hundred and eighty degrees.
+SOFIA: Yes, and that's called the back bearing. Here's the trick. The two north lines at A and B are parallel. So the back bearing is just the original bearing plus or minus one hundred and eighty degrees.
 
-JONAH: So if B is on a bearing of zero six five from A, then A is on a bearing of two four five from B.
+LUCAS: So if B is on a bearing of zero six five from A, then A is on a bearing of two four five from B.
 
-MAYA: Right, you add one eighty. And if the original is bigger than one eighty, like three ten, you subtract instead and get one three zero. You always want an answer between zero and three sixty.
+SOFIA: Right, you add one eighty. And if the original is bigger than one eighty, like three ten, you subtract instead and get one three zero. You always want an answer between zero and three sixty.
 
-JONAH: Okay, let's do a proper journey.
+LUCAS: Okay, let's do a proper journey.
 
-MAYA: A hiker walks eight kilometres from A to B on a bearing of one two zero degrees. Then she walks six kilometres due north from B to C. How far is C from A, and what's the bearing of C from A?
+SOFIA: A hiker walks eight kilometres from A to B on a bearing of one two zero degrees. Then she walks six kilometres due north from B to C. How far is C from A, and what's the bearing of C from A?
 
-JONAH: First, the diagram. North line at A. One twenty is past east, so she's heading east and a bit south.
+LUCAS: First, the diagram. North line at A. One twenty is past east, so she's heading east and a bit south.
 
-MAYA: Good. One twenty is thirty degrees past due east. Now there are two ways to do this. You could use the cosine rule, or you could break the first leg into east and south parts. I like the components here because the second leg is due north.
+SOFIA: Good. One twenty is thirty degrees past due east. Now there are two ways to do this. You could use the cosine rule, or you could break the first leg into east and south parts. I like the components here because the second leg is due north.
 
-JONAH: Okay, so how far east does she go on the first leg?
+LUCAS: Okay, so how far east does she go on the first leg?
 
-MAYA: The angle between her path and the south direction is one eighty minus one twenty, which is sixty degrees. So her southward distance is eight cos sixty, which is four, and her eastward distance is eight sin sixty, which is four root three, about six point nine three.
+SOFIA: The angle between her path and the south direction is one eighty minus one twenty, which is sixty degrees. So her southward distance is eight cos sixty, which is four, and her eastward distance is eight sin sixty, which is four root three, about six point nine three.
 
-JONAH: Then she walks six north. So she was four south, now she's two north of A.
+LUCAS: Then she walks six north. So she was four south, now she's two north of A.
 
-MAYA: Right. So C is about six point nine three kilometres east and two kilometres north of A. Distance A C is the square root of six point nine three squared plus two squared.
+SOFIA: Right. So C is about six point nine three kilometres east and two kilometres north of A. Distance A C is the square root of six point nine three squared plus two squared.
 
-JONAH: Four root three squared is forty-eight, plus four is fifty-two. Square root of fifty-two is about seven point two one kilometres.
+LUCAS: Four root three squared is forty-eight, plus four is fifty-two. Square root of fifty-two is about seven point two one kilometres.
 
-MAYA: And the bearing of C from A?
+SOFIA: And the bearing of C from A?
 
-JONAH: From the north line at A, I turn toward the east. The angle satisfies tan theta equals east over north, which is six point nine three over two. That's about seventy-three point nine degrees.
+LUCAS: From the north line at A, I turn toward the east. The angle satisfies tan theta equals east over north, which is six point nine three over two. That's about seventy-three point nine degrees.
 
-MAYA: So the bearing is zero seven three point nine degrees, or zero seven four to the nearest degree. And notice that sanity check: C is mostly east and a little north, so a bearing a bit less than ninety makes sense.
+SOFIA: So the bearing is zero seven three point nine degrees, or zero seven four to the nearest degree. And notice that sanity check: C is mostly east and a little north, so a bearing a bit less than ninety makes sense.
 
-JONAH: That was cleaner than I expected. What are the classic mistakes?
+LUCAS: That was cleaner than I expected. What are the classic mistakes?
 
-MAYA: One, measuring anticlockwise, or from east, like you would in a normal graph. Bearings start at north and go clockwise. Two, forgetting to draw north lines at the second and third points, and then guessing the angle inside the triangle.
+SOFIA: One, measuring anticlockwise, or from east, like you would in a normal graph. Bearings start at north and go clockwise. Two, forgetting to draw north lines at the second and third points, and then guessing the angle inside the triangle.
 
-JONAH: Three, giving the interior angle of the triangle as the bearing.
+LUCAS: Three, giving the interior angle of the triangle as the bearing.
 
-MAYA: Yes. If you find an angle of thirty-seven degrees inside your triangle, that's usually not the bearing. You have to add or subtract it from the bearing you already know. Four, rounding too early when the answer feeds into the next part.
+SOFIA: Yes. If you find an angle of thirty-seven degrees inside your triangle, that's usually not the bearing. You have to add or subtract it from the bearing you already know. Four, rounding too early when the answer feeds into the next part.
 
-JONAH: Exam tip?
+LUCAS: Exam tip?
 
-MAYA: The diagram is worth marks and it's worth your sanity. Use a ruler-ish straight line, a clearly labelled north arrow at every point, and mark every angle you know. Then use co-interior angles: two north lines are parallel, so angles between a path and the two north lines add to one eighty.
+SOFIA: The diagram is worth marks and it's worth your sanity. Use a ruler-ish straight line, a clearly labelled north arrow at every point, and mark every angle you know. Then use co-interior angles: two north lines are parallel, so angles between a path and the two north lines add to one eighty.
 
-JONAH: That's how we found the angle at B in the ship questions.
+LUCAS: That's how we found the angle at B in the ship questions.
 
-MAYA: Exactly. Quick recap. Bearings are measured clockwise from north, with three figures. Draw a north line at every point. Back bearings differ by one hundred and eighty degrees. Use components or the sine and cosine rules, then convert interior angles back into bearings.
+SOFIA: Exactly. Quick recap. Bearings are measured clockwise from north, with three figures. Draw a north line at every point. Back bearings differ by one hundred and eighty degrees. Use components or the sine and cosine rules, then convert interior angles back into bearings.
 
-JONAH: Next time, we look up and look down: angles of elevation and depression. See you there.
+LUCAS: Next time, we look up and look down: angles of elevation and depression. See you there.

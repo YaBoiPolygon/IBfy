@@ -1,67 +1,67 @@
-JONAH: Welcome back to IBfy. I'm Jonah.
+LUCAS: Welcome back to IBfy. I'm Lucas.
 
-MAYA: And I'm Maya. Last time we climbed a staircase where every step was the same height. Today, the steps change size.
+SOFIA: And I'm Sofia. Last time we climbed a staircase where every step was the same height. Today, the steps change size.
 
-JONAH: Geometric sequences. Instead of adding the same amount each time, you multiply by the same amount each time.
+LUCAS: Geometric sequences. Instead of adding the same amount each time, you multiply by the same amount each time.
 
-MAYA: Here's the classic story. You put one grain of rice on the first square of a chessboard, two on the second, four on the third, eight on the fourth. Double every time.
+SOFIA: Here's the classic story. You put one grain of rice on the first square of a chessboard, two on the second, four on the third, eight on the fourth. Double every time.
 
-JONAH: So the vocabulary. The first term is still u one. The number you multiply by is called the common ratio, r. In one, two, four, eight, r is two.
+LUCAS: So the vocabulary. The first term is still u one. The number you multiply by is called the common ratio, r. In one, two, four, eight, r is two.
 
-MAYA: And you find r by dividing a term by the one before it. Divide, not subtract. That's the single most important switch in your head between arithmetic and geometric.
+SOFIA: And you find r by dividing a term by the one before it. Divide, not subtract. That's the single most important switch in your head between arithmetic and geometric.
 
-JONAH: What about eighty, forty, twenty, ten?
+LUCAS: What about eighty, forty, twenty, ten?
 
-MAYA: r is forty divided by eighty, which is one half. Multiplying by a half is the same as halving. So geometric sequences can shrink too. Think of a ball that bounces back to half its previous height every time.
+SOFIA: r is forty divided by eighty, which is one half. Multiplying by a half is the same as halving. So geometric sequences can shrink too. Think of a ball that bounces back to half its previous height every time.
 
-JONAH: And r can be negative. Three, negative six, twelve, negative twenty four. r is negative two, so the signs flip back and forth.
+LUCAS: And r can be negative. Three, negative six, twelve, negative twenty four. r is negative two, so the signs flip back and forth.
 
-MAYA: Now the nth term formula. Same fence post logic as last time. To get from the first term to the nth term, you multiply by r, n minus one times.
+SOFIA: Now the nth term formula. Same fence post logic as last time. To get from the first term to the nth term, you multiply by r, n minus one times.
 
-JONAH: So u n equals u one times r to the power n minus one.
+LUCAS: So u n equals u one times r to the power n minus one.
 
-MAYA: Worked example. A geometric sequence starts five, fifteen, forty five. Find the eighth term.
+SOFIA: Worked example. A geometric sequence starts five, fifteen, forty five. Find the eighth term.
 
-JONAH: u one is five. r is fifteen over five, which is three. So u eight is five times three to the power seven.
+LUCAS: u one is five. r is fifteen over five, which is three. So u eight is five times three to the power seven.
 
-MAYA: Three to the seven is two thousand one hundred and eighty seven. Times five is ten thousand nine hundred and thirty five.
+SOFIA: Three to the seven is two thousand one hundred and eighty seven. Times five is ten thousand nine hundred and thirty five.
 
-JONAH: Now let's do the type where you're given two terms in the middle. The third term is twelve and the sixth term is ninety six.
+LUCAS: Now let's do the type where you're given two terms in the middle. The third term is twelve and the sixth term is ninety six.
 
-MAYA: Write them as equations. u one times r squared equals twelve. u one times r to the fifth equals ninety six.
+SOFIA: Write them as equations. u one times r squared equals twelve. u one times r to the fifth equals ninety six.
 
-JONAH: And here's the move. In arithmetic, you subtracted to get rid of u one. Here, you divide. Ninety six over twelve is eight, and r to the fifth over r squared is r cubed. So r cubed equals eight, and r equals two.
+LUCAS: And here's the move. In arithmetic, you subtracted to get rid of u one. Here, you divide. Ninety six over twelve is eight, and r to the fifth over r squared is r cubed. So r cubed equals eight, and r equals two.
 
-MAYA: Then u one times four equals twelve, so u one is three. The sequence is three, six, twelve, twenty four, forty eight, ninety six. And yes, the sixth term is ninety six. Always nice to check.
+SOFIA: Then u one times four equals twelve, so u one is three. The sequence is three, six, twelve, twenty four, forty eight, ninety six. And yes, the sixth term is ninety six. Always nice to check.
 
-JONAH: One subtle thing. If you'd got r squared equals nine, there would be two possible values, r equals three or r equals negative three. Examiners love that, and students often forget the negative one.
+LUCAS: One subtle thing. If you'd got r squared equals nine, there would be two possible values, r equals three or r equals negative three. Examiners love that, and students often forget the negative one.
 
-MAYA: Let's talk real life, because the IB loves context. Population growth by a fixed percentage. A town of twenty thousand people growing by three percent a year.
+SOFIA: Let's talk real life, because the IB loves context. Population growth by a fixed percentage. A town of twenty thousand people growing by three percent a year.
 
-JONAH: Here's where people trip up. Growing by three percent means multiplying by one point zero three, not by point zero three. You keep the original hundred percent, plus three more.
+LUCAS: Here's where people trip up. Growing by three percent means multiplying by one point zero three, not by point zero three. You keep the original hundred percent, plus three more.
 
-MAYA: And decreasing by fifteen percent means multiplying by zero point eight five.
+SOFIA: And decreasing by fifteen percent means multiplying by zero point eight five.
 
-JONAH: So the population after n years is twenty thousand times one point zero three to the n. Notice I wrote to the n, not n minus one.
+LUCAS: So the population after n years is twenty thousand times one point zero three to the n. Notice I wrote to the n, not n minus one.
 
-MAYA: Ooh, good catch. That depends on how you label things. If the starting population is year zero, you've had n years of growth by year n. If the question calls the starting value the first term, then it's n minus one. Read the wording carefully, and maybe write down the first two terms to make sure your formula matches.
+SOFIA: Ooh, good catch. That depends on how you label things. If the starting population is year zero, you've had n years of growth by year n. If the question calls the starting value the first term, then it's n minus one. Read the wording carefully, and maybe write down the first two terms to make sure your formula matches.
 
-JONAH: Next question type: when does something pass a value? When does the town reach thirty thousand?
+LUCAS: Next question type: when does something pass a value? When does the town reach thirty thousand?
 
-MAYA: Set twenty thousand times one point zero three to the n greater than thirty thousand. Divide by twenty thousand: one point zero three to the n is greater than one point five. On a calculator paper, use a table or the solver. Or use logs: n is greater than the log of one point five divided by the log of one point zero three.
+SOFIA: Set twenty thousand times one point zero three to the n greater than thirty thousand. Divide by twenty thousand: one point zero three to the n is greater than one point five. On a calculator paper, use a table or the solver. Or use logs: n is greater than the log of one point five divided by the log of one point zero three.
 
-JONAH: Which is about thirteen point seven. So it passes thirty thousand during the fourteenth year, so n equals fourteen.
+LUCAS: Which is about thirteen point seven. So it passes thirty thousand during the fourteenth year, so n equals fourteen.
 
-MAYA: Always round up in those "first time it exceeds" questions, and check the values either side.
+SOFIA: Always round up in those "first time it exceeds" questions, and check the values either side.
 
-JONAH: Exam tip time.
+LUCAS: Exam tip time.
 
-MAYA: If you're asked to show three expressions are consecutive terms of a geometric sequence, use the fact that the ratio is the same. The second divided by the first equals the third divided by the second. Cross multiply, and you get: the middle term squared equals the first times the third.
+SOFIA: If you're asked to show three expressions are consecutive terms of a geometric sequence, use the fact that the ratio is the same. The second divided by the first equals the third divided by the second. Cross multiply, and you get: the middle term squared equals the first times the third.
 
-JONAH: That one identity solves loads of "find k" questions.
+LUCAS: That one identity solves loads of "find k" questions.
 
-MAYA: Recap. Geometric sequences multiply by the common ratio r. Find r by dividing consecutive terms. The nth term is u one times r to the n minus one. With two unknown terms, divide the equations to kill u one. Percent growth means multiply by one plus the rate. And watch out for plus or minus with even powers.
+SOFIA: Recap. Geometric sequences multiply by the common ratio r. Find r by dividing consecutive terms. The nth term is u one times r to the n minus one. With two unknown terms, divide the equations to kill u one. Percent growth means multiply by one plus the rate. And watch out for plus or minus with even powers.
 
-JONAH: Next time, we add up geometric sequences, including the mind bending idea of adding infinitely many terms and getting a finite answer.
+LUCAS: Next time, we add up geometric sequences, including the mind bending idea of adding infinitely many terms and getting a finite answer.
 
-MAYA: See you then.
+SOFIA: See you then.

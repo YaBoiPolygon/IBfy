@@ -1,73 +1,73 @@
-MAYA: Welcome to IBfy. Today we're starting electric circuits, and Jonah, I want to begin with a quick experiment. When you flick a light switch, how long does it take for the light to come on?
+SOFIA: Welcome to IBfy. Today we're starting electric circuits, and Lucas, I want to begin with a quick experiment. When you flick a light switch, how long does it take for the light to come on?
 
-JONAH: Instantly. Like, no noticeable delay at all.
+LUCAS: Instantly. Like, no noticeable delay at all.
 
-MAYA: Right. So here's the puzzle. The electrons in the copper wire of your house drift along at something like a tenth of a millimetre per second. Slower than a snail. If the electrons from the switch had to travel to the bulb, you'd be waiting hours.
+SOFIA: Right. So here's the puzzle. The electrons in the copper wire of your house drift along at something like a tenth of a millimetre per second. Slower than a snail. If the electrons from the switch had to travel to the bulb, you'd be waiting hours.
 
-JONAH: Okay, that's weird. So how does the light come on instantly?
+LUCAS: Okay, that's weird. So how does the light come on instantly?
 
-MAYA: Because the wire is already full of electrons, all the way round the circuit. When you close the switch, an electric field is set up throughout the wire almost at the speed of light, and every electron everywhere starts drifting at once. The ones in the filament start moving immediately.
+SOFIA: Because the wire is already full of electrons, all the way round the circuit. When you close the switch, an electric field is set up throughout the wire almost at the speed of light, and every electron everywhere starts drifting at once. The ones in the filament start moving immediately.
 
-JONAH: So it's like a garden hose that's already full of water. Turn the tap and water comes out the end straight away, even though the water from the tap takes a while to get there.
+LUCAS: So it's like a garden hose that's already full of water. Turn the tap and water comes out the end straight away, even though the water from the tap takes a while to get there.
 
-MAYA: That's a great analogy, and we'll keep using it. So let's define current properly. Electric current is the rate of flow of charge. In symbols, I equals delta q over delta t.
+SOFIA: That's a great analogy, and we'll keep using it. So let's define current properly. Electric current is the rate of flow of charge. In symbols, I equals delta q over delta t.
 
-JONAH: And charge is measured in coulombs.
+LUCAS: And charge is measured in coulombs.
 
-MAYA: Yes. One ampere is one coulomb flowing past a point every second. And because a single electron carries a charge of only one point six times ten to the minus nineteen coulombs, a current of one amp means about six times ten to the eighteen electrons passing every second.
+SOFIA: Yes. One ampere is one coulomb flowing past a point every second. And because a single electron carries a charge of only one point six times ten to the minus nineteen coulombs, a current of one amp means about six times ten to the eighteen electrons passing every second.
 
-JONAH: That's a lot of electrons.
+LUCAS: That's a lot of electrons.
 
-MAYA: An enormous number, which is why they can drift so slowly and still carry a decent current.
+SOFIA: An enormous number, which is why they can drift so slowly and still carry a decent current.
 
-JONAH: You keep saying free electrons. What makes them free?
+LUCAS: You keep saying free electrons. What makes them free?
 
-MAYA: In a metal, each atom gives up one or more outer electrons to a shared sea that moves throughout the lattice of positive ions. Those delocalised electrons are the charge carriers. In other materials, the charge carriers might be different: ions in a salt solution, for example, or both electrons and holes in a semiconductor.
+SOFIA: In a metal, each atom gives up one or more outer electrons to a shared sea that moves throughout the lattice of positive ions. Those delocalised electrons are the charge carriers. In other materials, the charge carriers might be different: ions in a salt solution, for example, or both electrons and holes in a semiconductor.
 
-JONAH: And in an insulator?
+LUCAS: And in an insulator?
 
-MAYA: Almost no free charge carriers, so almost no current, even with a big voltage. That's the real difference between conductors and insulators: the number of charge carriers available.
+SOFIA: Almost no free charge carriers, so almost no current, even with a big voltage. That's the real difference between conductors and insulators: the number of charge carriers available.
 
-JONAH: Okay, now the direction thing always confuses me. Current flows from positive to negative, but electrons go from negative to positive?
+LUCAS: Okay, now the direction thing always confuses me. Current flows from positive to negative, but electrons go from negative to positive?
 
-MAYA: Yes, and it's a historical accident. Conventional current was defined as the direction positive charge would flow, from the positive terminal round to the negative terminal, before anyone knew about electrons. Electrons are negative, so they actually move the opposite way. In circuit questions, always use conventional current unless the question specifically asks about electron flow.
+SOFIA: Yes, and it's a historical accident. Conventional current was defined as the direction positive charge would flow, from the positive terminal round to the negative terminal, before anyone knew about electrons. Electrons are negative, so they actually move the opposite way. In circuit questions, always use conventional current unless the question specifically asks about electron flow.
 
-JONAH: Let's do a worked example.
+LUCAS: Let's do a worked example.
 
-MAYA: A phone charger delivers a steady current of one point five amps for forty minutes. How much charge flows, and how many electrons is that?
+SOFIA: A phone charger delivers a steady current of one point five amps for forty minutes. How much charge flows, and how many electrons is that?
 
-JONAH: Okay, first, time in seconds. Forty minutes times sixty is two thousand four hundred seconds.
+LUCAS: Okay, first, time in seconds. Forty minutes times sixty is two thousand four hundred seconds.
 
-MAYA: Good, that's the step people skip.
+SOFIA: Good, that's the step people skip.
 
-JONAH: Then delta q equals I times delta t, so one point five times two thousand four hundred. That's three thousand six hundred coulombs.
+LUCAS: Then delta q equals I times delta t, so one point five times two thousand four hundred. That's three thousand six hundred coulombs.
 
-MAYA: And the number of electrons?
+SOFIA: And the number of electrons?
 
-JONAH: Divide by the charge on one electron. Three thousand six hundred divided by one point six times ten to the minus nineteen. That's two point two five times ten to the twenty-two electrons.
+LUCAS: Divide by the charge on one electron. Three thousand six hundred divided by one point six times ten to the minus nineteen. That's two point two five times ten to the twenty-two electrons.
 
-MAYA: Lovely. Now let's add a twist. Suppose the current isn't steady. If you have a graph of current against time, the charge that flows is the area under the graph.
+SOFIA: Lovely. Now let's add a twist. Suppose the current isn't steady. If you have a graph of current against time, the charge that flows is the area under the graph.
 
-JONAH: Because current times time is charge, so area is charge.
+LUCAS: Because current times time is charge, so area is charge.
 
-MAYA: Exactly. Count squares or split it into triangles and rectangles.
+SOFIA: Exactly. Count squares or split it into triangles and rectangles.
 
-JONAH: Okay, so what about voltage? Where does that fit in?
+LUCAS: Okay, so what about voltage? Where does that fit in?
 
-MAYA: Back to the hose. The current is how much water flows per second. The potential difference, or voltage, is like the pressure difference pushing it. Precisely, potential difference is the energy transferred per unit charge: V equals W over q. One volt means one joule for every coulomb.
+SOFIA: Back to the hose. The current is how much water flows per second. The potential difference, or voltage, is like the pressure difference pushing it. Precisely, potential difference is the energy transferred per unit charge: V equals W over q. One volt means one joule for every coulomb.
 
-JONAH: So a twelve volt battery gives twelve joules to every coulomb that passes through it.
+LUCAS: So a twelve volt battery gives twelve joules to every coulomb that passes through it.
 
-MAYA: Right, and those joules are then transferred to the components round the circuit, as light, heat, motion. And the misconception I want to kill here: current is not used up. The same current that leaves the battery returns to it. What gets used, or more precisely transferred, is energy.
+SOFIA: Right, and those joules are then transferred to the components round the circuit, as light, heat, motion. And the misconception I want to kill here: current is not used up. The same current that leaves the battery returns to it. What gets used, or more precisely transferred, is energy.
 
-JONAH: So charge goes round and round, and energy gets dropped off along the way.
+LUCAS: So charge goes round and round, and energy gets dropped off along the way.
 
-MAYA: Perfect. Like a delivery van doing a loop: the van comes back, the parcels don't.
+SOFIA: Perfect. Like a delivery van doing a loop: the van comes back, the parcels don't.
 
-JONAH: Exam tip?
+LUCAS: Exam tip?
 
-MAYA: Watch your time units in I equals delta q over delta t: minutes and hours must become seconds. And when a question says "explain", talk about charge carriers explicitly: free electrons in a metal, drifting under the electric field.
+SOFIA: Watch your time units in I equals delta q over delta t: minutes and hours must become seconds. And when a question says "explain", talk about charge carriers explicitly: free electrons in a metal, drifting under the electric field.
 
-JONAH: Recap. Current is the rate of flow of charge, I equals delta q over delta t. In metals the charge carriers are free electrons that drift slowly, but the field sets them all moving instantly. Conventional current goes positive to negative. Potential difference is energy per coulomb. And current isn't used up; energy is.
+LUCAS: Recap. Current is the rate of flow of charge, I equals delta q over delta t. In metals the charge carriers are free electrons that drift slowly, but the field sets them all moving instantly. Conventional current goes positive to negative. Potential difference is energy per coulomb. And current isn't used up; energy is.
 
-MAYA: Nailed it. Next time, we dig into potential difference and the electronvolt. See you then.
+SOFIA: Nailed it. Next time, we dig into potential difference and the electronvolt. See you then.

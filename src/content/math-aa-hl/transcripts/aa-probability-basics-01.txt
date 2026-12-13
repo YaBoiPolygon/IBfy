@@ -1,65 +1,65 @@
-MAYA: Welcome back to IBfy. Today we are starting probability, and Jonah, I want to begin with a confession. For years I thought probability was about luck.
+SOFIA: Welcome back to IBfy. Today we are starting probability, and Lucas, I want to begin with a confession. For years I thought probability was about luck.
 
-JONAH: And it isn't?
+LUCAS: And it isn't?
 
-MAYA: It's about counting. Careful, honest counting. Luck is just what we call the outcome we didn't count on.
+SOFIA: It's about counting. Careful, honest counting. Luck is just what we call the outcome we didn't count on.
 
-JONAH: Okay, that's going on a poster. Let's set up the vocabulary first, because the IB is quite precise about it. A trial is one go at an experiment. Rolling a die once, flipping a coin once, picking one card.
+LUCAS: Okay, that's going on a poster. Let's set up the vocabulary first, because the IB is quite precise about it. A trial is one go at an experiment. Rolling a die once, flipping a coin once, picking one card.
 
-MAYA: An outcome is one possible result of that trial. Rolling a four is an outcome. And the sample space is the complete list of every possible outcome. For one die, the sample space is one, two, three, four, five, six.
+SOFIA: An outcome is one possible result of that trial. Rolling a four is an outcome. And the sample space is the complete list of every possible outcome. For one die, the sample space is one, two, three, four, five, six.
 
-JONAH: And an event is any collection of outcomes you care about. "Rolling an even number" is an event. It contains three outcomes: two, four and six.
+LUCAS: And an event is any collection of outcomes you care about. "Rolling an even number" is an event. It contains three outcomes: two, four and six.
 
-MAYA: Now here's the key idea. If all the outcomes are equally likely, the probability of an event is the number of outcomes in the event divided by the number of outcomes in the sample space. In the formula booklet that's written as P of A equals n of A over n of U, where U is the whole sample space.
+SOFIA: Now here's the key idea. If all the outcomes are equally likely, the probability of an event is the number of outcomes in the event divided by the number of outcomes in the sample space. In the formula booklet that's written as P of A equals n of A over n of U, where U is the whole sample space.
 
-JONAH: So for "even number" that's three over six, which is one half.
+LUCAS: So for "even number" that's three over six, which is one half.
 
-MAYA: Exactly. But notice the small print: equally likely. That phrase is doing a lot of work.
+SOFIA: Exactly. But notice the small print: equally likely. That phrase is doing a lot of work.
 
-JONAH: Give me the classic trap.
+LUCAS: Give me the classic trap.
 
-MAYA: Roll two dice and add them. The possible totals are two through twelve. That's eleven totals. So is the probability of rolling a seven equal to one over eleven?
+SOFIA: Roll two dice and add them. The possible totals are two through twelve. That's eleven totals. So is the probability of rolling a seven equal to one over eleven?
 
-JONAH: No, because the totals aren't equally likely. There's only one way to get a two, double one, but there are six ways to get a seven.
+LUCAS: No, because the totals aren't equally likely. There's only one way to get a two, double one, but there are six ways to get a seven.
 
-MAYA: Right. The equally likely things are the thirty-six ordered pairs: first die, second die. One and six is a different outcome from six and one. So the probability of a total of seven is six over thirty-six, one sixth.
+SOFIA: Right. The equally likely things are the thirty-six ordered pairs: first die, second die. One and six is a different outcome from six and one. So the probability of a total of seven is six over thirty-six, one sixth.
 
-JONAH: This is where a sample space diagram is your best friend. Draw a six by six grid, first die along the top, second die down the side, and fill in the totals. Then you just count cells.
+LUCAS: This is where a sample space diagram is your best friend. Draw a six by six grid, first die along the top, second die down the side, and fill in the totals. Then you just count cells.
 
-MAYA: Let's do a full worked example out loud. Two fair dice. Find the probability that the total is at least ten.
+SOFIA: Let's do a full worked example out loud. Two fair dice. Find the probability that the total is at least ten.
 
-JONAH: In the grid, a ten comes from four and six, five and five, six and four. That's three cells. Eleven comes from five and six, six and five, that's two. Twelve is six and six, one cell.
+LUCAS: In the grid, a ten comes from four and six, five and five, six and four. That's three cells. Eleven comes from five and six, six and five, that's two. Twelve is six and six, one cell.
 
-MAYA: Three plus two plus one is six cells, out of thirty-six. So the probability is six over thirty-six, which simplifies to one sixth.
+SOFIA: Three plus two plus one is six cells, out of thirty-six. So the probability is six over thirty-six, which simplifies to one sixth.
 
-JONAH: Now flip it. What's the probability that the total is less than ten?
+LUCAS: Now flip it. What's the probability that the total is less than ten?
 
-MAYA: That's the complement. Complementary events are "A happens" and "A doesn't happen". Together they cover everything, so their probabilities add to one. The formula booklet writes it as P of A plus P of A prime equals one.
+SOFIA: That's the complement. Complementary events are "A happens" and "A doesn't happen". Together they cover everything, so their probabilities add to one. The formula booklet writes it as P of A plus P of A prime equals one.
 
-JONAH: So less than ten is one minus one sixth, which is five sixths. No counting required.
+LUCAS: So less than ten is one minus one sixth, which is five sixths. No counting required.
 
-MAYA: And that's the complement trick in a nutshell. Whenever a question says "at least one", your brain should whisper: one minus none.
+SOFIA: And that's the complement trick in a nutshell. Whenever a question says "at least one", your brain should whisper: one minus none.
 
-JONAH: Let's talk about where probabilities come from when you can't count. Like, what's the probability that a thumbtack lands point up?
+LUCAS: Let's talk about where probabilities come from when you can't count. Like, what's the probability that a thumbtack lands point up?
 
-MAYA: There's no symmetry to rely on, so you experiment. Drop it, say, five hundred times, and if it lands point up three hundred and ten times, the relative frequency is three hundred and ten over five hundred, which is zero point six two. That's your estimate of the probability.
+SOFIA: There's no symmetry to rely on, so you experiment. Drop it, say, five hundred times, and if it lands point up three hundred and ten times, the relative frequency is three hundred and ten over five hundred, which is zero point six two. That's your estimate of the probability.
 
-JONAH: And the more trials, the more trustworthy the estimate. Ten drops could easily mislead you. Five hundred is much better.
+LUCAS: And the more trials, the more trustworthy the estimate. Ten drops could easily mislead you. Five hundred is much better.
 
-MAYA: Then the last idea for today: expected number of occurrences. If an event has probability p and you repeat the trial n times, you expect it to happen n times p times.
+SOFIA: Then the last idea for today: expected number of occurrences. If an event has probability p and you repeat the trial n times, you expect it to happen n times p times.
 
-JONAH: So if I drop that thumbtack two hundred more times, I expect two hundred times zero point six two, which is one hundred and twenty four point-up landings.
+LUCAS: So if I drop that thumbtack two hundred more times, I expect two hundred times zero point six two, which is one hundred and twenty four point-up landings.
 
-MAYA: And the answer doesn't have to be a whole number. Roll a die ten times and the expected number of sixes is ten over six, one point six seven. You'll never actually see one point six seven sixes, but that's the long-run average.
+SOFIA: And the answer doesn't have to be a whole number. Roll a die ten times and the expected number of sixes is ten over six, one point six seven. You'll never actually see one point six seven sixes, but that's the long-run average.
 
-JONAH: Common mistakes, then. Number one, treating outcomes as equally likely when they're not, like our dice totals.
+LUCAS: Common mistakes, then. Number one, treating outcomes as equally likely when they're not, like our dice totals.
 
-MAYA: Number two, mixing up ordered and unordered outcomes. Two dice are two separate objects, so order matters in the grid even if the dice look identical.
+SOFIA: Number two, mixing up ordered and unordered outcomes. Two dice are two separate objects, so order matters in the grid even if the dice look identical.
 
-JONAH: Number three, rounding expected values to whole numbers when the question didn't ask you to.
+LUCAS: Number three, rounding expected values to whole numbers when the question didn't ask you to.
 
-MAYA: Exam tip. On paper one, when two dice or two spinners appear, sketch the grid even if it feels slow. It takes thirty seconds and it makes the counting bulletproof. Examiners often award a mark just for a correct sample space diagram.
+SOFIA: Exam tip. On paper one, when two dice or two spinners appear, sketch the grid even if it feels slow. It takes thirty seconds and it makes the counting bulletproof. Examiners often award a mark just for a correct sample space diagram.
 
-JONAH: Quick recap. Probability with equally likely outcomes is favourable over total. The complement rule says P of not A is one minus P of A. Relative frequency estimates probability from experiments. And the expected number of occurrences is n times p.
+LUCAS: Quick recap. Probability with equally likely outcomes is favourable over total. The complement rule says P of not A is one minus P of A. Relative frequency estimates probability from experiments. And the expected number of occurrences is n times p.
 
-MAYA: Next episode, we go deeper into relative frequency and what it means to trust your data. See you there.
+SOFIA: Next episode, we go deeper into relative frequency and what it means to trust your data. See you there.

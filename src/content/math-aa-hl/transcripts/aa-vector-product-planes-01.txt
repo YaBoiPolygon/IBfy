@@ -1,57 +1,57 @@
-JONAH: So Maya, we've done the dot product, where you multiply two vectors and get a number. Today you're telling me there's another multiplication where you get a vector back?
+LUCAS: So Sofia, we've done the dot product, where you multiply two vectors and get a number. Today you're telling me there's another multiplication where you get a vector back?
 
-MAYA: Yes, the vector product, also called the cross product, written v cross w. The headline: v cross w is a new vector perpendicular to both v and w at the same time.
+SOFIA: Yes, the vector product, also called the cross product, written v cross w. The headline: v cross w is a new vector perpendicular to both v and w at the same time.
 
-JONAH: Okay, picture that for me.
+LUCAS: Okay, picture that for me.
 
-MAYA: Put a book flat on a desk. One finger along the bottom edge is v, another up the side edge is w. The cross product is a pencil standing straight up out of the desk, at right angles to both edges.
+SOFIA: Put a book flat on a desk. One finger along the bottom edge is v, another up the side edge is w. The cross product is a pencil standing straight up out of the desk, at right angles to both edges.
 
-JONAH: So if two vectors span a flat surface, the cross product is the direction sticking out of it.
+LUCAS: So if two vectors span a flat surface, the cross product is the direction sticking out of it.
 
-MAYA: Exactly. That direction is called a normal vector, and we'll need it for every plane in the next few episodes.
+SOFIA: Exactly. That direction is called a normal vector, and we'll need it for every plane in the next few episodes.
 
-JONAH: Right, so how do I actually compute it? The formula booklet version looks like alphabet soup.
+LUCAS: Right, so how do I actually compute it? The formula booklet version looks like alphabet soup.
 
-MAYA: It does. Let's say v has components v one, v two, v three, and w has w one, w two, w three. The cross product has three components. The first is v two w three minus v three w two. The second is v three w one minus v one w three. The third is v one w two minus v two w one.
+SOFIA: It does. Let's say v has components v one, v two, v three, and w has w one, w two, w three. The cross product has three components. The first is v two w three minus v three w two. The second is v three w one minus v one w three. The third is v one w two minus v two w one.
 
-JONAH: Yeah, I'm never remembering that by listening.
+LUCAS: Yeah, I'm never remembering that by listening.
 
-MAYA: So here's a trick. Write v and w as columns side by side. To get the first component, cover up the first row and do a little criss-cross on what's left: top left times bottom right, minus top right times bottom left. For the third component, cover the third row and do the same criss-cross. The middle one is the sneaky one. Either use the formula as written, or cover the middle row, criss-cross, and then flip the sign.
+SOFIA: So here's a trick. Write v and w as columns side by side. To get the first component, cover up the first row and do a little criss-cross on what's left: top left times bottom right, minus top right times bottom left. For the third component, cover the third row and do the same criss-cross. The middle one is the sneaky one. Either use the formula as written, or cover the middle row, criss-cross, and then flip the sign.
 
-JONAH: Okay, let's try one. v is two, minus one, three, and w is one, four, minus two.
+LUCAS: Okay, let's try one. v is two, minus one, three, and w is one, four, minus two.
 
-MAYA: First component, cover the top row. You're left with minus one and three on the left, four and minus two on the right. Minus one times minus two is two. Three times four is twelve. Two minus twelve is minus ten.
+SOFIA: First component, cover the top row. You're left with minus one and three on the left, four and minus two on the right. Minus one times minus two is two. Three times four is twelve. Two minus twelve is minus ten.
 
-JONAH: Middle one, using the formula: v three w one minus v one w three. So three times one is three, minus two times minus two, which is minus minus four, so three plus four, seven.
+LUCAS: Middle one, using the formula: v three w one minus v one w three. So three times one is three, minus two times minus two, which is minus minus four, so three plus four, seven.
 
-MAYA: Lovely. Third component, cover the bottom row. Two and minus one, against one and four. Two times four is eight, minus minus one times one, so eight plus one, nine. The cross product is minus ten, seven, nine.
+SOFIA: Lovely. Third component, cover the bottom row. Two and minus one, against one and four. Two times four is eight, minus minus one times one, so eight plus one, nine. The cross product is minus ten, seven, nine.
 
-JONAH: And how do I know I didn't mess up a sign?
+LUCAS: And how do I know I didn't mess up a sign?
 
-MAYA: This is the best habit in the whole topic. Check it with the dot product. The answer is supposed to be perpendicular to both, so its dot product with each original vector should be zero. Minus ten, seven, nine dotted with two, minus one, three: minus twenty, minus seven, plus twenty-seven. Zero.
+SOFIA: This is the best habit in the whole topic. Check it with the dot product. The answer is supposed to be perpendicular to both, so its dot product with each original vector should be zero. Minus ten, seven, nine dotted with two, minus one, three: minus twenty, minus seven, plus twenty-seven. Zero.
 
-JONAH: And with one, four, minus two: minus ten plus twenty-eight minus eighteen. Also zero. That's satisfying.
+LUCAS: And with one, four, minus two: minus ten plus twenty-eight minus eighteen. Also zero. That's satisfying.
 
-JONAH: Now, you said the cross product is a direction. Does its length mean anything?
+LUCAS: Now, you said the cross product is a direction. Does its length mean anything?
 
-MAYA: It does. The magnitude of v cross w equals the magnitude of v, times the magnitude of w, times sine theta, where theta is the angle between them. And geometrically, that's the area of the parallelogram with sides v and w.
+SOFIA: It does. The magnitude of v cross w equals the magnitude of v, times the magnitude of w, times sine theta, where theta is the angle between them. And geometrically, that's the area of the parallelogram with sides v and w.
 
-JONAH: Wait, that's the base times height idea, right? Base is the length of v, height is the length of w times sine theta.
+LUCAS: Wait, that's the base times height idea, right? Base is the length of v, height is the length of w times sine theta.
 
-MAYA: Exactly. So if you want the area of a triangle in 3D, find two side vectors, cross them, take the magnitude, and halve it. No need to find any angles at all.
+SOFIA: Exactly. So if you want the area of a triangle in 3D, find two side vectors, cross them, take the magnitude, and halve it. No need to find any angles at all.
 
-JONAH: What about order? Is v cross w the same as w cross v?
+LUCAS: What about order? Is v cross w the same as w cross v?
 
-MAYA: No, and this is the first big mistake. w cross v equals minus v cross w. Same length, opposite way. The right-hand rule tells you which way: fingers along v, curl them toward w, and your thumb points along v cross w.
+SOFIA: No, and this is the first big mistake. w cross v equals minus v cross w. Same length, opposite way. The right-hand rule tells you which way: fingers along v, curl them toward w, and your thumb points along v cross w.
 
-JONAH: And what if v and w are parallel?
+LUCAS: And what if v and w are parallel?
 
-MAYA: Then sine theta is zero, so the cross product is the zero vector. That makes sense with the book picture: two parallel fingers don't span any surface, so there's no unique direction sticking out. In particular, any vector crossed with itself is zero.
+SOFIA: Then sine theta is zero, so the cross product is the zero vector. That makes sense with the book picture: two parallel fingers don't span any surface, so there's no unique direction sticking out. In particular, any vector crossed with itself is zero.
 
-JONAH: Okay, exam tip time.
+LUCAS: Okay, exam tip time.
 
-MAYA: In a question that says find a vector perpendicular to both of these, or find a normal to the plane, the cross product is almost always the intended method. And you are allowed to simplify the answer by dividing out a common factor or multiplying by minus one. If you get minus four, minus six, two, you can use two, three, minus one as your normal. Directions don't care about scaling.
+SOFIA: In a question that says find a vector perpendicular to both of these, or find a normal to the plane, the cross product is almost always the intended method. And you are allowed to simplify the answer by dividing out a common factor or multiplying by minus one. If you get minus four, minus six, two, you can use two, three, minus one as your normal. Directions don't care about scaling.
 
-JONAH: Let me recap. The cross product of two vectors is a new vector perpendicular to both. Compute it with the cover-a-row criss-cross, being careful with the middle sign. Check by dotting it with both originals and getting zero. Its magnitude is the area of the parallelogram the two vectors make, so half of it gives a triangle's area. Order matters, swapping flips the sign. And parallel vectors give the zero vector.
+LUCAS: Let me recap. The cross product of two vectors is a new vector perpendicular to both. Compute it with the cover-a-row criss-cross, being careful with the middle sign. Check by dotting it with both originals and getting zero. Its magnitude is the area of the parallelogram the two vectors make, so half of it gives a triangle's area. Order matters, swapping flips the sign. And parallel vectors give the zero vector.
 
-MAYA: Perfect. Next episode we put that pencil to work and build the equation of a plane.
+SOFIA: Perfect. Next episode we put that pencil to work and build the equation of a plane.

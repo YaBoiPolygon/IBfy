@@ -1,57 +1,57 @@
-MAYA: Episode five, and tangent finally joins the party. We're doing tan of A plus or minus B, and tan two A. HL content again.
+SOFIA: Episode five, and tangent finally joins the party. We're doing tan of A plus or minus B, and tan two A. HL content again.
 
-JONAH: So we have the sine and cosine compound formulas. Tangent is sine over cosine. You could just divide one by the other.
+LUCAS: So we have the sine and cosine compound formulas. Tangent is sine over cosine. You could just divide one by the other.
 
-MAYA: And that's exactly how the formula is built. Tan of A plus B equals sine of A plus B over cosine of A plus B. That's sine A cosine B plus cosine A sine B, all over cosine A cosine B minus sine A sine B.
+SOFIA: And that's exactly how the formula is built. Tan of A plus B equals sine of A plus B over cosine of A plus B. That's sine A cosine B plus cosine A sine B, all over cosine A cosine B minus sine A sine B.
 
-JONAH: Then divide every term, top and bottom, by cosine A cosine B. On top, sine A cosine B over cosine A cosine B is tan A. The other term gives tan B. On the bottom, the first term becomes one, and the second becomes tan A tan B.
+LUCAS: Then divide every term, top and bottom, by cosine A cosine B. On top, sine A cosine B over cosine A cosine B is tan A. The other term gives tan B. On the bottom, the first term becomes one, and the second becomes tan A tan B.
 
-MAYA: So tan of A plus B equals tan A plus tan B, over one minus tan A tan B.
+SOFIA: So tan of A plus B equals tan A plus tan B, over one minus tan A tan B.
 
-JONAH: And tan of A minus B equals tan A minus tan B, over one plus tan A tan B. The signs swap in the denominator.
+LUCAS: And tan of A minus B equals tan A minus tan B, over one plus tan A tan B. The signs swap in the denominator.
 
-MAYA: My way of remembering: the top matches the sign in the question, the bottom does the opposite. Same rebellious spirit as cosine.
+SOFIA: My way of remembering: the top matches the sign in the question, the bottom does the opposite. Same rebellious spirit as cosine.
 
-JONAH: Now set B equal to A. Tan of two A equals two tan A over one minus tan squared A. That's the double angle formula for tan, and it's in the booklet too.
+LUCAS: Now set B equal to A. Tan of two A equals two tan A over one minus tan squared A. That's the double angle formula for tan, and it's in the booklet too.
 
-MAYA: Think of tan as a slope. If a road has slope tan A and you turn by a further angle B, the formula gives the new slope.
+SOFIA: Think of tan as a slope. If a road has slope tan A and you turn by a further angle B, the formula gives the new slope.
 
-JONAH: And there's a warning hidden in the denominator. If tan A times tan B equals one, the denominator is zero and tan of A plus B is undefined. For acute angles, that happens exactly when A plus B is ninety degrees. Which makes sense: if the total turn is a right angle, the combined road points straight up, and a vertical line has no defined slope.
+LUCAS: And there's a warning hidden in the denominator. If tan A times tan B equals one, the denominator is zero and tan of A plus B is undefined. For acute angles, that happens exactly when A plus B is ninety degrees. Which makes sense: if the total turn is a right angle, the combined road points straight up, and a vertical line has no defined slope.
 
-MAYA: Let's do a worked example. Find the exact value of tan fifteen degrees.
+SOFIA: Let's do a worked example. Find the exact value of tan fifteen degrees.
 
-JONAH: Fifteen is forty five minus thirty. Tan forty five is one. Tan thirty is one over root three.
+LUCAS: Fifteen is forty five minus thirty. Tan forty five is one. Tan thirty is one over root three.
 
-MAYA: Tan of forty five minus thirty equals one minus one over root three, over one plus one over root three.
+SOFIA: Tan of forty five minus thirty equals one minus one over root three, over one plus one over root three.
 
-JONAH: Multiply top and bottom by root three to clear the small fractions. Top becomes root three minus one, bottom becomes root three plus one.
+LUCAS: Multiply top and bottom by root three to clear the small fractions. Top becomes root three minus one, bottom becomes root three plus one.
 
-MAYA: Then rationalise by multiplying top and bottom by root three minus one. The top becomes root three minus one, squared, which is three minus two root three plus one, so four minus two root three. The bottom is root three squared minus one, which is two.
+SOFIA: Then rationalise by multiplying top and bottom by root three minus one. The top becomes root three minus one, squared, which is three minus two root three plus one, so four minus two root three. The bottom is root three squared minus one, which is two.
 
-JONAH: Four minus two root three over two is two minus root three. About zero point two six eight. And tan fifteen on a calculator is zero point two six seven nine. Perfect.
+LUCAS: Four minus two root three over two is two minus root three. About zero point two six eight. And tan fifteen on a calculator is zero point two six seven nine. Perfect.
 
-MAYA: Second example, using tan two A. If tan A equals one half, find tan two A.
+SOFIA: Second example, using tan two A. If tan A equals one half, find tan two A.
 
-JONAH: Two times one half is one. One minus one quarter is three quarters. One divided by three quarters is four thirds.
+LUCAS: Two times one half is one. One minus one quarter is three quarters. One divided by three quarters is four thirds.
 
-MAYA: And here's an extension question you might see. Show that tan of x plus pi over four equals one plus tan x over one minus tan x.
+SOFIA: And here's an extension question you might see. Show that tan of x plus pi over four equals one plus tan x over one minus tan x.
 
-JONAH: Straight from the formula. Tan pi over four is one. So tan x plus one, over one minus tan x times one. Done in a line.
+LUCAS: Straight from the formula. Tan pi over four is one. So tan x plus one, over one minus tan x times one. Done in a line.
 
-MAYA: Then they'll often follow with "hence solve" something. Like tan of x plus pi over four equals six tan x. Let t be tan x, cross multiply: one plus t equals six t minus six t squared. Rearranged, six t squared minus five t plus one equals zero, which factorises as three t minus one times two t minus one.
+SOFIA: Then they'll often follow with "hence solve" something. Like tan of x plus pi over four equals six tan x. Let t be tan x, cross multiply: one plus t equals six t minus six t squared. Rearranged, six t squared minus five t plus one equals zero, which factorises as three t minus one times two t minus one.
 
-JONAH: So tan x is a third or a half, and x is arctan of a third or arctan of a half.
+LUCAS: So tan x is a third or a half, and x is arctan of a third or arctan of a half.
 
-MAYA: Now the big HL trick: building your own identities. Can we find tan three A? Write three A as two A plus A. Use the tan addition formula with tan two A plugged in. After simplifying you get three tan A minus tan cubed A, over one minus three tan squared A.
+SOFIA: Now the big HL trick: building your own identities. Can we find tan three A? Write three A as two A plus A. Use the tan addition formula with tan two A plugged in. After simplifying you get three tan A minus tan cubed A, over one minus three tan squared A.
 
-JONAH: You don't need to memorise that. You need to know you can build it. Examiners love "by writing three x as two x plus x, show that..." The instruction tells you the route.
+LUCAS: You don't need to memorise that. You need to know you can build it. Examiners love "by writing three x as two x plus x, show that..." The instruction tells you the route.
 
-MAYA: Common mistakes. One: the denominator sign. For tan of A plus B it's one minus. Check with B equals zero: you should get tan A back. One plus zero over one minus zero, fine.
+SOFIA: Common mistakes. One: the denominator sign. For tan of A plus B it's one minus. Check with B equals zero: you should get tan A back. One plus zero over one minus zero, fine.
 
-JONAH: Two: tan two A is not two tan A, same as sine. And three: forgetting where tan is undefined. Tan two A doesn't exist when tan squared A equals one, so when A is forty five degrees, plus multiples of ninety.
+LUCAS: Two: tan two A is not two tan A, same as sine. And three: forgetting where tan is undefined. Tan two A doesn't exist when tan squared A equals one, so when A is forty five degrees, plus multiples of ninety.
 
-MAYA: Exam tip. If an expression looks like something plus something over one minus a product, stop and ask: is this a tan addition formula in disguise? For example, one plus tan x over one minus tan x is tan of x plus pi over four. Spotting that pattern can turn a nasty equation into a two-line solution.
+SOFIA: Exam tip. If an expression looks like something plus something over one minus a product, stop and ask: is this a tan addition formula in disguise? For example, one plus tan x over one minus tan x is tan of x plus pi over four. Spotting that pattern can turn a nasty equation into a two-line solution.
 
-JONAH: Recap. Tan of A plus or minus B equals tan A plus or minus tan B, over one minus or plus tan A tan B. Tan two A equals two tan A over one minus tan squared A. Use them for exact values, for "show that" and "hence" chains, and to build higher multiple-angle identities.
+LUCAS: Recap. Tan of A plus or minus B equals tan A plus or minus tan B, over one minus or plus tan A tan B. Tan two A equals two tan A over one minus tan squared A. Use them for exact values, for "show that" and "hence" chains, and to build higher multiple-angle identities.
 
-MAYA: Next episode, we step into the courtroom and learn to prove identities properly.
+SOFIA: Next episode, we step into the courtroom and learn to prove identities properly.

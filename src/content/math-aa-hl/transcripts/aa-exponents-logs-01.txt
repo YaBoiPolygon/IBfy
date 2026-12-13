@@ -1,55 +1,55 @@
-JONAH: Welcome back to IBfy. I'm Jonah.
+LUCAS: Welcome back to IBfy. I'm Lucas.
 
-MAYA: And I'm Maya. Today: powers, and the question that logarithms answer. And I promise, by the end of this, logs will feel like the most natural thing in the world.
+SOFIA: And I'm Sofia. Today: powers, and the question that logarithms answer. And I promise, by the end of this, logs will feel like the most natural thing in the world.
 
-JONAH: Bold claim. Let's start with powers. Two to the power five means two multiplied by itself five times. Two, four, eight, sixteen, thirty two.
+LUCAS: Bold claim. Let's start with powers. Two to the power five means two multiplied by itself five times. Two, four, eight, sixteen, thirty two.
 
-MAYA: The small number up top is called the exponent or the index. And there are a handful of laws for working with them. The trick is that every law comes from just counting how many copies you're multiplying.
+SOFIA: The small number up top is called the exponent or the index. And there are a handful of laws for working with them. The trick is that every law comes from just counting how many copies you're multiplying.
 
-JONAH: Law one. Two cubed times two to the four. That's three twos multiplied together, then four more twos. Seven twos in total. So you add the exponents. a to the m times a to the n is a to the m plus n.
+LUCAS: Law one. Two cubed times two to the four. That's three twos multiplied together, then four more twos. Seven twos in total. So you add the exponents. a to the m times a to the n is a to the m plus n.
 
-MAYA: Law two. Two to the six divided by two squared. Six twos on top, two on the bottom, two of them cancel, and you're left with four. So you subtract. a to the m over a to the n is a to the m minus n.
+SOFIA: Law two. Two to the six divided by two squared. Six twos on top, two on the bottom, two of them cancel, and you're left with four. So you subtract. a to the m over a to the n is a to the m minus n.
 
-JONAH: Law three. Two cubed, all squared. That's two cubed times two cubed. Three twos, twice. Six twos. So you multiply. a to the m, all to the n, is a to the m times n.
+LUCAS: Law three. Two cubed, all squared. That's two cubed times two cubed. Three twos, twice. Six twos. So you multiply. a to the m, all to the n, is a to the m times n.
 
-MAYA: And then the strange ones. What's two to the power zero?
+SOFIA: And then the strange ones. What's two to the power zero?
 
-JONAH: Using law two, two cubed over two cubed is two to the zero. But anything divided by itself is one. So two to the zero is one. Any non zero number to the power zero is one.
+LUCAS: Using law two, two cubed over two cubed is two to the zero. But anything divided by itself is one. So two to the zero is one. Any non zero number to the power zero is one.
 
-MAYA: And negative powers. Two to the negative three. Use law two again: two to the zero over two cubed. That's one over eight. So a negative power means one over. It flips the number into a fraction. It does not make the answer negative.
+SOFIA: And negative powers. Two to the negative three. Use law two again: two to the zero over two cubed. That's one over eight. So a negative power means one over. It flips the number into a fraction. It does not make the answer negative.
 
-JONAH: That's a big one. Two to the negative three is one eighth, not negative eight.
+LUCAS: That's a big one. Two to the negative three is one eighth, not negative eight.
 
-MAYA: And fractional powers. What number, multiplied by itself, gives you nine to the one? Using law one, nine to the half times nine to the half is nine to the one. So nine to the half is the number that squares to nine, which is three. A power of one half is a square root.
+SOFIA: And fractional powers. What number, multiplied by itself, gives you nine to the one? Using law one, nine to the half times nine to the half is nine to the one. So nine to the half is the number that squares to nine, which is three. A power of one half is a square root.
 
-JONAH: And nine to the power three halves?
+LUCAS: And nine to the power three halves?
 
-MAYA: Split it. The denominator, two, means take the square root. The numerator, three, means cube it. Square root of nine is three, cubed is twenty seven. Always take the root first. It keeps the numbers small.
+SOFIA: Split it. The denominator, two, means take the square root. The numerator, three, means cube it. Square root of nine is three, cubed is twenty seven. Always take the root first. It keeps the numbers small.
 
-JONAH: Quick example. Simplify twenty seven x to the six, all to the power two thirds.
+LUCAS: Quick example. Simplify twenty seven x to the six, all to the power two thirds.
 
-MAYA: Apply the power to each part. Twenty seven to the two thirds: cube root of twenty seven is three, squared is nine. x to the six, to the two thirds: multiply the exponents, six times two thirds is four. So the answer is nine x to the four.
+SOFIA: Apply the power to each part. Twenty seven to the two thirds: cube root of twenty seven is three, squared is nine. x to the six, to the two thirds: multiply the exponents, six times two thirds is four. So the answer is nine x to the four.
 
-JONAH: Now here's where logarithms come in. With powers, we've been asking: if I take two and raise it to the power five, what do I get? Thirty two.
+LUCAS: Now here's where logarithms come in. With powers, we've been asking: if I take two and raise it to the power five, what do I get? Thirty two.
 
-MAYA: A logarithm turns that question around. It asks: two to the what equals thirty two? The answer is five. And we write that as log base two of thirty two equals five.
+SOFIA: A logarithm turns that question around. It asks: two to the what equals thirty two? The answer is five. And we write that as log base two of thirty two equals five.
 
-JONAH: Log base three of one over nine? Three to the what is one ninth? Three squared is nine, and a negative power flips it, so the answer is negative two.
+LUCAS: Log base three of one over nine? Three to the what is one ninth? Three squared is nine, and a negative power flips it, so the answer is negative two.
 
-MAYA: Okay, so the formal link, which is in the formula booklet: a to the x equals b is exactly the same statement as x equals log base a of b. The base stays the base. The exponent becomes the answer to the log.
+SOFIA: Okay, so the formal link, which is in the formula booklet: a to the x equals b is exactly the same statement as x equals log base a of b. The base stays the base. The exponent becomes the answer to the log.
 
-JONAH: Two special logs get their own buttons on your calculator. Log base ten, which is often just written log, and log base e, written l n, the natural logarithm. e is about two point seven one eight, and it'll become your best friend in calculus.
+LUCAS: Two special logs get their own buttons on your calculator. Log base ten, which is often just written log, and log base e, written l n, the natural logarithm. e is about two point seven one eight, and it'll become your best friend in calculus.
 
-MAYA: Let's do a solve. Two to the x equals twenty. There's no nice whole number answer, since two to the four is sixteen and two to the five is thirty two. So the answer is somewhere between four and five.
+SOFIA: Let's do a solve. Two to the x equals twenty. There's no nice whole number answer, since two to the four is sixteen and two to the five is thirty two. So the answer is somewhere between four and five.
 
-JONAH: And in log form, x equals log base two of twenty. On a calculator, that's about four point three two. Or if the question wants an exact answer, you leave it as log base two of twenty.
+LUCAS: And in log form, x equals log base two of twenty. On a calculator, that's about four point three two. Or if the question wants an exact answer, you leave it as log base two of twenty.
 
-MAYA: Exam tip. The question will tell you what form it wants. "Exact" means no decimals, so leave the log in. "Give your answer correct to three significant figures" means use the calculator.
+SOFIA: Exam tip. The question will tell you what form it wants. "Exact" means no decimals, so leave the log in. "Give your answer correct to three significant figures" means use the calculator.
 
-JONAH: And a mistake to avoid. The base of a log must be positive and not one, and you can only take the log of a positive number. Log of negative four doesn't exist in the real numbers, because no power of a positive base gives a negative result.
+LUCAS: And a mistake to avoid. The base of a log must be positive and not one, and you can only take the log of a positive number. Log of negative four doesn't exist in the real numbers, because no power of a positive base gives a negative result.
 
-MAYA: Recap. Exponent laws: multiply means add exponents, divide means subtract, power of a power means multiply. Power zero gives one, negative means one over, and a fraction means root then power. A logarithm asks "what power?": a to the x equals b is the same as x equals log base a of b.
+SOFIA: Recap. Exponent laws: multiply means add exponents, divide means subtract, power of a power means multiply. Power zero gives one, negative means one over, and a fraction means root then power. A logarithm asks "what power?": a to the x equals b is the same as x equals log base a of b.
 
-JONAH: Next time, we turn those exponent laws into the laws of logs. Same ideas, new outfit.
+LUCAS: Next time, we turn those exponent laws into the laws of logs. Same ideas, new outfit.
 
-MAYA: See you there.
+SOFIA: See you there.

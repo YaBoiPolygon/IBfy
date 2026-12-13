@@ -1,77 +1,77 @@
-MAYA: Welcome back to IBfy. Up to now in statistics, we have looked at one variable at a time. Heights. Test scores. Waiting times. Today, we start asking a much more interesting question.
+SOFIA: Welcome back to IBfy. Up to now in statistics, we have looked at one variable at a time. Heights. Test scores. Waiting times. Today, we start asking a much more interesting question.
 
-JONAH: Which is?
+LUCAS: Which is?
 
-MAYA: When one thing changes, does another thing change with it? Does more revision go with higher test scores? Do hotter days go with more ice creams sold? Does a heavier car go with lower fuel efficiency?
+SOFIA: When one thing changes, does another thing change with it? Does more revision go with higher test scores? Do hotter days go with more ice creams sold? Does a heavier car go with lower fuel efficiency?
 
-JONAH: So we are measuring two things for every individual.
+LUCAS: So we are measuring two things for every individual.
 
-MAYA: Exactly. That is called bivariate data. Each student gives you a pair of numbers, hours revised and test score. And the natural way to picture pairs of numbers is a scatter diagram.
+SOFIA: Exactly. That is called bivariate data. Each student gives you a pair of numbers, hours revised and test score. And the natural way to picture pairs of numbers is a scatter diagram.
 
-JONAH: Each pair becomes one dot. Hours along the horizontal axis, score up the vertical axis.
+LUCAS: Each pair becomes one dot. Hours along the horizontal axis, score up the vertical axis.
 
-MAYA: Right, and a quick convention. The variable you think might be doing the influencing, or the one you control, goes on the horizontal axis. That is the independent or explanatory variable. The one that responds goes on the vertical axis.
+SOFIA: Right, and a quick convention. The variable you think might be doing the influencing, or the one you control, goes on the horizontal axis. That is the independent or explanatory variable. The one that responds goes on the vertical axis.
 
-JONAH: So revision hours horizontally, scores vertically. Temperature horizontally, ice creams vertically.
+LUCAS: So revision hours horizontally, scores vertically. Temperature horizontally, ice creams vertically.
 
-MAYA: Perfect. Now, once you have a cloud of dots, how do you describe it? I want you to think of three questions: direction, strength and form.
+SOFIA: Perfect. Now, once you have a cloud of dots, how do you describe it? I want you to think of three questions: direction, strength and form.
 
-JONAH: Direction first.
+LUCAS: Direction first.
 
-MAYA: If the dots generally rise from left to right, so larger x tends to go with larger y, that is positive correlation. Hotter days, more ice creams. If they fall from left to right, that is negative correlation. The older a car, the lower its resale value.
+SOFIA: If the dots generally rise from left to right, so larger x tends to go with larger y, that is positive correlation. Hotter days, more ice creams. If they fall from left to right, that is negative correlation. The older a car, the lower its resale value.
 
-JONAH: And if the dots look like someone sneezed on the page?
+LUCAS: And if the dots look like someone sneezed on the page?
 
-MAYA: Then there is no correlation. Shoe size and maths grade, hopefully.
+SOFIA: Then there is no correlation. Shoe size and maths grade, hopefully.
 
-JONAH: Strength?
+LUCAS: Strength?
 
-MAYA: Strength is about how tightly the dots hug a straight line. Picture the cloud as a cigar shape. A thin cigar means strong correlation: knowing x lets you predict y quite well. A fat, round cloud means weak correlation: the trend is there, but individuals vary a lot.
+SOFIA: Strength is about how tightly the dots hug a straight line. Picture the cloud as a cigar shape. A thin cigar means strong correlation: knowing x lets you predict y quite well. A fat, round cloud means weak correlation: the trend is there, but individuals vary a lot.
 
-JONAH: And form?
+LUCAS: And form?
 
-MAYA: Form asks whether the pattern is straight, which we call linear, or curved. This matters because everything we do in this playlist, the correlation coefficient and the regression line, measures linear relationships. If the dots form a clear curve, like a U shape, you can have a very strong relationship and still get a correlation coefficient near zero.
+SOFIA: Form asks whether the pattern is straight, which we call linear, or curved. This matters because everything we do in this playlist, the correlation coefficient and the regression line, measures linear relationships. If the dots form a clear curve, like a U shape, you can have a very strong relationship and still get a correlation coefficient near zero.
 
-JONAH: That is a sneaky one. Let's do a worked example out loud.
+LUCAS: That is a sneaky one. Let's do a worked example out loud.
 
-MAYA: Okay. An ice cream kiosk records eight days. Fourteen degrees, fifty-two ice creams. Seventeen degrees, sixty-one. Nineteen, seventy. Twenty-one, seventy-four. Twenty-three, eighty-five. Twenty-five, eighty-eight. Twenty-eight, a hundred and one. Thirty degrees, a hundred and nine.
+SOFIA: Okay. An ice cream kiosk records eight days. Fourteen degrees, fifty-two ice creams. Seventeen degrees, sixty-one. Nineteen, seventy. Twenty-one, seventy-four. Twenty-three, eighty-five. Twenty-five, eighty-eight. Twenty-eight, a hundred and one. Thirty degrees, a hundred and nine.
 
-JONAH: Plotting in my head, each step to the right goes up. And they look like they line up really nicely.
+LUCAS: Plotting in my head, each step to the right goes up. And they look like they line up really nicely.
 
-MAYA: So direction: positive. Form: linear. Strength: strong, very strong in fact. In track two, we'll see that Pearson's correlation coefficient for this data is about zero point nine nine seven, which is about as close to perfect as real data gets.
+SOFIA: So direction: positive. Form: linear. Strength: strong, very strong in fact. In track two, we'll see that Pearson's correlation coefficient for this data is about zero point nine nine seven, which is about as close to perfect as real data gets.
 
-JONAH: And in context?
+LUCAS: And in context?
 
-MAYA: Always in context. "There is a strong positive linear correlation between temperature and the number of ice creams sold: hotter days tend to have higher sales." That last part is what earns the mark.
+SOFIA: Always in context. "There is a strong positive linear correlation between temperature and the number of ice creams sold: hotter days tend to have higher sales." That last part is what earns the mark.
 
-JONAH: There is one more thing I want to mention: the mean point.
+LUCAS: There is one more thing I want to mention: the mean point.
 
-MAYA: Yes. Work out the mean of the x values and the mean of the y values. Here, the mean temperature is twenty-two point one two five degrees and the mean number sold is exactly eighty. The point with those coordinates is the mean point, and it sits right in the middle of the cloud. Any sensible line of best fit must pass through it.
+SOFIA: Yes. Work out the mean of the x values and the mean of the y values. Here, the mean temperature is twenty-two point one two five degrees and the mean number sold is exactly eighty. The point with those coordinates is the mean point, and it sits right in the middle of the cloud. Any sensible line of best fit must pass through it.
 
-JONAH: Okay, common mistakes. I can already guess the big one.
+LUCAS: Okay, common mistakes. I can already guess the big one.
 
-MAYA: Go on.
+SOFIA: Go on.
 
-JONAH: Correlation is not causation.
+LUCAS: Correlation is not causation.
 
-MAYA: Exactly. Ice cream sales and the number of people getting sunburnt are strongly positively correlated. Do ice creams cause sunburn?
+SOFIA: Exactly. Ice cream sales and the number of people getting sunburnt are strongly positively correlated. Do ice creams cause sunburn?
 
-JONAH: No, both are caused by sunny weather. A hidden third variable.
+LUCAS: No, both are caused by sunny weather. A hidden third variable.
 
-MAYA: Right, sometimes called a confounding variable. So never write "the temperature causes higher sales" in an exam unless the question gives you a reason to. Write "is associated with" or "tends to go with".
+SOFIA: Right, sometimes called a confounding variable. So never write "the temperature causes higher sales" in an exam unless the question gives you a reason to. Write "is associated with" or "tends to go with".
 
-JONAH: Other mistakes?
+LUCAS: Other mistakes?
 
-MAYA: Calling a curved pattern "no correlation" when you really mean "no linear correlation". And not putting the axes the right way round, which matters a lot once we start finding regression lines.
+SOFIA: Calling a curved pattern "no correlation" when you really mean "no linear correlation". And not putting the axes the right way round, which matters a lot once we start finding regression lines.
 
-JONAH: Exam tip?
+LUCAS: Exam tip?
 
-MAYA: When asked to describe correlation, give two words and a context: strength and direction, like "strong positive", and then one sentence saying what that means for the actual variables. And if the question includes an outlier on the scatter diagram, mention it, because one point far from the pattern can weaken the correlation a lot.
+SOFIA: When asked to describe correlation, give two words and a context: strength and direction, like "strong positive", and then one sentence saying what that means for the actual variables. And if the question includes an outlier on the scatter diagram, mention it, because one point far from the pattern can weaken the correlation a lot.
 
-JONAH: Recap.
+LUCAS: Recap.
 
-MAYA: Bivariate data gives pairs of values, plotted as a scatter diagram with the explanatory variable horizontally. Describe the pattern by direction, positive or negative, by strength, how tightly it hugs a line, and by form, linear or curved. The mean point sits in the centre and every line of best fit passes through it. And correlation never proves causation.
+SOFIA: Bivariate data gives pairs of values, plotted as a scatter diagram with the explanatory variable horizontally. Describe the pattern by direction, positive or negative, by strength, how tightly it hugs a line, and by form, linear or curved. The mean point sits in the centre and every line of best fit passes through it. And correlation never proves causation.
 
-JONAH: Next time: Pearson's r, the single number that tells you how straight the cloud is.
+LUCAS: Next time: Pearson's r, the single number that tells you how straight the cloud is.
 
-MAYA: See you there.
+SOFIA: See you there.

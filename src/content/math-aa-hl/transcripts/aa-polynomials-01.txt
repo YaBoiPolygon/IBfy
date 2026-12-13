@@ -1,61 +1,61 @@
-MAYA: Welcome back to IBfy. I'm Maya.
+SOFIA: Welcome back to IBfy. I'm Sofia.
 
-JONAH: And I'm Jonah. Today we're zooming out from quadratics to polynomials in general: cubics, quartics and beyond.
+LUCAS: And I'm Lucas. Today we're zooming out from quadratics to polynomials in general: cubics, quartics and beyond.
 
-MAYA: A polynomial is a sum of terms with whole number powers of x. Like two x cubed minus five x squared plus x minus seven. No square roots of x, no x in a denominator, no x in an exponent. Just whole number powers.
+SOFIA: A polynomial is a sum of terms with whole number powers of x. Like two x cubed minus five x squared plus x minus seven. No square roots of x, no x in a denominator, no x in an exponent. Just whole number powers.
 
-JONAH: The degree is the highest power. Two x cubed and so on is degree three, a cubic. Degree four is a quartic. And the term with the highest power is called the leading term. Its number is the leading coefficient.
+LUCAS: The degree is the highest power. Two x cubed and so on is degree three, a cubic. Degree four is a quartic. And the term with the highest power is called the leading term. Its number is the leading coefficient.
 
-MAYA: Here's the first big idea. The leading term controls what the graph does at the far ends, when x is huge, positive or negative. That's called end behaviour.
+SOFIA: Here's the first big idea. The leading term controls what the graph does at the far ends, when x is huge, positive or negative. That's called end behaviour.
 
-JONAH: So for a cubic with a positive leading coefficient, like x cubed, when x is large and positive, y is large and positive. When x is large and negative, x cubed is large and negative. So the graph starts bottom left and ends top right.
+LUCAS: So for a cubic with a positive leading coefficient, like x cubed, when x is large and positive, y is large and positive. When x is large and negative, x cubed is large and negative. So the graph starts bottom left and ends top right.
 
-MAYA: A negative cubic, like negative x cubed, does the opposite. Top left to bottom right.
+SOFIA: A negative cubic, like negative x cubed, does the opposite. Top left to bottom right.
 
-JONAH: And for even degrees, like a quartic with positive leading coefficient, both ends go up. Like a W shape, or a deeper U. Negative quartic, both ends go down.
+LUCAS: And for even degrees, like a quartic with positive leading coefficient, both ends go up. Like a W shape, or a deeper U. Negative quartic, both ends go down.
 
-MAYA: Quick rule: odd degree, the ends go in opposite directions. Even degree, the ends go the same way. The sign of the leading coefficient tells you which way the right hand end goes.
+SOFIA: Quick rule: odd degree, the ends go in opposite directions. Even degree, the ends go the same way. The sign of the leading coefficient tells you which way the right hand end goes.
 
-JONAH: Second big idea: roots. Where the graph crosses or touches the x axis.
+LUCAS: Second big idea: roots. Where the graph crosses or touches the x axis.
 
-MAYA: If a polynomial is written in factorised form, the roots are right there. Take y equals x plus one, times x minus two, times x plus three. The roots are negative one, two and negative three.
+SOFIA: If a polynomial is written in factorised form, the roots are right there. Take y equals x plus one, times x minus two, times x plus three. The roots are negative one, two and negative three.
 
-JONAH: And here's something important. A polynomial of degree n has at most n real roots. A cubic can cross the x axis at most three times. A quartic at most four.
+LUCAS: And here's something important. A polynomial of degree n has at most n real roots. A cubic can cross the x axis at most three times. A quartic at most four.
 
-MAYA: And a cubic must cross at least once, because its ends go in opposite directions. It has to get from the bottom to the top somehow.
+SOFIA: And a cubic must cross at least once, because its ends go in opposite directions. It has to get from the bottom to the top somehow.
 
-JONAH: Lovely argument. And at HL, a polynomial of degree n has exactly n roots, if you count complex ones and repeats. So a cubic with one real root has two complex roots, and if the coefficients are real, those come as a conjugate pair.
+LUCAS: Lovely argument. And at HL, a polynomial of degree n has exactly n roots, if you count complex ones and repeats. So a cubic with one real root has two complex roots, and if the coefficients are real, those come as a conjugate pair.
 
-MAYA: Now let's sketch y equals x plus one times x minus two times x plus three, from scratch.
+SOFIA: Now let's sketch y equals x plus one times x minus two times x plus three, from scratch.
 
-JONAH: Step one: degree and leading coefficient. Multiply the x's: x times x times x is x cubed. Positive. So it starts bottom left and ends top right.
+LUCAS: Step one: degree and leading coefficient. Multiply the x's: x times x times x is x cubed. Positive. So it starts bottom left and ends top right.
 
-MAYA: Step two: roots. Negative three, negative one and two. Mark them on the x axis.
+SOFIA: Step two: roots. Negative three, negative one and two. Mark them on the x axis.
 
-JONAH: Step three: y intercept. Put x equals zero: one times negative two times three, which is negative six.
+LUCAS: Step three: y intercept. Put x equals zero: one times negative two times three, which is negative six.
 
-MAYA: Step four: join it up. Start bottom left, come up and cross at negative three, turn round somewhere, come back down and cross at negative one, go down through negative six on the y axis, turn round, and come back up through two, heading to the top right.
+SOFIA: Step four: join it up. Start bottom left, come up and cross at negative three, turn round somewhere, come back down and cross at negative one, go down through negative six on the y axis, turn round, and come back up through two, heading to the top right.
 
-JONAH: And that's a perfectly good sketch. We don't need the exact turning points unless the question asks. On paper two you'd find them with the GDC.
+LUCAS: And that's a perfectly good sketch. We don't need the exact turning points unless the question asks. On paper two you'd find them with the GDC.
 
-MAYA: Now the twist: repeated roots. What does y equals x minus one squared times x plus two look like?
+SOFIA: Now the twist: repeated roots. What does y equals x minus one squared times x plus two look like?
 
-JONAH: The roots are one and negative two. But the one is repeated, because the factor is squared. And at a repeated root, the graph touches the axis and bounces back, like a parabola touching the x axis at its vertex. It doesn't cross.
+LUCAS: The roots are one and negative two. But the one is repeated, because the factor is squared. And at a repeated root, the graph touches the axis and bounces back, like a parabola touching the x axis at its vertex. It doesn't cross.
 
-MAYA: Why? Near x equals one, the x minus one squared part is always positive or zero. So the sign of y doesn't change as you pass through one. No sign change means no crossing.
+SOFIA: Why? Near x equals one, the x minus one squared part is always positive or zero. So the sign of y doesn't change as you pass through one. No sign change means no crossing.
 
-JONAH: And a cubed factor, like x minus one, cubed, crosses but flattens out as it goes through, like the graph of x cubed at the origin. That's called a point of inflection.
+LUCAS: And a cubed factor, like x minus one, cubed, crosses but flattens out as it goes through, like the graph of x cubed at the origin. That's called a point of inflection.
 
-MAYA: So the rule: single factor, crosses. Squared factor, touches and bounces. Cubed factor, crosses with a flat wiggle.
+SOFIA: So the rule: single factor, crosses. Squared factor, touches and bounces. Cubed factor, crosses with a flat wiggle.
 
-JONAH: Common mistakes. First, getting the end behaviour wrong because you didn't multiply out the leading terms. If there's a minus sign or a factor like two minus x, it changes the sign of the leading coefficient.
+LUCAS: Common mistakes. First, getting the end behaviour wrong because you didn't multiply out the leading terms. If there's a minus sign or a factor like two minus x, it changes the sign of the leading coefficient.
 
-MAYA: Second, drawing a repeated root as a crossing. Third, forgetting the y intercept. Fourth, drawing more turning points than are possible. A cubic has at most two turning points, a quartic at most three.
+SOFIA: Second, drawing a repeated root as a crossing. Third, forgetting the y intercept. Fourth, drawing more turning points than are possible. A cubic has at most two turning points, a quartic at most three.
 
-JONAH: Exam tip. When you sketch a polynomial, label every intercept with coordinates, and make the end behaviour obvious by extending the curve to the edges. Those are the marks.
+LUCAS: Exam tip. When you sketch a polynomial, label every intercept with coordinates, and make the end behaviour obvious by extending the curve to the edges. Those are the marks.
 
-MAYA: Recap. Polynomials are sums of whole number powers of x. The degree and the sign of the leading coefficient give the end behaviour. A degree n polynomial has at most n real roots and at most n minus one turning points. Single roots cross, double roots touch, triple roots cross with a flat inflection. And at HL, counting complex roots, there are exactly n.
+SOFIA: Recap. Polynomials are sums of whole number powers of x. The degree and the sign of the leading coefficient give the end behaviour. A degree n polynomial has at most n real roots and at most n minus one turning points. Single roots cross, double roots touch, triple roots cross with a flat inflection. And at HL, counting complex roots, there are exactly n.
 
-JONAH: Next episode, the factor and remainder theorems: how to find roots without dividing.
+LUCAS: Next episode, the factor and remainder theorems: how to find roots without dividing.
 
-MAYA: See you there.
+SOFIA: See you there.

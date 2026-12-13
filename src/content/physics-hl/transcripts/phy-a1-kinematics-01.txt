@@ -1,67 +1,67 @@
-MAYA: Welcome to IBfy. I'm Maya.
+SOFIA: Welcome to IBfy. I'm Sofia.
 
-JONAH: And I'm Jonah. This is the very first episode of Physics HL, Theme A, and we're starting where all of mechanics starts: describing motion.
+LUCAS: And I'm Lucas. This is the very first episode of Physics HL, Theme A, and we're starting where all of mechanics starts: describing motion.
 
-MAYA: Before we can explain why things move, with forces and energy, we need a precise language for how they move. That language is kinematics.
+SOFIA: Before we can explain why things move, with forces and energy, we need a precise language for how they move. That language is kinematics.
 
-JONAH: And it's built on just a handful of words. Distance, displacement, speed, velocity and acceleration. The trick is that everyday English uses them loosely, and physics doesn't.
+LUCAS: And it's built on just a handful of words. Distance, displacement, speed, velocity and acceleration. The trick is that everyday English uses them loosely, and physics doesn't.
 
-MAYA: Let's start with distance and displacement. Picture a running track, four hundred metres around. You run one full lap and end up exactly where you started.
+SOFIA: Let's start with distance and displacement. Picture a running track, four hundred metres around. You run one full lap and end up exactly where you started.
 
-JONAH: Distance travelled: four hundred metres. My legs definitely felt all four hundred.
+LUCAS: Distance travelled: four hundred metres. My legs definitely felt all four hundred.
 
-MAYA: But your displacement is zero. Displacement is the straight-line change in position, from start to finish, with a direction. You started and finished at the same spot, so zero.
+SOFIA: But your displacement is zero. Displacement is the straight-line change in position, from start to finish, with a direction. You started and finished at the same spot, so zero.
 
-JONAH: So distance is a scalar, just a size, and displacement is a vector, a size and a direction.
+LUCAS: So distance is a scalar, just a size, and displacement is a vector, a size and a direction.
 
-MAYA: Exactly. And the same split happens with speed and velocity. Speed is the rate of change of distance. Velocity is the rate of change of displacement, so it has a direction.
+SOFIA: Exactly. And the same split happens with speed and velocity. Speed is the rate of change of distance. Velocity is the rate of change of displacement, so it has a direction.
 
-JONAH: Suppose my lap took eighty seconds. My average speed was four hundred divided by eighty, five metres per second.
+LUCAS: Suppose my lap took eighty seconds. My average speed was four hundred divided by eighty, five metres per second.
 
-MAYA: And your average velocity was zero displacement divided by eighty seconds, which is zero.
+SOFIA: And your average velocity was zero displacement divided by eighty seconds, which is zero.
 
-JONAH: That feels deeply unfair after all that running.
+LUCAS: That feels deeply unfair after all that running.
 
-MAYA: It's a great example of why the words matter. And the IB also distinguishes average from instantaneous. Your instantaneous speed at any moment is what a speedometer reads, your speed right now. The average is the total over the whole time.
+SOFIA: It's a great example of why the words matter. And the IB also distinguishes average from instantaneous. Your instantaneous speed at any moment is what a speedometer reads, your speed right now. The average is the total over the whole time.
 
-JONAH: On a displacement–time graph, the instantaneous velocity is the gradient of the tangent at that point, and the average velocity is the gradient of the straight line joining the start and end points.
+LUCAS: On a displacement–time graph, the instantaneous velocity is the gradient of the tangent at that point, and the average velocity is the gradient of the straight line joining the start and end points.
 
-MAYA: Now, acceleration. This is the one people find slippery. Acceleration is the rate of change of velocity. Change in velocity divided by time taken.
+SOFIA: Now, acceleration. This is the one people find slippery. Acceleration is the rate of change of velocity. Change in velocity divided by time taken.
 
-JONAH: So the units are metres per second, per second. Metres per second squared.
+LUCAS: So the units are metres per second, per second. Metres per second squared.
 
-MAYA: Let's do a worked example. A car goes from rest to one hundred kilometres per hour in eight seconds. What's its average acceleration?
+SOFIA: Let's do a worked example. A car goes from rest to one hundred kilometres per hour in eight seconds. What's its average acceleration?
 
-JONAH: First, units. We need metres per second. To convert kilometres per hour to metres per second, divide by three point six. One hundred divided by three point six is about twenty seven point eight metres per second.
+LUCAS: First, units. We need metres per second. To convert kilometres per hour to metres per second, divide by three point six. One hundred divided by three point six is about twenty seven point eight metres per second.
 
-MAYA: Because one kilometre per hour is a thousand metres every three thousand six hundred seconds. So acceleration is change in velocity, twenty seven point eight minus zero, divided by eight seconds. About three point five metres per second squared.
+SOFIA: Because one kilometre per hour is a thousand metres every three thousand six hundred seconds. So acceleration is change in velocity, twenty seven point eight minus zero, divided by eight seconds. About three point five metres per second squared.
 
-JONAH: Meaning every second, the car's velocity goes up by three and a half metres per second.
+LUCAS: Meaning every second, the car's velocity goes up by three and a half metres per second.
 
-MAYA: That's the way to say it in words, and it's a great habit. Acceleration isn't "going fast". It's "how quickly the velocity is changing".
+SOFIA: That's the way to say it in words, and it's a great habit. Acceleration isn't "going fast". It's "how quickly the velocity is changing".
 
-JONAH: Now the subtle part. Because velocity is a vector, you can accelerate without speeding up.
+LUCAS: Now the subtle part. Because velocity is a vector, you can accelerate without speeding up.
 
-MAYA: Two ways. One: slowing down. If you choose forward as positive and the car brakes, the change in velocity is negative, so the acceleration is negative. People call that deceleration, but in equations it's just a negative acceleration.
+SOFIA: Two ways. One: slowing down. If you choose forward as positive and the car brakes, the change in velocity is negative, so the acceleration is negative. People call that deceleration, but in equations it's just a negative acceleration.
 
-JONAH: And two: changing direction. A car going around a roundabout at a steady speed is accelerating, because the direction of its velocity keeps changing.
+LUCAS: And two: changing direction. A car going around a roundabout at a steady speed is accelerating, because the direction of its velocity keeps changing.
 
-MAYA: Let's talk about signs, because they cause more lost marks than anything else in this topic. In one-dimensional motion, you pick a positive direction. Say up is positive. Then a ball thrown upward has a positive velocity, and gravity gives it a negative acceleration, minus nine point eight one metres per second squared.
+SOFIA: Let's talk about signs, because they cause more lost marks than anything else in this topic. In one-dimensional motion, you pick a positive direction. Say up is positive. Then a ball thrown upward has a positive velocity, and gravity gives it a negative acceleration, minus nine point eight one metres per second squared.
 
-JONAH: And here's the classic trap. At the top of its flight, the ball's velocity is zero. Is its acceleration zero?
+LUCAS: And here's the classic trap. At the top of its flight, the ball's velocity is zero. Is its acceleration zero?
 
-MAYA: No! The acceleration is still minus nine point eight one. If the acceleration were zero at the top, the ball would just hang there forever. It's precisely because the acceleration is still there that the velocity goes from slightly positive, to zero, to slightly negative.
+SOFIA: No! The acceleration is still minus nine point eight one. If the acceleration were zero at the top, the ball would just hang there forever. It's precisely because the acceleration is still there that the velocity goes from slightly positive, to zero, to slightly negative.
 
-JONAH: Zero velocity does not mean zero acceleration. Write that on your hand.
+LUCAS: Zero velocity does not mean zero acceleration. Write that on your hand.
 
-MAYA: Another misconception: "a negative acceleration means slowing down." Not always. If the ball is falling, its velocity is negative and its acceleration is negative, so it's speeding up in the negative direction. Slowing down happens when velocity and acceleration have opposite signs.
+SOFIA: Another misconception: "a negative acceleration means slowing down." Not always. If the ball is falling, its velocity is negative and its acceleration is negative, so it's speeding up in the negative direction. Slowing down happens when velocity and acceleration have opposite signs.
 
-JONAH: That's a really clean rule. Same signs, speeding up. Opposite signs, slowing down.
+LUCAS: That's a really clean rule. Same signs, speeding up. Opposite signs, slowing down.
 
-MAYA: Exam tip. In multiple choice questions, look out for the words distance versus displacement and speed versus velocity. Examiners deliberately put both versions in the options. Also, always convert to SI units before calculating: metres, seconds, kilograms. Kilometres per hour and centimetres are there to catch you.
+SOFIA: Exam tip. In multiple choice questions, look out for the words distance versus displacement and speed versus velocity. Examiners deliberately put both versions in the options. Also, always convert to SI units before calculating: metres, seconds, kilograms. Kilometres per hour and centimetres are there to catch you.
 
-JONAH: And for written answers, quote vectors with directions. "Twelve metres per second" is a speed. "Twelve metres per second to the north", or "minus twelve metres per second, taking up as positive", is a velocity.
+LUCAS: And for written answers, quote vectors with directions. "Twelve metres per second" is a speed. "Twelve metres per second to the north", or "minus twelve metres per second, taking up as positive", is a velocity.
 
-MAYA: Quick recap. Distance and speed are scalars. Displacement and velocity are vectors. Acceleration is the rate of change of velocity, so you can accelerate by speeding up, slowing down or turning. Pick a positive direction and stick with it. And zero velocity does not mean zero acceleration.
+SOFIA: Quick recap. Distance and speed are scalars. Displacement and velocity are vectors. Acceleration is the rate of change of velocity, so you can accelerate by speeding up, slowing down or turning. Pick a positive direction and stick with it. And zero velocity does not mean zero acceleration.
 
-JONAH: Next episode, we'll read the stories hidden in motion graphs. See you there.
+LUCAS: Next episode, we'll read the stories hidden in motion graphs. See you there.

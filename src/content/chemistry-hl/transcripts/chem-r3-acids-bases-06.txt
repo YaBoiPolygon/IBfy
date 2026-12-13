@@ -1,47 +1,47 @@
-JONAH: Final episode of our acids and bases series. Today: what happens when an acid meets a base head on. Neutralisation.
+LUCAS: Final episode of our acids and bases series. Today: what happens when an acid meets a base head on. Neutralisation.
 
-MAYA: At its heart, every neutralisation between an acid and a hydroxide is the same reaction. H plus plus O H minus goes to H two O. Hydrogen ions and hydroxide ions combine to make water. The other ions are spectators.
+SOFIA: At its heart, every neutralisation between an acid and a hydroxide is the same reaction. H plus plus O H minus goes to H two O. Hydrogen ions and hydroxide ions combine to make water. The other ions are spectators.
 
-JONAH: Which is why the enthalpy of neutralisation for any strong acid with any strong base is almost the same, about minus fifty-seven kilojoules per mole of water. It's the same reaction every time.
+LUCAS: Which is why the enthalpy of neutralisation for any strong acid with any strong base is almost the same, about minus fifty-seven kilojoules per mole of water. It's the same reaction every time.
 
-MAYA: Acid plus base gives a salt plus water. Hydrochloric acid plus sodium hydroxide gives sodium chloride and water. Sulfuric acid plus potassium hydroxide gives potassium sulfate and water. Now, titrations. A titration is how we use neutralisation to find an unknown concentration. You put a known volume of one solution in a conical flask, add an indicator, and add the other solution from a burette until the indicator just changes colour. That's the end point.
+SOFIA: Acid plus base gives a salt plus water. Hydrochloric acid plus sodium hydroxide gives sodium chloride and water. Sulfuric acid plus potassium hydroxide gives potassium sulfate and water. Now, titrations. A titration is how we use neutralisation to find an unknown concentration. You put a known volume of one solution in a conical flask, add an indicator, and add the other solution from a burette until the indicator just changes colour. That's the end point.
 
-JONAH: Let's do a worked example. Twenty-five point zero zero centimetres cubed of sodium hydroxide is titrated with zero point one zero zero moles per decimetre cubed sulfuric acid. The average titre is eighteen point four zero centimetres cubed. What's the concentration of the sodium hydroxide?
+LUCAS: Let's do a worked example. Twenty-five point zero zero centimetres cubed of sodium hydroxide is titrated with zero point one zero zero moles per decimetre cubed sulfuric acid. The average titre is eighteen point four zero centimetres cubed. What's the concentration of the sodium hydroxide?
 
-MAYA: Step one: equation. H two S O four plus two N a O H goes to N a two S O four plus two H two O. Notice the ratio. One acid to two base, because sulfuric acid has two protons to give.
+SOFIA: Step one: equation. H two S O four plus two N a O H goes to N a two S O four plus two H two O. Notice the ratio. One acid to two base, because sulfuric acid has two protons to give.
 
-JONAH: Step two: moles of the solution you know fully. Moles of sulfuric acid equals concentration times volume in decimetres cubed. Zero point one zero zero times zero point zero one eight four zero. That's one point eight four times ten to the minus three moles.
+LUCAS: Step two: moles of the solution you know fully. Moles of sulfuric acid equals concentration times volume in decimetres cubed. Zero point one zero zero times zero point zero one eight four zero. That's one point eight four times ten to the minus three moles.
 
-MAYA: Step three: use the ratio. Twice as much sodium hydroxide, so three point six eight times ten to the minus three moles.
+SOFIA: Step three: use the ratio. Twice as much sodium hydroxide, so three point six eight times ten to the minus three moles.
 
-JONAH: Step four: concentration equals moles over volume. Three point six eight times ten to the minus three, divided by zero point zero two five zero zero. That's zero point one four seven moles per decimetre cubed.
+LUCAS: Step four: concentration equals moles over volume. Three point six eight times ten to the minus three, divided by zero point zero two five zero zero. That's zero point one four seven moles per decimetre cubed.
 
-MAYA: Same three-step bridge we used in stoichiometry. Into moles, across the ratio, out again.
+SOFIA: Same three-step bridge we used in stoichiometry. Into moles, across the ratio, out again.
 
-JONAH: Now, the pH curve. If you put a pH probe in the flask and record the pH as you add the base, you get a really distinctive shape. Let's describe the strong acid, strong base case. Twenty centimetres cubed of zero point one hydrochloric acid, with zero point one sodium hydroxide added.
+LUCAS: Now, the pH curve. If you put a pH probe in the flask and record the pH as you add the base, you get a really distinctive shape. Let's describe the strong acid, strong base case. Twenty centimetres cubed of zero point one hydrochloric acid, with zero point one sodium hydroxide added.
 
-MAYA: At the start, it's just the acid. pH one. As you add base, the pH rises, but slowly. After ten centimetres cubed, half the acid is gone, and the pH is only about one point five.
+SOFIA: At the start, it's just the acid. pH one. As you add base, the pH rises, but slowly. After ten centimetres cubed, half the acid is gone, and the pH is only about one point five.
 
-JONAH: Even at nineteen centimetres cubed, ninety-five percent neutralised, the pH is only about two point six. It seems like nothing is happening.
+LUCAS: Even at nineteen centimetres cubed, ninety-five percent neutralised, the pH is only about two point six. It seems like nothing is happening.
 
-MAYA: And then, around twenty centimetres cubed, the equivalence point, it shoots up. Almost vertically. At exactly twenty, it's seven. At twenty-one centimetres cubed, just one more, it's over eleven.
+SOFIA: And then, around twenty centimetres cubed, the equivalence point, it shoots up. Almost vertically. At exactly twenty, it's seven. At twenty-one centimetres cubed, just one more, it's over eleven.
 
-JONAH: Why so dramatic? Because pH is logarithmic. Near the equivalence point, there's hardly any H plus left. Adding one drop of base changes the tiny amount remaining by a huge factor. From ten to the minus three to ten to the minus eleven, in a couple of centimetres cubed.
+LUCAS: Why so dramatic? Because pH is logarithmic. Near the equivalence point, there's hardly any H plus left. Adding one drop of base changes the tiny amount remaining by a huge factor. From ten to the minus three to ten to the minus eleven, in a couple of centimetres cubed.
 
-MAYA: Then after the equivalence point, the curve flattens out again, heading towards the pH of the sodium hydroxide itself, about thirteen.
+SOFIA: Then after the equivalence point, the curve flattens out again, heading towards the pH of the sodium hydroxide itself, about thirteen.
 
-JONAH: So the key features of a strong acid, strong base curve: starting pH around one, a long gentle rise, a very steep vertical section from roughly pH three to pH eleven, the equivalence point at pH seven, and a flattening out at high pH.
+LUCAS: So the key features of a strong acid, strong base curve: starting pH around one, a long gentle rise, a very steep vertical section from roughly pH three to pH eleven, the equivalence point at pH seven, and a flattening out at high pH.
 
-MAYA: And that steep vertical section is why indicators work. Any indicator that changes colour somewhere between pH three and eleven will change at almost exactly the same volume. Phenolphthalein or methyl orange both work well here. Misconceptions. One: "the equivalence point is always pH seven." Only for a strong acid with a strong base. With weak acids or weak bases, the salt formed affects the pH.
+SOFIA: And that steep vertical section is why indicators work. Any indicator that changes colour somewhere between pH three and eleven will change at almost exactly the same volume. Phenolphthalein or methyl orange both work well here. Misconceptions. One: "the equivalence point is always pH seven." Only for a strong acid with a strong base. With weak acids or weak bases, the salt formed affects the pH.
 
-JONAH: Two: forgetting the mole ratio with diprotic acids like sulfuric acid. One mole of sulfuric acid neutralises two moles of sodium hydroxide.
+LUCAS: Two: forgetting the mole ratio with diprotic acids like sulfuric acid. One mole of sulfuric acid neutralises two moles of sodium hydroxide.
 
-MAYA: Three: forgetting to convert centimetres cubed to decimetres cubed. Divide by a thousand.
+SOFIA: Three: forgetting to convert centimetres cubed to decimetres cubed. Divide by a thousand.
 
-JONAH: Four: mixing up end point and equivalence point. The equivalence point is where the amounts exactly match by the equation. The end point is where the indicator changes colour. With a good indicator, they're almost the same.
+LUCAS: Four: mixing up end point and equivalence point. The equivalence point is where the amounts exactly match by the equation. The end point is where the indicator changes colour. With a good indicator, they're almost the same.
 
-MAYA: Exam tip. When sketching a pH curve, label the axes, pH and volume added, mark the starting pH, the equivalence volume, the pH at equivalence, and make the vertical section genuinely vertical. Examiners look for each of those features.
+SOFIA: Exam tip. When sketching a pH curve, label the axes, pH and volume added, mark the starting pH, the equivalence volume, the pH at equivalence, and make the vertical section genuinely vertical. Examiners look for each of those features.
 
-JONAH: Series recap. Brønsted–Lowry acids donate protons, bases accept them. Conjugate pairs differ by one proton. pH is minus log H plus, and each unit is a factor of ten. K w links H plus and O H minus. Strong acids fully dissociate, weak ones partially. And neutralisation pH curves have that dramatic jump at the equivalence point.
+LUCAS: Series recap. Brønsted–Lowry acids donate protons, bases accept them. Conjugate pairs differ by one proton. pH is minus log H plus, and each unit is a factor of ten. K w links H plus and O H minus. Strong acids fully dissociate, weak ones partially. And neutralisation pH curves have that dramatic jump at the equivalence point.
 
-MAYA: Thank you for listening to the whole series. If you're higher level, the next playlist takes you into K a, K b and buffers. See you there.
+SOFIA: Thank you for listening to the whole series. If you're higher level, the next playlist takes you into K a, K b and buffers. See you there.

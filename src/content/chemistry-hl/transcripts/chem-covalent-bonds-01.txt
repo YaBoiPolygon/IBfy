@@ -1,67 +1,67 @@
-MAYA: Hi everyone, Maya here.
+SOFIA: Hi everyone, Sofia here.
 
-JONAH: And Jonah. Last time, electrons changed hands between a metal and a non-metal. Today, two non-metals meet, and neither of them is willing to let go.
+LUCAS: And Lucas. Last time, electrons changed hands between a metal and a non-metal. Today, two non-metals meet, and neither of them is willing to let go.
 
-MAYA: Which is the covalent bond. My favourite image is a tug of war where both teams are equally strong. Picture two hydrogen atoms. Each has one proton and one electron. Bring them close and each nucleus starts attracting the other atom's electron as well as its own.
+SOFIA: Which is the covalent bond. My favourite image is a tug of war where both teams are equally strong. Picture two hydrogen atoms. Each has one proton and one electron. Bring them close and each nucleus starts attracting the other atom's electron as well as its own.
 
-JONAH: And neither nucleus can win outright.
+LUCAS: And neither nucleus can win outright.
 
-MAYA: Right. So the two electrons settle in the region between the nuclei, attracted to both. That pair of electrons is the glue. The official definition: a covalent bond is the electrostatic attraction between a shared pair of electrons and the positively charged nuclei.
+SOFIA: Right. So the two electrons settle in the region between the nuclei, attracted to both. That pair of electrons is the glue. The official definition: a covalent bond is the electrostatic attraction between a shared pair of electrons and the positively charged nuclei.
 
-JONAH: So, same as ionic bonding, it's still electrostatic attraction. It's just positive nuclei to negative shared electrons rather than positive ion to negative ion.
+LUCAS: So, same as ionic bonding, it's still electrostatic attraction. It's just positive nuclei to negative shared electrons rather than positive ion to negative ion.
 
-MAYA: Exactly. All chemical bonding is electrostatic. The models just differ in where the electrons are.
+SOFIA: Exactly. All chemical bonding is electrostatic. The models just differ in where the electrons are.
 
-JONAH: Now, why do non-metals share in the first place?
+LUCAS: Now, why do non-metals share in the first place?
 
-MAYA: Think about chlorine. Seven outer electrons. It would love an eighth. Another chlorine atom also has seven. Neither can steal from the other because they pull equally hard. So each contributes one electron to a shared pair. Now both chlorine atoms count that pair as their own, and both have eight electrons in their outer shell.
+SOFIA: Think about chlorine. Seven outer electrons. It would love an eighth. Another chlorine atom also has seven. Neither can steal from the other because they pull equally hard. So each contributes one electron to a shared pair. Now both chlorine atoms count that pair as their own, and both have eight electrons in their outer shell.
 
-JONAH: That's the octet rule: atoms tend to share electrons until they're surrounded by eight valence electrons. Hydrogen is the exception, it only wants two.
+LUCAS: That's the octet rule: atoms tend to share electrons until they're surrounded by eight valence electrons. Hydrogen is the exception, it only wants two.
 
-MAYA: So let's talk Lewis formulas, because this is where the marks are. A Lewis formula shows all the valence electrons: bonding pairs as lines or pairs of dots, and lone pairs, the non-bonding pairs, as dots or little lines on the atom.
+SOFIA: So let's talk Lewis formulas, because this is where the marks are. A Lewis formula shows all the valence electrons: bonding pairs as lines or pairs of dots, and lone pairs, the non-bonding pairs, as dots or little lines on the atom.
 
-JONAH: Let's do a full worked example. Ammonia. N H three.
+LUCAS: Let's do a full worked example. Ammonia. N H three.
 
-MAYA: Step one: count the total valence electrons. Nitrogen is group fifteen, so five. Each hydrogen gives one, so three. Total eight electrons, which is four pairs.
+SOFIA: Step one: count the total valence electrons. Nitrogen is group fifteen, so five. Each hydrogen gives one, so three. Total eight electrons, which is four pairs.
 
-JONAH: Step two: pick the central atom. Usually the one there's only one of, and never hydrogen. So nitrogen in the middle.
+LUCAS: Step two: pick the central atom. Usually the one there's only one of, and never hydrogen. So nitrogen in the middle.
 
-MAYA: Step three: join each outer atom to the centre with a single bond. Three N H bonds use three pairs. One pair left.
+SOFIA: Step three: join each outer atom to the centre with a single bond. Three N H bonds use three pairs. One pair left.
 
-JONAH: Step four: put leftover pairs on the outer atoms first to complete their octets, but hydrogen is already full with two, so the last pair goes on nitrogen as a lone pair.
+LUCAS: Step four: put leftover pairs on the outer atoms first to complete their octets, but hydrogen is already full with two, so the last pair goes on nitrogen as a lone pair.
 
-MAYA: Step five: check. Nitrogen has three bonding pairs plus one lone pair, that's eight electrons. Each hydrogen has two. Done. Ammonia has one lone pair on nitrogen, and that lone pair is going to matter hugely later for its shape and for its ability to form coordination bonds.
+SOFIA: Step five: check. Nitrogen has three bonding pairs plus one lone pair, that's eight electrons. Each hydrogen has two. Done. Ammonia has one lone pair on nitrogen, and that lone pair is going to matter hugely later for its shape and for its ability to form coordination bonds.
 
-JONAH: Let me try a harder one. Carbon dioxide.
+LUCAS: Let me try a harder one. Carbon dioxide.
 
-MAYA: Go for it.
+SOFIA: Go for it.
 
-JONAH: Carbon has four valence electrons, each oxygen six, total sixteen electrons, eight pairs. Carbon goes in the centre. Single bonds to each oxygen use two pairs, leaving six. I put three lone pairs on each oxygen, which uses all six pairs. Each oxygen now has eight. But carbon only has two bonding pairs, so four electrons. Not an octet.
+LUCAS: Carbon has four valence electrons, each oxygen six, total sixteen electrons, eight pairs. Carbon goes in the centre. Single bonds to each oxygen use two pairs, leaving six. I put three lone pairs on each oxygen, which uses all six pairs. Each oxygen now has eight. But carbon only has two bonding pairs, so four electrons. Not an octet.
 
-MAYA: So what do you do?
+SOFIA: So what do you do?
 
-JONAH: Convert lone pairs into bonds. I move one lone pair from each oxygen into a second bond with carbon. Now we have O double bond C double bond O. Each oxygen has two lone pairs and a double bond, that's eight. Carbon has two double bonds, that's eight.
+LUCAS: Convert lone pairs into bonds. I move one lone pair from each oxygen into a second bond with carbon. Now we have O double bond C double bond O. Each oxygen has two lone pairs and a double bond, that's eight. Carbon has two double bonds, that's eight.
 
-MAYA: Perfect. That's the general trick: if the central atom is short, turn lone pairs on neighbours into multiple bonds.
+SOFIA: Perfect. That's the general trick: if the central atom is short, turn lone pairs on neighbours into multiple bonds.
 
-MAYA: The octet rule is a rule of thumb, not a law. At standard level the key ones are incomplete octets. Beryllium in beryllium chloride has only four electrons around it. Boron in boron trifluoride has only six. These atoms just don't have enough valence electrons to reach eight by sharing alone.
+SOFIA: The octet rule is a rule of thumb, not a law. At standard level the key ones are incomplete octets. Beryllium in beryllium chloride has only four electrons around it. Boron in boron trifluoride has only six. These atoms just don't have enough valence electrons to reach eight by sharing alone.
 
-JONAH: And at higher level you'll meet expanded octets, atoms in period three and beyond with ten or twelve electrons, like sulfur in sulfur hexafluoride. We do that in the VSEPR playlist.
+LUCAS: And at higher level you'll meet expanded octets, atoms in period three and beyond with ten or twelve electrons, like sulfur in sulfur hexafluoride. We do that in the VSEPR playlist.
 
-MAYA: Now let's tackle a big misconception. Students often say a covalent bond is "two atoms sharing electrons because they want to be stable."
+SOFIA: Now let's tackle a big misconception. Students often say a covalent bond is "two atoms sharing electrons because they want to be stable."
 
-JONAH: What's wrong with it?
+LUCAS: What's wrong with it?
 
-MAYA: It's a description, not an explanation. Examiners want the attraction: the shared pair is attracted to both nuclei. That's what holds the atoms together. "Wanting" is not physics.
+SOFIA: It's a description, not an explanation. Examiners want the attraction: the shared pair is attracted to both nuclei. That's what holds the atoms together. "Wanting" is not physics.
 
-JONAH: Second misconception: confusing covalent bonds with intermolecular forces. When water boils, the O H bonds are not breaking.
+LUCAS: Second misconception: confusing covalent bonds with intermolecular forces. When water boils, the O H bonds are not breaking.
 
-MAYA: Right. The covalent bonds hold atoms together inside the molecule, and they're strong. Boiling only overcomes the much weaker forces between molecules. Keep those two words separate: intramolecular, inside; intermolecular, between.
+SOFIA: Right. The covalent bonds hold atoms together inside the molecule, and they're strong. Boiling only overcomes the much weaker forces between molecules. Keep those two words separate: intramolecular, inside; intermolecular, between.
 
-JONAH: Exam tip.
+LUCAS: Exam tip.
 
-MAYA: In Lewis formulas, show every lone pair, including those on the outer atoms. Examiners routinely deduct a mark for missing lone pairs on halogens or oxygen. And for ions, draw square brackets around the whole structure with the charge outside, top right.
+SOFIA: In Lewis formulas, show every lone pair, including those on the outer atoms. Examiners routinely deduct a mark for missing lone pairs on halogens or oxygen. And for ions, draw square brackets around the whole structure with the charge outside, top right.
 
-MAYA: Recap. A covalent bond is the electrostatic attraction between a shared pair of electrons and two nuclei. Atoms generally share to reach an octet, except hydrogen with two, and beryllium and boron with incomplete octets. To draw a Lewis formula: count valence electrons, choose the centre, add single bonds, fill outer atoms, put leftovers on the centre, and convert lone pairs into multiple bonds if the centre falls short.
+SOFIA: Recap. A covalent bond is the electrostatic attraction between a shared pair of electrons and two nuclei. Atoms generally share to reach an octet, except hydrogen with two, and beryllium and boron with incomplete octets. To draw a Lewis formula: count valence electrons, choose the centre, add single bonds, fill outer atoms, put leftovers on the centre, and convert lone pairs into multiple bonds if the centre falls short.
 
-JONAH: Next track: single, double, triple, and why shorter means stronger. See you there.
+LUCAS: Next track: single, double, triple, and why shorter means stronger. See you there.

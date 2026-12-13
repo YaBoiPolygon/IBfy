@@ -1,55 +1,55 @@
-JONAH: Here's a puzzle. Most reactions that happen on their own are exothermic. Things roll downhill energetically. But then you open an instant cold pack, ammonium nitrate dissolves, the pack goes icy, and that's endothermic. It's rolling uphill. And it does it by itself.
+LUCAS: Here's a puzzle. Most reactions that happen on their own are exothermic. Things roll downhill energetically. But then you open an instant cold pack, ammonium nitrate dissolves, the pack goes icy, and that's endothermic. It's rolling uphill. And it does it by itself.
 
-MAYA: Or think about ice melting on a warm day. Melting is endothermic. It needs energy. And yet nobody has to persuade an ice cube to melt.
+SOFIA: Or think about ice melting on a warm day. Melting is endothermic. It needs energy. And yet nobody has to persuade an ice cube to melt.
 
-JONAH: So enthalpy can't be the whole story. There's a second driving force, and it's called entropy.
+LUCAS: So enthalpy can't be the whole story. There's a second driving force, and it's called entropy.
 
-MAYA: The quick and slightly sloppy definition is "disorder". But let's do better. Entropy, written as S, measures how many different ways the particles and their energy can be arranged. The more ways, the higher the entropy.
+SOFIA: The quick and slightly sloppy definition is "disorder". But let's do better. Entropy, written as S, measures how many different ways the particles and their energy can be arranged. The more ways, the higher the entropy.
 
-JONAH: Here's the analogy I like. Put a drop of food colouring in a glass of water. There's one very specific arrangement where all the dye molecules stay in a little blob. But there are trillions upon trillions of arrangements where they're spread throughout the glass.
+LUCAS: Here's the analogy I like. Put a drop of food colouring in a glass of water. There's one very specific arrangement where all the dye molecules stay in a little blob. But there are trillions upon trillions of arrangements where they're spread throughout the glass.
 
-MAYA: So random motion almost guarantees the dye ends up spread out. Not because spreading is "preferred" in some mystical sense, but because there are overwhelmingly more spread-out arrangements than clumped ones. That's entropy. Nature drifts towards the states with the most possible arrangements. So let's build intuition for predicting entropy. Rule one: gases have much higher entropy than liquids, and liquids higher than solids.
+SOFIA: So random motion almost guarantees the dye ends up spread out. Not because spreading is "preferred" in some mystical sense, but because there are overwhelmingly more spread-out arrangements than clumped ones. That's entropy. Nature drifts towards the states with the most possible arrangements. So let's build intuition for predicting entropy. Rule one: gases have much higher entropy than liquids, and liquids higher than solids.
 
-JONAH: In a solid, particles are locked in fixed positions, only vibrating. In a liquid, they can move past each other. In a gas, they're flying freely through a huge volume. Gas wins by a mile.
+LUCAS: In a solid, particles are locked in fixed positions, only vibrating. In a liquid, they can move past each other. In a gas, they're flying freely through a huge volume. Gas wins by a mile.
 
-MAYA: So if a reaction increases the number of moles of gas, the entropy change, delta S, is almost certainly positive. If it reduces the moles of gas, delta S is negative.
+SOFIA: So if a reaction increases the number of moles of gas, the entropy change, delta S, is almost certainly positive. If it reduces the moles of gas, delta S is negative.
 
-JONAH: Rule two: dissolving a solid usually increases entropy, because the ions or molecules spread through the solvent. That's part of why ammonium nitrate dissolves even though it's endothermic.
+LUCAS: Rule two: dissolving a solid usually increases entropy, because the ions or molecules spread through the solvent. That's part of why ammonium nitrate dissolves even though it's endothermic.
 
-MAYA: Rule three: more particles generally means more entropy. Breaking one molecule into two gives you more ways to arrange things.
+SOFIA: Rule three: more particles generally means more entropy. Breaking one molecule into two gives you more ways to arrange things.
 
-JONAH: Rule four: heating a substance increases its entropy, because the particles have more energy and there are more ways to distribute it.
+LUCAS: Rule four: heating a substance increases its entropy, because the particles have more energy and there are more ways to distribute it.
 
-MAYA: Let's do a worked example, just predicting signs. Reaction one: calcium carbonate solid goes to calcium oxide solid plus carbon dioxide gas.
+SOFIA: Let's do a worked example, just predicting signs. Reaction one: calcium carbonate solid goes to calcium oxide solid plus carbon dioxide gas.
 
-JONAH: Zero moles of gas on the left, one on the right. Gas is being created. Delta S is positive.
+LUCAS: Zero moles of gas on the left, one on the right. Gas is being created. Delta S is positive.
 
-MAYA: Reaction two: nitrogen gas plus three hydrogen gas goes to two ammonia gas, the Haber process.
+SOFIA: Reaction two: nitrogen gas plus three hydrogen gas goes to two ammonia gas, the Haber process.
 
-JONAH: Four moles of gas on the left, two on the right. Fewer gas particles, fewer ways to arrange them. Delta S is negative.
+LUCAS: Four moles of gas on the left, two on the right. Fewer gas particles, fewer ways to arrange them. Delta S is negative.
 
-MAYA: Reaction three: water vapour condensing into liquid water. Gas becoming liquid. Delta S negative.
+SOFIA: Reaction three: water vapour condensing into liquid water. Gas becoming liquid. Delta S negative.
 
-JONAH: And reaction four, a tricky one. Hydrogen gas plus chlorine gas goes to two hydrogen chloride gas. Two moles of gas on each side.
+LUCAS: And reaction four, a tricky one. Hydrogen gas plus chlorine gas goes to two hydrogen chloride gas. Two moles of gas on each side.
 
-MAYA: So the sign is hard to call from gas counting. The change will be small. In exams, if the moles of gas are equal, say the entropy change is likely to be small and you can't reliably predict its sign without data.
+SOFIA: So the sign is hard to call from gas counting. The change will be small. In exams, if the moles of gas are equal, say the entropy change is likely to be small and you can't reliably predict its sign without data.
 
-JONAH: Now, there's one more crucial idea. In the IB, entropies are absolute. Every substance has a positive standard entropy, S standard, measured in joules per kelvin per mole. Even elements.
+LUCAS: Now, there's one more crucial idea. In the IB, entropies are absolute. Every substance has a positive standard entropy, S standard, measured in joules per kelvin per mole. Even elements.
 
-MAYA: That's a big difference from enthalpy of formation, where elements are zero. Hydrogen gas has an entropy of about one hundred and thirty joules per kelvin per mole. Not zero. Only a perfect crystal at absolute zero would have zero entropy.
+SOFIA: That's a big difference from enthalpy of formation, where elements are zero. Hydrogen gas has an entropy of about one hundred and thirty joules per kelvin per mole. Not zero. Only a perfect crystal at absolute zero would have zero entropy.
 
-JONAH: And notice those units. Joules, not kilojoules. That's going to matter hugely when we combine entropy with enthalpy in Gibbs energy, because enthalpy is in kilojoules.
+LUCAS: And notice those units. Joules, not kilojoules. That's going to matter hugely when we combine entropy with enthalpy in Gibbs energy, because enthalpy is in kilojoules.
 
-MAYA: Let's do misconceptions. One: "entropy always increases, so delta S of a reaction is always positive". No. The entropy of the universe tends to increase, but a reaction's system can decrease in entropy, like the Haber process, as long as enough energy is released to the surroundings to increase their entropy more.
+SOFIA: Let's do misconceptions. One: "entropy always increases, so delta S of a reaction is always positive". No. The entropy of the universe tends to increase, but a reaction's system can decrease in entropy, like the Haber process, as long as enough energy is released to the surroundings to increase their entropy more.
 
-JONAH: That's actually the deep link. An exothermic reaction warms the surroundings, which increases the surroundings' entropy. That's why exothermic reactions tend to be spontaneous. It's entropy all the way down.
+LUCAS: That's actually the deep link. An exothermic reaction warms the surroundings, which increases the surroundings' entropy. That's why exothermic reactions tend to be spontaneous. It's entropy all the way down.
 
-MAYA: Two: "solids have zero entropy". No, only perfect crystals at absolute zero.
+SOFIA: Two: "solids have zero entropy". No, only perfect crystals at absolute zero.
 
-JONAH: Three: judging by complexity alone. Bigger, more complex molecules do generally have higher entropy than simple ones in the same state, but the state of matter is a much bigger factor. Always count gas moles first.
+LUCAS: Three: judging by complexity alone. Bigger, more complex molecules do generally have higher entropy than simple ones in the same state, but the state of matter is a much bigger factor. Always count gas moles first.
 
-MAYA: Exam tip. If a question says "predict and explain the sign of delta S", the markscheme wants two things: the sign, and a reason linked to the change in the number of moles of gas or a change of state. Something like "negative, because four moles of gas form two moles of gas, so fewer possible arrangements". One sentence, two marks.
+SOFIA: Exam tip. If a question says "predict and explain the sign of delta S", the markscheme wants two things: the sign, and a reason linked to the change in the number of moles of gas or a change of state. Something like "negative, because four moles of gas form two moles of gas, so fewer possible arrangements". One sentence, two marks.
 
-JONAH: Recap. Entropy measures the number of ways particles and energy can be arranged. Gases have far higher entropy than liquids and solids. Increasing the moles of gas makes delta S positive. Standard entropies are never zero, and they're measured in joules, not kilojoules.
+LUCAS: Recap. Entropy measures the number of ways particles and energy can be arranged. Gases have far higher entropy than liquids and solids. Increasing the moles of gas makes delta S positive. Standard entropies are never zero, and they're measured in joules, not kilojoules.
 
-MAYA: Next time, we calculate delta S from data booklet values, and walk straight into that joules versus kilojoules trap so you never fall in it. See you there.
+SOFIA: Next time, we calculate delta S from data booklet values, and walk straight into that joules versus kilojoules trap so you never fall in it. See you there.

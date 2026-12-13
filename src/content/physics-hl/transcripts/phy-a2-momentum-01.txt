@@ -1,71 +1,71 @@
-JONAH: Welcome back to IBfy. I'm Jonah.
+LUCAS: Welcome back to IBfy. I'm Lucas.
 
-MAYA: And I'm Maya. Today: momentum. Which might be the most quietly powerful idea in all of mechanics.
+SOFIA: And I'm Sofia. Today: momentum. Which might be the most quietly powerful idea in all of mechanics.
 
-JONAH: Let's start with a question. Which is harder to stop: a bullet or a slowly rolling truck?
+LUCAS: Let's start with a question. Which is harder to stop: a bullet or a slowly rolling truck?
 
-MAYA: The answer is "it depends", and that's the whole point. Stopping something depends on both its mass and its velocity. A bullet is tiny but very fast. A truck is slow but enormous. Momentum combines the two.
+SOFIA: The answer is "it depends", and that's the whole point. Stopping something depends on both its mass and its velocity. A bullet is tiny but very fast. A truck is slow but enormous. Momentum combines the two.
 
-JONAH: Momentum, symbol p, equals mass times velocity. Units: kilogram metres per second.
+LUCAS: Momentum, symbol p, equals mass times velocity. Units: kilogram metres per second.
 
-MAYA: And because velocity is a vector, momentum is a vector too. Direction matters. A ball moving left has negative momentum if you've chosen right as positive.
+SOFIA: And because velocity is a vector, momentum is a vector too. Direction matters. A ball moving left has negative momentum if you've chosen right as positive.
 
-JONAH: Let's get a feel for the numbers. A ten gram bullet at four hundred metres per second: zero point zero one times four hundred, four kilogram metres per second.
+LUCAS: Let's get a feel for the numbers. A ten gram bullet at four hundred metres per second: zero point zero one times four hundred, four kilogram metres per second.
 
-MAYA: A two thousand kilogram truck rolling at walking pace, say one point five metres per second: three thousand kilogram metres per second. So the gently rolling truck has seven hundred and fifty times the bullet's momentum.
+SOFIA: A two thousand kilogram truck rolling at walking pace, say one point five metres per second: three thousand kilogram metres per second. So the gently rolling truck has seven hundred and fifty times the bullet's momentum.
 
-MAYA: Now, why do we care about momentum? Two reasons. First, it gives us the most general form of Newton's second law. Second, it is conserved.
+SOFIA: Now, why do we care about momentum? Two reasons. First, it gives us the most general form of Newton's second law. Second, it is conserved.
 
-JONAH: Let's take the second law first.
+LUCAS: Let's take the second law first.
 
-MAYA: Newton actually wrote his second law in terms of momentum. The resultant force on an object equals its rate of change of momentum. F equals delta p over delta t.
+SOFIA: Newton actually wrote his second law in terms of momentum. The resultant force on an object equals its rate of change of momentum. F equals delta p over delta t.
 
-JONAH: And if the mass is constant, delta p is m times delta v, and delta v over delta t is acceleration, so you get back to F equals m a.
+LUCAS: And if the mass is constant, delta p is m times delta v, and delta v over delta t is acceleration, so you get back to F equals m a.
 
-MAYA: Exactly. But the momentum form tells us something deeper. To change an object's momentum by a certain amount, you can use a big force for a short time, or a small force for a long time.
+SOFIA: Exactly. But the momentum form tells us something deeper. To change an object's momentum by a certain amount, you can use a big force for a short time, or a small force for a long time.
 
-JONAH: Which is the whole idea behind airbags.
+LUCAS: Which is the whole idea behind airbags.
 
-MAYA: Let's do it with numbers. A person of mass seventy kilograms is in a car travelling at fifteen metres per second, about fifty four kilometres per hour. The car crashes and the person comes to rest. Their change in momentum is seventy times fifteen, one thousand and fifty kilogram metres per second. That's fixed. The crash is going to happen.
+SOFIA: Let's do it with numbers. A person of mass seventy kilograms is in a car travelling at fifteen metres per second, about fifty four kilometres per hour. The car crashes and the person comes to rest. Their change in momentum is seventy times fifteen, one thousand and fifty kilogram metres per second. That's fixed. The crash is going to happen.
 
-JONAH: Now, without an airbag, their head might hit the dashboard and stop in about a hundredth of a second.
+LUCAS: Now, without an airbag, their head might hit the dashboard and stop in about a hundredth of a second.
 
-MAYA: Force equals change in momentum over time, one thousand and fifty divided by zero point zero one, which is one hundred and five thousand newtons. That's like having ten tonnes resting on you.
+SOFIA: Force equals change in momentum over time, one thousand and fifty divided by zero point zero one, which is one hundred and five thousand newtons. That's like having ten tonnes resting on you.
 
-JONAH: And with an airbag, the stopping time might stretch to around zero point one five seconds.
+LUCAS: And with an airbag, the stopping time might stretch to around zero point one five seconds.
 
-MAYA: One thousand and fifty divided by zero point one five, which is seven thousand newtons. Fifteen times smaller. Same change in momentum, much gentler force, because it's spread over a longer time.
+SOFIA: One thousand and fifty divided by zero point one five, which is seven thousand newtons. Fifteen times smaller. Same change in momentum, much gentler force, because it's spread over a longer time.
 
-JONAH: Crumple zones and bending your knees when you land work the same way. Force times time is called the impulse, and we'll cover it next episode.
+LUCAS: Crumple zones and bending your knees when you land work the same way. Force times time is called the impulse, and we'll cover it next episode.
 
-JONAH: Okay, the second big reason: conservation.
+LUCAS: Okay, the second big reason: conservation.
 
-MAYA: The law of conservation of momentum says that in an isolated system, meaning no resultant external force, the total momentum stays constant.
+SOFIA: The law of conservation of momentum says that in an isolated system, meaning no resultant external force, the total momentum stays constant.
 
-JONAH: And this falls straight out of Newton's third law, right?
+LUCAS: And this falls straight out of Newton's third law, right?
 
-MAYA: Beautifully. When two objects interact, they push on each other with equal and opposite forces, for exactly the same amount of time. So they receive equal and opposite impulses. Whatever momentum one gains, the other loses. The total can't change.
+SOFIA: Beautifully. When two objects interact, they push on each other with equal and opposite forces, for exactly the same amount of time. So they receive equal and opposite impulses. Whatever momentum one gains, the other loses. The total can't change.
 
-JONAH: Let's do a worked example. Two ice skaters stand at rest, facing each other. One has a mass of sixty kilograms, the other forty kilograms. They push off each other. The forty kilogram skater moves away at three metres per second. How fast does the other one move?
+LUCAS: Let's do a worked example. Two ice skaters stand at rest, facing each other. One has a mass of sixty kilograms, the other forty kilograms. They push off each other. The forty kilogram skater moves away at three metres per second. How fast does the other one move?
 
-MAYA: Before the push, both are at rest, so the total momentum is zero. After, it must still be zero.
+SOFIA: Before the push, both are at rest, so the total momentum is zero. After, it must still be zero.
 
-JONAH: The forty kilogram skater has momentum forty times three, a hundred and twenty kilogram metres per second, in one direction. So the sixty kilogram skater must have a hundred and twenty in the opposite direction.
+LUCAS: The forty kilogram skater has momentum forty times three, a hundred and twenty kilogram metres per second, in one direction. So the sixty kilogram skater must have a hundred and twenty in the opposite direction.
 
-MAYA: Velocity equals momentum over mass, a hundred and twenty over sixty, which is two metres per second, the opposite way.
+SOFIA: Velocity equals momentum over mass, a hundred and twenty over sixty, which is two metres per second, the opposite way.
 
-JONAH: Equal and opposite momentum, not equal and opposite velocity.
+LUCAS: Equal and opposite momentum, not equal and opposite velocity.
 
-JONAH: Misconception time.
+LUCAS: Misconception time.
 
-MAYA: One: "momentum is conserved, so each object keeps its momentum." No. The total is conserved. Individual momenta change, they just change by equal and opposite amounts.
+SOFIA: One: "momentum is conserved, so each object keeps its momentum." No. The total is conserved. Individual momenta change, they just change by equal and opposite amounts.
 
-JONAH: Two: "momentum and kinetic energy are basically the same thing." They're not. Momentum is a vector and is always conserved in an isolated system. Kinetic energy is a scalar and often isn't conserved in collisions, because some becomes thermal energy or sound.
+LUCAS: Two: "momentum and kinetic energy are basically the same thing." They're not. Momentum is a vector and is always conserved in an isolated system. Kinetic energy is a scalar and often isn't conserved in collisions, because some becomes thermal energy or sound.
 
-MAYA: Three: forgetting direction. If a ball bounces back off a wall, the change in momentum is m times the sum of the two speeds, not the difference.
+SOFIA: Three: forgetting direction. If a ball bounces back off a wall, the change in momentum is m times the sum of the two speeds, not the difference.
 
-JONAH: Exam tip. In any momentum question, draw a before and after sketch, mark a positive direction, and write the conservation equation in full: total momentum before equals total momentum after. Then substitute with signs. It's two lines that prevent most errors.
+LUCAS: Exam tip. In any momentum question, draw a before and after sketch, mark a positive direction, and write the conservation equation in full: total momentum before equals total momentum after. Then substitute with signs. It's two lines that prevent most errors.
 
-MAYA: Recap. Momentum is mass times velocity, a vector. Resultant force equals rate of change of momentum, so extending the stopping time reduces the force. And in an isolated system, total momentum is conserved, a direct consequence of Newton's third law.
+SOFIA: Recap. Momentum is mass times velocity, a vector. Resultant force equals rate of change of momentum, so extending the stopping time reduces the force. And in an isolated system, total momentum is conserved, a direct consequence of Newton's third law.
 
-JONAH: Next episode: impulse and the art of landing softly. See you there.
+LUCAS: Next episode: impulse and the art of landing softly. See you there.

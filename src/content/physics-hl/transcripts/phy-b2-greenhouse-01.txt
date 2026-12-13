@@ -1,69 +1,69 @@
-MAYA: Welcome to IBfy. Today we're doing physics at the scale of a whole planet. Jonah, the Earth is constantly being blasted by sunlight. So why doesn't it just keep getting hotter and hotter forever?
+SOFIA: Welcome to IBfy. Today we're doing physics at the scale of a whole planet. Lucas, the Earth is constantly being blasted by sunlight. So why doesn't it just keep getting hotter and hotter forever?
 
-JONAH: Because it loses energy too? Into space, I suppose. But space is a vacuum, so it can't be conduction or convection.
+LUCAS: Because it loses energy too? Into space, I suppose. But space is a vacuum, so it can't be conduction or convection.
 
-MAYA: Exactly, you've already done half the episode. The only way the Earth can lose energy to space is by radiation. So the whole story of Earth's temperature is a balance: energy arriving as sunlight, energy leaving as infrared radiation.
+SOFIA: Exactly, you've already done half the episode. The only way the Earth can lose energy to space is by radiation. So the whole story of Earth's temperature is a balance: energy arriving as sunlight, energy leaving as infrared radiation.
 
-JONAH: Like a bank account. Money in, money out.
+LUCAS: Like a bank account. Money in, money out.
 
-MAYA: That's the perfect metaphor. If income is bigger than spending, your balance grows. For the Earth, if more energy arrives than leaves, the temperature rises. But here's the clever part: a hotter Earth radiates more, because emitted power goes as T to the fourth. So the spending automatically increases until it matches the income. That's an equilibrium.
+SOFIA: That's the perfect metaphor. If income is bigger than spending, your balance grows. For the Earth, if more energy arrives than leaves, the temperature rises. But here's the clever part: a hotter Earth radiates more, because emitted power goes as T to the fourth. So the spending automatically increases until it matches the income. That's an equilibrium.
 
-JONAH: So the temperature settles at whatever value makes energy in equal energy out.
+LUCAS: So the temperature settles at whatever value makes energy in equal energy out.
 
-MAYA: Right. That's the heart of what IB calls an energy balance model. It's just conservation of energy applied to a planet.
+SOFIA: Right. That's the heart of what IB calls an energy balance model. It's just conservation of energy applied to a planet.
 
-JONAH: Okay, so let's do the income side. How much sunlight arrives?
+LUCAS: Okay, so let's do the income side. How much sunlight arrives?
 
-MAYA: Just above the atmosphere, facing the Sun directly, the intensity is about thirteen hundred and sixty watts per square metre. That's called the solar constant, S. But we can't just use that number for the whole planet.
+SOFIA: Just above the atmosphere, facing the Sun directly, the intensity is about thirteen hundred and sixty watts per square metre. That's called the solar constant, S. But we can't just use that number for the whole planet.
 
-JONAH: Because half the planet is in darkness?
+LUCAS: Because half the planet is in darkness?
 
-MAYA: That's part of it, but the real factor is four, not two. Here's the trick. Imagine the Sun's rays as parallel arrows. The Earth blocks them like a flat disc, casting a circular shadow. The area of that shadow is pi R squared. So the power intercepted is S times pi R squared.
+SOFIA: That's part of it, but the real factor is four, not two. Here's the trick. Imagine the Sun's rays as parallel arrows. The Earth blocks them like a flat disc, casting a circular shadow. The area of that shadow is pi R squared. So the power intercepted is S times pi R squared.
 
-JONAH: And then the Earth spins, so that power gets spread over the whole sphere.
+LUCAS: And then the Earth spins, so that power gets spread over the whole sphere.
 
-MAYA: Yes, and a sphere has surface area four pi R squared. Divide one by the other and the pi R squareds cancel, leaving S over four. About three hundred and forty watts per square metre on average.
+SOFIA: Yes, and a sphere has surface area four pi R squared. Divide one by the other and the pi R squareds cancel, leaving S over four. About three hundred and forty watts per square metre on average.
 
-JONAH: That's neat. The shadow is a disc, but the surface is a ball.
+LUCAS: That's neat. The shadow is a disc, but the surface is a ball.
 
-MAYA: Now, not all of that is absorbed. Some is reflected straight back to space by clouds, ice, snow and so on. The fraction reflected is called the albedo. For Earth on average, the albedo is about zero point three.
+SOFIA: Now, not all of that is absorbed. Some is reflected straight back to space by clouds, ice, snow and so on. The fraction reflected is called the albedo. For Earth on average, the albedo is about zero point three.
 
-JONAH: So seventy percent gets absorbed. Zero point seven times thirteen sixty-one over four...
+LUCAS: So seventy percent gets absorbed. Zero point seven times thirteen sixty-one over four...
 
-MAYA: Comes to about two hundred and thirty-eight watts per square metre. That's Earth's income.
+SOFIA: Comes to about two hundred and thirty-eight watts per square metre. That's Earth's income.
 
-JONAH: And the spending side?
+LUCAS: And the spending side?
 
-MAYA: If the Earth acted as a perfect black body, it would emit sigma T to the fourth per square metre. Set that equal to two hundred and thirty-eight, and solve. T to the fourth equals two hundred and thirty-eight divided by five point six seven times ten to the minus eight. Take the fourth root.
+SOFIA: If the Earth acted as a perfect black body, it would emit sigma T to the fourth per square metre. Set that equal to two hundred and thirty-eight, and solve. T to the fourth equals two hundred and thirty-eight divided by five point six seven times ten to the minus eight. Take the fourth root.
 
-JONAH: Let me guess, it's cold.
+LUCAS: Let me guess, it's cold.
 
-MAYA: Two hundred and fifty-five kelvin. That's minus eighteen degrees Celsius.
+SOFIA: Two hundred and fifty-five kelvin. That's minus eighteen degrees Celsius.
 
-JONAH: But the actual average surface temperature is more like fifteen degrees, isn't it?
+LUCAS: But the actual average surface temperature is more like fifteen degrees, isn't it?
 
-MAYA: About two hundred and eighty-eight kelvin, yes. So there's a gap of over thirty degrees. And that gap is the greenhouse effect. Without it, the oceans would freeze over.
+SOFIA: About two hundred and eighty-eight kelvin, yes. So there's a gap of over thirty degrees. And that gap is the greenhouse effect. Without it, the oceans would freeze over.
 
-JONAH: So the greenhouse effect is actually a good thing.
+LUCAS: So the greenhouse effect is actually a good thing.
 
-MAYA: The natural greenhouse effect is essential for life. The concern is the enhanced, or augmented, greenhouse effect, where human activity adds extra greenhouse gases and pushes the balance point higher.
+SOFIA: The natural greenhouse effect is essential for life. The concern is the enhanced, or augmented, greenhouse effect, where human activity adds extra greenhouse gases and pushes the balance point higher.
 
-JONAH: Okay, so how does the atmosphere do it?
+LUCAS: Okay, so how does the atmosphere do it?
 
-MAYA: It comes down to wavelengths. The Sun is hot, about fifty-eight hundred kelvin, so by Wien's law its radiation peaks in the visible, around five hundred nanometres. The atmosphere is mostly transparent to that. But the Earth's surface is only around two hundred and eighty-eight kelvin, so it radiates in the infrared, peaking near ten micrometres.
+SOFIA: It comes down to wavelengths. The Sun is hot, about fifty-eight hundred kelvin, so by Wien's law its radiation peaks in the visible, around five hundred nanometres. The atmosphere is mostly transparent to that. But the Earth's surface is only around two hundred and eighty-eight kelvin, so it radiates in the infrared, peaking near ten micrometres.
 
-JONAH: And greenhouse gases absorb infrared.
+LUCAS: And greenhouse gases absorb infrared.
 
-MAYA: Right. Molecules like carbon dioxide, water vapour, methane and nitrous oxide have bonds that can bend and stretch at natural frequencies matching infrared. So they absorb it by resonance. Then they re-emit it in all directions, and some of it heads back down to the surface.
+SOFIA: Right. Molecules like carbon dioxide, water vapour, methane and nitrous oxide have bonds that can bend and stretch at natural frequencies matching infrared. So they absorb it by resonance. Then they re-emit it in all directions, and some of it heads back down to the surface.
 
-JONAH: So the surface gets the sunlight plus a second helping of infrared from the sky.
+LUCAS: So the surface gets the sunlight plus a second helping of infrared from the sky.
 
-MAYA: Exactly. The surface receives more energy, so it has to warm up until its own emission rises enough to restore the balance. And a common misconception: greenhouse gases don't reflect heat, and they don't trap it permanently. They absorb and re-radiate.
+SOFIA: Exactly. The surface receives more energy, so it has to warm up until its own emission rises enough to restore the balance. And a common misconception: greenhouse gases don't reflect heat, and they don't trap it permanently. They absorb and re-radiate.
 
-JONAH: Exam tip?
+LUCAS: Exam tip?
 
-MAYA: When a question says "explain the greenhouse effect", hit four points in order: short wavelength in, surface absorbs and emits long wavelength infrared, greenhouse gases absorb by resonance, and re-emit in all directions including back to the surface. And in calculations, remember emissivity, written e, scales the black body power: power equals e sigma A T to the fourth.
+SOFIA: When a question says "explain the greenhouse effect", hit four points in order: short wavelength in, surface absorbs and emits long wavelength infrared, greenhouse gases absorb by resonance, and re-emit in all directions including back to the surface. And in calculations, remember emissivity, written e, scales the black body power: power equals e sigma A T to the fourth.
 
-JONAH: Recap. Earth balances incoming sunlight against outgoing infrared. Average incoming intensity is S over four. Albedo is the fraction reflected. A no-atmosphere Earth would sit at about two fifty-five kelvin. Greenhouse gases absorb infrared by resonance and re-radiate some back, warming the surface to about two eighty-eight.
+LUCAS: Recap. Earth balances incoming sunlight against outgoing infrared. Average incoming intensity is S over four. Albedo is the fraction reflected. A no-atmosphere Earth would sit at about two fifty-five kelvin. Greenhouse gases absorb infrared by resonance and re-radiate some back, warming the surface to about two eighty-eight.
 
-MAYA: Beautiful. Next time we get precise about albedo and emissivity. See you then.
+SOFIA: Beautiful. Next time we get precise about albedo and emissivity. See you then.

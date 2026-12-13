@@ -1,71 +1,71 @@
-MAYA: Welcome to IBfy. Today's episode is about a question that trips up so many students: you solve a trig equation, your calculator gives you an answer, you write it down, and you lose half the marks.
+SOFIA: Welcome to IBfy. Today's episode is about a question that trips up so many students: you solve a trig equation, your calculator gives you an answer, you write it down, and you lose half the marks.
 
-JONAH: Because the calculator only ever tells you one solution. And trig equations almost never have just one.
+LUCAS: Because the calculator only ever tells you one solution. And trig equations almost never have just one.
 
-MAYA: Let's start with the intuition. Say I ask you: when is sine x equal to one half?
+SOFIA: Let's start with the intuition. Say I ask you: when is sine x equal to one half?
 
-JONAH: Calculator says pi over six. Or thirty degrees.
+LUCAS: Calculator says pi over six. Or thirty degrees.
 
-MAYA: Right. But think about what sine actually is. On the unit circle, sine is the height of a point as it travels around the circle. So the question becomes: when is the point exactly one half unit above the centre?
+SOFIA: Right. But think about what sine actually is. On the unit circle, sine is the height of a point as it travels around the circle. So the question becomes: when is the point exactly one half unit above the centre?
 
-JONAH: And if you picture a horizontal line at height one half, cutting through the circle, it hits the circle in two places. One on the right side, one on the left.
+LUCAS: And if you picture a horizontal line at height one half, cutting through the circle, it hits the circle in two places. One on the right side, one on the left.
 
-MAYA: Two points on every lap. And the point keeps going round and round, so there are infinitely many solutions overall. The interval in the question is what turns infinitely many into a nice finite list.
+SOFIA: Two points on every lap. And the point keeps going round and round, so there are infinitely many solutions overall. The interval in the question is what turns infinitely many into a nice finite list.
 
-JONAH: It's like asking "when does the bus pass my house?" The answer isn't one time. It's every twenty minutes. The question has to say "between eight and nine a.m." for you to give a finite answer.
+LUCAS: It's like asking "when does the bus pass my house?" The answer isn't one time. It's every twenty minutes. The question has to say "between eight and nine a.m." for you to give a finite answer.
 
-MAYA: I love that. So here's the routine. Step one: isolate the trig function. Get it to "sine x equals something".
+SOFIA: I love that. So here's the routine. Step one: isolate the trig function. Get it to "sine x equals something".
 
-JONAH: Step two: find the reference angle. That's the acute angle you get by ignoring any minus sign. For one half, the reference angle is pi over six.
+LUCAS: Step two: find the reference angle. That's the acute angle you get by ignoring any minus sign. For one half, the reference angle is pi over six.
 
-MAYA: Step three: decide which quadrants you need, using the sign. Sine is positive in quadrants one and two, the top half of the circle. Cosine is positive in quadrants one and four, the right half. Tangent is positive in quadrants one and three.
+SOFIA: Step three: decide which quadrants you need, using the sign. Sine is positive in quadrants one and two, the top half of the circle. Cosine is positive in quadrants one and four, the right half. Tangent is positive in quadrants one and three.
 
-MAYA: Step four: build the angles from the reference angle. In quadrant two it's pi minus the reference. In quadrant three it's pi plus the reference. In quadrant four it's two pi minus the reference.
+SOFIA: Step four: build the angles from the reference angle. In quadrant two it's pi minus the reference. In quadrant three it's pi plus the reference. In quadrant four it's two pi minus the reference.
 
-JONAH: And step five: add or subtract full periods until you've found every answer in the interval. Two pi for sine and cosine, just pi for tangent.
+LUCAS: And step five: add or subtract full periods until you've found every answer in the interval. Two pi for sine and cosine, just pi for tangent.
 
-MAYA: Let's do a full worked example. Solve two cosine x equals root three, for x between zero and two pi.
+SOFIA: Let's do a full worked example. Solve two cosine x equals root three, for x between zero and two pi.
 
-JONAH: Step one: divide by two. Cosine x equals root three over two.
+LUCAS: Step one: divide by two. Cosine x equals root three over two.
 
-MAYA: Step two: reference angle. Which special angle has cosine root three over two?
+SOFIA: Step two: reference angle. Which special angle has cosine root three over two?
 
-JONAH: Pi over six. Thirty degrees.
+LUCAS: Pi over six. Thirty degrees.
 
-MAYA: Step three: cosine is positive, so we want quadrants one and four. The right-hand side of the circle.
+SOFIA: Step three: cosine is positive, so we want quadrants one and four. The right-hand side of the circle.
 
-JONAH: Step four. Quadrant one: just pi over six. Quadrant four: two pi minus pi over six, which is eleven pi over six.
+LUCAS: Step four. Quadrant one: just pi over six. Quadrant four: two pi minus pi over six, which is eleven pi over six.
 
-MAYA: Step five: adding two pi to either of those takes us past two pi, so we're done. The answers are pi over six and eleven pi over six.
+SOFIA: Step five: adding two pi to either of those takes us past two pi, so we're done. The answers are pi over six and eleven pi over six.
 
-JONAH: Let's try a negative one. Solve sine x equals minus one half, same interval.
+LUCAS: Let's try a negative one. Solve sine x equals minus one half, same interval.
 
-MAYA: Reference angle is still pi over six, because we ignore the minus sign for that step. Now sine is negative, so we want the bottom half of the circle, quadrants three and four.
+SOFIA: Reference angle is still pi over six, because we ignore the minus sign for that step. Now sine is negative, so we want the bottom half of the circle, quadrants three and four.
 
-JONAH: Quadrant three: pi plus pi over six, which is seven pi over six. Quadrant four: two pi minus pi over six, eleven pi over six.
+LUCAS: Quadrant three: pi plus pi over six, which is seven pi over six. Quadrant four: two pi minus pi over six, eleven pi over six.
 
-MAYA: And notice, if you'd typed inverse sine of minus a half into your calculator, you'd have got minus pi over six. Which isn't even in the interval.
+SOFIA: And notice, if you'd typed inverse sine of minus a half into your calculator, you'd have got minus pi over six. Which isn't even in the interval.
 
-JONAH: That's the trap. The calculator's answer lives in a restricted range. For inverse sine, that range is from minus pi over two to pi over two. It's a perfectly good answer to a different question.
+LUCAS: That's the trap. The calculator's answer lives in a restricted range. For inverse sine, that range is from minus pi over two to pi over two. It's a perfectly good answer to a different question.
 
-MAYA: Now a tangent example, because tangent behaves differently. Solve tangent x equals minus one, between zero and two pi.
+SOFIA: Now a tangent example, because tangent behaves differently. Solve tangent x equals minus one, between zero and two pi.
 
-JONAH: Reference angle pi over four. Tangent is negative in quadrants two and four. So three pi over four and seven pi over four.
+LUCAS: Reference angle pi over four. Tangent is negative in quadrants two and four. So three pi over four and seven pi over four.
 
-MAYA: And a quick check: tangent repeats every pi, and seven pi over four is three pi over four plus pi. The two answers are exactly one period apart, which is a great sanity check.
+SOFIA: And a quick check: tangent repeats every pi, and seven pi over four is three pi over four plus pi. The two answers are exactly one period apart, which is a great sanity check.
 
-JONAH: Common mistakes. Number one, the big one: writing only the calculator value.
+LUCAS: Common mistakes. Number one, the big one: writing only the calculator value.
 
-MAYA: Number two: using the wrong quadrants. Students often remember that sine is positive in quadrant two but then use pi plus the angle instead of pi minus.
+SOFIA: Number two: using the wrong quadrants. Students often remember that sine is positive in quadrant two but then use pi plus the angle instead of pi minus.
 
-JONAH: Number three: degrees versus radians. If the interval is written with pi, your answers should be in radians. If it's written with degree signs, answer in degrees.
+LUCAS: Number three: degrees versus radians. If the interval is written with pi, your answers should be in radians. If it's written with degree signs, answer in degrees.
 
-MAYA: And number four: not checking the endpoints. If the interval includes zero and two pi, and sine x equals zero, then zero, pi, and two pi are all solutions.
+SOFIA: And number four: not checking the endpoints. If the interval includes zero and two pi, and sine x equals zero, then zero, pi, and two pi are all solutions.
 
-JONAH: Exam tip. Sketch a tiny unit circle in the margin, mark the reference angle in each quadrant you need, and write the answers next to them. It takes ten seconds and it makes missing a solution almost impossible.
+LUCAS: Exam tip. Sketch a tiny unit circle in the margin, mark the reference angle in each quadrant you need, and write the answers next to them. It takes ten seconds and it makes missing a solution almost impossible.
 
-JONAH: Quick recap. Trig equations have infinitely many solutions, and the interval picks out a finite set. Isolate, find the reference angle, use the sign to choose quadrants, build the angles, then add or subtract periods to catch them all.
+LUCAS: Quick recap. Trig equations have infinitely many solutions, and the interval picks out a finite set. Isolate, find the reference angle, use the sign to choose quadrants, build the angles, then add or subtract periods to catch them all.
 
-MAYA: Next time: what happens when the equation is sine of two x instead of sine x, and why you have to stretch the interval first.
+SOFIA: Next time: what happens when the equation is sine of two x instead of sine x, and why you have to stretch the interval first.
 
-JONAH: See you then.
+LUCAS: See you then.

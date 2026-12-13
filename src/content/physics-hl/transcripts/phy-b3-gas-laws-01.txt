@@ -1,63 +1,63 @@
-JONAH: Welcome to IBfy. Maya, I pumped up my bike tyres this morning, and the pump got noticeably warm. So I figured today was the day for gases.
+LUCAS: Welcome to IBfy. Sofia, I pumped up my bike tyres this morning, and the pump got noticeably warm. So I figured today was the day for gases.
 
-MAYA: Perfect timing, because that bike pump has almost every idea in this topic hiding inside it. Let's start with the word we use most and understand least: pressure.
+SOFIA: Perfect timing, because that bike pump has almost every idea in this topic hiding inside it. Let's start with the word we use most and understand least: pressure.
 
-JONAH: Pressure is force per area. P equals F over A.
+LUCAS: Pressure is force per area. P equals F over A.
 
-MAYA: Right, measured in pascals, where one pascal is one newton per square metre. But what's actually pushing on the inside of your tyre? There's no little piston in there.
+SOFIA: Right, measured in pascals, where one pascal is one newton per square metre. But what's actually pushing on the inside of your tyre? There's no little piston in there.
 
-JONAH: The air molecules, bouncing off the rubber.
+LUCAS: The air molecules, bouncing off the rubber.
 
-MAYA: Exactly. Imagine standing behind a wall while someone throws tennis balls at it, thousands per second. Each ball bounces back, so its momentum changes, which means the wall pushes on the ball, and the ball pushes back on the wall. One ball gives a tiny jolt. Billions of balls every nanosecond give a steady push. Divide that average force by the wall's area and you've got pressure.
+SOFIA: Exactly. Imagine standing behind a wall while someone throws tennis balls at it, thousands per second. Each ball bounces back, so its momentum changes, which means the wall pushes on the ball, and the ball pushes back on the wall. One ball gives a tiny jolt. Billions of balls every nanosecond give a steady push. Divide that average force by the wall's area and you've got pressure.
 
-JONAH: So pressure is basically the drumming of molecules on the walls.
+LUCAS: So pressure is basically the drumming of molecules on the walls.
 
-MAYA: Lovely way to say it. And it tells you how to increase pressure: either more molecules hitting the walls, or molecules hitting harder and more often because they're moving faster.
+SOFIA: Lovely way to say it. And it tells you how to increase pressure: either more molecules hitting the walls, or molecules hitting harder and more often because they're moving faster.
 
-JONAH: More molecules is what I'm doing with the pump.
+LUCAS: More molecules is what I'm doing with the pump.
 
-MAYA: Yes, and that's where we need a way to count molecules. Counting individual particles is hopeless, they're absurdly numerous, so we use the mole. One mole contains Avogadro's number of particles, six point zero two times ten to the twenty-three.
+SOFIA: Yes, and that's where we need a way to count molecules. Counting individual particles is hopeless, they're absurdly numerous, so we use the mole. One mole contains Avogadro's number of particles, six point zero two times ten to the twenty-three.
 
-JONAH: Like a chemist's dozen, but way bigger.
+LUCAS: Like a chemist's dozen, but way bigger.
 
-MAYA: Exactly. If N is the number of particles and n is the amount in moles, then n equals N divided by N A. And the molar mass, the mass of one mole, links moles to kilograms. Helium has a molar mass of four grams per mole, so eight grams of helium is two moles.
+SOFIA: Exactly. If N is the number of particles and n is the amount in moles, then n equals N divided by N A. And the molar mass, the mass of one mole, links moles to kilograms. Helium has a molar mass of four grams per mole, so eight grams of helium is two moles.
 
-JONAH: Which is two times six point zero two times ten to the twenty-three, about one point two times ten to the twenty-four atoms.
+LUCAS: Which is two times six point zero two times ten to the twenty-three, about one point two times ten to the twenty-four atoms.
 
-MAYA: Spot on. Now, the big idea of this topic is the ideal gas. An ideal gas is a model, a simplified imaginary gas that real gases behave like under ordinary conditions. In an ideal gas, the molecules are tiny points with negligible volume, they collide elastically, and they don't attract or repel each other except during collisions.
+SOFIA: Spot on. Now, the big idea of this topic is the ideal gas. An ideal gas is a model, a simplified imaginary gas that real gases behave like under ordinary conditions. In an ideal gas, the molecules are tiny points with negligible volume, they collide elastically, and they don't attract or repel each other except during collisions.
 
-JONAH: So they're like perfect billiard balls that never stick together.
+LUCAS: So they're like perfect billiard balls that never stick together.
 
-MAYA: Yes. And the payoff is one beautiful equation: p V equals n R T. Pressure times volume equals moles times the molar gas constant times temperature in kelvin. R is eight point three one joules per mole per kelvin.
+SOFIA: Yes. And the payoff is one beautiful equation: p V equals n R T. Pressure times volume equals moles times the molar gas constant times temperature in kelvin. R is eight point three one joules per mole per kelvin.
 
-JONAH: And I'm guessing kelvin is non-negotiable again.
+LUCAS: And I'm guessing kelvin is non-negotiable again.
 
-MAYA: Completely non-negotiable. If you put Celsius into p V equals n R T, the equation is just wrong. Let's try a worked example. A scuba tank has a volume of twelve litres, filled with air at twenty degrees Celsius and two times ten to the seven pascals. How many moles of air are inside?
+SOFIA: Completely non-negotiable. If you put Celsius into p V equals n R T, the equation is just wrong. Let's try a worked example. A scuba tank has a volume of twelve litres, filled with air at twenty degrees Celsius and two times ten to the seven pascals. How many moles of air are inside?
 
-JONAH: Okay, first units. Twelve litres is twelve times ten to the minus three cubic metres, so zero point zero one two.
+LUCAS: Okay, first units. Twelve litres is twelve times ten to the minus three cubic metres, so zero point zero one two.
 
-MAYA: Good, a litre is a thousandth of a cubic metre. Temperature?
+SOFIA: Good, a litre is a thousandth of a cubic metre. Temperature?
 
-JONAH: Twenty plus two seventy-three, two hundred and ninety-three kelvin. So n equals p V over R T. Two times ten to the seven, times zero point zero one two, that's two point four times ten to the five. Divide by eight point three one times two ninety-three, which is about two thousand four hundred and thirty-five.
+LUCAS: Twenty plus two seventy-three, two hundred and ninety-three kelvin. So n equals p V over R T. Two times ten to the seven, times zero point zero one two, that's two point four times ten to the five. Divide by eight point three one times two ninety-three, which is about two thousand four hundred and thirty-five.
 
-MAYA: So n is?
+SOFIA: So n is?
 
-JONAH: About ninety-nine moles. Call it a hundred.
+LUCAS: About ninety-nine moles. Call it a hundred.
 
-MAYA: Great. And there's a second form of the same equation, written per molecule rather than per mole: p V equals N k B T, with capital N the number of molecules and k B the Boltzmann constant. It's the same physics, because R equals N A times k B.
+SOFIA: Great. And there's a second form of the same equation, written per molecule rather than per mole: p V equals N k B T, with capital N the number of molecules and k B the Boltzmann constant. It's the same physics, because R equals N A times k B.
 
-JONAH: Okay, so back to my warm bike pump. Why did it heat up?
+LUCAS: Okay, so back to my warm bike pump. Why did it heat up?
 
-MAYA: When you push the piston in, you're doing work on the gas. The piston is moving towards the molecules, so they bounce off it faster, like a tennis ball hit by a moving racket. Faster molecules means higher average kinetic energy, and that means higher temperature.
+SOFIA: When you push the piston in, you're doing work on the gas. The piston is moving towards the molecules, so they bounce off it faster, like a tennis ball hit by a moving racket. Faster molecules means higher average kinetic energy, and that means higher temperature.
 
-JONAH: That's really satisfying.
+LUCAS: That's really satisfying.
 
-MAYA: Now, the misconception I want to flag: students often think pressure is caused by molecules colliding with each other. Collisions between molecules do happen, but pressure on a wall comes from molecules colliding with that wall. Keep the wall in the story.
+SOFIA: Now, the misconception I want to flag: students often think pressure is caused by molecules colliding with each other. Collisions between molecules do happen, but pressure on a wall comes from molecules colliding with that wall. Keep the wall in the story.
 
-JONAH: Exam tip?
+LUCAS: Exam tip?
 
-MAYA: Write your unit conversions out explicitly. Litres to cubic metres, divide by a thousand. Celsius to kelvin, add two seventy-three. Grams per mole to kilograms per mole, divide by a thousand. Most lost marks in gas questions come from those three conversions, not from the physics.
+SOFIA: Write your unit conversions out explicitly. Litres to cubic metres, divide by a thousand. Celsius to kelvin, add two seventy-three. Grams per mole to kilograms per mole, divide by a thousand. Most lost marks in gas questions come from those three conversions, not from the physics.
 
-JONAH: Recap. Pressure is force per area, caused by molecules changing momentum as they hit the walls. The mole counts particles in batches of six point zero two times ten to the twenty-three. An ideal gas has point molecules, elastic collisions and no intermolecular forces. And p V equals n R T, or N k B T, with T always in kelvin.
+LUCAS: Recap. Pressure is force per area, caused by molecules changing momentum as they hit the walls. The mole counts particles in batches of six point zero two times ten to the twenty-three. An ideal gas has point molecules, elastic collisions and no intermolecular forces. And p V equals n R T, or N k B T, with T always in kelvin.
 
-MAYA: Brilliant. Next episode, we meet Boyle, Charles and Gay-Lussac. See you there.
+SOFIA: Brilliant. Next episode, we meet Boyle, Charles and Gay-Lussac. See you there.

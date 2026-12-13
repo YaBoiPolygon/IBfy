@@ -1,65 +1,65 @@
-JONAH: Welcome back to IBfy. I'm Jonah.
+LUCAS: Welcome back to IBfy. I'm Lucas.
 
-MAYA: And I'm Maya. Last time we met i, the number whose square is negative one. Today we learn to do arithmetic with complex numbers.
+SOFIA: And I'm Sofia. Last time we met i, the number whose square is negative one. Today we learn to do arithmetic with complex numbers.
 
-JONAH: And the good news is, most of it is stuff you already know. If you can expand brackets and collect like terms, you can do complex arithmetic.
+LUCAS: And the good news is, most of it is stuff you already know. If you can expand brackets and collect like terms, you can do complex arithmetic.
 
-MAYA: Let's start with adding. Two plus three i, plus five minus i. Treat i like a variable. Add the real parts, two plus five is seven. Add the imaginary parts, three minus one is two. So seven plus two i.
+SOFIA: Let's start with adding. Two plus three i, plus five minus i. Treat i like a variable. Add the real parts, two plus five is seven. Add the imaginary parts, three minus one is two. So seven plus two i.
 
-JONAH: Subtraction works the same way. Just be careful with the minus sign in front of a bracket. Two plus three i, minus five minus i, is two minus five, plus three i plus i, which is negative three plus four i.
+LUCAS: Subtraction works the same way. Just be careful with the minus sign in front of a bracket. Two plus three i, minus five minus i, is two minus five, plus three i plus i, which is negative three plus four i.
 
-MAYA: Multiplication. Two plus three i, times four minus i. Expand the brackets, every term times every term.
+SOFIA: Multiplication. Two plus three i, times four minus i. Expand the brackets, every term times every term.
 
-JONAH: Two times four is eight. Two times negative i is negative two i. Three i times four is twelve i. And three i times negative i is negative three i squared.
+LUCAS: Two times four is eight. Two times negative i is negative two i. Three i times four is twelve i. And three i times negative i is negative three i squared.
 
-MAYA: And now the golden rule from last time. i squared is negative one. So negative three i squared becomes plus three.
+SOFIA: And now the golden rule from last time. i squared is negative one. So negative three i squared becomes plus three.
 
-JONAH: Collect it all. Real parts: eight plus three, eleven. Imaginary parts: negative two i plus twelve i, ten i. So the answer is eleven plus ten i.
+LUCAS: Collect it all. Real parts: eight plus three, eleven. Imaginary parts: negative two i plus twelve i, ten i. So the answer is eleven plus ten i.
 
-MAYA: Multiplication is basically expanding brackets with one extra step at the end: replace i squared with negative one.
+SOFIA: Multiplication is basically expanding brackets with one extra step at the end: replace i squared with negative one.
 
-JONAH: Now, before division, we need a new character. The complex conjugate.
+LUCAS: Now, before division, we need a new character. The complex conjugate.
 
-MAYA: The conjugate of a plus b i is a minus b i. You just flip the sign of the imaginary part. It's written as z with a star, or sometimes z with a bar over it. In the IB, you'll usually see z star.
+SOFIA: The conjugate of a plus b i is a minus b i. You just flip the sign of the imaginary part. It's written as z with a star, or sometimes z with a bar over it. In the IB, you'll usually see z star.
 
-JONAH: So the conjugate of three plus four i is three minus four i. The conjugate of negative two minus i is negative two plus i. The conjugate of five is just five, since there's no imaginary part to flip.
+LUCAS: So the conjugate of three plus four i is three minus four i. The conjugate of negative two minus i is negative two plus i. The conjugate of five is just five, since there's no imaginary part to flip.
 
-MAYA: And here's the magical property. Multiply a complex number by its conjugate. Three plus four i, times three minus four i.
+SOFIA: And here's the magical property. Multiply a complex number by its conjugate. Three plus four i, times three minus four i.
 
-JONAH: It's a difference of two squares. Nine minus sixteen i squared. And i squared is negative one, so that's nine plus sixteen, which is twenty five.
+LUCAS: It's a difference of two squares. Nine minus sixteen i squared. And i squared is negative one, so that's nine plus sixteen, which is twenty five.
 
-MAYA: A real number! The i has completely disappeared. In general, a plus b i times a minus b i equals a squared plus b squared. Always real, always positive unless z is zero.
+SOFIA: A real number! The i has completely disappeared. In general, a plus b i times a minus b i equals a squared plus b squared. Always real, always positive unless z is zero.
 
-JONAH: And that's the key that unlocks division.
+LUCAS: And that's the key that unlocks division.
 
-MAYA: Let's see why we need it. Say you want five plus i divided by two minus three i. The problem is the i on the bottom. A fraction with an imaginary denominator isn't in the form a plus b i.
+SOFIA: Let's see why we need it. Say you want five plus i divided by two minus three i. The problem is the i on the bottom. A fraction with an imaginary denominator isn't in the form a plus b i.
 
-JONAH: The bottom is two minus three i, so its conjugate is two plus three i. Multiply top and bottom by that. Multiplying by two plus three i over two plus three i is just multiplying by one, so we're not changing the value.
+LUCAS: The bottom is two minus three i, so its conjugate is two plus three i. Multiply top and bottom by that. Multiplying by two plus three i over two plus three i is just multiplying by one, so we're not changing the value.
 
-MAYA: Bottom first, because it's easy. Two minus three i times two plus three i is two squared plus three squared, which is thirteen.
+SOFIA: Bottom first, because it's easy. Two minus three i times two plus three i is two squared plus three squared, which is thirteen.
 
-JONAH: Top: five plus i times two plus three i. Five times two is ten. Five times three i is fifteen i. i times two is two i. And i times three i is three i squared, which is negative three.
+LUCAS: Top: five plus i times two plus three i. Five times two is ten. Five times three i is fifteen i. i times two is two i. And i times three i is three i squared, which is negative three.
 
-MAYA: Collect: ten minus three is seven, and fifteen i plus two i is seventeen i. So the top is seven plus seventeen i.
+SOFIA: Collect: ten minus three is seven, and fifteen i plus two i is seventeen i. So the top is seven plus seventeen i.
 
-JONAH: So the answer is seven plus seventeen i, over thirteen. Which in proper form is seven thirteenths plus seventeen thirteenths i.
+LUCAS: So the answer is seven plus seventeen i, over thirteen. Which in proper form is seven thirteenths plus seventeen thirteenths i.
 
-MAYA: Now some common mistakes.
+SOFIA: Now some common mistakes.
 
-JONAH: Number one, the big one. Students try to divide real part by real part and imaginary part by imaginary part. Like five over two plus i over negative three i. That's totally wrong, just like you can't split a over b plus c into a over b plus a over c.
+LUCAS: Number one, the big one. Students try to divide real part by real part and imaginary part by imaginary part. Like five over two plus i over negative three i. That's totally wrong, just like you can't split a over b plus c into a over b plus a over c.
 
-MAYA: Number two, multiplying only the bottom by the conjugate and forgetting the top. You must multiply both, or you've changed the number.
+SOFIA: Number two, multiplying only the bottom by the conjugate and forgetting the top. You must multiply both, or you've changed the number.
 
-JONAH: Number three, using the wrong conjugate. Multiply by the conjugate of the denominator, not the numerator.
+LUCAS: Number three, using the wrong conjugate. Multiply by the conjugate of the denominator, not the numerator.
 
-MAYA: Number four, sign slips when the conjugate creates a double negative. Write every product out explicitly.
+SOFIA: Number four, sign slips when the conjugate creates a double negative. Write every product out explicitly.
 
-JONAH: Exam tip. On paper two, your GDC can do complex arithmetic directly. Most calculators have a complex mode where you can type i. Use it to check paper two answers. But on paper one, you need the conjugate method by hand, so practise it until it's automatic.
+LUCAS: Exam tip. On paper two, your GDC can do complex arithmetic directly. Most calculators have a complex mode where you can type i. Use it to check paper two answers. But on paper one, you need the conjugate method by hand, so practise it until it's automatic.
 
-MAYA: And always give your final answer in the form the question asks for. If it says a plus b i, split the fraction into a real part and an imaginary part.
+SOFIA: And always give your final answer in the form the question asks for. If it says a plus b i, split the fraction into a real part and an imaginary part.
 
-JONAH: Recap. Add and subtract by collecting real and imaginary parts. Multiply by expanding brackets and replacing i squared with negative one. The conjugate flips the sign of the imaginary part, and z times z star equals a squared plus b squared, which is real. To divide, multiply top and bottom by the conjugate of the denominator.
+LUCAS: Recap. Add and subtract by collecting real and imaginary parts. Multiply by expanding brackets and replacing i squared with negative one. The conjugate flips the sign of the imaginary part, and z times z star equals a squared plus b squared, which is real. To divide, multiply top and bottom by the conjugate of the denominator.
 
-MAYA: Next time, we give complex numbers a map. The Argand diagram.
+SOFIA: Next time, we give complex numbers a map. The Argand diagram.
 
-JONAH: See you there.
+LUCAS: See you there.

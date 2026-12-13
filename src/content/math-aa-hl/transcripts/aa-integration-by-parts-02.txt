@@ -1,67 +1,67 @@
-MAYA: Welcome back to IBfy. I'm Maya.
+SOFIA: Welcome back to IBfy. I'm Sofia.
 
-JONAH: I'm Jonah. Last time we saw that integration by parts is a trade, and that choosing u badly makes things worse. Today: how to choose u well, every time.
+LUCAS: I'm Lucas. Last time we saw that integration by parts is a trade, and that choosing u badly makes things worse. Today: how to choose u well, every time.
 
-MAYA: The secret is a mnemonic: LIATE. L, I, A, T, E.
+SOFIA: The secret is a mnemonic: LIATE. L, I, A, T, E.
 
-JONAH: It stands for Logarithms, Inverse trig, Algebraic, Trigonometric, Exponential. And it's a priority list. Whichever type of function comes first in the list, that's your u.
+LUCAS: It stands for Logarithms, Inverse trig, Algebraic, Trigonometric, Exponential. And it's a priority list. Whichever type of function comes first in the list, that's your u.
 
-MAYA: Logarithms means things like ln x. Inverse trig means arctan x, arcsin x. Algebraic means powers of x, polynomials, like x, x squared, three x plus one. Trigonometric means sine and cos. And exponential means e to the x, e to the two x.
+SOFIA: Logarithms means things like ln x. Inverse trig means arctan x, arcsin x. Algebraic means powers of x, polynomials, like x, x squared, three x plus one. Trigonometric means sine and cos. And exponential means e to the x, e to the two x.
 
-JONAH: So, x times e to the x. x is algebraic, e to the x is exponential. A comes before E, so u equals x. Which matches what we did last time.
+LUCAS: So, x times e to the x. x is algebraic, e to the x is exponential. A comes before E, so u equals x. Which matches what we did last time.
 
-MAYA: x squared times ln x. x squared is algebraic, ln x is a logarithm. L comes before A. So u equals ln x, even though it's written second.
+SOFIA: x squared times ln x. x squared is algebraic, ln x is a logarithm. L comes before A. So u equals ln x, even though it's written second.
 
-JONAH: And e to the x times sine x. Trig comes before exponential, so u equals sine x. Though, as we'll see later, for that one either choice works.
+LUCAS: And e to the x times sine x. Trig comes before exponential, so u equals sine x. Though, as we'll see later, for that one either choice works.
 
-MAYA: Now why does LIATE work? Two reasons. First, the things at the start of the list, logs and inverse trig, are hard to integrate but easy to differentiate. Integrating ln x on its own takes its own integration by parts! But differentiating it just gives one over x. So you want them as u, the part you differentiate.
+SOFIA: Now why does LIATE work? Two reasons. First, the things at the start of the list, logs and inverse trig, are hard to integrate but easy to differentiate. Integrating ln x on its own takes its own integration by parts! But differentiating it just gives one over x. So you want them as u, the part you differentiate.
 
-JONAH: Second, the things at the end of the list, trig and exponentials, are easy to integrate and don't get any worse when you do. e to the x integrates to e to the x. Sine integrates to minus cos. So they make great d v by d x's.
+LUCAS: Second, the things at the end of the list, trig and exponentials, are easy to integrate and don't get any worse when you do. e to the x integrates to e to the x. Sine integrates to minus cos. So they make great d v by d x's.
 
-MAYA: And algebraic in the middle: powers of x get simpler when you differentiate, they drop a degree each time, which is why they're usually u unless there's a log or inverse trig around.
+SOFIA: And algebraic in the middle: powers of x get simpler when you differentiate, they drop a degree each time, which is why they're usually u unless there's a log or inverse trig around.
 
-JONAH: Full worked example. The integral of x squared ln x d x.
+LUCAS: Full worked example. The integral of x squared ln x d x.
 
-MAYA: LIATE: L beats A, so u equals ln x. And d v by d x equals x squared.
+SOFIA: LIATE: L beats A, so u equals ln x. And d v by d x equals x squared.
 
-JONAH: The table. u equals ln x, d u by d x equals one over x. d v by d x equals x squared, so v equals x cubed over three.
+LUCAS: The table. u equals ln x, d u by d x equals one over x. d v by d x equals x squared, so v equals x cubed over three.
 
-MAYA: Formula: u v minus the integral of v d u. That's x cubed over three times ln x, minus the integral of x cubed over three times one over x.
+SOFIA: Formula: u v minus the integral of v d u. That's x cubed over three times ln x, minus the integral of x cubed over three times one over x.
 
-JONAH: And here's the beautiful bit. x cubed over three, times one over x, simplifies to x squared over three. The log has disappeared!
+LUCAS: And here's the beautiful bit. x cubed over three, times one over x, simplifies to x squared over three. The log has disappeared!
 
-MAYA: So the new integral is just x squared over three, which integrates to x cubed over nine.
+SOFIA: So the new integral is just x squared over three, which integrates to x cubed over nine.
 
-JONAH: Final answer: x cubed over three ln x, minus x cubed over nine, plus c.
+LUCAS: Final answer: x cubed over three ln x, minus x cubed over nine, plus c.
 
-MAYA: Now imagine choosing the other way. u equals x squared, d v by d x equals ln x. Then you'd need v, the integral of ln x, which we can't even write down without doing another integration by parts. A terrible trade.
+SOFIA: Now imagine choosing the other way. u equals x squared, d v by d x equals ln x. Then you'd need v, the integral of ln x, which we can't even write down without doing another integration by parts. A terrible trade.
 
-JONAH: Let's do a couple of quick decisions out loud. x times sine two x?
+LUCAS: Let's do a couple of quick decisions out loud. x times sine two x?
 
-MAYA: x is algebraic, sine is trig. A beats T. u equals x.
+SOFIA: x is algebraic, sine is trig. A beats T. u equals x.
 
-JONAH: x times arctan x?
+LUCAS: x times arctan x?
 
-MAYA: Arctan is inverse trig, x is algebraic. I beats A. So u equals arctan x. And then d v by d x equals x, v equals x squared over two.
+SOFIA: Arctan is inverse trig, x is algebraic. I beats A. So u equals arctan x. And then d v by d x equals x, v equals x squared over two.
 
-JONAH: Three x plus one, times e to the minus x?
+LUCAS: Three x plus one, times e to the minus x?
 
-MAYA: Algebraic beats exponential. u equals three x plus one. Its derivative is just three, so the new integral is three times e to the minus x times something. Easy.
+SOFIA: Algebraic beats exponential. u equals three x plus one. Its derivative is just three, so the new integral is three times e to the minus x times something. Easy.
 
-JONAH: Now, a word of caution. LIATE is a guideline, not a law. It works for almost every IB question, but occasionally a cleverer choice exists, or a substitution is better than parts.
+LUCAS: Now, a word of caution. LIATE is a guideline, not a law. It works for almost every IB question, but occasionally a cleverer choice exists, or a substitution is better than parts.
 
-MAYA: For example, the integral of x e to the x squared. LIATE would say u equals x. But actually, this is a substitution question. The derivative of x squared is two x, which is sitting right there. So u equals x squared, and it's done in one line.
+SOFIA: For example, the integral of x e to the x squared. LIATE would say u equals x. But actually, this is a substitution question. The derivative of x squared is two x, which is sitting right there. So u equals x squared, and it's done in one line.
 
-JONAH: So before you jump into parts, always ask: is this a function times the derivative of its inside? If yes, substitution is faster.
+LUCAS: So before you jump into parts, always ask: is this a function times the derivative of its inside? If yes, substitution is faster.
 
-MAYA: Common mistakes. Number one: picking u because it's written first. The order in the question means nothing. Use LIATE.
+SOFIA: Common mistakes. Number one: picking u because it's written first. The order in the question means nothing. Use LIATE.
 
-JONAH: Number two: ignoring constants. In the integral of five x e to the x, the five can come outside. Don't let it confuse your choice.
+LUCAS: Number two: ignoring constants. In the integral of five x e to the x, the five can come outside. Don't let it confuse your choice.
 
-MAYA: Number three: getting v wrong for things like e to the two x or cos three x. Remember the integral of e to the two x is a half e to the two x. Divide by the inner coefficient.
+SOFIA: Number three: getting v wrong for things like e to the two x or cos three x. Remember the integral of e to the two x is a half e to the two x. Divide by the inner coefficient.
 
-JONAH: Exam tip. If an exam question says "use integration by parts", the choice of u is part of what's being tested. Write your choice clearly. If you realise halfway through that the new integral is getting harder, it's fine to cross it out and restart with the other choice. That's a normal part of doing maths.
+LUCAS: Exam tip. If an exam question says "use integration by parts", the choice of u is part of what's being tested. Write your choice clearly. If you realise halfway through that the new integral is getting harder, it's fine to cross it out and restart with the other choice. That's a normal part of doing maths.
 
-MAYA: Recap. LIATE: Logs, Inverse trig, Algebraic, Trig, Exponential. The first one in the list is u. Logs and inverse trig are easy to differentiate but hard to integrate, so they make great u's. Exponentials and trig are easy to integrate, so they make great d v's. And always check if substitution would be quicker.
+SOFIA: Recap. LIATE: Logs, Inverse trig, Algebraic, Trig, Exponential. The first one in the list is u. Logs and inverse trig are easy to differentiate but hard to integrate, so they make great u's. Exponentials and trig are easy to integrate, so they make great d v's. And always check if substitution would be quicker.
 
-JONAH: Next episode, the sneaky ones: integrating ln x and arctan x when they're all on their own. See you there.
+LUCAS: Next episode, the sneaky ones: integrating ln x and arctan x when they're all on their own. See you there.

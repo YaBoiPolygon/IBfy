@@ -1,63 +1,63 @@
-MAYA: Hi everyone, Maya here, with a higher level episode.
+SOFIA: Hi everyone, Sofia here, with a higher level episode.
 
-JONAH: And Jonah. So far we've drawn bonds as lines and dots. Today we zoom in and ask: what does a bond look like at the level of orbitals?
+LUCAS: And Lucas. So far we've drawn bonds as lines and dots. Today we zoom in and ask: what does a bond look like at the level of orbitals?
 
-MAYA: Quick reminder of what an orbital is. It's a region around a nucleus where there's a high probability of finding an electron, holding at most two electrons. S orbitals are spheres. P orbitals are dumbbells, two lobes on opposite sides of the nucleus, pointing along an axis.
+SOFIA: Quick reminder of what an orbital is. It's a region around a nucleus where there's a high probability of finding an electron, holding at most two electrons. S orbitals are spheres. P orbitals are dumbbells, two lobes on opposite sides of the nucleus, pointing along an axis.
 
-JONAH: And a covalent bond forms when two half-filled orbitals on neighbouring atoms overlap, so a pair of electrons can be shared in the overlap region.
+LUCAS: And a covalent bond forms when two half-filled orbitals on neighbouring atoms overlap, so a pair of electrons can be shared in the overlap region.
 
-MAYA: Exactly. And there are two fundamentally different ways orbitals can overlap. Let me use a handshake analogy. A sigma bond is a head-on handshake: two hands reaching straight towards each other along the same line. A pi bond is more like two people standing side by side, touching shoulders above and below.
+SOFIA: Exactly. And there are two fundamentally different ways orbitals can overlap. Let me use a handshake analogy. A sigma bond is a head-on handshake: two hands reaching straight towards each other along the same line. A pi bond is more like two people standing side by side, touching shoulders above and below.
 
-JONAH: Let's make that more precise.
+LUCAS: Let's make that more precise.
 
-MAYA: A sigma bond forms by head-on, or axial, overlap of orbitals. The electron density is concentrated directly on the line joining the two nuclei, the internuclear axis. You can get sigma bonds from s with s, like in hydrogen gas, s with p, like in hydrogen chloride, p with p end-on, like in chlorine, or from hybrid orbitals, which we'll meet in track three.
+SOFIA: A sigma bond forms by head-on, or axial, overlap of orbitals. The electron density is concentrated directly on the line joining the two nuclei, the internuclear axis. You can get sigma bonds from s with s, like in hydrogen gas, s with p, like in hydrogen chloride, p with p end-on, like in chlorine, or from hybrid orbitals, which we'll meet in track three.
 
-JONAH: And a pi bond?
+LUCAS: And a pi bond?
 
-MAYA: A pi bond forms by sideways, or lateral, overlap of two parallel p orbitals. The electron density is in two regions, one above and one below the internuclear axis, with nothing on the axis itself.
+SOFIA: A pi bond forms by sideways, or lateral, overlap of two parallel p orbitals. The electron density is in two regions, one above and one below the internuclear axis, with nothing on the axis itself.
 
-JONAH: So one pi bond has two lobes, but it's still just one bond with one pair of electrons.
+LUCAS: So one pi bond has two lobes, but it's still just one bond with one pair of electrons.
 
-MAYA: Very important point. Students often count the two lobes as two bonds. One pi bond, two lobes, two electrons.
+SOFIA: Very important point. Students often count the two lobes as two bonds. One pi bond, two lobes, two electrons.
 
-JONAH: Now how do these connect to single, double and triple bonds?
+LUCAS: Now how do these connect to single, double and triple bonds?
 
-MAYA: Here's the rule. The first bond between two atoms is always a sigma bond. Any extra bonds are pi bonds. So a single bond is one sigma. A double bond is one sigma plus one pi. A triple bond is one sigma plus two pi.
+SOFIA: Here's the rule. The first bond between two atoms is always a sigma bond. Any extra bonds are pi bonds. So a single bond is one sigma. A double bond is one sigma plus one pi. A triple bond is one sigma plus two pi.
 
-JONAH: Why can't a double bond be two sigma bonds?
+LUCAS: Why can't a double bond be two sigma bonds?
 
-MAYA: Because there's only one line between two nuclei. Once a head-on overlap is sitting along that line, the only way to add more overlap is from the side. And for a triple bond, there are two p orbitals left on each atom, at right angles to each other, so you get two pi bonds in perpendicular planes, one above-and-below, one front-and-back. The electron density ends up like a cylinder around the axis.
+SOFIA: Because there's only one line between two nuclei. Once a head-on overlap is sitting along that line, the only way to add more overlap is from the side. And for a triple bond, there are two p orbitals left on each atom, at right angles to each other, so you get two pi bonds in perpendicular planes, one above-and-below, one front-and-back. The electron density ends up like a cylinder around the axis.
 
-JONAH: Let's do a full worked example. Ethene, C two H four.
+LUCAS: Let's do a full worked example. Ethene, C two H four.
 
-MAYA: Each carbon is bonded to two hydrogens and the other carbon. The C H bonds are single, so sigma. That's four sigma bonds. The C C double bond is one sigma and one pi. Total: five sigma and one pi.
+SOFIA: Each carbon is bonded to two hydrogens and the other carbon. The C H bonds are single, so sigma. That's four sigma bonds. The C C double bond is one sigma and one pi. Total: five sigma and one pi.
 
-JONAH: And where is the pi bond?
+LUCAS: And where is the pi bond?
 
-MAYA: Ethene is flat. All six atoms lie in one plane. Each carbon has one p orbital left over, sticking straight up and down, perpendicular to that plane. Those two p orbitals overlap sideways, forming the pi bond, with one lobe above the molecular plane and one below.
+SOFIA: Ethene is flat. All six atoms lie in one plane. Each carbon has one p orbital left over, sticking straight up and down, perpendicular to that plane. Those two p orbitals overlap sideways, forming the pi bond, with one lobe above the molecular plane and one below.
 
-JONAH: And this has consequences, right?
+LUCAS: And this has consequences, right?
 
-MAYA: Big ones. Since the pi bond needs those two p orbitals to stay parallel, you can't twist one end of the molecule relative to the other without breaking the pi bond. That's restricted rotation, and it's why cis and trans isomers exist. We'll unpack that in track four.
+SOFIA: Big ones. Since the pi bond needs those two p orbitals to stay parallel, you can't twist one end of the molecule relative to the other without breaking the pi bond. That's restricted rotation, and it's why cis and trans isomers exist. We'll unpack that in track four.
 
-JONAH: What about strength? Is a pi bond as strong as a sigma bond?
+LUCAS: What about strength? Is a pi bond as strong as a sigma bond?
 
-MAYA: No. Sideways overlap is less effective than head-on overlap, so the electrons are less concentrated between the nuclei, and the bond is weaker. You can see this in the data booklet. The C C single bond is about three hundred and forty-six kilojoules per mole. The double bond is about six hundred and fourteen. So adding the pi bond only adds about two hundred and sixty-eight. Less than a sigma bond.
+SOFIA: No. Sideways overlap is less effective than head-on overlap, so the electrons are less concentrated between the nuclei, and the bond is weaker. You can see this in the data booklet. The C C single bond is about three hundred and forty-six kilojoules per mole. The double bond is about six hundred and fourteen. So adding the pi bond only adds about two hundred and sixty-eight. Less than a sigma bond.
 
-JONAH: Which explains why alkenes react by addition. The weaker pi bond breaks and the sigma bond stays.
+LUCAS: Which explains why alkenes react by addition. The weaker pi bond breaks and the sigma bond stays.
 
-MAYA: Exactly, nice link to organic chemistry.
+SOFIA: Exactly, nice link to organic chemistry.
 
-JONAH: Misconception corner.
+LUCAS: Misconception corner.
 
-MAYA: One: "A double bond is twice as strong as a single bond." It isn't, because the pi part is weaker. Two: "Pi bonds can exist on their own." No. Between two atoms, a pi bond only forms if there's already a sigma bond. Three: describing a pi bond as "two bonds, above and below". It's one bond with two regions of electron density.
+SOFIA: One: "A double bond is twice as strong as a single bond." It isn't, because the pi part is weaker. Two: "Pi bonds can exist on their own." No. Between two atoms, a pi bond only forms if there's already a sigma bond. Three: describing a pi bond as "two bonds, above and below". It's one bond with two regions of electron density.
 
-JONAH: Exam tip.
+LUCAS: Exam tip.
 
-MAYA: When asked to "describe the formation" of a sigma or pi bond, examiners want two things for each: the type of overlap, head-on or sideways, and where the electron density lies, along the internuclear axis or above and below it. A labelled sketch helps. Draw two dumbbell p orbitals side by side with the overlap shaded above and below.
+SOFIA: When asked to "describe the formation" of a sigma or pi bond, examiners want two things for each: the type of overlap, head-on or sideways, and where the electron density lies, along the internuclear axis or above and below it. A labelled sketch helps. Draw two dumbbell p orbitals side by side with the overlap shaded above and below.
 
-JONAH: Recap.
+LUCAS: Recap.
 
-MAYA: Sigma bonds form by head-on overlap, electron density on the internuclear axis. Pi bonds form by sideways overlap of parallel p orbitals, electron density above and below the axis. Single bond: one sigma. Double: one sigma, one pi. Triple: one sigma, two pi. Pi bonds are weaker than sigma bonds and prevent rotation around double bonds.
+SOFIA: Sigma bonds form by head-on overlap, electron density on the internuclear axis. Pi bonds form by sideways overlap of parallel p orbitals, electron density above and below the axis. Single bond: one sigma. Double: one sigma, one pi. Triple: one sigma, two pi. Pi bonds are weaker than sigma bonds and prevent rotation around double bonds.
 
-JONAH: Next track: counting sigma and pi bonds quickly in any molecule. See you there.
+LUCAS: Next track: counting sigma and pi bonds quickly in any molecule. See you there.

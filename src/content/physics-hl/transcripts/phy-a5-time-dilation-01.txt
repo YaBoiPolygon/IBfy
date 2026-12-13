@@ -1,61 +1,61 @@
-MAYA: Jonah, imagine two identical, perfect clocks. You keep one on Earth. I take the other one on a spaceship and fly past you at a huge speed. When you look at my clock as I zoom by, what do you see?
+SOFIA: Lucas, imagine two identical, perfect clocks. You keep one on Earth. I take the other one on a spaceship and fly past you at a huge speed. When you look at my clock as I zoom by, what do you see?
 
-JONAH: I'm going to guess this isn't the obvious answer, which would be that it ticks exactly like mine.
+LUCAS: I'm going to guess this isn't the obvious answer, which would be that it ticks exactly like mine.
 
-MAYA: Correct. You'd measure my clock ticking slowly. Not because it's broken, not because of some optical illusion, but because time itself passes differently in different frames of reference. This is time dilation, one of the most tested ideas in relativity.
+SOFIA: Correct. You'd measure my clock ticking slowly. Not because it's broken, not because of some optical illusion, but because time itself passes differently in different frames of reference. This is time dilation, one of the most tested ideas in relativity.
 
-JONAH: Okay, but why? Clocks are clocks.
+LUCAS: Okay, but why? Clocks are clocks.
 
-MAYA: It comes straight out of Einstein's second postulate: everyone measures the same speed of light, c, no matter how they're moving. Picture the simplest possible clock. Two mirrors, one above the other, and a pulse of light bouncing between them. Every time the light makes a round trip, that's one tick. On my spaceship, I see the light go straight up and straight down.
+SOFIA: It comes straight out of Einstein's second postulate: everyone measures the same speed of light, c, no matter how they're moving. Picture the simplest possible clock. Two mirrors, one above the other, and a pulse of light bouncing between them. Every time the light makes a round trip, that's one tick. On my spaceship, I see the light go straight up and straight down.
 
-JONAH: Sure.
+LUCAS: Sure.
 
-MAYA: Now you, on Earth, watch my spaceship fly past. While the light travels up, the whole clock moves sideways. So from your point of view, the light has to travel along a slanted, diagonal path to reach the top mirror. Then another diagonal back down. It's like a zigzag.
+SOFIA: Now you, on Earth, watch my spaceship fly past. While the light travels up, the whole clock moves sideways. So from your point of view, the light has to travel along a slanted, diagonal path to reach the top mirror. Then another diagonal back down. It's like a zigzag.
 
-JONAH: So the light travels further in my frame.
+LUCAS: So the light travels further in my frame.
 
-MAYA: Exactly. And here's the key. If light were like a tennis ball, it could just go faster in your frame to cover the extra distance. But the second postulate says no. Light goes at c for you too. A longer path at the same speed means it takes longer. So you measure each tick of my clock as taking longer than I do.
+SOFIA: Exactly. And here's the key. If light were like a tennis ball, it could just go faster in your frame to cover the extra distance. But the second postulate says no. Light goes at c for you too. A longer path at the same speed means it takes longer. So you measure each tick of my clock as taking longer than I do.
 
-JONAH: Wow. So any process would slow down?
+LUCAS: Wow. So any process would slow down?
 
-MAYA: Any process: my heartbeat, my watch, my ageing. If they didn't all slow together, I could compare them and detect my own motion, which would break the first postulate. So everything in my frame runs slow by the same factor, as measured by you.
+SOFIA: Any process: my heartbeat, my watch, my ageing. If they didn't all slow together, I could compare them and detect my own motion, which would break the first postulate. So everything in my frame runs slow by the same factor, as measured by you.
 
-JONAH: And what's that factor?
+LUCAS: And what's that factor?
 
-MAYA: Our friend gamma, the Lorentz factor, one over the square root of one minus v squared over c squared. The time dilation formula says delta t equals gamma times delta t naught.
+SOFIA: Our friend gamma, the Lorentz factor, one over the square root of one minus v squared over c squared. The time dilation formula says delta t equals gamma times delta t naught.
 
-JONAH: And delta t naught is?
+LUCAS: And delta t naught is?
 
-MAYA: The proper time. It's the time between two events measured by an observer who sees both events happen in the same place. In our example, two ticks of my clock happen at the same place on my ship, so I measure the proper time. You see the ticks happen at different places, because the ship has moved. You measure the dilated time, delta t, which is longer.
+SOFIA: The proper time. It's the time between two events measured by an observer who sees both events happen in the same place. In our example, two ticks of my clock happen at the same place on my ship, so I measure the proper time. You see the ticks happen at different places, because the ship has moved. You measure the dilated time, delta t, which is longer.
 
-JONAH: Let's put numbers to this.
+LUCAS: Let's put numbers to this.
 
-MAYA: Okay. My spaceship moves at zero point six c relative to you. On board, I measure eight seconds between two flashes of a lamp fixed to my cabin wall. How long between the flashes do you measure?
+SOFIA: Okay. My spaceship moves at zero point six c relative to you. On board, I measure eight seconds between two flashes of a lamp fixed to my cabin wall. How long between the flashes do you measure?
 
-JONAH: First gamma. Zero point six squared is zero point three six. One minus that is zero point six four. Square root is zero point eight. One over zero point eight gives gamma equals one point two five.
+LUCAS: First gamma. Zero point six squared is zero point three six. One minus that is zero point six four. Square root is zero point eight. One over zero point eight gives gamma equals one point two five.
 
-MAYA: Good. Now which time is proper?
+SOFIA: Good. Now which time is proper?
 
-JONAH: The flashes happen at the same place in your cabin, so your eight seconds is the proper time. Then delta t equals gamma times delta t naught, one point two five times eight. Ten seconds.
+LUCAS: The flashes happen at the same place in your cabin, so your eight seconds is the proper time. Then delta t equals gamma times delta t naught, one point two five times eight. Ten seconds.
 
-MAYA: Perfect. Ten seconds for you, eight for me. And notice the sanity check: the proper time is always the shortest. If you ever get a dilated time smaller than the proper time, you've divided instead of multiplied.
+SOFIA: Perfect. Ten seconds for you, eight for me. And notice the sanity check: the proper time is always the shortest. If you ever get a dilated time smaller than the proper time, you've divided instead of multiplied.
 
-JONAH: Why haven't I noticed this in real life?
+LUCAS: Why haven't I noticed this in real life?
 
-MAYA: Because gamma is incredibly close to one at everyday speeds. But it has been measured, with atomic clocks flown on aircraft, particles in accelerators and muons from the upper atmosphere. It's one of the best-tested predictions in physics.
+SOFIA: Because gamma is incredibly close to one at everyday speeds. But it has been measured, with atomic clocks flown on aircraft, particles in accelerators and muons from the upper atmosphere. It's one of the best-tested predictions in physics.
 
-JONAH: Let me raise the obvious objection. From your point of view, I'm the one moving. So shouldn't you see my clock running slow?
+LUCAS: Let me raise the obvious objection. From your point of view, I'm the one moving. So shouldn't you see my clock running slow?
 
-MAYA: Yes! It's symmetric: each observer measures the other's clock running slow. We'll untangle that in a later episode. The short version is that the observers also disagree about which distant events are simultaneous.
+SOFIA: Yes! It's symmetric: each observer measures the other's clock running slow. We'll untangle that in a later episode. The short version is that the observers also disagree about which distant events are simultaneous.
 
-JONAH: Any misconception to flag now?
+LUCAS: Any misconception to flag now?
 
-MAYA: The big one: thinking time dilation is just about the delay in light signals reaching you. It isn't. Even after you correct for how long the light took to travel, the moving clock still runs slow. It's a real difference in elapsed time.
+SOFIA: The big one: thinking time dilation is just about the delay in light signals reaching you. It isn't. Even after you correct for how long the light took to travel, the moving clock still runs slow. It's a real difference in elapsed time.
 
-JONAH: And an exam tip to finish?
+LUCAS: And an exam tip to finish?
 
-MAYA: Before you touch any formula, write down the two events, and ask: in which frame do they happen at the same place? That observer has the proper time. Everything else follows.
+SOFIA: Before you touch any formula, write down the two events, and ask: in which frame do they happen at the same place? That observer has the proper time. Everything else follows.
 
-JONAH: Recap. The speed of light is the same for everyone, so a light clock in motion must tick slowly. Every process in a moving frame slows by the same factor. Delta t equals gamma delta t naught, where delta t naught is the proper time, measured where both events occur at the same place. Proper time is always the shortest. And the effect is symmetric between inertial observers.
+LUCAS: Recap. The speed of light is the same for everyone, so a light clock in motion must tick slowly. Every process in a moving frame slows by the same factor. Delta t equals gamma delta t naught, where delta t naught is the proper time, measured where both events occur at the same place. Proper time is always the shortest. And the effect is symmetric between inertial observers.
 
-MAYA: Lovely. Next episode: deriving the formula with the light clock and Pythagoras.
+SOFIA: Lovely. Next episode: deriving the formula with the light clock and Pythagoras.

@@ -1,69 +1,69 @@
-MAYA: Welcome back to IBfy. I'm Maya.
+SOFIA: Welcome back to IBfy. I'm Sofia.
 
-JONAH: I'm Jonah. Today: what happens when one round of integration by parts isn't enough.
+LUCAS: I'm Lucas. Today: what happens when one round of integration by parts isn't enough.
 
-MAYA: Take the integral of x squared e to the x. LIATE says u equals x squared. After one round, the x squared becomes two x. Better, but there's still an x in the new integral. So you do parts again.
+SOFIA: Take the integral of x squared e to the x. LIATE says u equals x squared. After one round, the x squared becomes two x. Better, but there's still an x in the new integral. So you do parts again.
 
-JONAH: I think of it like peeling an onion. Every round of parts peels one power of x off. x squared needs two rounds. x cubed needs three.
+LUCAS: I think of it like peeling an onion. Every round of parts peels one power of x off. x squared needs two rounds. x cubed needs three.
 
-MAYA: Let's do the full worked example. The integral of x squared e to the x d x.
+SOFIA: Let's do the full worked example. The integral of x squared e to the x d x.
 
-JONAH: Round one. u equals x squared, d u by d x equals two x. d v by d x equals e to the x, v equals e to the x.
+LUCAS: Round one. u equals x squared, d u by d x equals two x. d v by d x equals e to the x, v equals e to the x.
 
-MAYA: Formula: x squared e to the x, minus the integral of two x e to the x.
+SOFIA: Formula: x squared e to the x, minus the integral of two x e to the x.
 
-JONAH: Now pause. Write it down exactly like that, with the minus sign and the new integral, before doing anything else. Then deal with the new integral separately.
+LUCAS: Now pause. Write it down exactly like that, with the minus sign and the new integral, before doing anything else. Then deal with the new integral separately.
 
-MAYA: Round two, on the integral of two x e to the x. u equals two x, d u by d x equals two. d v by d x equals e to the x, v equals e to the x.
+SOFIA: Round two, on the integral of two x e to the x. u equals two x, d u by d x equals two. d v by d x equals e to the x, v equals e to the x.
 
-JONAH: Formula: two x e to the x, minus the integral of two e to the x. Which is two x e to the x minus two e to the x.
+LUCAS: Formula: two x e to the x, minus the integral of two e to the x. Which is two x e to the x minus two e to the x.
 
-MAYA: Now put it back into round one. x squared e to the x, minus, open bracket, two x e to the x minus two e to the x, close bracket.
+SOFIA: Now put it back into round one. x squared e to the x, minus, open bracket, two x e to the x minus two e to the x, close bracket.
 
-JONAH: And here's where most mistakes happen. The minus sign in front of the bracket flips both signs inside. So it's x squared e to the x, minus two x e to the x, plus two e to the x.
+LUCAS: And here's where most mistakes happen. The minus sign in front of the bracket flips both signs inside. So it's x squared e to the x, minus two x e to the x, plus two e to the x.
 
-MAYA: Factorise: e to the x times x squared minus two x plus two, plus c.
+SOFIA: Factorise: e to the x times x squared minus two x plus two, plus c.
 
-JONAH: And a lovely pattern appears. The polynomial inside is x squared, then its derivative two x with a minus, then its second derivative two with a plus. Alternating signs, successive derivatives.
+LUCAS: And a lovely pattern appears. The polynomial inside is x squared, then its derivative two x with a minus, then its second derivative two with a plus. Alternating signs, successive derivatives.
 
-MAYA: That pattern is the basis of the tabular method, which is a great shortcut. Let me describe it. Make two columns. In the left column, write u and keep differentiating until you get zero: x squared, two x, two, zero. In the right column, write d v by d x and keep integrating: e to the x, e to the x, e to the x, e to the x.
+SOFIA: That pattern is the basis of the tabular method, which is a great shortcut. Let me describe it. Make two columns. In the left column, write u and keep differentiating until you get zero: x squared, two x, two, zero. In the right column, write d v by d x and keep integrating: e to the x, e to the x, e to the x, e to the x.
 
-JONAH: Then multiply diagonally: the first entry on the left with the second on the right, the second on the left with the third on the right, and so on. And attach alternating signs: plus, minus, plus.
+LUCAS: Then multiply diagonally: the first entry on the left with the second on the right, the second on the left with the third on the right, and so on. And attach alternating signs: plus, minus, plus.
 
-MAYA: So: plus x squared e to the x, minus two x e to the x, plus two e to the x. Exactly what we got.
+SOFIA: So: plus x squared e to the x, minus two x e to the x, plus two e to the x. Exactly what we got.
 
-JONAH: It works brilliantly when one part differentiates to zero eventually, like a polynomial. It's a neat way to check your answer. But in an exam, write the full integration by parts working, because the markscheme rewards the method, not just the answer.
+LUCAS: It works brilliantly when one part differentiates to zero eventually, like a polynomial. It's a neat way to check your answer. But in an exam, write the full integration by parts working, because the markscheme rewards the method, not just the answer.
 
-MAYA: Let's do a definite one. The integral from zero to one of x squared e to the x.
+SOFIA: Let's do a definite one. The integral from zero to one of x squared e to the x.
 
-JONAH: Using our answer: e to the x times x squared minus two x plus two, from zero to one.
+LUCAS: Using our answer: e to the x times x squared minus two x plus two, from zero to one.
 
-MAYA: At one: e times one minus two plus two, which is e. At zero: one times zero minus zero plus two, which is two.
+SOFIA: At one: e times one minus two plus two, which is e. At zero: one times zero minus zero plus two, which is two.
 
-JONAH: e minus two. About zero point seven one eight.
+LUCAS: e minus two. About zero point seven one eight.
 
-MAYA: One more example with trig, so we see the signs work out differently. The integral of x squared cos x.
+SOFIA: One more example with trig, so we see the signs work out differently. The integral of x squared cos x.
 
-JONAH: Round one: u equals x squared, v equals sine x. So x squared sine x minus the integral of two x sine x.
+LUCAS: Round one: u equals x squared, v equals sine x. So x squared sine x minus the integral of two x sine x.
 
-MAYA: Round two, on the integral of two x sine x: u equals two x, v equals minus cos x. So minus two x cos x, minus the integral of minus two cos x. Which is minus two x cos x plus two sine x.
+SOFIA: Round two, on the integral of two x sine x: u equals two x, v equals minus cos x. So minus two x cos x, minus the integral of minus two cos x. Which is minus two x cos x plus two sine x.
 
-JONAH: Put it back, with the minus in front: x squared sine x, minus, bracket, minus two x cos x plus two sine x.
+LUCAS: Put it back, with the minus in front: x squared sine x, minus, bracket, minus two x cos x plus two sine x.
 
-MAYA: So x squared sine x plus two x cos x minus two sine x, plus c.
+SOFIA: So x squared sine x plus two x cos x minus two sine x, plus c.
 
-JONAH: That one has three sign changes to track. Brackets are your best friend.
+LUCAS: That one has three sign changes to track. Brackets are your best friend.
 
-MAYA: Common mistakes. Number one, by miles: the minus sign in front of the second round. Always wrap the second integral's result in brackets before simplifying.
+SOFIA: Common mistakes. Number one, by miles: the minus sign in front of the second round. Always wrap the second integral's result in brackets before simplifying.
 
-JONAH: Number two: switching the roles in the second round. If in round two you let u be e to the x, you'll undo round one and go in circles. Keep u as the polynomial part each time.
+LUCAS: Number two: switching the roles in the second round. If in round two you let u be e to the x, you'll undo round one and go in circles. Keep u as the polynomial part each time.
 
-MAYA: Number three: getting tired and making integration slips. The integral of sine x is minus cos x; the integral of cos x is sine x. Slow down on these.
+SOFIA: Number three: getting tired and making integration slips. The integral of sine x is minus cos x; the integral of cos x is sine x. Slow down on these.
 
-JONAH: Exam tip. With repeated parts, label your rounds. Write "first application" and "second application". It helps the examiner find your method marks, and it helps you keep track of what goes where.
+LUCAS: Exam tip. With repeated parts, label your rounds. Write "first application" and "second application". It helps the examiner find your method marks, and it helps you keep track of what goes where.
 
-MAYA: And a second tip: for x to the n times e to the x, the answer is always e to the x times a polynomial of degree n. So if your final answer doesn't look like that, something's gone wrong.
+SOFIA: And a second tip: for x to the n times e to the x, the answer is always e to the x times a polynomial of degree n. So if your final answer doesn't look like that, something's gone wrong.
 
-JONAH: Recap. Each round of parts peels off one power of x. Keep the polynomial as u every round. Put each new result in brackets and watch the minus signs. The tabular method is a fast check: derivatives down one side, integrals down the other, multiply diagonally, alternate signs.
+LUCAS: Recap. Each round of parts peels off one power of x. Keep the polynomial as u every round. Put each new result in brackets and watch the minus signs. The tabular method is a fast check: derivatives down one side, integrals down the other, multiply diagonally, alternate signs.
 
-MAYA: Next time: the loop. What happens when integration by parts brings you right back to where you started. See you there.
+SOFIA: Next time: the loop. What happens when integration by parts brings you right back to where you started. See you there.

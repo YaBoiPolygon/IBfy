@@ -1,59 +1,59 @@
-MAYA: Welcome back to IBfy. I'm Maya.
+SOFIA: Welcome back to IBfy. I'm Sofia.
 
-JONAH: I'm Jonah. Last time we built the derivative from first principles, with limits and h tending to zero. Today we get the reward for all that effort: a shortcut.
+LUCAS: I'm Lucas. Last time we built the derivative from first principles, with limits and h tending to zero. Today we get the reward for all that effort: a shortcut.
 
-MAYA: The power rule. Honestly, it's the rule you'll use more than any other in the whole course.
+SOFIA: The power rule. Honestly, it's the rule you'll use more than any other in the whole course.
 
-JONAH: So let's remind ourselves what first principles gave us. The derivative of x squared was two x. If you grind through x cubed, you get three x squared. And x to the fourth gives four x cubed.
+LUCAS: So let's remind ourselves what first principles gave us. The derivative of x squared was two x. If you grind through x cubed, you get three x squared. And x to the fourth gives four x cubed.
 
-MAYA: Do you see the pattern? The power comes down to the front, and the new power is one less. So the derivative of x to the n is n times x to the n minus one.
+SOFIA: Do you see the pattern? The power comes down to the front, and the new power is one less. So the derivative of x to the n is n times x to the n minus one.
 
-JONAH: I like to say it as a little chant. Bring it down, knock one off.
+LUCAS: I like to say it as a little chant. Bring it down, knock one off.
 
-MAYA: Bring it down, knock one off. So the derivative of x to the seven is seven x to the six. The derivative of x to the hundred is a hundred x to the ninety nine.
+SOFIA: Bring it down, knock one off. So the derivative of x to the seven is seven x to the six. The derivative of x to the hundred is a hundred x to the ninety nine.
 
-JONAH: And it works for any real power, not just whole numbers. Negative powers, fractional powers, all of them. We'll lean on that heavily next episode when we rewrite roots and fractions.
+LUCAS: And it works for any real power, not just whole numbers. Negative powers, fractional powers, all of them. We'll lean on that heavily next episode when we rewrite roots and fractions.
 
-MAYA: Now, two extra rules make the power rule work on whole polynomials. First, constant multiples just come along for the ride. The derivative of five x cubed is five times three x squared, so fifteen x squared.
+SOFIA: Now, two extra rules make the power rule work on whole polynomials. First, constant multiples just come along for the ride. The derivative of five x cubed is five times three x squared, so fifteen x squared.
 
-JONAH: Second, you can differentiate a sum term by term. The derivative of x squared plus x cubed is two x plus three x squared. Each term is handled independently.
+LUCAS: Second, you can differentiate a sum term by term. The derivative of x squared plus x cubed is two x plus three x squared. Each term is handled independently.
 
-MAYA: And two special cases that people forget. The derivative of x on its own is one. Think of it as x to the power one: bring the one down, knock one off, and you get one times x to the zero, which is one.
+SOFIA: And two special cases that people forget. The derivative of x on its own is one. Think of it as x to the power one: bring the one down, knock one off, and you get one times x to the zero, which is one.
 
-JONAH: And the derivative of a constant is zero. If y equals seven, the graph is a flat horizontal line. Flat means gradient zero.
+LUCAS: And the derivative of a constant is zero. If y equals seven, the graph is a flat horizontal line. Flat means gradient zero.
 
-MAYA: Let's do a full worked example. Take f of x equals two x cubed, minus five x squared, plus four x, minus nine. Find the gradient of the curve at x equals two.
+SOFIA: Let's do a full worked example. Take f of x equals two x cubed, minus five x squared, plus four x, minus nine. Find the gradient of the curve at x equals two.
 
-JONAH: Term by term. Two x cubed: bring down the three, three times two is six, knock one off, six x squared.
+LUCAS: Term by term. Two x cubed: bring down the three, three times two is six, knock one off, six x squared.
 
-MAYA: Minus five x squared: bring down the two, two times minus five is minus ten, so minus ten x.
+SOFIA: Minus five x squared: bring down the two, two times minus five is minus ten, so minus ten x.
 
-JONAH: Plus four x: that's just plus four.
+LUCAS: Plus four x: that's just plus four.
 
-MAYA: And minus nine: constant, so zero. It disappears.
+SOFIA: And minus nine: constant, so zero. It disappears.
 
-JONAH: So f dash of x is six x squared minus ten x plus four.
+LUCAS: So f dash of x is six x squared minus ten x plus four.
 
-MAYA: Now substitute x equals two. Six times four is twenty four. Minus ten times two is minus twenty. Plus four. Twenty four minus twenty plus four is eight.
+SOFIA: Now substitute x equals two. Six times four is twenty four. Minus ten times two is minus twenty. Plus four. Twenty four minus twenty plus four is eight.
 
-JONAH: So the gradient of the curve at x equals two is eight. The curve is climbing steeply there, eight units up for every one unit across.
+LUCAS: So the gradient of the curve at x equals two is eight. The curve is climbing steeply there, eight units up for every one unit across.
 
-MAYA: And here's a really important distinction. The question asked for the gradient. So we substituted into f dash, the derivative. If it had asked for the y coordinate of the point, we'd substitute into f, the original function.
+SOFIA: And here's a really important distinction. The question asked for the gradient. So we substituted into f dash, the derivative. If it had asked for the y coordinate of the point, we'd substitute into f, the original function.
 
-JONAH: That's mistake number one in this topic. Mixing up f and f dash. f tells you where you are. f dash tells you how steep it is.
+LUCAS: That's mistake number one in this topic. Mixing up f and f dash. f tells you where you are. f dash tells you how steep it is.
 
-MAYA: Okay, what else does the derivative tell us? If f dash of x is positive, the function is increasing: as you move right, the graph goes up. If f dash is negative, the function is decreasing.
+SOFIA: Okay, what else does the derivative tell us? If f dash of x is positive, the function is increasing: as you move right, the graph goes up. If f dash is negative, the function is decreasing.
 
-JONAH: Like driving along a hilly road. The derivative is the reading on a tilt meter on your dashboard. Positive, you're going uphill. Negative, downhill. Zero, you're momentarily flat, maybe at the top of a hill.
+LUCAS: Like driving along a hilly road. The derivative is the reading on a tilt meter on your dashboard. Positive, you're going uphill. Negative, downhill. Zero, you're momentarily flat, maybe at the top of a hill.
 
-MAYA: So, to find where a function is increasing, you solve f dash of x greater than zero. For example, if f dash of x is three x squared minus twelve, that's positive when x squared is bigger than four, so x less than minus two or x greater than two.
+SOFIA: So, to find where a function is increasing, you solve f dash of x greater than zero. For example, if f dash of x is three x squared minus twelve, that's positive when x squared is bigger than four, so x less than minus two or x greater than two.
 
-JONAH: Common mistakes, then. Number one, the f versus f dash mix-up we already mentioned. Number two, forgetting that the derivative of a constant is zero, and leaving a stray number in your answer.
+LUCAS: Common mistakes, then. Number one, the f versus f dash mix-up we already mentioned. Number two, forgetting that the derivative of a constant is zero, and leaving a stray number in your answer.
 
-MAYA: Number three, trying to use the power rule on a product or a fraction without rewriting it first. The derivative of x squared times x cubed is not two x times three x squared. You have to multiply out to get x to the fifth first, and then the derivative is five x to the fourth.
+SOFIA: Number three, trying to use the power rule on a product or a fraction without rewriting it first. The derivative of x squared times x cubed is not two x times three x squared. You have to multiply out to get x to the fifth first, and then the derivative is five x to the fourth.
 
-JONAH: Exam tip. On Paper 1, before you differentiate anything, rewrite every term as a number times x to a power. Expand brackets. Split fractions. That one minute of rewriting saves you from almost every mistake in this topic.
+LUCAS: Exam tip. On Paper 1, before you differentiate anything, rewrite every term as a number times x to a power. Expand brackets. Split fractions. That one minute of rewriting saves you from almost every mistake in this topic.
 
-MAYA: Quick recap. Derivative of x to the n is n x to the n minus one. Bring it down, knock one off. Constants multiply through, sums go term by term, a lone x gives one, and a constant gives zero. Substitute into f dash for a gradient, into f for a coordinate. And the sign of f dash tells you if the function is going up or down.
+SOFIA: Quick recap. Derivative of x to the n is n x to the n minus one. Bring it down, knock one off. Constants multiply through, sums go term by term, a lone x gives one, and a constant gives zero. Substitute into f dash for a gradient, into f for a coordinate. And the sign of f dash tells you if the function is going up or down.
 
-JONAH: Next time, we rewrite roots and fractions so the power rule can eat them. See you then.
+LUCAS: Next time, we rewrite roots and fractions so the power rule can eat them. See you then.

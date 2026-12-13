@@ -1,67 +1,67 @@
-MAYA: Welcome back to IBfy. Today we're riding waves. Literally. We're talking about the graphs of sine and cosine, and the three numbers that describe every single wave you'll meet in this course.
+SOFIA: Welcome back to IBfy. Today we're riding waves. Literally. We're talking about the graphs of sine and cosine, and the three numbers that describe every single wave you'll meet in this course.
 
-JONAH: And I want to start somewhere that isn't a maths classroom. Picture a Ferris wheel. You get on at the bottom, you rise up, you reach the top, you come back down, and then you do it all over again.
+LUCAS: And I want to start somewhere that isn't a maths classroom. Picture a Ferris wheel. You get on at the bottom, you rise up, you reach the top, you come back down, and then you do it all over again.
 
-JONAH: Now plot your height against time. What shape do you get?
+LUCAS: Now plot your height against time. What shape do you get?
 
-MAYA: A smooth up and down curve that repeats. That is a sine curve, or a cosine curve, depending on where you start.
+SOFIA: A smooth up and down curve that repeats. That is a sine curve, or a cosine curve, depending on where you start.
 
-JONAH: And that's the big idea. Sine and cosine are the shapes of anything that goes round and round. Tides, sound waves, daylight hours over a year, the voltage in your wall socket. If it repeats smoothly, a sinusoid is probably hiding inside it.
+LUCAS: And that's the big idea. Sine and cosine are the shapes of anything that goes round and round. Tides, sound waves, daylight hours over a year, the voltage in your wall socket. If it repeats smoothly, a sinusoid is probably hiding inside it.
 
-MAYA: So let's meet the basic one. y equals sine x, with x in radians. It starts at zero, rises to one at x equals pi over two, comes back to zero at pi, drops to minus one at three pi over two, and returns to zero at two pi. Then it repeats.
+SOFIA: So let's meet the basic one. y equals sine x, with x in radians. It starts at zero, rises to one at x equals pi over two, comes back to zero at pi, drops to minus one at three pi over two, and returns to zero at two pi. Then it repeats.
 
-JONAH: And cosine is the same shape, just shifted. y equals cosine x starts at the top, at one, when x is zero. It's the sine wave slid a quarter of a cycle to the left. Three key words now: amplitude, period, and the centre line.
+LUCAS: And cosine is the same shape, just shifted. y equals cosine x starts at the top, at one, when x is zero. It's the sine wave slid a quarter of a cycle to the left. Three key words now: amplitude, period, and the centre line.
 
-MAYA: Amplitude first. It's how far the wave goes above or below its centre line. Not the total height from bottom to top, just half of it. For plain sine x, the amplitude is one.
+SOFIA: Amplitude first. It's how far the wave goes above or below its centre line. Not the total height from bottom to top, just half of it. For plain sine x, the amplitude is one.
 
-JONAH: For the Ferris wheel, the amplitude would be the radius of the wheel. You go one radius above the centre and one radius below.
+LUCAS: For the Ferris wheel, the amplitude would be the radius of the wheel. You go one radius above the centre and one radius below.
 
-MAYA: Period next. It's how long the wave takes to repeat itself. For sine and cosine, that's two pi. For the Ferris wheel, it's the time for one full revolution.
+SOFIA: Period next. It's how long the wave takes to repeat itself. For sine and cosine, that's two pi. For the Ferris wheel, it's the time for one full revolution.
 
-JONAH: And the centre line is the horizontal line the wave is balanced around. For plain sine x it's the x-axis, y equals zero. For the Ferris wheel it's the height of the hub.
+LUCAS: And the centre line is the horizontal line the wave is balanced around. For plain sine x it's the x-axis, y equals zero. For the Ferris wheel it's the height of the hub.
 
-MAYA: Now here's the general form you'll see in exams. y equals a times sine of b x, plus d.
+SOFIA: Now here's the general form you'll see in exams. y equals a times sine of b x, plus d.
 
-JONAH: Let's decode it. The a is the amplitude. Well, technically the amplitude is the size of a, ignoring any minus sign. If a is negative, the wave is flipped upside down.
+LUCAS: Let's decode it. The a is the amplitude. Well, technically the amplitude is the size of a, ignoring any minus sign. If a is negative, the wave is flipped upside down.
 
-MAYA: The d is the vertical shift, so the centre line becomes y equals d.
+SOFIA: The d is the vertical shift, so the centre line becomes y equals d.
 
-JONAH: And the b is the sneaky one. It controls the period, but backwards. The period is two pi divided by b.
+LUCAS: And the b is the sneaky one. It controls the period, but backwards. The period is two pi divided by b.
 
-MAYA: This is where people slip. If b is two, the period is two pi over two, which is pi. The wave gets squashed, it repeats twice as often. A bigger b means a shorter period.
+SOFIA: This is where people slip. If b is two, the period is two pi over two, which is pi. The wave gets squashed, it repeats twice as often. A bigger b means a shorter period.
 
-JONAH: Think of b as how fast the Ferris wheel spins. Spin it twice as fast, and each lap takes half the time.
+LUCAS: Think of b as how fast the Ferris wheel spins. Spin it twice as fast, and each lap takes half the time.
 
-MAYA: Let's do a full worked example. Consider y equals three sine of two x, plus one.
+SOFIA: Let's do a full worked example. Consider y equals three sine of two x, plus one.
 
-JONAH: Amplitude is three. Period is two pi over two, so pi. Centre line is y equals one.
+LUCAS: Amplitude is three. Period is two pi over two, so pi. Centre line is y equals one.
 
-MAYA: So the maximum value is the centre plus the amplitude, one plus three, which is four. And the minimum is one minus three, which is minus two.
+SOFIA: So the maximum value is the centre plus the amplitude, one plus three, which is four. And the minimum is one minus three, which is minus two.
 
-JONAH: So the range is from minus two to four. And where's the first maximum, for positive x?
+LUCAS: So the range is from minus two to four. And where's the first maximum, for positive x?
 
-MAYA: Plain sine hits its max when the inside is pi over two. Here the inside is two x, so two x equals pi over two, which means x equals pi over four.
+SOFIA: Plain sine hits its max when the inside is pi over two. Here the inside is two x, so two x equals pi over two, which means x equals pi over four.
 
-JONAH: That's a nice habit: whatever the inside of the bracket is, set it equal to the special angle you already know, then solve for x.
+LUCAS: That's a nice habit: whatever the inside of the bracket is, set it equal to the special angle you already know, then solve for x.
 
-MAYA: Now let's go backwards, because exams love that too. Suppose a graph has a maximum of seven and a minimum of minus one. What's the amplitude and centre line?
+SOFIA: Now let's go backwards, because exams love that too. Suppose a graph has a maximum of seven and a minimum of minus one. What's the amplitude and centre line?
 
-JONAH: Amplitude is half the gap: seven minus minus one is eight, half of eight is four. Centre line is the average: seven plus minus one, over two, which is three.
+LUCAS: Amplitude is half the gap: seven minus minus one is eight, half of eight is four. Centre line is the average: seven plus minus one, over two, which is three.
 
-MAYA: And if the maximum is at pi over four and the next minimum is at three pi over four?
+SOFIA: And if the maximum is at pi over four and the next minimum is at three pi over four?
 
-JONAH: That gap of pi over two is half a period, because max to min is only half a cycle. So the full period is pi, and b is two.
+LUCAS: That gap of pi over two is half a period, because max to min is only half a cycle. So the full period is pi, and b is two.
 
-MAYA: Common mistakes. Number one: thinking the period is two pi times b instead of divided by b.
+SOFIA: Common mistakes. Number one: thinking the period is two pi times b instead of divided by b.
 
-JONAH: Number two: calling the total height from max to min the amplitude.
+LUCAS: Number two: calling the total height from max to min the amplitude.
 
-MAYA: Number three: having your calculator in degrees when the question is in radians. Graphs will look completely flat and you'll panic.
+SOFIA: Number three: having your calculator in degrees when the question is in radians. Graphs will look completely flat and you'll panic.
 
-JONAH: Exam tip. When you're asked to sketch, always label the maximum and minimum points, the intercepts, and the endpoints of the domain. Marks are given for those features, not for artistic beauty.
+LUCAS: Exam tip. When you're asked to sketch, always label the maximum and minimum points, the intercepts, and the endpoints of the domain. Marks are given for those features, not for artistic beauty.
 
-MAYA: Quick recap. Sine and cosine are repeating waves. In y equals a sine b x plus d, the a is the amplitude, d is the centre line, and the period is two pi over b. Amplitude is half of max minus min, the centre line is the average of max and min.
+SOFIA: Quick recap. Sine and cosine are repeating waves. In y equals a sine b x plus d, the a is the amplitude, d is the centre line, and the period is two pi over b. Amplitude is half of max minus min, the centre line is the average of max and min.
 
-JONAH: Next episode, we add horizontal shifts and figure out the right order for all these transformations.
+LUCAS: Next episode, we add horizontal shifts and figure out the right order for all these transformations.
 
-MAYA: See you on the next wave.
+SOFIA: See you on the next wave.

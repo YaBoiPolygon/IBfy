@@ -1,51 +1,51 @@
-MAYA: Welcome to our flagship series on equilibrium. Six episodes, and by the end you'll be able to answer any Le Chatelier question the IB can throw at you. Let's start with what equilibrium actually is.
+SOFIA: Welcome to our flagship series on equilibrium. Six episodes, and by the end you'll be able to answer any Le Chatelier question the IB can throw at you. Let's start with what equilibrium actually is.
 
-JONAH: And I want to begin with an image. Picture an escalator going up, and you're walking down it, at exactly the same speed it's moving up. To anyone watching, you're standing still. But your legs are working hard the whole time.
+LUCAS: And I want to begin with an image. Picture an escalator going up, and you're walking down it, at exactly the same speed it's moving up. To anyone watching, you're standing still. But your legs are working hard the whole time.
 
-MAYA: That's dynamic equilibrium. Lots of activity, but no overall change. And the word dynamic is the key. It means moving.
+SOFIA: That's dynamic equilibrium. Lots of activity, but no overall change. And the word dynamic is the key. It means moving.
 
-JONAH: So far in chemistry we've mostly treated reactions as one-way streets. Reactants go to products, done. But many reactions are reversible. The products can react to give back the reactants.
+LUCAS: So far in chemistry we've mostly treated reactions as one-way streets. Reactants go to products, done. But many reactions are reversible. The products can react to give back the reactants.
 
-MAYA: We show that with a double half-arrow, the equilibrium sign. For example, nitrogen plus three hydrogen, equilibrium arrow, two ammonia. It means the forward and reverse reactions are both possible.
+SOFIA: We show that with a double half-arrow, the equilibrium sign. For example, nitrogen plus three hydrogen, equilibrium arrow, two ammonia. It means the forward and reverse reactions are both possible.
 
-JONAH: Let's walk through what happens over time. Imagine we seal some nitrogen and hydrogen in a container and heat it. At the start, there's no ammonia. So the forward reaction is happening, but the reverse can't, because there's nothing to reverse.
+LUCAS: Let's walk through what happens over time. Imagine we seal some nitrogen and hydrogen in a container and heat it. At the start, there's no ammonia. So the forward reaction is happening, but the reverse can't, because there's nothing to reverse.
 
-MAYA: As ammonia builds up, two things happen. The reactant concentrations fall, so the forward reaction slows down. And the product concentration rises, so the reverse reaction speeds up.
+SOFIA: As ammonia builds up, two things happen. The reactant concentrations fall, so the forward reaction slows down. And the product concentration rises, so the reverse reaction speeds up.
 
-JONAH: Eventually, the forward rate falls and the reverse rate rises until they meet. They become equal. From that moment, ammonia is being made exactly as fast as it's being broken down.
+LUCAS: Eventually, the forward rate falls and the reverse rate rises until they meet. They become equal. From that moment, ammonia is being made exactly as fast as it's being broken down.
 
-MAYA: And so all the concentrations stop changing. That's equilibrium. The forward and reverse rates are equal, and the concentrations are constant.
+SOFIA: And so all the concentrations stop changing. That's equilibrium. The forward and reverse rates are equal, and the concentrations are constant.
 
-JONAH: If you plotted it on a graph, you'd see the reactant concentrations falling and the product concentration rising, both curving and then flattening out into horizontal lines. Horizontal means constant, not zero, not equal to each other. Just constant.
+LUCAS: If you plotted it on a graph, you'd see the reactant concentrations falling and the product concentration rising, both curving and then flattening out into horizontal lines. Horizontal means constant, not zero, not equal to each other. Just constant.
 
-MAYA: Now, conditions. Equilibrium needs a closed system. Nothing gets in or out. If you left a bottle of fizzy drink open, the carbon dioxide would escape and never come back, so it would never reach equilibrium. Put the cap on, and the gas above the liquid and the gas dissolved in it settle into equilibrium.
+SOFIA: Now, conditions. Equilibrium needs a closed system. Nothing gets in or out. If you left a bottle of fizzy drink open, the carbon dioxide would escape and never come back, so it would never reach equilibrium. Put the cap on, and the gas above the liquid and the gas dissolved in it settle into equilibrium.
 
-JONAH: That fizzy drink is a really nice example, actually. With the cap on, carbon dioxide molecules are constantly leaving the liquid and constantly dissolving back in, at equal rates. So the drink stays fizzy on the shelf for months.
+LUCAS: That fizzy drink is a really nice example, actually. With the cap on, carbon dioxide molecules are constantly leaving the liquid and constantly dissolving back in, at equal rates. So the drink stays fizzy on the shelf for months.
 
-MAYA: Let's do a worked thought experiment that examiners love. A student says: "At equilibrium, the reaction has stopped." How would you correct them?
+SOFIA: Let's do a worked thought experiment that examiners love. A student says: "At equilibrium, the reaction has stopped." How would you correct them?
 
-JONAH: I'd say: the reaction hasn't stopped. Both the forward and reverse reactions are still happening, at equal rates. Because each one undoes the other at the same speed, there's no net change in the concentrations. It only looks like it's stopped from the outside.
+LUCAS: I'd say: the reaction hasn't stopped. Both the forward and reverse reactions are still happening, at equal rates. Because each one undoes the other at the same speed, there's no net change in the concentrations. It only looks like it's stopped from the outside.
 
-MAYA: And how could you prove that? This is a lovely experiment. Take an equilibrium mixture and add a tiny amount of reactant that's been labelled with a radioactive isotope or a heavy isotope. Wait. Later, you'll find the label in the products too, even though the concentrations never changed.
+SOFIA: And how could you prove that? This is a lovely experiment. Take an equilibrium mixture and add a tiny amount of reactant that's been labelled with a radioactive isotope or a heavy isotope. Wait. Later, you'll find the label in the products too, even though the concentrations never changed.
 
-JONAH: Because particles are still crossing back and forth. The label spreads to both sides. That's the evidence that equilibrium is dynamic.
+LUCAS: Because particles are still crossing back and forth. The label spreads to both sides. That's the evidence that equilibrium is dynamic.
 
-MAYA: Second thought experiment. Can you reach the same equilibrium from the other direction?
+SOFIA: Second thought experiment. Can you reach the same equilibrium from the other direction?
 
-JONAH: Yes. If you started with pure ammonia in the same sealed container at the same temperature, it would partly decompose into nitrogen and hydrogen, and you'd end up at the same equilibrium mixture, provided the total amounts of each element are the same. Equilibrium doesn't care which side you started from.
+LUCAS: Yes. If you started with pure ammonia in the same sealed container at the same temperature, it would partly decompose into nitrogen and hydrogen, and you'd end up at the same equilibrium mixture, provided the total amounts of each element are the same. Equilibrium doesn't care which side you started from.
 
-MAYA: Misconceptions now. The biggest one: "at equilibrium, the concentrations of reactants and products are equal." No. They're constant. They could be ninety-nine percent products and one percent reactants, or the other way round. Equal rates, not equal concentrations.
+SOFIA: Misconceptions now. The biggest one: "at equilibrium, the concentrations of reactants and products are equal." No. They're constant. They could be ninety-nine percent products and one percent reactants, or the other way round. Equal rates, not equal concentrations.
 
-JONAH: Second: "equilibrium means half and half." Same problem. The position of equilibrium could lie far to the right, with mostly products, or far to the left, with mostly reactants.
+LUCAS: Second: "equilibrium means half and half." Same problem. The position of equilibrium could lie far to the right, with mostly products, or far to the left, with mostly reactants.
 
-MAYA: Third: "at equilibrium nothing is happening at the molecular level." We've just seen that's false. It's dynamic.
+SOFIA: Third: "at equilibrium nothing is happening at the molecular level." We've just seen that's false. It's dynamic.
 
-JONAH: Fourth: "a reaction goes to completion and then reaches equilibrium." If it reaches equilibrium, it never went to completion. Some reactants are always left over.
+LUCAS: Fourth: "a reaction goes to completion and then reaches equilibrium." If it reaches equilibrium, it never went to completion. Some reactants are always left over.
 
-MAYA: Exam tip. If you're asked to "state two characteristics of a system at dynamic equilibrium", the safest answer is: one, the rates of the forward and reverse reactions are equal. Two, the concentrations of reactants and products remain constant. Bonus third if they want it: it requires a closed system. Learn those phrases exactly, they're the markscheme wording.
+SOFIA: Exam tip. If you're asked to "state two characteristics of a system at dynamic equilibrium", the safest answer is: one, the rates of the forward and reverse reactions are equal. Two, the concentrations of reactants and products remain constant. Bonus third if they want it: it requires a closed system. Learn those phrases exactly, they're the markscheme wording.
 
-JONAH: And if you sketch a concentration–time graph, make sure the lines become horizontal at the same time, and that the reactant line doesn't drop to zero. A line hitting zero would mean the reaction went to completion.
+LUCAS: And if you sketch a concentration–time graph, make sure the lines become horizontal at the same time, and that the reactant line doesn't drop to zero. A line hitting zero would mean the reaction went to completion.
 
-MAYA: Quick recap. Reversible reactions in a closed system reach dynamic equilibrium. The forward and reverse rates become equal, so concentrations stay constant, but they're not equal to each other. Both reactions continue. And equilibrium can be reached from either direction.
+SOFIA: Quick recap. Reversible reactions in a closed system reach dynamic equilibrium. The forward and reverse rates become equal, so concentrations stay constant, but they're not equal to each other. Both reactions continue. And equilibrium can be reached from either direction.
 
-JONAH: Next episode, we put a number on equilibrium. The equilibrium constant, K c, and how to write its expression from any balanced equation. See you there.
+LUCAS: Next episode, we put a number on equilibrium. The equilibrium constant, K c, and how to write its expression from any balanced equation. See you there.

@@ -1,57 +1,57 @@
-MAYA: Welcome back. I'm Maya, and this is episode three of projectile motion.
+SOFIA: Welcome back. I'm Sofia, and this is episode three of projectile motion.
 
-JONAH: I'm Jonah. Today is all about horizontal launches. Things that leave a cliff, a table, a ramp or an aeroplane moving perfectly sideways.
+LUCAS: I'm Lucas. Today is all about horizontal launches. Things that leave a cliff, a table, a ramp or an aeroplane moving perfectly sideways.
 
-MAYA: These are the friendliest projectile problems, because the vertical motion starts from zero. No components to worry about at the start.
+SOFIA: These are the friendliest projectile problems, because the vertical motion starts from zero. No components to worry about at the start.
 
-JONAH: Let's open with a scenario. A stunt rider on a motorbike rides off the end of a flat ramp at twenty metres per second. The ramp is five metres above the landing area. How far away should the crew put the landing ramp?
+LUCAS: Let's open with a scenario. A stunt rider on a motorbike rides off the end of a flat ramp at twenty metres per second. The ramp is five metres above the landing area. How far away should the crew put the landing ramp?
 
-MAYA: Love it. So, two columns. Horizontal column: initial velocity twenty metres per second, acceleration zero, distance unknown, time unknown. Vertical column: initial vertical velocity zero, acceleration nine point eight one downward, displacement five metres downward, time unknown.
+SOFIA: Love it. So, two columns. Horizontal column: initial velocity twenty metres per second, acceleration zero, distance unknown, time unknown. Vertical column: initial vertical velocity zero, acceleration nine point eight one downward, displacement five metres downward, time unknown.
 
-JONAH: The vertical column has three knowns, so that's where we start.
+LUCAS: The vertical column has three knowns, so that's where we start.
 
-MAYA: s equals u t plus a half a t squared. Taking downward as positive this time, five equals zero plus a half times nine point eight one times t squared.
+SOFIA: s equals u t plus a half a t squared. Taking downward as positive this time, five equals zero plus a half times nine point eight one times t squared.
 
-JONAH: So t squared equals ten divided by nine point eight one, about one point zero two, and t is about one point zero one seconds.
+LUCAS: So t squared equals ten divided by nine point eight one, about one point zero two, and t is about one point zero one seconds.
 
-MAYA: Just over a second in the air. Now the horizontal column. Distance equals twenty times one point zero one, which is about twenty point two metres.
+SOFIA: Just over a second in the air. Now the horizontal column. Distance equals twenty times one point zero one, which is about twenty point two metres.
 
-JONAH: So the landing ramp needs to start about twenty metres away. And here's a question that matters for the rider's spine. How fast, and at what angle, does the bike hit the landing?
+LUCAS: So the landing ramp needs to start about twenty metres away. And here's a question that matters for the rider's spine. How fast, and at what angle, does the bike hit the landing?
 
-MAYA: Horizontal velocity at landing: still twenty metres per second. Vertical velocity at landing: v equals u plus a t, zero plus nine point eight one times one point zero one, which is about nine point nine metres per second downward.
+SOFIA: Horizontal velocity at landing: still twenty metres per second. Vertical velocity at landing: v equals u plus a t, zero plus nine point eight one times one point zero one, which is about nine point nine metres per second downward.
 
-JONAH: Combine them. Speed is the square root of twenty squared plus nine point nine squared. Four hundred plus about ninety eight is four hundred and ninety eight, and the square root is about twenty two point three metres per second.
+LUCAS: Combine them. Speed is the square root of twenty squared plus nine point nine squared. Four hundred plus about ninety eight is four hundred and ninety eight, and the square root is about twenty two point three metres per second.
 
-MAYA: Direction: inverse tan of nine point nine over twenty, which is about twenty six degrees below the horizontal. So a sensible crew would tilt the landing ramp at about twenty six degrees, so the bike meets it smoothly instead of slamming down.
+SOFIA: Direction: inverse tan of nine point nine over twenty, which is about twenty six degrees below the horizontal. So a sensible crew would tilt the landing ramp at about twenty six degrees, so the bike meets it smoothly instead of slamming down.
 
-JONAH: Let's double-check the speed with energy.
+LUCAS: Let's double-check the speed with energy.
 
-MAYA: Kinetic energy at the bottom equals kinetic energy at the top plus the gravitational potential energy lost. Dividing through by mass: v squared equals u squared plus two g h, which is four hundred plus two times nine point eight one times five, so four hundred plus ninety eight point one. Same answer, twenty two point three metres per second.
+SOFIA: Kinetic energy at the bottom equals kinetic energy at the top plus the gravitational potential energy lost. Dividing through by mass: v squared equals u squared plus two g h, which is four hundred plus two times nine point eight one times five, so four hundred plus ninety eight point one. Same answer, twenty two point three metres per second.
 
-MAYA: Now, a scenario with a twist. A plane flies horizontally at eighty metres per second at a height of five hundred metres, and it needs to drop a package of supplies onto a target.
+SOFIA: Now, a scenario with a twist. A plane flies horizontally at eighty metres per second at a height of five hundred metres, and it needs to drop a package of supplies onto a target.
 
-JONAH: Where should the pilot release it?
+LUCAS: Where should the pilot release it?
 
-MAYA: Fall time first. Five hundred equals a half times nine point eight one times t squared, so t squared is a thousand over nine point eight one, about a hundred and two, and t is about ten point one seconds.
+SOFIA: Fall time first. Five hundred equals a half times nine point eight one times t squared, so t squared is a thousand over nine point eight one, about a hundred and two, and t is about ten point one seconds.
 
-JONAH: In ten point one seconds the package travels eighty times ten point one horizontally, about eight hundred and eight metres. So the pilot must release it about eight hundred metres before being directly over the target.
+LUCAS: In ten point one seconds the package travels eighty times ten point one horizontally, about eight hundred and eight metres. So the pilot must release it about eight hundred metres before being directly over the target.
 
-MAYA: And here's the lovely part. Where is the plane when the package lands?
+SOFIA: And here's the lovely part. Where is the plane when the package lands?
 
-JONAH: The plane has also moved eight hundred and eight metres, at the same horizontal speed. So the plane is directly above the package the whole time. If you looked down from the plane, you'd see the package falling straight below you.
+LUCAS: The plane has also moved eight hundred and eight metres, at the same horizontal speed. So the plane is directly above the package the whole time. If you looked down from the plane, you'd see the package falling straight below you.
 
-MAYA: Ignoring air resistance, of course. In real life, the package slows horizontally and falls behind the plane.
+SOFIA: Ignoring air resistance, of course. In real life, the package slows horizontally and falls behind the plane.
 
-JONAH: A useful pattern for checking answers: the fall time depends only on the height, not on the launch speed. Double the launch speed and the distance doubles, but the time stays the same.
+LUCAS: A useful pattern for checking answers: the fall time depends only on the height, not on the launch speed. Double the launch speed and the distance doubles, but the time stays the same.
 
-MAYA: Now misconceptions. First: thinking the object follows a straight diagonal line from the cliff top to the landing point. It's a curve, a parabola, starting horizontal and getting steeper.
+SOFIA: Now misconceptions. First: thinking the object follows a straight diagonal line from the cliff top to the landing point. It's a curve, a parabola, starting horizontal and getting steeper.
 
-JONAH: Second: the "cartoon" picture, where the object runs straight out horizontally, hangs there, and then drops. That's Road Runner physics. Real objects start falling the instant they leave the edge.
+LUCAS: Second: the "cartoon" picture, where the object runs straight out horizontally, hangs there, and then drops. That's Road Runner physics. Real objects start falling the instant they leave the edge.
 
-MAYA: Third: forgetting the sign of the vertical displacement. If you choose up as positive, the ground below the cliff is at minus the height. If you choose down as positive, g is positive. Either is fine, but pick one and stick to it.
+SOFIA: Third: forgetting the sign of the vertical displacement. If you choose up as positive, the ground below the cliff is at minus the height. If you choose down as positive, g is positive. Either is fine, but pick one and stick to it.
 
-JONAH: Exam tip. Horizontal-launch questions often ask "show that the time is about" some value. That means you must show every step: the equation, the substitution, and the answer to one more significant figure than the value given. If they say "about one second", you write one point zero one seconds.
+LUCAS: Exam tip. Horizontal-launch questions often ask "show that the time is about" some value. That means you must show every step: the equation, the substitution, and the answer to one more significant figure than the value given. If they say "about one second", you write one point zero one seconds.
 
-JONAH: Quick recap. For horizontal launches the initial vertical velocity is zero, so the height alone fixes the time. The horizontal distance is launch speed times that time. Landing velocity combines a constant horizontal part with a vertical part of g times t, and energy conservation gives a quick check on the speed.
+LUCAS: Quick recap. For horizontal launches the initial vertical velocity is zero, so the height alone fixes the time. The horizontal distance is launch speed times that time. Landing velocity combines a constant horizontal part with a vertical part of g times t, and energy conservation gives a quick check on the speed.
 
-MAYA: Next time: launches at an angle, maximum height, and the famous forty five degrees. See you then.
+SOFIA: Next time: launches at an angle, maximum height, and the famous forty five degrees. See you then.

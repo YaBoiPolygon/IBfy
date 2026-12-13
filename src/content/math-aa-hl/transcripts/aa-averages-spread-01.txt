@@ -1,71 +1,71 @@
-JONAH: Welcome back to IBfy. Maya, I have a confession. When someone says "the average", I always assume they mean the mean.
+LUCAS: Welcome back to IBfy. Sofia, I have a confession. When someone says "the average", I always assume they mean the mean.
 
-MAYA: Most people do. But in statistics there are three different averages, the mean, the median and the mode, and they can tell very different stories about the same data.
+SOFIA: Most people do. But in statistics there are three different averages, the mean, the median and the mode, and they can tell very different stories about the same data.
 
-JONAH: Let's meet them one at a time.
+LUCAS: Let's meet them one at a time.
 
-MAYA: The mean is the one you know. Add up all the values and divide by how many there are. If five friends earn ten, twelve, eleven, nine and thirteen dollars an hour, the total is fifty-five, divided by five, so the mean is eleven dollars.
+SOFIA: The mean is the one you know. Add up all the values and divide by how many there are. If five friends earn ten, twelve, eleven, nine and thirteen dollars an hour, the total is fifty-five, divided by five, so the mean is eleven dollars.
 
-JONAH: And the intuition?
+LUCAS: And the intuition?
 
-MAYA: The mean is the fair-share value. If everyone pooled their money and split it equally, everyone would get the mean. Another picture I like: put the values as weights on a see-saw. The mean is the point where it balances.
+SOFIA: The mean is the fair-share value. If everyone pooled their money and split it equally, everyone would get the mean. Another picture I like: put the values as weights on a see-saw. The mean is the point where it balances.
 
-JONAH: The median?
+LUCAS: The median?
 
-MAYA: Put the values in order and take the middle one. Nine, ten, eleven, twelve, thirteen. The median is eleven. If there is an even number of values, you take the mean of the two middle ones.
+SOFIA: Put the values in order and take the middle one. Nine, ten, eleven, twelve, thirteen. The median is eleven. If there is an even number of values, you take the mean of the two middle ones.
 
-JONAH: And the mode is the value that appears most often.
+LUCAS: And the mode is the value that appears most often.
 
-MAYA: Right. It is the only average that makes sense for non-numerical data too. The most popular pizza topping is a mode. You cannot take the mean of pepperoni and mushroom.
+SOFIA: Right. It is the only average that makes sense for non-numerical data too. The most popular pizza topping is a mode. You cannot take the mean of pepperoni and mushroom.
 
-JONAH: Okay. Now here's where it gets interesting. Same five friends. Then a sixth person joins the group, and they earn two hundred dollars an hour.
+LUCAS: Okay. Now here's where it gets interesting. Same five friends. Then a sixth person joins the group, and they earn two hundred dollars an hour.
 
-MAYA: The plot twist. Now the total is two hundred and fifty-five, divided by six, which is forty-two and a half dollars.
+SOFIA: The plot twist. Now the total is two hundred and fifty-five, divided by six, which is forty-two and a half dollars.
 
-JONAH: So the mean says the typical person in this group earns forty-two fifty an hour. But five out of six of them earn about eleven.
+LUCAS: So the mean says the typical person in this group earns forty-two fifty an hour. But five out of six of them earn about eleven.
 
-MAYA: Exactly. The mean has been dragged towards the extreme value. Remember the see-saw: one very heavy weight far out on one side moves the balance point a long way.
+SOFIA: Exactly. The mean has been dragged towards the extreme value. Remember the see-saw: one very heavy weight far out on one side moves the balance point a long way.
 
-JONAH: And the median?
+LUCAS: And the median?
 
-MAYA: Six values now: nine, ten, eleven, twelve, thirteen, two hundred. The middle two are eleven and twelve, so the median is eleven and a half. It barely moved.
+SOFIA: Six values now: nine, ten, eleven, twelve, thirteen, two hundred. The middle two are eleven and twelve, so the median is eleven and a half. It barely moved.
 
-JONAH: Because the median only cares about the order, not how far out the extreme value is. The two hundred could be two million and the median would still be eleven and a half.
+LUCAS: Because the median only cares about the order, not how far out the extreme value is. The two hundred could be two million and the median would still be eleven and a half.
 
-MAYA: That is the key idea. The median is resistant to outliers and skew. The mean is sensitive to them. So for data like incomes or house prices, which are positively skewed with a long tail of very high values, the median usually gives a better picture of a typical value.
+SOFIA: That is the key idea. The median is resistant to outliers and skew. The mean is sensitive to them. So for data like incomes or house prices, which are positively skewed with a long tail of very high values, the median usually gives a better picture of a typical value.
 
-JONAH: Is the mean ever the better choice, then?
+LUCAS: Is the mean ever the better choice, then?
 
-MAYA: Often. For roughly symmetric data with no outliers, the mean uses every value, and it connects directly to totals, which makes it very powerful in exam questions.
+SOFIA: Often. For roughly symmetric data with no outliers, the mean uses every value, and it connects directly to totals, which makes it very powerful in exam questions.
 
-JONAH: Show me what you mean by that.
+LUCAS: Show me what you mean by that.
 
-MAYA: Here is a classic. The mean of eight numbers is twelve. A ninth number is added and the mean becomes thirteen. Find the ninth number.
+SOFIA: Here is a classic. The mean of eight numbers is twelve. A ninth number is added and the mean becomes thirteen. Find the ninth number.
 
-JONAH: My instinct is to say something like thirteen or fourteen.
+LUCAS: My instinct is to say something like thirteen or fourteen.
 
-MAYA: That is the trap. Convert the means into totals. Eight numbers with mean twelve have a total of eight times twelve, which is ninety-six. Nine numbers with mean thirteen have a total of nine times thirteen, which is a hundred and seventeen. The difference is twenty-one, so the ninth number is twenty-one.
+SOFIA: That is the trap. Convert the means into totals. Eight numbers with mean twelve have a total of eight times twelve, which is ninety-six. Nine numbers with mean thirteen have a total of nine times thirteen, which is a hundred and seventeen. The difference is twenty-one, so the ninth number is twenty-one.
 
-JONAH: That makes sense. To raise the average of all nine numbers by one, the new number has to bring in one extra unit for each of the nine, on top of the old mean of twelve. Twelve plus nine is twenty-one.
+LUCAS: That makes sense. To raise the average of all nine numbers by one, the new number has to bring in one extra unit for each of the nine, on top of the old mean of twelve. Twelve plus nine is twenty-one.
 
-MAYA: Lovely, that is a great way to check it. The golden rule is: mean times number of values equals total. Whenever means are combined, split, added to, or have values removed, go through the totals.
+SOFIA: Lovely, that is a great way to check it. The golden rule is: mean times number of values equals total. Whenever means are combined, split, added to, or have values removed, go through the totals.
 
-JONAH: Common mistakes?
+LUCAS: Common mistakes?
 
-MAYA: Forgetting to order the data before finding the median is number one. Number two, for an even number of values, picking one of the middle two instead of their mean. Number three, saying there is no mode when two values tie. In that case the data is bimodal, it has two modes.
+SOFIA: Forgetting to order the data before finding the median is number one. Number two, for an even number of values, picking one of the middle two instead of their mean. Number three, saying there is no mode when two values tie. In that case the data is bimodal, it has two modes.
 
-JONAH: And with frequency tables, people sometimes find the median of the values column instead of the middle observation.
+LUCAS: And with frequency tables, people sometimes find the median of the values column instead of the middle observation.
 
-MAYA: Yes. If a table says zero siblings, seven students, one sibling, twelve students, and so on, the median is about the middle student, so you need the frequencies, and a running total helps.
+SOFIA: Yes. If a table says zero siblings, seven students, one sibling, twelve students, and so on, the median is about the middle student, so you need the frequencies, and a running total helps.
 
-JONAH: Exam tip?
+LUCAS: Exam tip?
 
-MAYA: If a question asks which average is more appropriate, the examiners want a reason tied to the data. Something like: "the median, because the data contains an outlier which would distort the mean", or "because the distribution is skewed". One word answers rarely get the mark.
+SOFIA: If a question asks which average is more appropriate, the examiners want a reason tied to the data. Something like: "the median, because the data contains an outlier which would distort the mean", or "because the distribution is skewed". One word answers rarely get the mark.
 
-JONAH: Recap time.
+LUCAS: Recap time.
 
-MAYA: The mean is the total divided by the number of values: the fair share, the balance point. The median is the middle value of the ordered data and is resistant to outliers. The mode is the most frequent value, and it works for categories. Skewed data or outliers pull the mean towards the tail, so the median is often better there. And for any question combining means, work with totals.
+SOFIA: The mean is the total divided by the number of values: the fair share, the balance point. The median is the middle value of the ordered data and is resistant to outliers. The mode is the most frequent value, and it works for categories. Skewed data or outliers pull the mean towards the tail, so the median is often better there. And for any question combining means, work with totals.
 
-JONAH: Next up: grouped data, and why every mean from a grouped table is only an estimate.
+LUCAS: Next up: grouped data, and why every mean from a grouped table is only an estimate.
 
-MAYA: See you there.
+SOFIA: See you there.

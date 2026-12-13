@@ -1,0 +1,25 @@
+SOFIA: Welcome back to IBfy! Last time we met momentum, p equals m v, and Newton's second law as rate of change of momentum. Today we look at impulse—and the physics of landing softly, catching eggs, and surviving car crashes.
+
+LUCAS: Rearrange Newton's second law, F equals delta p over delta t, by multiplying both sides by time delta t: F times delta t equals delta p! That product, force times contact time, is called IMPULSE, symbol J, measured in newton seconds (equivalent to kilogram metres per second)!
+
+SOFIA: And notice the huge real-world consequence hiding in J equals F times delta t! Suppose a car crashes and comes to rest, or a gymnast jumps off a vault and stops on the mat. Either way, the change in momentum delta p is FIXED—mass times initial velocity down to zero!
+
+LUCAS: You can't change delta p! So how do airbags, crumple zones, padded boxing gloves, and bending your knees when you land save you from injury?
+
+SOFIA: They stretch out the stopping TIME delta t! Since F equals delta p divided by delta t, doubling the impact time cuts the average stopping force in HALF! Same impulse, same area under the force-time graph—just lower peak force and much wider time base!
+
+LUCAS: And speaking of force-time graphs, that's one of the easiest Paper 1 questions around! The AREA under a force-time graph equals the impulse J, which equals the change in momentum delta p!
+
+SOFIA: Let's run a classic Paper 1 graph calculation—like Q2 in our bank! A ball of mass zero point five zero kilograms starts from rest and is hit by a bat. The force rises uniformly from zero up to four hundred newtons, then drops uniformly back to zero, lasting zero point zero five zero seconds in total. What's the ball's speed after impact?
+
+LUCAS: Look at the shape: a TRIANGLE! Base is zero point zero five zero seconds, peak height is four hundred newtons. Area of a triangle is ONE HALF times base times height: one half times zero point zero five zero times four hundred equals ten newton seconds!
+
+SOFIA: Common Paper 1 trap: forgetting the one half and using peak force times time (twenty newton seconds) instead! Now set impulse J equal to m v: ten divided by zero point five zero gives twenty metres per second!
+
+LUCAS: Now trap number two—direction reversals! Remember momentum and impulse are VECTORS! A zero point one five kilogram ball hits a wall straight on at twenty metres per second and bounces straight back along its original path at fifteen metres per second. What's the magnitude of delta p?
+
+SOFIA: Pick the incoming direction as positive! Initial velocity u is plus twenty; final velocity v is MINUS fifteen! Delta p equals m times bracket v minus u: zero point fifteen times bracket minus fifteen minus twenty, which is zero point fifteen times minus thirty five, giving minus five point two five newton seconds—magnitude about five point three newton seconds!
+
+LUCAS: Never subtract twenty minus fifteen to get five—the ball didn't just slow down, it stopped completely AND accelerated backward, which requires adding the two speeds!
+
+SOFIA: Recap: impulse J equals F delta t equals delta p equals area under a force-time graph (use one half for triangles!). Airbags and bent knees extend delta t to lower average force. Always include signs when objects rebound! Next episode: conservation of momentum!

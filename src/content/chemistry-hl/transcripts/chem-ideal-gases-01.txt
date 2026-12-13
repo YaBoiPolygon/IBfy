@@ -1,61 +1,61 @@
-JONAH: Welcome back to IBfy. Today we're talking about gases, and in particular, a beautifully simple model of a gas that chemists use all the time. The ideal gas.
+LUCAS: Welcome back to IBfy. Today we're talking about gases, and in particular, a beautifully simple model of a gas that chemists use all the time. The ideal gas.
 
-MAYA: Which, spoiler alert, doesn't actually exist.
+SOFIA: Which, spoiler alert, doesn't actually exist.
 
-JONAH: Right. No real gas is perfectly ideal. But many gases come so close under everyday conditions that the model works brilliantly. It's a bit like a map. A map isn't the real city, but it's incredibly useful precisely because it leaves out the details you don't need.
+LUCAS: Right. No real gas is perfectly ideal. But many gases come so close under everyday conditions that the model works brilliantly. It's a bit like a map. A map isn't the real city, but it's incredibly useful precisely because it leaves out the details you don't need.
 
-MAYA: So let's picture a gas. Imagine a big empty room, and a handful of tiny billiard balls flying around in it, very fast, in random directions. Bouncing off the walls, bouncing off each other.
+SOFIA: So let's picture a gas. Imagine a big empty room, and a handful of tiny billiard balls flying around in it, very fast, in random directions. Bouncing off the walls, bouncing off each other.
 
-JONAH: And that picture contains almost all of the assumptions of the ideal gas model. Let's go through them one by one.
+LUCAS: And that picture contains almost all of the assumptions of the ideal gas model. Let's go through them one by one.
 
-MAYA: Assumption one. Gas particles are in continuous, random, straight-line motion. They travel in straight lines until they hit something, then change direction.
+SOFIA: Assumption one. Gas particles are in continuous, random, straight-line motion. They travel in straight lines until they hit something, then change direction.
 
-JONAH: Assumption two. The volume of the particles themselves is negligible compared with the volume of the container. In other words, the particles are treated as points. Almost all of a gas is empty space.
+LUCAS: Assumption two. The volume of the particles themselves is negligible compared with the volume of the container. In other words, the particles are treated as points. Almost all of a gas is empty space.
 
-MAYA: And that's not crazy. In air at room temperature, the molecules themselves take up only about a tenth of a percent of the total volume. The rest is nothing.
+SOFIA: And that's not crazy. In air at room temperature, the molecules themselves take up only about a tenth of a percent of the total volume. The rest is nothing.
 
-JONAH: Assumption three. There are no intermolecular forces between the particles. They don't attract or repel each other, except at the instant of a collision.
+LUCAS: Assumption three. There are no intermolecular forces between the particles. They don't attract or repel each other, except at the instant of a collision.
 
-MAYA: Assumption four. All collisions are perfectly elastic. That means no kinetic energy is lost when particles hit each other or the walls. The total kinetic energy stays the same.
+SOFIA: Assumption four. All collisions are perfectly elastic. That means no kinetic energy is lost when particles hit each other or the walls. The total kinetic energy stays the same.
 
-JONAH: Like perfect billiard balls on a frictionless table. They'd bounce around forever without slowing down.
+LUCAS: Like perfect billiard balls on a frictionless table. They'd bounce around forever without slowing down.
 
-MAYA: And assumption five. The average kinetic energy of the particles is directly proportional to the absolute temperature, in kelvin.
+SOFIA: And assumption five. The average kinetic energy of the particles is directly proportional to the absolute temperature, in kelvin.
 
-JONAH: Let's talk about what pressure means in this model, because it's lovely. Pressure is force per unit area. Every time a particle hits the wall of the container and bounces off, it pushes on the wall. Billions upon billions of collisions every second add up to a steady push. That's gas pressure.
+LUCAS: Let's talk about what pressure means in this model, because it's lovely. Pressure is force per unit area. Every time a particle hits the wall of the container and bounces off, it pushes on the wall. Billions upon billions of collisions every second add up to a steady push. That's gas pressure.
 
-MAYA: So if you want to increase the pressure, you need either more collisions per second, or harder collisions.
+SOFIA: So if you want to increase the pressure, you need either more collisions per second, or harder collisions.
 
-JONAH: And that leads to a nice worked example in reasoning, which is a common Paper 2 explain question. Let's say you have a sealed, rigid container of gas, so the volume can't change, and you heat it up. Explain why the pressure increases.
+LUCAS: And that leads to a nice worked example in reasoning, which is a common Paper 2 explain question. Let's say you have a sealed, rigid container of gas, so the volume can't change, and you heat it up. Explain why the pressure increases.
 
-MAYA: Okay. Heating increases the temperature. Higher temperature means a higher average kinetic energy of the particles, so they move faster on average.
+SOFIA: Okay. Heating increases the temperature. Higher temperature means a higher average kinetic energy of the particles, so they move faster on average.
 
-JONAH: Good. And then?
+LUCAS: Good. And then?
 
-MAYA: Faster particles hit the walls more often, so there are more collisions per second. And each collision is harder, because the particles have more momentum. Both effects increase the force on the walls, so the pressure goes up.
+SOFIA: Faster particles hit the walls more often, so there are more collisions per second. And each collision is harder, because the particles have more momentum. Both effects increase the force on the walls, so the pressure goes up.
 
-JONAH: That's a full-mark answer. Notice the structure. Temperature to kinetic energy to speed to collisions to force to pressure. A chain of cause and effect.
+LUCAS: That's a full-mark answer. Notice the structure. Temperature to kinetic energy to speed to collisions to force to pressure. A chain of cause and effect.
 
-MAYA: Let's try another. Same amount of gas, same temperature, but now you squash it into half the volume. What happens to the pressure, and why?
+SOFIA: Let's try another. Same amount of gas, same temperature, but now you squash it into half the volume. What happens to the pressure, and why?
 
-JONAH: Temperature is unchanged, so the average kinetic energy and speed are unchanged. But the particles are now packed into half the space, so they hit the walls twice as often. The pressure doubles.
+LUCAS: Temperature is unchanged, so the average kinetic energy and speed are unchanged. But the particles are now packed into half the space, so they hit the walls twice as often. The pressure doubles.
 
-MAYA: That's Boyle's law in action, which we'll cover properly in a later episode. Pressure is inversely proportional to volume at constant temperature.
+SOFIA: That's Boyle's law in action, which we'll cover properly in a later episode. Pressure is inversely proportional to volume at constant temperature.
 
-JONAH: Now, misconceptions. Number one, and this one is really common. Students say that when you heat a gas, "the particles expand". No. The particles don't get bigger. They move faster. If the gas expands, it's because the faster particles push the walls out further, not because each particle swells up.
+LUCAS: Now, misconceptions. Number one, and this one is really common. Students say that when you heat a gas, "the particles expand". No. The particles don't get bigger. They move faster. If the gas expands, it's because the faster particles push the walls out further, not because each particle swells up.
 
-MAYA: Number two. Thinking that all particles in a gas move at the same speed. They don't. At any temperature there's a spread of speeds, some slow, some very fast. Temperature tells you the average kinetic energy, not every particle's.
+SOFIA: Number two. Thinking that all particles in a gas move at the same speed. They don't. At any temperature there's a spread of speeds, some slow, some very fast. Temperature tells you the average kinetic energy, not every particle's.
 
-JONAH: Number three. Thinking the ideal gas model says particles never collide. They do collide, constantly. The model says the collisions are elastic and there are no attractive forces between collisions.
+LUCAS: Number three. Thinking the ideal gas model says particles never collide. They do collide, constantly. The model says the collisions are elastic and there are no attractive forces between collisions.
 
-MAYA: Number four. Using Celsius for temperature. The average kinetic energy is proportional to temperature in kelvin, not Celsius. At zero degrees Celsius, the particles are definitely still moving.
+SOFIA: Number four. Using Celsius for temperature. The average kinetic energy is proportional to temperature in kelvin, not Celsius. At zero degrees Celsius, the particles are definitely still moving.
 
-JONAH: Exam tip. When a question asks you to "state two assumptions of the ideal gas model", the safest choices are: the volume of the particles is negligible, and there are no intermolecular forces. These are the two assumptions that break down for real gases, so they also set you up for the follow-up question on deviation from ideal behaviour.
+LUCAS: Exam tip. When a question asks you to "state two assumptions of the ideal gas model", the safest choices are: the volume of the particles is negligible, and there are no intermolecular forces. These are the two assumptions that break down for real gases, so they also set you up for the follow-up question on deviation from ideal behaviour.
 
-MAYA: And for any "explain" question about pressure, use the word "collisions" and mention frequency and force. Collisions per second, and force per collision.
+SOFIA: And for any "explain" question about pressure, use the word "collisions" and mention frequency and force. Collisions per second, and force per collision.
 
-JONAH: Recap. The ideal gas model assumes random straight-line motion, negligible particle volume, no intermolecular forces, perfectly elastic collisions, and average kinetic energy proportional to kelvin temperature. Pressure comes from particles colliding with the walls. Heating increases speed, so more frequent and harder collisions. Compressing increases collision frequency.
+LUCAS: Recap. The ideal gas model assumes random straight-line motion, negligible particle volume, no intermolecular forces, perfectly elastic collisions, and average kinetic energy proportional to kelvin temperature. Pressure comes from particles colliding with the walls. Heating increases speed, so more frequent and harder collisions. Compressing increases collision frequency.
 
-MAYA: Next episode, we look at what happens when real gases break those rules. High pressures, low temperatures, and some very sticky molecules.
+SOFIA: Next episode, we look at what happens when real gases break those rules. High pressures, low temperatures, and some very sticky molecules.
 
-JONAH: See you there.
+LUCAS: See you there.

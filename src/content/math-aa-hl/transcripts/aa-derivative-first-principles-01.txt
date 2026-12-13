@@ -1,53 +1,53 @@
-MAYA: Welcome to IBfy. I'm Maya.
+SOFIA: Welcome to IBfy. I'm Sofia.
 
-JONAH: And I'm Jonah. Today we are starting the calculus topic right at the very beginning, with the one idea that everything else is built on.
+LUCAS: And I'm Lucas. Today we are starting the calculus topic right at the very beginning, with the one idea that everything else is built on.
 
-MAYA: Which is, honestly, a bit of a magic trick. We want the gradient of a curve. But a gradient is rise over run, and that needs two points. A curve at a single point only gives you one.
+SOFIA: Which is, honestly, a bit of a magic trick. We want the gradient of a curve. But a gradient is rise over run, and that needs two points. A curve at a single point only gives you one.
 
-JONAH: Right. For a straight line it's easy. Pick any two points, rise over run, done. The gradient is the same everywhere. But a curve like y equals x squared is steeper in some places than others.
+LUCAS: Right. For a straight line it's easy. Pick any two points, rise over run, done. The gradient is the same everywhere. But a curve like y equals x squared is steeper in some places than others.
 
-MAYA: So here's the trick. Imagine you're looking at the curve through a microscope. You zoom in on the point where x equals three. Zoom in a little more. And more. What happens?
+SOFIA: So here's the trick. Imagine you're looking at the curve through a microscope. You zoom in on the point where x equals three. Zoom in a little more. And more. What happens?
 
-JONAH: The curve starts to look straight. If you zoom in far enough on any smooth curve, it looks like a line. That's actually why the Earth looks flat when you're standing on it.
+LUCAS: The curve starts to look straight. If you zoom in far enough on any smooth curve, it looks like a line. That's actually why the Earth looks flat when you're standing on it.
 
-MAYA: And the gradient of that zoomed-in line is the gradient of the tangent. But we still need a way to calculate it. So we cheat slightly. We take our point, say x equals three on y equals x squared, and a second point a tiny distance further along. Call that distance h. So the second point has x coordinate three plus h. And the line through those two points is called a secant. It's not quite the tangent, but it's close if h is small.
+SOFIA: And the gradient of that zoomed-in line is the gradient of the tangent. But we still need a way to calculate it. So we cheat slightly. We take our point, say x equals three on y equals x squared, and a second point a tiny distance further along. Call that distance h. So the second point has x coordinate three plus h. And the line through those two points is called a secant. It's not quite the tangent, but it's close if h is small.
 
-JONAH: So let's actually compute it. The first point is three, nine. The second point is three plus h, and its y value is three plus h, all squared.
+LUCAS: So let's actually compute it. The first point is three, nine. The second point is three plus h, and its y value is three plus h, all squared.
 
-MAYA: Rise over run. The rise is three plus h squared, minus nine. The run is just h.
+SOFIA: Rise over run. The rise is three plus h squared, minus nine. The run is just h.
 
-JONAH: Expand three plus h squared. That's nine, plus six h, plus h squared. Subtract the nine and you're left with six h plus h squared.
+LUCAS: Expand three plus h squared. That's nine, plus six h, plus h squared. Subtract the nine and you're left with six h plus h squared.
 
-MAYA: Now divide by h. Six h over h is six. H squared over h is h. So the secant gradient is six plus h.
+SOFIA: Now divide by h. Six h over h is six. H squared over h is h. So the secant gradient is six plus h.
 
-JONAH: And now the key moment. We let h shrink towards zero. The second point slides along the curve towards the first point, the secant swings round towards the tangent, and six plus h gets closer and closer to six.
+LUCAS: And now the key moment. We let h shrink towards zero. The second point slides along the curve towards the first point, the secant swings round towards the tangent, and six plus h gets closer and closer to six.
 
-MAYA: So the gradient of y equals x squared at x equals three is six. And we write that as "the limit as h tends to zero of six plus h equals six."
+SOFIA: So the gradient of y equals x squared at x equals three is six. And we write that as "the limit as h tends to zero of six plus h equals six."
 
-JONAH: Can I flag something really important here? We never actually set h equal to zero at the start. If you did that, the run would be zero and you'd be dividing by zero.
+LUCAS: Can I flag something really important here? We never actually set h equal to zero at the start. If you did that, the run would be zero and you'd be dividing by zero.
 
-MAYA: Exactly. A limit is not "plug in zero". It's "what value are we heading towards as h gets closer and closer to zero, without ever getting there?" Think of walking towards a door, halving the distance each step. You never technically arrive, but it's obvious where you're heading.
+SOFIA: Exactly. A limit is not "plug in zero". It's "what value are we heading towards as h gets closer and closer to zero, without ever getting there?" Think of walking towards a door, halving the distance each step. You never technically arrive, but it's obvious where you're heading.
 
-JONAH: Okay, so what's the general version?
+LUCAS: Okay, so what's the general version?
 
-MAYA: Instead of three, use a general x. The derivative of f at x is the limit, as h tends to zero, of f of x plus h, minus f of x, all over h. That fraction is called the difference quotient, and the whole thing is called differentiation from first principles.
+SOFIA: Instead of three, use a general x. The derivative of f at x is the limit, as h tends to zero, of f of x plus h, minus f of x, all over h. That fraction is called the difference quotient, and the whole thing is called differentiation from first principles.
 
-JONAH: Let's do it for x squared in general. f of x plus h is x plus h squared, which is x squared plus two x h plus h squared. Subtract x squared, you get two x h plus h squared. Divide by h, you get two x plus h. Let h go to zero, and the derivative is two x.
+LUCAS: Let's do it for x squared in general. f of x plus h is x plus h squared, which is x squared plus two x h plus h squared. Subtract x squared, you get two x h plus h squared. Divide by h, you get two x plus h. Let h go to zero, and the derivative is two x.
 
-MAYA: And check it against our earlier example. At x equals three, two x is six. It matches.
+SOFIA: And check it against our earlier example. At x equals three, two x is six. It matches.
 
-JONAH: Now, a quick word on notation, because it confuses people. The derivative can be written f dash of x, or d y by d x. The d y by d x version is a reminder of where it comes from: a tiny change in y divided by a tiny change in x.
+LUCAS: Now, a quick word on notation, because it confuses people. The derivative can be written f dash of x, or d y by d x. The d y by d x version is a reminder of where it comes from: a tiny change in y divided by a tiny change in x.
 
-MAYA: And in context, the derivative is a rate of change. If y is the distance a car has travelled and x is time, then d y by d x is the velocity. If y is the volume of water in a bath, d y by d x is how fast it's filling.
+SOFIA: And in context, the derivative is a rate of change. If y is the distance a car has travelled and x is time, then d y by d x is the velocity. If y is the volume of water in a bath, d y by d x is how fast it's filling.
 
-JONAH: So, common mistakes. Number one: dropping the limit notation halfway through. Examiners want to see "limit as h tends to zero" on every line until you actually take the limit.
+LUCAS: So, common mistakes. Number one: dropping the limit notation halfway through. Examiners want to see "limit as h tends to zero" on every line until you actually take the limit.
 
-MAYA: Number two: algebra slips expanding x plus h, squared or cubed. Write it out carefully, and remember the f of x terms should always cancel. If they don't, you've made an error.
+SOFIA: Number two: algebra slips expanding x plus h, squared or cubed. Write it out carefully, and remember the f of x terms should always cancel. If they don't, you've made an error.
 
-JONAH: And number three: letting h equal zero before you've divided by h. You get zero over zero, and that's a dead end.
+LUCAS: And number three: letting h equal zero before you've divided by h. You get zero over zero, and that's a dead end.
 
-MAYA: Exam tip. In a first principles question, the markscheme typically gives a mark for writing the correct definition, a mark for substituting correctly, a mark for simplifying the numerator, and a final mark for the limit. So even if your algebra goes wrong, write the definition clearly at the start. That first mark is free.
+SOFIA: Exam tip. In a first principles question, the markscheme typically gives a mark for writing the correct definition, a mark for substituting correctly, a mark for simplifying the numerator, and a final mark for the limit. So even if your algebra goes wrong, write the definition clearly at the start. That first mark is free.
 
-JONAH: Quick recap then. A tangent gradient is the limit of secant gradients. The derivative is the limit, as h tends to zero, of f of x plus h minus f of x, over h. Never plug in h equals zero early. And for x squared, the answer is two x.
+LUCAS: Quick recap then. A tangent gradient is the limit of secant gradients. The derivative is the limit, as h tends to zero, of f of x plus h minus f of x, over h. Never plug in h equals zero early. And for x squared, the answer is two x.
 
-MAYA: Next episode, we'll do first principles for x cubed and one over x, where the algebra gets a little spicier. See you there.
+SOFIA: Next episode, we'll do first principles for x cubed and one over x, where the algebra gets a little spicier. See you there.

@@ -1,71 +1,71 @@
-MAYA: Welcome back. I'm Maya, and this is episode five of the projectiles playlist.
+SOFIA: Welcome back. I'm Sofia, and this is episode five of the projectiles playlist.
 
-JONAH: I'm Jonah. So far, every calculation has started with the words "ignore air resistance". Today we stop ignoring it.
+LUCAS: I'm Lucas. So far, every calculation has started with the words "ignore air resistance". Today we stop ignoring it.
 
-MAYA: The IB treats this qualitatively. You won't be asked to calculate a trajectory with drag, but you will be asked to describe and explain how the path changes, and to sketch it. So this episode is about understanding, not number crunching.
+SOFIA: The IB treats this qualitatively. You won't be asked to calculate a trajectory with drag, but you will be asked to describe and explain how the path changes, and to sketch it. So this episode is about understanding, not number crunching.
 
-JONAH: Let's start with what air resistance actually is.
+LUCAS: Let's start with what air resistance actually is.
 
-MAYA: It's a type of fluid resistance, or drag. As an object moves through the air, it has to push air molecules out of the way, and the air pushes back. Two key features. First, drag always acts opposite to the velocity, so it points backward along the direction of motion. Second, drag gets bigger as the speed increases. For everyday objects at sporting speeds, roughly with the square of the speed.
+SOFIA: It's a type of fluid resistance, or drag. As an object moves through the air, it has to push air molecules out of the way, and the air pushes back. Two key features. First, drag always acts opposite to the velocity, so it points backward along the direction of motion. Second, drag gets bigger as the speed increases. For everyday objects at sporting speeds, roughly with the square of the speed.
 
-JONAH: So a ball moving fast feels a big drag, and a slow ball feels very little.
+LUCAS: So a ball moving fast feels a big drag, and a slow ball feels very little.
 
-MAYA: Right. Now here's the subtle bit that makes drag interesting. Because drag points opposite to the velocity, and the velocity is diagonal, drag has both a horizontal and a vertical component. So the two motions are no longer independent.
+SOFIA: Right. Now here's the subtle bit that makes drag interesting. Because drag points opposite to the velocity, and the velocity is diagonal, drag has both a horizontal and a vertical component. So the two motions are no longer independent.
 
-JONAH: That's a big deal. Our whole method was built on independence.
+LUCAS: That's a big deal. Our whole method was built on independence.
 
-MAYA: Exactly, which is why there's no simple formula anymore. But we can still reason about each stage of the flight.
+SOFIA: Exactly, which is why there's no simple formula anymore. But we can still reason about each stage of the flight.
 
-JONAH: Let's walk through a kicked football, start to finish.
+LUCAS: Let's walk through a kicked football, start to finish.
 
-MAYA: Stage one: going up. Gravity points down, and the vertical part of drag also points down, because the ball is moving up. So the ball decelerates vertically faster than g. It runs out of upward velocity sooner. Result: a lower maximum height, reached sooner.
+SOFIA: Stage one: going up. Gravity points down, and the vertical part of drag also points down, because the ball is moving up. So the ball decelerates vertically faster than g. It runs out of upward velocity sooner. Result: a lower maximum height, reached sooner.
 
-JONAH: Meanwhile horizontally?
+LUCAS: Meanwhile horizontally?
 
-MAYA: Horizontally, the drag component points backward the whole time. So the horizontal velocity steadily decreases. That's completely new. Without air, horizontal velocity was constant.
+SOFIA: Horizontally, the drag component points backward the whole time. So the horizontal velocity steadily decreases. That's completely new. Without air, horizontal velocity was constant.
 
-JONAH: Stage two: coming down.
+LUCAS: Stage two: coming down.
 
-MAYA: Now the ball moves downward, so the vertical component of drag points up, opposing gravity. The downward acceleration is less than g. So the ball takes longer to come down than it took to go up.
+SOFIA: Now the ball moves downward, so the vertical component of drag points up, opposing gravity. The downward acceleration is less than g. So the ball takes longer to come down than it took to go up.
 
-JONAH: So the flight is no longer symmetric.
+LUCAS: So the flight is no longer symmetric.
 
-MAYA: Not at all. The highest point is shifted towards the landing end: a long gentle rise, then a shorter, steeper drop.
+SOFIA: Not at all. The highest point is shifted towards the landing end: a long gentle rise, then a shorter, steeper drop.
 
-JONAH: Why steeper?
+LUCAS: Why steeper?
 
-MAYA: Because by the end of the flight, the horizontal velocity has been eaten away by drag the whole time, while gravity has been rebuilding the vertical velocity on the way down. Small horizontal velocity, decent vertical velocity, so the velocity points more steeply downward. If the flight is long enough, the ball can end up falling almost vertically.
+SOFIA: Because by the end of the flight, the horizontal velocity has been eaten away by drag the whole time, while gravity has been rebuilding the vertical velocity on the way down. Small horizontal velocity, decent vertical velocity, so the velocity points more steeply downward. If the flight is long enough, the ball can end up falling almost vertically.
 
-JONAH: Think of a badminton shuttlecock. It's the extreme case. It flies out fast, slows dramatically, and then drops almost straight down.
+LUCAS: Think of a badminton shuttlecock. It's the extreme case. It flies out fast, slows dramatically, and then drops almost straight down.
 
-JONAH: Let's list the effects, because exam questions love "state two differences".
+LUCAS: Let's list the effects, because exam questions love "state two differences".
 
-MAYA: Compared with the no-air path, with air resistance: one, the maximum height is lower. Two, the range is shorter. Three, the path is asymmetric, with the peak closer to the landing point. Four, the descent is steeper than the ascent. Five, the landing speed is lower than the launch speed, because kinetic energy has been transferred to the air as thermal energy.
+SOFIA: Compared with the no-air path, with air resistance: one, the maximum height is lower. Two, the range is shorter. Three, the path is asymmetric, with the peak closer to the landing point. Four, the descent is steeper than the ascent. Five, the landing speed is lower than the launch speed, because kinetic energy has been transferred to the air as thermal energy.
 
-JONAH: And six, the angle for maximum range is generally less than forty five degrees.
+LUCAS: And six, the angle for maximum range is generally less than forty five degrees.
 
-MAYA: Yes, because a lower trajectory spends less time in the air, so drag has less time to steal horizontal velocity.
+SOFIA: Yes, because a lower trajectory spends less time in the air, so drag has less time to steal horizontal velocity.
 
-JONAH: And in energy terms?
+LUCAS: And in energy terms?
 
-MAYA: Drag does negative work on the ball throughout the flight, so the total mechanical energy decreases continuously. That's why the ball lands slower than it was launched, even at the same height.
+SOFIA: Drag does negative work on the ball throughout the flight, so the total mechanical energy decreases continuously. That's why the ball lands slower than it was launched, even at the same height.
 
-JONAH: Let's do the sketching skill, because that's where marks are.
+LUCAS: Let's do the sketching skill, because that's where marks are.
 
-MAYA: In a sketch question, you're usually given the ideal parabola and asked to draw the path with air resistance on the same axes. Four features to show. Start at the same point with the same initial direction, because at the very start the velocity is the same. Then draw the peak lower than the ideal one.
+SOFIA: In a sketch question, you're usually given the ideal parabola and asked to draw the path with air resistance on the same axes. Four features to show. Start at the same point with the same initial direction, because at the very start the velocity is the same. Then draw the peak lower than the ideal one.
 
-JONAH: And there's a subtle point about where the peak goes sideways. Compared with the ideal parabola, the new peak is closer to the launch point, because everything is shorter. But within its own path, the peak sits past the halfway point, nearer the landing.
+LUCAS: And there's a subtle point about where the peak goes sideways. Compared with the ideal parabola, the new peak is closer to the launch point, because everything is shorter. But within its own path, the peak sits past the halfway point, nearer the landing.
 
-MAYA: Good, that's the bit people mix up. So: lower peak, shorter range, and the descending part clearly steeper than the rising part, landing before the ideal landing point.
+SOFIA: Good, that's the bit people mix up. So: lower peak, shorter range, and the descending part clearly steeper than the rising part, landing before the ideal landing point.
 
-JONAH: Misconceptions. One: "air resistance only affects horizontal motion." No, it opposes the velocity, which has both components.
+LUCAS: Misconceptions. One: "air resistance only affects horizontal motion." No, it opposes the velocity, which has both components.
 
-MAYA: Two: "air resistance acts backward horizontally." Only at the very top, where the velocity is horizontal. Everywhere else, it's angled along the path.
+SOFIA: Two: "air resistance acts backward horizontally." Only at the very top, where the velocity is horizontal. Everywhere else, it's angled along the path.
 
-JONAH: Three: "drag is constant." It depends on speed, so it's biggest at launch and changes throughout.
+LUCAS: Three: "drag is constant." It depends on speed, so it's biggest at launch and changes throughout.
 
-MAYA: Exam tip. In an "explain" question, link each effect to a cause. Don't just write "range is shorter". Write "drag has a horizontal component opposing motion, so the horizontal velocity decreases throughout the flight, reducing the range." Cause, then effect.
+SOFIA: Exam tip. In an "explain" question, link each effect to a cause. Don't just write "range is shorter". Write "drag has a horizontal component opposing motion, so the horizontal velocity decreases throughout the flight, reducing the range." Cause, then effect.
 
-JONAH: Recap. Air resistance opposes velocity and grows with speed. It couples the horizontal and vertical motions. The result: a lower, shorter, lopsided path with a steeper descent, a lower landing speed, and a best launch angle below forty five degrees.
+LUCAS: Recap. Air resistance opposes velocity and grows with speed. It couples the horizontal and vertical motions. The result: a lower, shorter, lopsided path with a steeper descent, a lower landing speed, and a best launch angle below forty five degrees.
 
-MAYA: Next time, the exam lab, where we put it all together. See you there.
+SOFIA: Next time, the exam lab, where we put it all together. See you there.

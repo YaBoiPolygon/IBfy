@@ -1,49 +1,49 @@
-MAYA: Here's a puzzle. Boron trifluoride, B F three, has no hydrogen atoms at all. It can't donate a proton. And yet chemists call it an acid. A strong one, even. How?
+SOFIA: Here's a puzzle. Boron trifluoride, B F three, has no hydrogen atoms at all. It can't donate a proton. And yet chemists call it an acid. A strong one, even. How?
 
-JONAH: Because there's a second, broader way to define acids and bases. It comes from Gilbert Lewis, and instead of following protons, it follows electron pairs.
+LUCAS: Because there's a second, broader way to define acids and bases. It comes from Gilbert Lewis, and instead of following protons, it follows electron pairs.
 
-MAYA: The definitions. A Lewis acid is an electron-pair acceptor. A Lewis base is an electron-pair donor.
+SOFIA: The definitions. A Lewis acid is an electron-pair acceptor. A Lewis base is an electron-pair donor.
 
-JONAH: And when a Lewis base donates a pair of electrons to a Lewis acid, they form a new covalent bond, where both shared electrons came from the same atom. That's called a coordination bond, or a dative covalent bond.
+LUCAS: And when a Lewis base donates a pair of electrons to a Lewis acid, they form a new covalent bond, where both shared electrons came from the same atom. That's called a coordination bond, or a dative covalent bond.
 
-MAYA: Let's go back to boron trifluoride. Boron is in group thirteen, with three outer electrons. In B F three, it forms three bonds, so it's surrounded by just six electrons. Two short of an octet. It has an empty orbital, just waiting to be filled.
+SOFIA: Let's go back to boron trifluoride. Boron is in group thirteen, with three outer electrons. In B F three, it forms three bonds, so it's surrounded by just six electrons. Two short of an octet. It has an empty orbital, just waiting to be filled.
 
-JONAH: Now bring in ammonia, N H three. Nitrogen has a lone pair. The lone pair is donated into boron's empty orbital, and a bond forms between nitrogen and boron. You get a single molecule, F three B N H three.
+LUCAS: Now bring in ammonia, N H three. Nitrogen has a lone pair. The lone pair is donated into boron's empty orbital, and a bond forms between nitrogen and boron. You get a single molecule, F three B N H three.
 
-MAYA: Boron accepted the pair. It's the Lewis acid. Nitrogen donated the pair. Ammonia is the Lewis base. No protons moved anywhere.
+SOFIA: Boron accepted the pair. It's the Lewis acid. Nitrogen donated the pair. Ammonia is the Lewis base. No protons moved anywhere.
 
-JONAH: I think of it like a plug and a socket. The Lewis base is the plug, with its lone pair sticking out. The Lewis acid is the socket, with an empty space ready to receive it.
+LUCAS: I think of it like a plug and a socket. The Lewis base is the plug, with its lone pair sticking out. The Lewis acid is the socket, with an empty space ready to receive it.
 
-MAYA: Now here's the connection to everything we've done before. Think about a Brønsted–Lowry reaction, like ammonia accepting a proton. N H three plus H plus goes to N H four plus.
+SOFIA: Now here's the connection to everything we've done before. Think about a Brønsted–Lowry reaction, like ammonia accepting a proton. N H three plus H plus goes to N H four plus.
 
-JONAH: How does the proton actually attach? H plus has no electrons at all. It's just a bare nucleus. So nitrogen's lone pair forms the bond. The nitrogen is donating an electron pair. Ammonia is a Lewis base. And H plus accepts the pair. It's a Lewis acid.
+LUCAS: How does the proton actually attach? H plus has no electrons at all. It's just a bare nucleus. So nitrogen's lone pair forms the bond. The nitrogen is donating an electron pair. Ammonia is a Lewis base. And H plus accepts the pair. It's a Lewis acid.
 
-MAYA: So every Brønsted–Lowry base is also a Lewis base, because to accept a proton, you have to donate a lone pair to it. The Lewis definition includes all the Brønsted–Lowry reactions, and lots more besides.
+SOFIA: So every Brønsted–Lowry base is also a Lewis base, because to accept a proton, you have to donate a lone pair to it. The Lewis definition includes all the Brønsted–Lowry reactions, and lots more besides.
 
-JONAH: But not every Lewis acid is a Brønsted–Lowry acid. B F three is a Lewis acid, but it can't donate a proton. Same with aluminium chloride, and with metal ions.
+LUCAS: But not every Lewis acid is a Brønsted–Lowry acid. B F three is a Lewis acid, but it can't donate a proton. Same with aluminium chloride, and with metal ions.
 
-MAYA: Metal ions are where Lewis theory really shines. Transition metal ions, like copper two plus or iron three plus, have empty orbitals. In water, they're surrounded by water molecules, each donating a lone pair from its oxygen.
+SOFIA: Metal ions are where Lewis theory really shines. Transition metal ions, like copper two plus or iron three plus, have empty orbitals. In water, they're surrounded by water molecules, each donating a lone pair from its oxygen.
 
-JONAH: So copper two plus in water isn't just a bare ion. It's a complex ion: hexaaquacopper two plus, with six water molecules each forming a coordination bond to the copper. The waters are Lewis bases, which we call ligands, and the copper ion is the Lewis acid.
+LUCAS: So copper two plus in water isn't just a bare ion. It's a complex ion: hexaaquacopper two plus, with six water molecules each forming a coordination bond to the copper. The waters are Lewis bases, which we call ligands, and the copper ion is the Lewis acid.
 
-MAYA: That's why copper sulfate solution is blue. The colour comes from the complex ion, not from the bare copper ion.
+SOFIA: That's why copper sulfate solution is blue. The colour comes from the complex ion, not from the bare copper ion.
 
-JONAH: Let's do a worked example of identifying Lewis acids and bases. Reaction one: aluminium chloride plus chloride goes to A l C l four minus.
+LUCAS: Let's do a worked example of identifying Lewis acids and bases. Reaction one: aluminium chloride plus chloride goes to A l C l four minus.
 
-MAYA: Aluminium in A l C l three has only six outer electrons, like boron. Empty orbital. Chloride ion has lone pairs. So chloride donates a pair to aluminium. Chloride is the Lewis base, aluminium chloride is the Lewis acid.
+SOFIA: Aluminium in A l C l three has only six outer electrons, like boron. Empty orbital. Chloride ion has lone pairs. So chloride donates a pair to aluminium. Chloride is the Lewis base, aluminium chloride is the Lewis acid.
 
-JONAH: Reaction two: carbon dioxide plus hydroxide goes to hydrogencarbonate. This one's trickier.
+LUCAS: Reaction two: carbon dioxide plus hydroxide goes to hydrogencarbonate. This one's trickier.
 
-MAYA: Hydroxide has lone pairs on oxygen, so it's the Lewis base. It donates a pair to the carbon in C O two. Carbon is delta plus, because it's bonded to two electronegative oxygens. As the new bond forms, one of the C double bond O pi bonds breaks, and those electrons move onto oxygen. So C O two is the Lewis acid, even though it has no empty orbital to begin with. Misconceptions. One: "Lewis acids must contain hydrogen." No. That's the whole point. B F three, A l C l three and metal ions are Lewis acids with no protons.
+SOFIA: Hydroxide has lone pairs on oxygen, so it's the Lewis base. It donates a pair to the carbon in C O two. Carbon is delta plus, because it's bonded to two electronegative oxygens. As the new bond forms, one of the C double bond O pi bonds breaks, and those electrons move onto oxygen. So C O two is the Lewis acid, even though it has no empty orbital to begin with. Misconceptions. One: "Lewis acids must contain hydrogen." No. That's the whole point. B F three, A l C l three and metal ions are Lewis acids with no protons.
 
-JONAH: Two: "a coordination bond is weaker or different from a normal covalent bond." Once it forms, it's just a shared pair of electrons. In ammonium, all four N–H bonds are identical. You can't tell which one was the dative bond.
+LUCAS: Two: "a coordination bond is weaker or different from a normal covalent bond." Once it forms, it's just a shared pair of electrons. In ammonium, all four N–H bonds are identical. You can't tell which one was the dative bond.
 
-MAYA: Three: mixing up donor and acceptor. Acid accepts, base donates. The lone pair always belongs to the base.
+SOFIA: Three: mixing up donor and acceptor. Acid accepts, base donates. The lone pair always belongs to the base.
 
-JONAH: Four: forgetting that nucleophiles are Lewis bases. A nucleophile donates an electron pair to a carbon. That's exactly what a Lewis base does. We'll see that connection in a later episode.
+LUCAS: Four: forgetting that nucleophiles are Lewis bases. A nucleophile donates an electron pair to a carbon. That's exactly what a Lewis base does. We'll see that connection in a later episode.
 
-MAYA: Exam tip. When asked to identify a Lewis acid or base, always give the reason in terms of electron pairs. "Ammonia is a Lewis base because it donates its lone pair on nitrogen to form a coordination bond." And if you draw it, the arrow for a coordination bond points from the donor atom to the acceptor.
+SOFIA: Exam tip. When asked to identify a Lewis acid or base, always give the reason in terms of electron pairs. "Ammonia is a Lewis base because it donates its lone pair on nitrogen to form a coordination bond." And if you draw it, the arrow for a coordination bond points from the donor atom to the acceptor.
 
-JONAH: Recap. Lewis acids accept electron pairs, Lewis bases donate them. The bond formed is a coordination bond. All Brønsted–Lowry bases are Lewis bases, but many Lewis acids, like B F three and metal ions, have no protons. And metal ions surrounded by ligands form complex ions.
+LUCAS: Recap. Lewis acids accept electron pairs, Lewis bases donate them. The bond formed is a coordination bond. All Brønsted–Lowry bases are Lewis bases, but many Lewis acids, like B F three and metal ions, have no protons. And metal ions surrounded by ligands form complex ions.
 
-MAYA: Next time, we zoom into complex ions: ligands, coordination numbers and charges. See you there.
+SOFIA: Next time, we zoom into complex ions: ligands, coordination numbers and charges. See you there.

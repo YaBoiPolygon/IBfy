@@ -1,0 +1,30 @@
+LUCAS: Welcome to the Newton's Laws Exam Lab! Today we pull everything together with a multi-stage uphill towing problem and a rapid-fire checklist of the mistakes that cost marks on Paper 1 and Paper 2.
+
+SOFIA: Let's walk straight through a classic uphill connected-body question—like Q7 in our bank! A car of mass fourteen hundred kilograms tows a trailer of mass six hundred kilograms up a road inclined at five point zero degrees to the horizontal. Driving force on the car is forty five hundred newtons. Resistive forces are three hundred newtons on the car and two hundred newtons on the trailer.
+
+LUCAS: Step one: treat the car and trailer as ONE system of total mass two thousand kilograms! Don't forget the component of weight pulling the WHOLE system straight back down the slope: M g sine five degrees!
+
+SOFIA: Two thousand times nine point eight one times sine five point zero degrees equals one thousand seven hundred and ten newtons! Notice how big that weight component is even on a gentle five-degree hill—more than three times the combined air/rolling resistance!
+
+LUCAS: Now net force up the slope: driving force forty five hundred, minus car resistance three hundred, minus trailer resistance two hundred, minus weight component seventeen ten. That leaves two thousand two hundred and ninety newtons! Divide by two thousand kilograms: acceleration a equals one point one five metres per second squared!
+
+SOFIA: Step two: find the tension force T inside the tow bar! Zoom in on the TRAILER alone—never put the car's forty five hundred newton driving force on the trailer!
+
+LUCAS: Forces on the trailer along the slope: tension T pulling UP; resistance two hundred pulling DOWN; and the trailer's own weight component six hundred times nine point eight one times sine five point zero degrees, which is five hundred and thirteen newtons, pulling DOWN!
+
+SOFIA: Set net force equal to m a: T minus two hundred minus five hundred and thirteen equals six hundred times one point one four five! Six hundred times one point one four five is six hundred and eighty seven newtons. Add two hundred and five hundred and thirteen: T equals one thousand four hundred newtons!
+
+SOFIA: Step three—the classic twist! When they're moving uphill at twelve metres per second, the tow bar snaps! How far does the trailer keep travelling up the slope before coming to a stop?
+
+LUCAS: The instant the tow bar breaks, tension T drops straight to zero! The trailer is still moving UP, so both resistance (two hundred newtons) and its weight component (five hundred and thirteen newtons) act DOWN the slope against its motion!
+
+SOFIA: Deceleration a equals minus bracket two hundred plus five hundred and thirteen divided by six hundred, which is minus one point one nine metres per second squared! Now plug into v squared equals u squared plus two a s with v equals zero and u equals twelve: s equals twelve squared divided by two times one point one nine, giving sixty one metres! (Notice it would roll back down afterward, just stopping momentarily at sixty one metres.)
+
+LUCAS: Let's run our final top-five Newton's Laws traps checklist before moving to Momentum:
+- One: action-reaction pairs act on two DIFFERENT bodies and are the same force type—never book's weight paired with table's normal force.
+- Two: resultant force means summing ALL forces with a consistent sign convention before setting equal to m a.
+- Three: bathroom scales read normal force N—in a lift slowing down while moving DOWN, acceleration is UP, so N is greater than m g!
+- Four: in connected systems, whole-system mass for a (never just one block), then one isolated free-body diagram for internal tension T.
+- Five: on any incline, never drop m g sine theta—and when a string or tow bar snaps, re-draw the free-body diagram immediately with T equals zero!
+
+SOFIA: Follow those five checks and Newton's Laws questions become totally systematic. Next playlist: Momentum, Impulse and Collisions!

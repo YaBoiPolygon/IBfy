@@ -1,73 +1,73 @@
-MAYA: Jonah, today: paradoxes.
+SOFIA: Lucas, today: paradoxes.
 
-JONAH: Let's start with the one that bothered me in episode one. You fly past me. I measure your clock running slow. You measure my clock running slow. How can both be true? Surely one of us is really slower.
+LUCAS: Let's start with the one that bothered me in episode one. You fly past me. I measure your clock running slow. You measure my clock running slow. How can both be true? Surely one of us is really slower.
 
-MAYA: The most common objection to relativity. First: is either of us special?
+SOFIA: The most common objection to relativity. First: is either of us special?
 
-JONAH: We're both in inertial frames, moving at constant velocity relative to each other. By the first postulate, the laws of physics are the same for both of us. So no, neither is special.
+LUCAS: We're both in inertial frames, moving at constant velocity relative to each other. By the first postulate, the laws of physics are the same for both of us. So no, neither is special.
 
-MAYA: Right. So the situation must be symmetric. If I see your clock slow, you must see mine slow. Anything else would let one of us claim to be "truly at rest", and the first postulate forbids that.
+SOFIA: Right. So the situation must be symmetric. If I see your clock slow, you must see mine slow. Anything else would let one of us claim to be "truly at rest", and the first postulate forbids that.
 
-JONAH: But it still feels like a contradiction.
+LUCAS: But it still feels like a contradiction.
 
-MAYA: It would be, if we could put our clocks side by side twice and compare them. But think about how you actually compare a moving clock with yours. I pass you once, at one place. After that I'm far away. To say what my clock reads "now", you need to decide which event on my ship is simultaneous with "now" on Earth.
+SOFIA: It would be, if we could put our clocks side by side twice and compare them. But think about how you actually compare a moving clock with yours. I pass you once, at one place. After that I'm far away. To say what my clock reads "now", you need to decide which event on my ship is simultaneous with "now" on Earth.
 
-JONAH: And simultaneity is relative.
+LUCAS: And simultaneity is relative.
 
-MAYA: Exactly. You and I slice spacetime into "nows" differently. My "now" and your "now" for distant events don't match. Once you include that disagreement, both statements, "your clock is slow" and "my clock is slow", are consistent.
+SOFIA: Exactly. You and I slice spacetime into "nows" differently. My "now" and your "now" for distant events don't match. Once you include that disagreement, both statements, "your clock is slow" and "my clock is slow", are consistent.
 
-JONAH: Okay. Now the famous one. The twin paradox.
+LUCAS: Okay. Now the famous one. The twin paradox.
 
-MAYA: Let's set it up with numbers. Twins, Ana and Ben, both aged twenty. Ana flies to a star six point zero light-years away, measured in Earth's frame, at zero point six c. She turns round immediately and comes home at zero point six c. Ben stays on Earth.
+SOFIA: Let's set it up with numbers. Twins, Ana and Ben, both aged twenty. Ana flies to a star six point zero light-years away, measured in Earth's frame, at zero point six c. She turns round immediately and comes home at zero point six c. Ben stays on Earth.
 
-JONAH: Earth's view first. Each leg is six light-years at zero point six c. Six over zero point six is ten years. So the round trip takes twenty years on Earth. Ben is forty when Ana returns.
+LUCAS: Earth's view first. Each leg is six light-years at zero point six c. Six over zero point six is ten years. So the round trip takes twenty years on Earth. Ben is forty when Ana returns.
 
-MAYA: And Ana's view?
+SOFIA: And Ana's view?
 
-JONAH: Her departure and arrival at the star happen at her location, so she measures proper time for each leg. Gamma at zero point six c is one point two five. Ten years over one point two five is eight years per leg. Sixteen years total. Ana is thirty-six.
+LUCAS: Her departure and arrival at the star happen at her location, so she measures proper time for each leg. Gamma at zero point six c is one point two five. Ten years over one point two five is eight years per leg. Sixteen years total. Ana is thirty-six.
 
-MAYA: So Ana is four years younger than her twin. Now the paradox: from Ana's point of view, isn't Ben the one moving? Shouldn't Ben be younger?
+SOFIA: So Ana is four years younger than her twin. Now the paradox: from Ana's point of view, isn't Ben the one moving? Shouldn't Ben be younger?
 
-JONAH: That's the symmetry argument again.
+LUCAS: That's the symmetry argument again.
 
-MAYA: But here the symmetry is broken. Ben stays in one inertial frame the whole time. Ana does not. She uses one inertial frame going out, then she turns round, which means accelerating, and she switches to a completely different inertial frame coming back. That switch is a real, physical difference. Ana feels it; she'd be pressed against her seat. Ben feels nothing.
+SOFIA: But here the symmetry is broken. Ben stays in one inertial frame the whole time. Ana does not. She uses one inertial frame going out, then she turns round, which means accelerating, and she switches to a completely different inertial frame coming back. That switch is a real, physical difference. Ana feels it; she'd be pressed against her seat. Ben feels nothing.
 
-JONAH: So the twin who changes frames is the one who ends up younger.
+LUCAS: So the twin who changes frames is the one who ends up younger.
 
-MAYA: Yes. And you don't need general relativity to get the answer. You just calculate the proper time along each twin's path through spacetime. Ben's straight path has the longest proper time. Ana's bent path has less.
+SOFIA: Yes. And you don't need general relativity to get the answer. You just calculate the proper time along each twin's path through spacetime. Ben's straight path has the longest proper time. Ana's bent path has less.
 
-JONAH: Is any of this practical?
+LUCAS: Is any of this practical?
 
-MAYA: Very practical. Satellite navigation. Navigation satellites carry atomic clocks and move at roughly four kilometres per second. Gamma minus one for them is tiny, about eight times ten to the minus eleven. But over a whole day, that makes their clocks fall behind by about seven microseconds, from special relativity alone.
+SOFIA: Very practical. Satellite navigation. Navigation satellites carry atomic clocks and move at roughly four kilometres per second. Gamma minus one for them is tiny, about eight times ten to the minus eleven. But over a whole day, that makes their clocks fall behind by about seven microseconds, from special relativity alone.
 
-JONAH: Seven microseconds doesn't sound like much.
+LUCAS: Seven microseconds doesn't sound like much.
 
-MAYA: Multiply by the speed of light. Positions come from radio signal timings, and in seven microseconds light travels about two kilometres. If engineers ignored it, positions would drift by kilometres every day. There's also a gravitational effect from general relativity that makes the satellite clocks run fast, which is larger and goes the other way, but that's beyond the IB syllabus.
+SOFIA: Multiply by the speed of light. Positions come from radio signal timings, and in seven microseconds light travels about two kilometres. If engineers ignored it, positions would drift by kilometres every day. There's also a gravitational effect from general relativity that makes the satellite clocks run fast, which is larger and goes the other way, but that's beyond the IB syllabus.
 
-JONAH: Let's do a quick misconceptions lightning round.
+LUCAS: Let's do a quick misconceptions lightning round.
 
-MAYA: Go.
+SOFIA: Go.
 
-JONAH: "Time dilation is an illusion caused by light taking time to reach you."
+LUCAS: "Time dilation is an illusion caused by light taking time to reach you."
 
-MAYA: False. It remains after correcting for signal travel time. Returning travellers really are younger, and moving muons really do survive longer.
+SOFIA: False. It remains after correcting for signal travel time. Returning travellers really are younger, and moving muons really do survive longer.
 
-JONAH: "Only light clocks are affected."
+LUCAS: "Only light clocks are affected."
 
-MAYA: False. All processes in a frame slow equally, otherwise you could detect absolute motion.
+SOFIA: False. All processes in a frame slow equally, otherwise you could detect absolute motion.
 
-JONAH: "The moving observer feels time passing slowly."
+LUCAS: "The moving observer feels time passing slowly."
 
-MAYA: False. Ana feels perfectly normal. Her heart rate, her thoughts, her watch all agree with each other. Time dilation is only noticed when comparing clocks between frames.
+SOFIA: False. Ana feels perfectly normal. Her heart rate, her thoughts, her watch all agree with each other. Time dilation is only noticed when comparing clocks between frames.
 
-JONAH: "The twin paradox shows relativity is inconsistent."
+LUCAS: "The twin paradox shows relativity is inconsistent."
 
-MAYA: False. The asymmetry, the change of frame, resolves it completely.
+SOFIA: False. The asymmetry, the change of frame, resolves it completely.
 
-JONAH: Exam tip?
+LUCAS: Exam tip?
 
-MAYA: If you're asked to explain the twin paradox, two key phrases: the travelling twin changes inertial frame, or accelerates, and therefore the situation is not symmetric. Then state clearly that the travelling twin is younger on return.
+SOFIA: If you're asked to explain the twin paradox, two key phrases: the travelling twin changes inertial frame, or accelerates, and therefore the situation is not symmetric. Then state clearly that the travelling twin is younger on return.
 
-JONAH: Recap. Two inertial observers each measure the other's clock as slow, and that's consistent because they disagree on simultaneity. In the twin paradox, the traveller changes inertial frames, breaking the symmetry, so the traveller ages less: sixteen years versus twenty in our example. And navigation satellites must correct for time dilation, or positions would drift by kilometres each day.
+LUCAS: Recap. Two inertial observers each measure the other's clock as slow, and that's consistent because they disagree on simultaneity. In the twin paradox, the traveller changes inertial frames, breaking the symmetry, so the traveller ages less: sixteen years versus twenty in our example. And navigation satellites must correct for time dilation, or positions would drift by kilometres each day.
 
-MAYA: Last episode of the playlist next: a full exam strategy for time dilation questions.
+SOFIA: Last episode of the playlist next: a full exam strategy for time dilation questions.

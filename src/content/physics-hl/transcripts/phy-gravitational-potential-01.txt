@@ -1,55 +1,55 @@
-MAYA: Welcome to IBfy. This is the higher level gravitation playlist, and we're opening with a question that confuses almost everyone at first. Why is gravitational potential energy negative?
+SOFIA: Welcome to IBfy. This is the higher level gravitation playlist, and we're opening with a question that confuses almost everyone at first. Why is gravitational potential energy negative?
 
-JONAH: Because at SL, potential energy was always m g h. Lift something up, positive energy. Nice and simple.
+LUCAS: Because at SL, potential energy was always m g h. Lift something up, positive energy. Nice and simple.
 
-MAYA: But m g h has a hidden assumption. It assumes g is constant. That's fine for lifting a box onto a shelf. But if you're launching a satellite thousands of kilometres up, g gets weaker as you go. So we need a better approach.
+SOFIA: But m g h has a hidden assumption. It assumes g is constant. That's fine for lifting a box onto a shelf. But if you're launching a satellite thousands of kilometres up, g gets weaker as you go. So we need a better approach.
 
-JONAH: And the other hidden thing with m g h is that we get to pick where zero is. The floor, the table, the ground. It doesn't matter, because we only ever care about changes.
+LUCAS: And the other hidden thing with m g h is that we get to pick where zero is. The floor, the table, the ground. It doesn't matter, because we only ever care about changes.
 
-MAYA: For gravity on a cosmic scale, physicists made a very specific choice. Zero gravitational potential energy is when the two masses are infinitely far apart.
+SOFIA: For gravity on a cosmic scale, physicists made a very specific choice. Zero gravitational potential energy is when the two masses are infinitely far apart.
 
-JONAH: Why infinity? Because that's the only place where the gravitational force between them is truly zero. It's the one natural, universal reference point.
+LUCAS: Why infinity? Because that's the only place where the gravitational force between them is truly zero. It's the one natural, universal reference point.
 
-MAYA: Now here's the logic. Start with a small mass infinitely far from the Earth. Potential energy, zero. Let it fall towards the Earth. Gravity pulls it in, it speeds up, and gains kinetic energy.
+SOFIA: Now here's the logic. Start with a small mass infinitely far from the Earth. Potential energy, zero. Let it fall towards the Earth. Gravity pulls it in, it speeds up, and gains kinetic energy.
 
-JONAH: That kinetic energy came from somewhere. It came from potential energy. So the potential energy must have gone down. But it started at zero. Going down from zero means it's now negative.
+LUCAS: That kinetic energy came from somewhere. It came from potential energy. So the potential energy must have gone down. But it started at zero. Going down from zero means it's now negative.
 
-MAYA: And the closer it gets, the more kinetic energy it's gained, so the more negative the potential energy becomes.
+SOFIA: And the closer it gets, the more kinetic energy it's gained, so the more negative the potential energy becomes.
 
-JONAH: I like to picture it as a well. The Earth sits at the bottom of a deep gravity well. Far away, out at infinity, is ground level, zero. Anything near the Earth is down in the well, at negative energy. To get out, you have to put energy in, to climb back up to zero.
+LUCAS: I like to picture it as a well. The Earth sits at the bottom of a deep gravity well. Far away, out at infinity, is ground level, zero. Anything near the Earth is down in the well, at negative energy. To get out, you have to put energy in, to climb back up to zero.
 
-MAYA: That's why we say objects near a planet are bound. They have negative energy, and you have to supply energy to free them.
+SOFIA: That's why we say objects near a planet are bound. They have negative energy, and you have to supply energy to free them.
 
-JONAH: The equation in the data booklet is E p equals minus G M m over r. Capital M is the planet, little m is the object, r is the distance between their centres.
+LUCAS: The equation in the data booklet is E p equals minus G M m over r. Capital M is the planet, little m is the object, r is the distance between their centres.
 
-MAYA: Let's check that it behaves sensibly. As r gets bigger and bigger, G M m over r gets smaller and smaller, approaching zero. Good, zero at infinity. As r gets smaller, the value gets bigger in size but with the minus sign, so more negative. Good, deeper in the well.
+SOFIA: Let's check that it behaves sensibly. As r gets bigger and bigger, G M m over r gets smaller and smaller, approaching zero. Good, zero at infinity. As r gets smaller, the value gets bigger in size but with the minus sign, so more negative. Good, deeper in the well.
 
-JONAH: And it's really important to read "more negative" as "lower". Minus ten is less than minus five. Moving towards the Earth, the potential energy decreases, just like you'd expect from falling.
+LUCAS: And it's really important to read "more negative" as "lower". Minus ten is less than minus five. Moving towards the Earth, the potential energy decreases, just like you'd expect from falling.
 
-MAYA: Worked example. A five hundred kilogram satellite is moved from seven thousand kilometres from the Earth's centre out to fourteen thousand kilometres. How much does its potential energy change? The mass of the Earth is five point nine seven times ten to the twenty four kilograms.
+SOFIA: Worked example. A five hundred kilogram satellite is moved from seven thousand kilometres from the Earth's centre out to fourteen thousand kilometres. How much does its potential energy change? The mass of the Earth is five point nine seven times ten to the twenty four kilograms.
 
-JONAH: First, G M m. Six point six seven times ten to the minus eleven, times five point nine seven times ten to the twenty four, times five hundred. That's about two times ten to the seventeen. Call it one point nine nine times ten to the seventeen joule metres.
+LUCAS: First, G M m. Six point six seven times ten to the minus eleven, times five point nine seven times ten to the twenty four, times five hundred. That's about two times ten to the seventeen. Call it one point nine nine times ten to the seventeen joule metres.
 
-MAYA: At seven times ten to the six metres, E p is minus one point nine nine times ten to the seventeen divided by seven times ten to the six. That's about minus two point eight four times ten to the ten joules.
+SOFIA: At seven times ten to the six metres, E p is minus one point nine nine times ten to the seventeen divided by seven times ten to the six. That's about minus two point eight four times ten to the ten joules.
 
-JONAH: At fourteen times ten to the six metres, it's half of that. Minus one point four two times ten to the ten joules.
+LUCAS: At fourteen times ten to the six metres, it's half of that. Minus one point four two times ten to the ten joules.
 
-MAYA: Change equals final minus initial. Minus one point four two, minus minus two point eight four, gives plus one point four two times ten to the ten joules. The potential energy increased, which makes sense, we moved the satellite further from Earth.
+SOFIA: Change equals final minus initial. Minus one point four two, minus minus two point eight four, gives plus one point four two times ten to the ten joules. The potential energy increased, which makes sense, we moved the satellite further from Earth.
 
-JONAH: And notice. Doubling the distance only halved the size of the potential energy. It didn't take it to zero. Gravity's grip fades gradually. There's always a little more well left to climb.
+LUCAS: And notice. Doubling the distance only halved the size of the potential energy. It didn't take it to zero. Gravity's grip fades gradually. There's always a little more well left to climb.
 
-MAYA: Now let's link back to m g h, because examiners like this. Near the Earth's surface, for small height changes, minus G M m over r gives almost exactly the same change as m g h. The m g h formula is just an approximation of the full one, for when the height change is tiny compared with the Earth's radius.
+SOFIA: Now let's link back to m g h, because examiners like this. Near the Earth's surface, for small height changes, minus G M m over r gives almost exactly the same change as m g h. The m g h formula is just an approximation of the full one, for when the height change is tiny compared with the Earth's radius.
 
-JONAH: Common misconceptions. One: thinking negative potential energy means something weird or impossible. It's just a consequence of choosing zero at infinity.
+LUCAS: Common misconceptions. One: thinking negative potential energy means something weird or impossible. It's just a consequence of choosing zero at infinity.
 
-MAYA: Two: getting the direction of change wrong. Moving away from a planet, potential energy increases, towards zero. Moving closer, it decreases, becoming more negative.
+SOFIA: Two: getting the direction of change wrong. Moving away from a planet, potential energy increases, towards zero. Moving closer, it decreases, becoming more negative.
 
-JONAH: Three: using the height above the surface for r. Again, r is always from the centre.
+LUCAS: Three: using the height above the surface for r. Again, r is always from the centre.
 
-MAYA: Four: using m g h for large distances. Only use it when g is roughly constant.
+SOFIA: Four: using m g h for large distances. Only use it when g is roughly constant.
 
-JONAH: Exam tip. Whenever you calculate a change in potential energy, write it as final minus initial, with the signs, on its own line. Writing "E p final equals minus this, E p initial equals minus that, change equals" shows clear method, and if you slip on the arithmetic you'll still pick up method marks.
+LUCAS: Exam tip. Whenever you calculate a change in potential energy, write it as final minus initial, with the signs, on its own line. Writing "E p final equals minus this, E p initial equals minus that, change equals" shows clear method, and if you slip on the arithmetic you'll still pick up method marks.
 
-MAYA: Recap. Zero potential energy is at infinity. Gravity is attractive, so potential energy near a mass is negative. E p equals minus G M m over r. Further away means higher, closer to zero. Closer means lower, more negative. And m g h is the small-height approximation.
+SOFIA: Recap. Zero potential energy is at infinity. Gravity is attractive, so potential energy near a mass is negative. E p equals minus G M m over r. Further away means higher, closer to zero. Closer means lower, more negative. And m g h is the small-height approximation.
 
-JONAH: Next time, we'll go from potential energy to potential, energy per kilogram, and meet equipotentials.
+LUCAS: Next time, we'll go from potential energy to potential, energy per kilogram, and meet equipotentials.

@@ -1,75 +1,75 @@
-MAYA: Welcome to track four. I'm Maya.
+SOFIA: Welcome to track four. I'm Sofia.
 
-JONAH: And I'm Jonah. Today: species that try to trick you. Multiple bonds, charged ions, and molecules where the Lewis formula isn't obvious at first glance.
+LUCAS: And I'm Lucas. Today: species that try to trick you. Multiple bonds, charged ions, and molecules where the Lewis formula isn't obvious at first glance.
 
-MAYA: Let's restate the golden rule, because today it does all the work. A double bond counts as one electron domain. A triple bond counts as one electron domain. And for an ion, you adjust the electron count before you start.
+SOFIA: Let's restate the golden rule, because today it does all the work. A double bond counts as one electron domain. A triple bond counts as one electron domain. And for an ion, you adjust the electron count before you start.
 
-JONAH: Let's begin with the nitrate ion, N O three minus. This one shows up constantly.
+LUCAS: Let's begin with the nitrate ion, N O three minus. This one shows up constantly.
 
-MAYA: Electron count first. Nitrogen five, three oxygens eighteen, plus one for the negative charge. Twenty-four electrons, twelve pairs.
+SOFIA: Electron count first. Nitrogen five, three oxygens eighteen, plus one for the negative charge. Twenty-four electrons, twelve pairs.
 
-JONAH: Nitrogen in the centre with three single bonds to oxygen. That uses three pairs. Nine pairs left. I put three lone pairs on each oxygen, which uses all nine. Now nitrogen only has six electrons.
+LUCAS: Nitrogen in the centre with three single bonds to oxygen. That uses three pairs. Nine pairs left. I put three lone pairs on each oxygen, which uses all nine. Now nitrogen only has six electrons.
 
-MAYA: So convert one oxygen lone pair into a double bond.
+SOFIA: So convert one oxygen lone pair into a double bond.
 
-JONAH: Right. Now nitrogen has one double bond and two single bonds. Eight electrons. No lone pair on nitrogen.
+LUCAS: Right. Now nitrogen has one double bond and two single bonds. Eight electrons. No lone pair on nitrogen.
 
-MAYA: So, domains around nitrogen?
+SOFIA: So, domains around nitrogen?
 
-JONAH: Three. A double bond and two singles, three domains, no lone pairs. Trigonal planar, one hundred and twenty degrees.
+LUCAS: Three. A double bond and two singles, three domains, no lone pairs. Trigonal planar, one hundred and twenty degrees.
 
-MAYA: And then square brackets around the whole Lewis formula, with the minus charge outside. The carbonate ion, C O three two minus, works out identically: twenty-four electrons, one double bond and two single bonds on carbon, trigonal planar, one hundred and twenty.
+SOFIA: And then square brackets around the whole Lewis formula, with the minus charge outside. The carbonate ion, C O three two minus, works out identically: twenty-four electrons, one double bond and two single bonds on carbon, trigonal planar, one hundred and twenty.
 
-JONAH: Hold on. Which oxygen gets the double bond? That seems arbitrary.
+LUCAS: Hold on. Which oxygen gets the double bond? That seems arbitrary.
 
-MAYA: It is arbitrary, and that's a deep point. In reality all three bonds in nitrate are identical, in between a single and a double bond. That's resonance and delocalisation, which is a higher level topic with its own playlist. For shapes, it doesn't matter: whichever oxygen you choose, nitrogen still has three domains.
+SOFIA: It is arbitrary, and that's a deep point. In reality all three bonds in nitrate are identical, in between a single and a double bond. That's resonance and delocalisation, which is a higher level topic with its own playlist. For shapes, it doesn't matter: whichever oxygen you choose, nitrogen still has three domains.
 
-JONAH: Now let's do a sneaky one: the nitrite ion, N O two minus.
+LUCAS: Now let's do a sneaky one: the nitrite ion, N O two minus.
 
-MAYA: Count. Nitrogen five, two oxygens twelve, plus one. Eighteen electrons, nine pairs.
+SOFIA: Count. Nitrogen five, two oxygens twelve, plus one. Eighteen electrons, nine pairs.
 
-JONAH: Nitrogen central, two single bonds, two pairs used, seven left. Three lone pairs on each oxygen uses six. One pair left over, goes on nitrogen. Now nitrogen has two bonds and a lone pair: six electrons. Convert an oxygen lone pair into a double bond. Nitrogen now has a double bond, a single bond and a lone pair.
+LUCAS: Nitrogen central, two single bonds, two pairs used, seven left. Three lone pairs on each oxygen uses six. One pair left over, goes on nitrogen. Now nitrogen has two bonds and a lone pair: six electrons. Convert an oxygen lone pair into a double bond. Nitrogen now has a double bond, a single bond and a lone pair.
 
-MAYA: Domains?
+SOFIA: Domains?
 
-JONAH: Three domains, one is a lone pair. Bent, slightly less than one hundred and twenty.
+LUCAS: Three domains, one is a lone pair. Bent, slightly less than one hundred and twenty.
 
-MAYA: Excellent. Notice how nitrate and nitrite look similar on paper but have different shapes, purely because of that one lone pair.
+SOFIA: Excellent. Notice how nitrate and nitrite look similar on paper but have different shapes, purely because of that one lone pair.
 
-JONAH: Let's do hydrogen cyanide, H C N. Fully worked.
+LUCAS: Let's do hydrogen cyanide, H C N. Fully worked.
 
-MAYA: Hydrogen one, carbon four, nitrogen five, total ten electrons, five pairs. Carbon goes in the middle since it can form the most bonds. H single bond C, C single bond N. Two pairs used, three left. Put three lone pairs on nitrogen. Now nitrogen has eight, but carbon only has four.
+SOFIA: Hydrogen one, carbon four, nitrogen five, total ten electrons, five pairs. Carbon goes in the middle since it can form the most bonds. H single bond C, C single bond N. Two pairs used, three left. Put three lone pairs on nitrogen. Now nitrogen has eight, but carbon only has four.
 
-JONAH: So move two lone pairs from nitrogen into bonds with carbon.
+LUCAS: So move two lone pairs from nitrogen into bonds with carbon.
 
-MAYA: That gives H single bond C triple bond N, with one lone pair on nitrogen. Carbon has a single bond and a triple bond. Two domains. Linear. One hundred and eighty degrees.
+SOFIA: That gives H single bond C triple bond N, with one lone pair on nitrogen. Carbon has a single bond and a triple bond. Two domains. Linear. One hundred and eighty degrees.
 
-JONAH: And the lone pair on nitrogen doesn't change anything because nitrogen isn't the central atom.
+LUCAS: And the lone pair on nitrogen doesn't change anything because nitrogen isn't the central atom.
 
-MAYA: Right. Now let's look at one more category: ions where the charge adds lone pairs to the centre. Take the ammonium ion, N H four plus, versus the amide ion, N H two minus. Ammonium has four bonds, no lone pairs: tetrahedral. Amide has two bonds and two lone pairs: bent. Same element in the middle, very different shapes, because the charge changed the electron count.
+SOFIA: Right. Now let's look at one more category: ions where the charge adds lone pairs to the centre. Take the ammonium ion, N H four plus, versus the amide ion, N H two minus. Ammonium has four bonds, no lone pairs: tetrahedral. Amide has two bonds and two lone pairs: bent. Same element in the middle, very different shapes, because the charge changed the electron count.
 
-JONAH: What about sulfate, S O four two minus? Is that higher level?
+LUCAS: What about sulfate, S O four two minus? Is that higher level?
 
-MAYA: Sulfate can be drawn several ways, and the preferred one at higher level uses expanded octets and formal charge. But whatever version you draw, sulfur ends up with four bonded oxygens and no lone pairs. Four domains: tetrahedral, one hundred and nine point five. Same for phosphate.
+SOFIA: Sulfate can be drawn several ways, and the preferred one at higher level uses expanded octets and formal charge. But whatever version you draw, sulfur ends up with four bonded oxygens and no lone pairs. Four domains: tetrahedral, one hundred and nine point five. Same for phosphate.
 
-JONAH: That's comforting. The shape doesn't care which Lewis version you pick.
+LUCAS: That's comforting. The shape doesn't care which Lewis version you pick.
 
-MAYA: As long as the number of bonded atoms and lone pairs on the centre is right, yes.
+SOFIA: As long as the number of bonded atoms and lone pairs on the centre is right, yes.
 
-JONAH: Misconception time.
+LUCAS: Misconception time.
 
-MAYA: Number one: counting a double bond as two domains. Students then call carbon dioxide "tetrahedral". If you see a double bond, it's one balloon.
+SOFIA: Number one: counting a double bond as two domains. Students then call carbon dioxide "tetrahedral". If you see a double bond, it's one balloon.
 
-JONAH: Number two: forgetting the charge. If you don't add the extra electron in nitrite, you get seventeen electrons, an odd number, and nothing works.
+LUCAS: Number two: forgetting the charge. If you don't add the extra electron in nitrite, you get seventeen electrons, an odd number, and nothing works.
 
-MAYA: An odd total is a great warning light. Almost every species you'll meet has an even number of valence electrons, with a few famous exceptions like nitrogen dioxide.
+SOFIA: An odd total is a great warning light. Almost every species you'll meet has an even number of valence electrons, with a few famous exceptions like nitrogen dioxide.
 
-JONAH: Exam tip.
+LUCAS: Exam tip.
 
-MAYA: For ions, examiners want three things on the Lewis formula: all lone pairs including those on outer atoms, square brackets, and the overall charge. And in shape questions, give both name and angle, with "approximately" or "less than" where lone pairs are involved, like "bent, less than one hundred and twenty degrees".
+SOFIA: For ions, examiners want three things on the Lewis formula: all lone pairs including those on outer atoms, square brackets, and the overall charge. And in shape questions, give both name and angle, with "approximately" or "less than" where lone pairs are involved, like "bent, less than one hundred and twenty degrees".
 
-JONAH: Recap.
+LUCAS: Recap.
 
-MAYA: Multiple bonds are one domain each. Adjust the electron count for charge: add for negative, subtract for positive. Nitrate and carbonate: trigonal planar, one twenty. Nitrite: bent, just under one twenty. Hydrogen cyanide: linear, one eighty. Ammonium, sulfate and phosphate: tetrahedral. And resonance never changes the domain count.
+SOFIA: Multiple bonds are one domain each. Adjust the electron count for charge: add for negative, subtract for positive. Nitrate and carbonate: trigonal planar, one twenty. Nitrite: bent, just under one twenty. Hydrogen cyanide: linear, one eighty. Ammonium, sulfate and phosphate: tetrahedral. And resonance never changes the domain count.
 
-JONAH: Next track: how shape decides whether a molecule is polar. See you there.
+LUCAS: Next track: how shape decides whether a molecule is polar. See you there.

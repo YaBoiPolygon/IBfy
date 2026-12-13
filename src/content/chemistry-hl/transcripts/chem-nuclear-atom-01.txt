@@ -1,63 +1,63 @@
-JONAH: Welcome back to IBfy. Today we're going inside the atom. Maya, if I asked you to draw an atom, what would you draw?
+LUCAS: Welcome back to IBfy. Today we're going inside the atom. Sofia, if I asked you to draw an atom, what would you draw?
 
-MAYA: Probably the classic cartoon. A little ball in the middle and electrons whizzing round in circles, like planets.
+SOFIA: Probably the classic cartoon. A little ball in the middle and electrons whizzing round in circles, like planets.
 
-JONAH: Most people do. And it's a decent start, but the real picture is much stranger. Let's build it properly.
+LUCAS: Most people do. And it's a decent start, but the real picture is much stranger. Let's build it properly.
 
-MAYA: So, the nuclear model of the atom. An atom has a tiny, dense, positively charged nucleus at the centre, made of protons and neutrons. Around it are electrons, which are negatively charged and occupy a huge region of mostly empty space.
+SOFIA: So, the nuclear model of the atom. An atom has a tiny, dense, positively charged nucleus at the centre, made of protons and neutrons. Around it are electrons, which are negatively charged and occupy a huge region of mostly empty space.
 
-JONAH: And when I say tiny, I mean tiny. If an atom were the size of a football stadium, the nucleus would be a marble on the centre spot. Yet that marble contains more than ninety-nine point nine percent of the atom's mass.
+LUCAS: And when I say tiny, I mean tiny. If an atom were the size of a football stadium, the nucleus would be a marble on the centre spot. Yet that marble contains more than ninety-nine point nine percent of the atom's mass.
 
-MAYA: Which is why the evidence for the nucleus was so surprising. In the early twentieth century, Rutherford's team fired alpha particles, which are small positive particles, at a very thin sheet of gold foil.
+SOFIA: Which is why the evidence for the nucleus was so surprising. In the early twentieth century, Rutherford's team fired alpha particles, which are small positive particles, at a very thin sheet of gold foil.
 
-JONAH: Most of them went straight through, as if nothing was there. That's the empty space. But a few bounced back at large angles, which was astonishing. Rutherford compared it to firing a heavy shell at tissue paper and having it bounce back at you.
+LUCAS: Most of them went straight through, as if nothing was there. That's the empty space. But a few bounced back at large angles, which was astonishing. Rutherford compared it to firing a heavy shell at tissue paper and having it bounce back at you.
 
-MAYA: The only explanation was that the positive charge and almost all the mass were concentrated in a tiny region. The nucleus. Alpha particles that came close to it were strongly repelled.
+SOFIA: The only explanation was that the positive charge and almost all the mass were concentrated in a tiny region. The nucleus. Alpha particles that came close to it were strongly repelled.
 
-JONAH: Okay, so let's meet the three subatomic particles properly. The IB data booklet gives their properties, so let's go through them.
+LUCAS: Okay, so let's meet the three subatomic particles properly. The IB data booklet gives their properties, so let's go through them.
 
-MAYA: The proton. Relative mass one, relative charge plus one. Found in the nucleus.
+SOFIA: The proton. Relative mass one, relative charge plus one. Found in the nucleus.
 
-JONAH: The neutron. Relative mass one, relative charge zero. Also in the nucleus.
+LUCAS: The neutron. Relative mass one, relative charge zero. Also in the nucleus.
 
-MAYA: And the electron. Relative charge minus one, and a relative mass of about five times ten to the minus four. That's roughly one over eighteen hundred and thirty-six of a proton. So tiny that when we calculate masses of atoms, we usually ignore electrons.
+SOFIA: And the electron. Relative charge minus one, and a relative mass of about five times ten to the minus four. That's roughly one over eighteen hundred and thirty-six of a proton. So tiny that when we calculate masses of atoms, we usually ignore electrons.
 
-JONAH: Now, how do we describe a particular atom? With two numbers. The atomic number, symbol capital Z, is the number of protons. That's the identity of the element. Every carbon atom has six protons. Change the number of protons, you change the element.
+LUCAS: Now, how do we describe a particular atom? With two numbers. The atomic number, symbol capital Z, is the number of protons. That's the identity of the element. Every carbon atom has six protons. Change the number of protons, you change the element.
 
-MAYA: And the mass number, capital A, is the number of protons plus neutrons. Together these are called nucleons, because they live in the nucleus.
+SOFIA: And the mass number, capital A, is the number of protons plus neutrons. Together these are called nucleons, because they live in the nucleus.
 
-JONAH: In a neutral atom, the number of electrons equals the number of protons, so the charges cancel.
+LUCAS: In a neutral atom, the number of electrons equals the number of protons, so the charges cancel.
 
-MAYA: And we combine all this in a nuclear symbol. You write the chemical symbol, with the mass number as a superscript at the top left, and the atomic number as a subscript at the bottom left. Any charge goes at the top right.
+SOFIA: And we combine all this in a nuclear symbol. You write the chemical symbol, with the mass number as a superscript at the top left, and the atomic number as a subscript at the bottom left. Any charge goes at the top right.
 
-JONAH: Let's do a worked example. Consider the nuclear symbol for aluminium twenty-seven. So, mass number twenty-seven at the top, atomic number thirteen at the bottom. How many protons, neutrons and electrons?
+LUCAS: Let's do a worked example. Consider the nuclear symbol for aluminium twenty-seven. So, mass number twenty-seven at the top, atomic number thirteen at the bottom. How many protons, neutrons and electrons?
 
-MAYA: Protons equal the atomic number, so thirteen. Neutrons equal mass number minus atomic number. Twenty-seven minus thirteen is fourteen. Electrons, in a neutral atom, equal protons, so thirteen.
+SOFIA: Protons equal the atomic number, so thirteen. Neutrons equal mass number minus atomic number. Twenty-seven minus thirteen is fourteen. Electrons, in a neutral atom, equal protons, so thirteen.
 
-JONAH: Now make it an ion. The aluminium ion, A l three plus.
+LUCAS: Now make it an ion. The aluminium ion, A l three plus.
 
-MAYA: Protons don't change. Still thirteen. Neutrons don't change. Still fourteen. But a three plus charge means it has lost three electrons. So thirteen minus three, ten electrons.
+SOFIA: Protons don't change. Still thirteen. Neutrons don't change. Still fourteen. But a three plus charge means it has lost three electrons. So thirteen minus three, ten electrons.
 
-JONAH: And one more. The oxide ion, oxygen sixteen with a two minus charge.
+LUCAS: And one more. The oxide ion, oxygen sixteen with a two minus charge.
 
-MAYA: Oxygen has atomic number eight. So eight protons. Sixteen minus eight is eight neutrons. And two minus means it has gained two electrons. Eight plus two, ten electrons.
+SOFIA: Oxygen has atomic number eight. So eight protons. Sixteen minus eight is eight neutrons. And two minus means it has gained two electrons. Eight plus two, ten electrons.
 
-JONAH: Interesting. A l three plus and O two minus both have ten electrons.
+LUCAS: Interesting. A l three plus and O two minus both have ten electrons.
 
-MAYA: They're isoelectronic. Same number of electrons as each other, and as a neon atom. That's a word worth knowing.
+SOFIA: They're isoelectronic. Same number of electrons as each other, and as a neon atom. That's a word worth knowing.
 
-JONAH: Let's do misconceptions. Number one, the one we just hinted at: getting the direction of charge wrong. A positive ion has lost electrons, a negative ion has gained them. Electrons are the negative particles, so adding them makes things more negative.
+LUCAS: Let's do misconceptions. Number one, the one we just hinted at: getting the direction of charge wrong. A positive ion has lost electrons, a negative ion has gained them. Electrons are the negative particles, so adding them makes things more negative.
 
-MAYA: Number two. Thinking that ions change the number of protons. Never. Chemical reactions only move electrons around. The nucleus stays exactly the same.
+SOFIA: Number two. Thinking that ions change the number of protons. Never. Chemical reactions only move electrons around. The nucleus stays exactly the same.
 
-JONAH: Number three. Thinking the mass number is the same as the relative atomic mass. The mass number is a whole number for one specific isotope. The relative atomic mass is an average across isotopes, which is why chlorine's is thirty-five point four five. We'll unpack that in the next couple of episodes.
+LUCAS: Number three. Thinking the mass number is the same as the relative atomic mass. The mass number is a whole number for one specific isotope. The relative atomic mass is an average across isotopes, which is why chlorine's is thirty-five point four five. We'll unpack that in the next couple of episodes.
 
-MAYA: And number four. The planetary picture. Electrons don't orbit in neat circles. We'll see later in the course that they occupy regions called orbitals. For now, the nuclear model is enough.
+SOFIA: And number four. The planetary picture. Electrons don't orbit in neat circles. We'll see later in the course that they occupy regions called orbitals. For now, the nuclear model is enough.
 
-JONAH: Exam tip. In Paper 1, questions often give you a table with protons, neutrons and electrons for several species, and you pick the correct row. Work out each column separately and don't rush the electrons. Write the charge next to your working so you remember which way to adjust.
+LUCAS: Exam tip. In Paper 1, questions often give you a table with protons, neutrons and electrons for several species, and you pick the correct row. Work out each column separately and don't rush the electrons. Write the charge next to your working so you remember which way to adjust.
 
-MAYA: Recap time. Atoms have a tiny dense positive nucleus of protons and neutrons, surrounded by electrons in mostly empty space. Atomic number is the number of protons and defines the element. Mass number is protons plus neutrons. Neutral atoms have equal protons and electrons. Ions gain or lose electrons, never protons.
+SOFIA: Recap time. Atoms have a tiny dense positive nucleus of protons and neutrons, surrounded by electrons in mostly empty space. Atomic number is the number of protons and defines the element. Mass number is protons plus neutrons. Neutral atoms have equal protons and electrons. Ions gain or lose electrons, never protons.
 
-JONAH: Next time, isotopes. Same element, different mass.
+LUCAS: Next time, isotopes. Same element, different mass.
 
-MAYA: See you there.
+SOFIA: See you there.

@@ -1,65 +1,65 @@
-MAYA: Welcome back to IBfy. I'm Maya.
+SOFIA: Welcome back to IBfy. I'm Sofia.
 
-JONAH: I'm Jonah. Today we're meeting the three laws that run the everyday world: Newton's laws of motion.
+LUCAS: I'm Lucas. Today we're meeting the three laws that run the everyday world: Newton's laws of motion.
 
-MAYA: And I want to start with a thought experiment that trips up almost everyone. You kick a football across a perfectly smooth, frictionless, airless surface. What does it need to keep moving?
+SOFIA: And I want to start with a thought experiment that trips up almost everyone. You kick a football across a perfectly smooth, frictionless, airless surface. What does it need to keep moving?
 
-JONAH: My instinct says a force. Something has to keep pushing it.
+LUCAS: My instinct says a force. Something has to keep pushing it.
 
-MAYA: That was Aristotle's instinct too, and it was wrong for two thousand years. The answer is: nothing. It keeps moving at the same speed in the same direction forever.
+SOFIA: That was Aristotle's instinct too, and it was wrong for two thousand years. The answer is: nothing. It keeps moving at the same speed in the same direction forever.
 
-JONAH: Because there's nothing to slow it down. On a real field, friction and air resistance slow the ball, which is why we think motion needs a push.
+LUCAS: Because there's nothing to slow it down. On a real field, friction and air resistance slow the ball, which is why we think motion needs a push.
 
-MAYA: Exactly. That's Newton's first law. An object stays at rest, or keeps moving with constant velocity, unless a resultant force acts on it.
+SOFIA: Exactly. That's Newton's first law. An object stays at rest, or keeps moving with constant velocity, unless a resultant force acts on it.
 
-JONAH: The key word is resultant. There can be lots of forces acting, as long as they cancel out.
+LUCAS: The key word is resultant. There can be lots of forces acting, as long as they cancel out.
 
-MAYA: Right. A car cruising at a steady one hundred kilometres per hour on a straight motorway has a big driving force forward, and a big resistive force backward. They're equal, the resultant is zero, so the velocity stays constant.
+SOFIA: Right. A car cruising at a steady one hundred kilometres per hour on a straight motorway has a big driving force forward, and a big resistive force backward. They're equal, the resultant is zero, so the velocity stays constant.
 
-JONAH: That tendency is called inertia, and mass is its measure.
+LUCAS: That tendency is called inertia, and mass is its measure.
 
-MAYA: Which leads to the second law. When there is a resultant force, the object accelerates. The acceleration is proportional to the resultant force and inversely proportional to the mass. In symbols, F equals m a.
+SOFIA: Which leads to the second law. When there is a resultant force, the object accelerates. The acceleration is proportional to the resultant force and inversely proportional to the mass. In symbols, F equals m a.
 
-JONAH: And the more general IB version: resultant force equals rate of change of momentum, which for a constant mass becomes m a.
+LUCAS: And the more general IB version: resultant force equals rate of change of momentum, which for a constant mass becomes m a.
 
-JONAH: And then the third law, the one with the most misunderstandings.
+LUCAS: And then the third law, the one with the most misunderstandings.
 
-MAYA: When object A exerts a force on object B, object B exerts a force on object A that is equal in size, opposite in direction, and of the same type.
+SOFIA: When object A exerts a force on object B, object B exerts a force on object A that is equal in size, opposite in direction, and of the same type.
 
-JONAH: You push on a wall, the wall pushes back on you. A rocket pushes exhaust gas backward, the gas pushes the rocket forward. The Earth pulls you down with your weight, and you pull the Earth up with exactly the same force.
+LUCAS: You push on a wall, the wall pushes back on you. A rocket pushes exhaust gas backward, the gas pushes the rocket forward. The Earth pulls you down with your weight, and you pull the Earth up with exactly the same force.
 
-MAYA: And the crucial detail: the two forces in a third law pair act on different objects. That's why they never cancel each other out.
+SOFIA: And the crucial detail: the two forces in a third law pair act on different objects. That's why they never cancel each other out.
 
-JONAH: Okay, let's put all three laws into one scenario. A lift ride.
+LUCAS: Okay, let's put all three laws into one scenario. A lift ride.
 
-MAYA: Love it. A person of mass sixty kilograms stands on bathroom scales in a lift. The scales measure the normal force pushing up on the person's feet. Let's ride.
+SOFIA: Love it. A person of mass sixty kilograms stands on bathroom scales in a lift. The scales measure the normal force pushing up on the person's feet. Let's ride.
 
-JONAH: Stage one: the lift is at rest. The person isn't accelerating, so by the first law, the resultant force is zero. Normal force equals weight. Weight is sixty times nine point eight one, about five hundred and eighty nine newtons. The scales read five hundred and eighty nine newtons.
+LUCAS: Stage one: the lift is at rest. The person isn't accelerating, so by the first law, the resultant force is zero. Normal force equals weight. Weight is sixty times nine point eight one, about five hundred and eighty nine newtons. The scales read five hundred and eighty nine newtons.
 
-MAYA: Stage two: the lift accelerates upward at two metres per second squared. Now use the second law, taking up as positive. Resultant force equals normal force minus weight, which must equal m a.
+SOFIA: Stage two: the lift accelerates upward at two metres per second squared. Now use the second law, taking up as positive. Resultant force equals normal force minus weight, which must equal m a.
 
-JONAH: So normal force equals m g plus m a. Sixty times nine point eight one plus two, which is sixty times eleven point eight one, about seven hundred and nine newtons.
+LUCAS: So normal force equals m g plus m a. Sixty times nine point eight one plus two, which is sixty times eleven point eight one, about seven hundred and nine newtons.
 
-MAYA: The scales read more. You feel heavier. Your actual weight hasn't changed, the Earth pulls with the same force. But the floor has to push harder to accelerate you upward.
+SOFIA: The scales read more. You feel heavier. Your actual weight hasn't changed, the Earth pulls with the same force. But the floor has to push harder to accelerate you upward.
 
-JONAH: Stage three: the lift moves up at constant velocity. Zero acceleration, so back to five hundred and eighty nine newtons. Even though you're moving!
+LUCAS: Stage three: the lift moves up at constant velocity. Zero acceleration, so back to five hundred and eighty nine newtons. Even though you're moving!
 
-MAYA: First law again: constant velocity, zero resultant force.
+SOFIA: First law again: constant velocity, zero resultant force.
 
-JONAH: Stage four: the lift slows down as it approaches the top floor, decelerating at two metres per second squared. It's still moving up, but the acceleration is now downward, minus two.
+LUCAS: Stage four: the lift slows down as it approaches the top floor, decelerating at two metres per second squared. It's still moving up, but the acceleration is now downward, minus two.
 
-MAYA: Normal force equals sixty times nine point eight one minus two, so sixty times seven point eight one, about four hundred and sixty nine newtons. You feel lighter, that slightly floaty feeling at the top of a lift ride.
+SOFIA: Normal force equals sixty times nine point eight one minus two, so sixty times seven point eight one, about four hundred and sixty nine newtons. You feel lighter, that slightly floaty feeling at the top of a lift ride.
 
-MAYA: Now let's go after the misconceptions.
+SOFIA: Now let's go after the misconceptions.
 
-JONAH: One: "a moving object needs a force to keep it moving." No, only to change its velocity.
+LUCAS: One: "a moving object needs a force to keep it moving." No, only to change its velocity.
 
-MAYA: Two: "the normal force and the weight are a third law pair." This is the biggest one. They're equal and opposite when you're standing still, but they both act on you, and they're different types, one is gravitational and one is a contact force. The real partner of your weight is your gravitational pull on the Earth.
+SOFIA: Two: "the normal force and the weight are a third law pair." This is the biggest one. They're equal and opposite when you're standing still, but they both act on you, and they're different types, one is gravitational and one is a contact force. The real partner of your weight is your gravitational pull on the Earth.
 
-JONAH: Three: "if forces are equal and opposite, nothing can move." When a horse pulls a cart, the cart pulls back on the horse equally. But the horse moves because of the forces on the horse, including the ground pushing it forward. Third law pairs act on different bodies, so you never add them together.
+LUCAS: Three: "if forces are equal and opposite, nothing can move." When a horse pulls a cart, the cart pulls back on the horse equally. But the horse moves because of the forces on the horse, including the ground pushing it forward. Third law pairs act on different bodies, so you never add them together.
 
-MAYA: Exam tip. When asked to "state Newton's first law", include all three ingredients: at rest or constant velocity, unless, resultant force. And for the third law, say "equal in magnitude, opposite in direction, acting on different bodies, same type of force." Examiners look for that "different bodies" phrase.
+SOFIA: Exam tip. When asked to "state Newton's first law", include all three ingredients: at rest or constant velocity, unless, resultant force. And for the third law, say "equal in magnitude, opposite in direction, acting on different bodies, same type of force." Examiners look for that "different bodies" phrase.
 
-JONAH: Recap. First law: no resultant force, no change in velocity. Second law: resultant force equals rate of change of momentum, which for constant mass is m a. Third law: forces come in equal and opposite pairs acting on different bodies.
+LUCAS: Recap. First law: no resultant force, no change in velocity. Second law: resultant force equals rate of change of momentum, which for constant mass is m a. Third law: forces come in equal and opposite pairs acting on different bodies.
 
-MAYA: Next episode, we put F equals m a to work. See you there.
+SOFIA: Next episode, we put F equals m a to work. See you there.

@@ -1,57 +1,57 @@
-MAYA: Welcome to IBfy. I'm Maya.
+SOFIA: Welcome to IBfy. I'm Sofia.
 
-JONAH: I'm Jonah, and today we're talking about money. Specifically, money that grows on itself.
+LUCAS: I'm Lucas, and today we're talking about money. Specifically, money that grows on itself.
 
-MAYA: Compound interest. Einstein supposedly called it the eighth wonder of the world, although honestly nobody can prove he said that.
+SOFIA: Compound interest. Einstein supposedly called it the eighth wonder of the world, although honestly nobody can prove he said that.
 
-JONAH: Let's start with the difference between simple and compound interest, because that's the whole idea.
+LUCAS: Let's start with the difference between simple and compound interest, because that's the whole idea.
 
-MAYA: Picture a jar with one thousand dollars in it. The bank promises five percent interest a year. With simple interest, every year you get five percent of the original thousand. That's fifty dollars a year, every year, forever.
+SOFIA: Picture a jar with one thousand dollars in it. The bank promises five percent interest a year. With simple interest, every year you get five percent of the original thousand. That's fifty dollars a year, every year, forever.
 
-JONAH: So after three years you'd have one thousand one hundred and fifty. Each year adds the same amount. That's an arithmetic sequence.
+LUCAS: So after three years you'd have one thousand one hundred and fifty. Each year adds the same amount. That's an arithmetic sequence.
 
-MAYA: With compound interest, the bank pays five percent of whatever is in the jar right now. So in the first year you get fifty dollars. But in the second year, the jar has one thousand and fifty, so you get five percent of that, which is fifty two dollars fifty.
+SOFIA: With compound interest, the bank pays five percent of whatever is in the jar right now. So in the first year you get fifty dollars. But in the second year, the jar has one thousand and fifty, so you get five percent of that, which is fifty two dollars fifty.
 
-JONAH: The interest earns its own interest. It's like a snowball rolling downhill. The bigger it gets, the more snow it picks up.
+LUCAS: The interest earns its own interest. It's like a snowball rolling downhill. The bigger it gets, the more snow it picks up.
 
-MAYA: And mathematically, adding five percent is the same as multiplying by one point zero five. So each year you multiply by the same number. That's a geometric sequence with common ratio one point zero five.
+SOFIA: And mathematically, adding five percent is the same as multiplying by one point zero five. So each year you multiply by the same number. That's a geometric sequence with common ratio one point zero five.
 
-JONAH: Which gives us the formula. The future value equals the present value times one plus r over one hundred, all to the power n, where r is the percentage rate and n is the number of years.
+LUCAS: Which gives us the formula. The future value equals the present value times one plus r over one hundred, all to the power n, where r is the percentage rate and n is the number of years.
 
-MAYA: In the formula booklet it's written with k as well, for the number of compounding periods per year. We'll get to that in the next episode. For now, interest is added once a year.
+SOFIA: In the formula booklet it's written with k as well, for the number of compounding periods per year. We'll get to that in the next episode. For now, interest is added once a year.
 
-JONAH: Let's do a worked example. Priya invests two thousand five hundred dollars at three point two percent per year, compounded annually. What's it worth after seven years?
+LUCAS: Let's do a worked example. Priya invests two thousand five hundred dollars at three point two percent per year, compounded annually. What's it worth after seven years?
 
-MAYA: Multiplier first. Three point two percent becomes one point zero three two. Then two thousand five hundred times one point zero three two to the power seven.
+SOFIA: Multiplier first. Three point two percent becomes one point zero three two. Then two thousand five hundred times one point zero three two to the power seven.
 
-JONAH: On the calculator that's about three thousand one hundred and sixteen dollars and seventy two cents.
+LUCAS: On the calculator that's about three thousand one hundred and sixteen dollars and seventy two cents.
 
-MAYA: And in financial questions, give money to the nearest cent unless the question says otherwise. Two decimal places, not three significant figures.
+SOFIA: And in financial questions, give money to the nearest cent unless the question says otherwise. Two decimal places, not three significant figures.
 
-JONAH: That's a really common way to drop a mark. Three significant figures would give three thousand one hundred and twenty, and that's not how anyone writes money.
+LUCAS: That's a really common way to drop a mark. Three significant figures would give three thousand one hundred and twenty, and that's not how anyone writes money.
 
-MAYA: Now the reverse question. How long until Priya's money reaches four thousand dollars?
+SOFIA: Now the reverse question. How long until Priya's money reaches four thousand dollars?
 
-JONAH: Set it up as an inequality. Two thousand five hundred times one point zero three two to the n is greater than four thousand. Divide both sides by two thousand five hundred. One point zero three two to the n is greater than one point six.
+LUCAS: Set it up as an inequality. Two thousand five hundred times one point zero three two to the n is greater than four thousand. Divide both sides by two thousand five hundred. One point zero three two to the n is greater than one point six.
 
-MAYA: Then either take logs, so n is greater than the log of one point six over the log of one point zero three two, or use your GDC table. You get n is greater than about fourteen point nine.
+SOFIA: Then either take logs, so n is greater than the log of one point six over the log of one point zero three two, or use your GDC table. You get n is greater than about fourteen point nine.
 
-JONAH: And since interest is only added at the end of each full year, after fourteen years she's not there yet. So the answer is fifteen years.
+LUCAS: And since interest is only added at the end of each full year, after fourteen years she's not there yet. So the answer is fifteen years.
 
-MAYA: And notice the reasoning. We round up, not to the nearest whole number, because the question is about when it first passes the target. Even fourteen point one would have meant fifteen years.
+SOFIA: And notice the reasoning. We round up, not to the nearest whole number, because the question is about when it first passes the target. Even fourteen point one would have meant fifteen years.
 
-JONAH: Let's talk about the TVM solver, because on paper two you'll use it constantly. TVM stands for time value of money. It has letters: N, I percent, PV, PMT, FV, P over Y, C over Y.
+LUCAS: Let's talk about the TVM solver, because on paper two you'll use it constantly. TVM stands for time value of money. It has letters: N, I percent, PV, PMT, FV, P over Y, C over Y.
 
-MAYA: N is the total number of periods. I percent is the annual interest rate as a percentage, so you type three point two, not zero point zero three two. PV is present value, PMT is regular payment, FV is future value. P over Y is payments per year, C over Y is compounding periods per year.
+SOFIA: N is the total number of periods. I percent is the annual interest rate as a percentage, so you type three point two, not zero point zero three two. PV is present value, PMT is regular payment, FV is future value. P over Y is payments per year, C over Y is compounding periods per year.
 
-JONAH: And the sign convention is the bit that confuses everyone. Think of it from your wallet's point of view. Money leaving your wallet is negative. Money coming back to you is positive.
+LUCAS: And the sign convention is the bit that confuses everyone. Think of it from your wallet's point of view. Money leaving your wallet is negative. Money coming back to you is positive.
 
-MAYA: So when Priya invests two thousand five hundred, PV is negative two thousand five hundred. When she collects the money at the end, FV is positive. If you put both as positive, the solver gives an error, because it thinks you're getting free money with no investment.
+SOFIA: So when Priya invests two thousand five hundred, PV is negative two thousand five hundred. When she collects the money at the end, FV is positive. If you put both as positive, the solver gives an error, because it thinks you're getting free money with no investment.
 
-JONAH: Exam tip. In your working, always write the formula or the TVM inputs. If you only write the final number and you've made a typing slip, you get zero. If you write N equals seven, I percent equals three point two, PV equals negative two thousand five hundred, you can still earn method marks.
+LUCAS: Exam tip. In your working, always write the formula or the TVM inputs. If you only write the final number and you've made a typing slip, you get zero. If you write N equals seven, I percent equals three point two, PV equals negative two thousand five hundred, you can still earn method marks.
 
-MAYA: Recap time. Compound interest means interest on interest, which is a geometric sequence. Multiply by one plus the rate each period. Give money to the nearest cent. When finding how long, round up and check. And on the TVM solver, money out is negative, money in is positive.
+SOFIA: Recap time. Compound interest means interest on interest, which is a geometric sequence. Multiply by one plus the rate each period. Give money to the nearest cent. When finding how long, round up and check. And on the TVM solver, money out is negative, money in is positive.
 
-JONAH: Next episode, what happens when the bank adds interest every month instead of once a year. Spoiler: it's not twelve times better.
+LUCAS: Next episode, what happens when the bank adds interest every month instead of once a year. Spoiler: it's not twelve times better.
 
-MAYA: See you there.
+SOFIA: See you there.

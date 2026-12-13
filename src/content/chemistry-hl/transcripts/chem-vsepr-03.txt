@@ -1,65 +1,65 @@
-MAYA: Track three. I'm Maya.
+SOFIA: Track three. I'm Sofia.
 
-JONAH: I'm Jonah, and today is all about the invisible bullies of chemistry: lone pairs.
+LUCAS: I'm Lucas, and today is all about the invisible bullies of chemistry: lone pairs.
 
-MAYA: Let's start with a puzzle. Methane, ammonia and water all have four electron domains around the central atom. So all three should have bond angles of one hundred and nine point five, right?
+SOFIA: Let's start with a puzzle. Methane, ammonia and water all have four electron domains around the central atom. So all three should have bond angles of one hundred and nine point five, right?
 
-JONAH: But they don't. Methane is one hundred and nine point five. Ammonia is about one hundred and seven. Water is about one hundred and four point five, which IB usually lets you round to one hundred and five.
+LUCAS: But they don't. Methane is one hundred and nine point five. Ammonia is about one hundred and seven. Water is about one hundred and four point five, which IB usually lets you round to one hundred and five.
 
-MAYA: So something is squeezing the bonds together, and that something is the lone pairs. Here's the intuition. A bonding pair is shared between two nuclei, so it's stretched out along the bond, pulled away from the central atom towards the outer atom. A lone pair belongs to only one nucleus. It sits closer to the central atom and spreads out wider, like a fat balloon right next to the knot.
+SOFIA: So something is squeezing the bonds together, and that something is the lone pairs. Here's the intuition. A bonding pair is shared between two nuclei, so it's stretched out along the bond, pulled away from the central atom towards the outer atom. A lone pair belongs to only one nucleus. It sits closer to the central atom and spreads out wider, like a fat balloon right next to the knot.
 
-JONAH: So it takes up more space and shoves the bonding pairs closer together.
+LUCAS: So it takes up more space and shoves the bonding pairs closer together.
 
-MAYA: Exactly. The repulsion order is the thing to remember: lone pair with lone pair repels most, then lone pair with bonding pair, then bonding pair with bonding pair repels least.
+SOFIA: Exactly. The repulsion order is the thing to remember: lone pair with lone pair repels most, then lone pair with bonding pair, then bonding pair with bonding pair repels least.
 
-JONAH: Lone-lone, greater than lone-bond, greater than bond-bond.
+LUCAS: Lone-lone, greater than lone-bond, greater than bond-bond.
 
-MAYA: Now, the names. Remember, the electron domain geometry includes lone pairs, but the shape name describes only atoms. Ammonia has four domains, so its electrons are arranged tetrahedrally. But one corner of the tetrahedron is a lone pair, so the atoms form a little pyramid: nitrogen at the top, three hydrogens forming the triangular base.
+SOFIA: Now, the names. Remember, the electron domain geometry includes lone pairs, but the shape name describes only atoms. Ammonia has four domains, so its electrons are arranged tetrahedrally. But one corner of the tetrahedron is a lone pair, so the atoms form a little pyramid: nitrogen at the top, three hydrogens forming the triangular base.
 
-JONAH: That's trigonal pyramidal.
+LUCAS: That's trigonal pyramidal.
 
-MAYA: And water: four domains, two of them lone pairs. Take two corners away from the tetrahedron and the three atoms make a V. We call it bent, sometimes V-shaped or angular.
+SOFIA: And water: four domains, two of them lone pairs. Take two corners away from the tetrahedron and the three atoms make a V. We call it bent, sometimes V-shaped or angular.
 
-JONAH: So the pattern is: four domains, zero lone pairs, tetrahedral, one oh nine point five. Four domains, one lone pair, trigonal pyramidal, about one oh seven. Four domains, two lone pairs, bent, about one oh five. Roughly two and a half degrees lost per lone pair.
+LUCAS: So the pattern is: four domains, zero lone pairs, tetrahedral, one oh nine point five. Four domains, one lone pair, trigonal pyramidal, about one oh seven. Four domains, two lone pairs, bent, about one oh five. Roughly two and a half degrees lost per lone pair.
 
-MAYA: That's a handy rule of thumb for IB, though it's not an exact law. Now let's do it with three domains. Sulfur dioxide.
+SOFIA: That's a handy rule of thumb for IB, though it's not an exact law. Now let's do it with three domains. Sulfur dioxide.
 
-JONAH: Okay. Sulfur six, two oxygens twelve, total eighteen electrons, nine pairs. Sulfur in the middle.
+LUCAS: Okay. Sulfur six, two oxygens twelve, total eighteen electrons, nine pairs. Sulfur in the middle.
 
-MAYA: One common Lewis formula has a double bond to one oxygen, a single bond to the other, and one lone pair on sulfur. The higher level version uses two double bonds, but either way, around sulfur you have two bonded atoms plus one lone pair.
+SOFIA: One common Lewis formula has a double bond to one oxygen, a single bond to the other, and one lone pair on sulfur. The higher level version uses two double bonds, but either way, around sulfur you have two bonded atoms plus one lone pair.
 
-JONAH: So three domains, trigonal planar electron arrangement. One corner is a lone pair, so the atoms are bent.
+LUCAS: So three domains, trigonal planar electron arrangement. One corner is a lone pair, so the atoms are bent.
 
-MAYA: And the angle is a bit less than one hundred and twenty, roughly one hundred and seventeen to one hundred and nineteen. So "bent" can come from three domains or from four. That's why you must state the angle carefully: bent with three domains is just under one twenty, bent with four domains is around one oh five.
+SOFIA: And the angle is a bit less than one hundred and twenty, roughly one hundred and seventeen to one hundred and nineteen. So "bent" can come from three domains or from four. That's why you must state the angle carefully: bent with three domains is just under one twenty, bent with four domains is around one oh five.
 
-JONAH: Let me do a full worked example. The hydronium ion, H three O plus.
+LUCAS: Let me do a full worked example. The hydronium ion, H three O plus.
 
-MAYA: Talk me through.
+SOFIA: Talk me through.
 
-JONAH: Valence electrons: oxygen six, three hydrogens three, and the ion is positive, so I subtract one electron. Six plus three minus one is eight. Four pairs. Oxygen central. Three O H bonds use three pairs. One pair left, and it goes on oxygen as a lone pair.
+LUCAS: Valence electrons: oxygen six, three hydrogens three, and the ion is positive, so I subtract one electron. Six plus three minus one is eight. Four pairs. Oxygen central. Three O H bonds use three pairs. One pair left, and it goes on oxygen as a lone pair.
 
-MAYA: Domains around oxygen?
+SOFIA: Domains around oxygen?
 
-JONAH: Three bonding plus one lone pair, four domains. Electron domains tetrahedral. Shape: trigonal pyramidal, like ammonia. Angle about one hundred and seven.
+LUCAS: Three bonding plus one lone pair, four domains. Electron domains tetrahedral. Shape: trigonal pyramidal, like ammonia. Angle about one hundred and seven.
 
-MAYA: Lovely. And a quick one for the other direction: the amide ion, N H two minus.
+SOFIA: Lovely. And a quick one for the other direction: the amide ion, N H two minus.
 
-JONAH: Nitrogen five, two hydrogens two, plus one for the negative charge, eight electrons, four pairs. Two bonds, two lone pairs on nitrogen. Four domains, two lone pairs. Bent, about one oh five.
+LUCAS: Nitrogen five, two hydrogens two, plus one for the negative charge, eight electrons, four pairs. Two bonds, two lone pairs on nitrogen. Four domains, two lone pairs. Bent, about one oh five.
 
-MAYA: Notice the patterns. Hydronium has the same domain count as ammonia, and the amide ion has the same as water: same numbers of bonds and lone pairs, same shapes. Recognising patterns like that makes these questions fast.
+SOFIA: Notice the patterns. Hydronium has the same domain count as ammonia, and the amide ion has the same as water: same numbers of bonds and lone pairs, same shapes. Recognising patterns like that makes these questions fast.
 
-JONAH: Misconception corner.
+LUCAS: Misconception corner.
 
-MAYA: First, students write that water is bent "because the hydrogens are attracted to each other" or "because oxygen is electronegative". No. It's bent because of four electron domains, two of them lone pairs, repelling.
+SOFIA: First, students write that water is bent "because the hydrogens are attracted to each other" or "because oxygen is electronegative". No. It's bent because of four electron domains, two of them lone pairs, repelling.
 
-JONAH: Second, giving a "trigonal planar" name to ammonia because it has three hydrogens. Three atoms attached, but four domains, so it's a pyramid, not flat.
+LUCAS: Second, giving a "trigonal planar" name to ammonia because it has three hydrogens. Three atoms attached, but four domains, so it's a pyramid, not flat.
 
-MAYA: Third, heavier central atoms drift further. Phosphine, P H three, is around ninety-four degrees. IB generally accepts any value below one hundred and nine point five backed by the lone pair argument.
+SOFIA: Third, heavier central atoms drift further. Phosphine, P H three, is around ninety-four degrees. IB generally accepts any value below one hundred and nine point five backed by the lone pair argument.
 
-JONAH: Exam tip.
+LUCAS: Exam tip.
 
-MAYA: When a question says "explain why the bond angle in ammonia is less than in methane", there's a three-step answer. One: both have four electron domains, tetrahedral arrangement. Two: ammonia has one lone pair, methane has none. Three: lone pairs repel more strongly than bonding pairs, so the bonding pairs are pushed closer together, reducing the angle. Hit all three and you'll get full marks.
+SOFIA: When a question says "explain why the bond angle in ammonia is less than in methane", there's a three-step answer. One: both have four electron domains, tetrahedral arrangement. Two: ammonia has one lone pair, methane has none. Three: lone pairs repel more strongly than bonding pairs, so the bonding pairs are pushed closer together, reducing the angle. Hit all three and you'll get full marks.
 
-MAYA: Recap. Lone pairs sit close to the central atom and repel more than bonding pairs. Lone-lone, then lone-bond, then bond-bond. Four domains gives tetrahedral at one oh nine point five, trigonal pyramidal at about one oh seven, or bent at about one oh five. Three domains with one lone pair gives bent at just under one twenty. And for ions, add an electron for each negative charge, subtract one for each positive.
+SOFIA: Recap. Lone pairs sit close to the central atom and repel more than bonding pairs. Lone-lone, then lone-bond, then bond-bond. Four domains gives tetrahedral at one oh nine point five, trigonal pyramidal at about one oh seven, or bent at about one oh five. Three domains with one lone pair gives bent at just under one twenty. And for ions, add an electron for each negative charge, subtract one for each positive.
 
-JONAH: Next track: double bonds, ions and molecules in disguise. See you there.
+LUCAS: Next track: double bonds, ions and molecules in disguise. See you there.

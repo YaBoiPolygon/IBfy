@@ -1,57 +1,57 @@
-MAYA: Welcome to IBfy. I'm Maya.
+SOFIA: Welcome to IBfy. I'm Sofia.
 
-JONAH: I'm Jonah. Today we start differential equations. And I'll be honest: this is where calculus becomes a superpower for modelling the real world.
+LUCAS: I'm Lucas. Today we start differential equations. And I'll be honest: this is where calculus becomes a superpower for modelling the real world.
 
-MAYA: Let's start with the definition. A differential equation is an equation that involves a derivative. Instead of telling you what y is, it tells you how y changes.
+SOFIA: Let's start with the definition. A differential equation is an equation that involves a derivative. Instead of telling you what y is, it tells you how y changes.
 
-JONAH: For example: d y by d x equals three x squared. Or d P by d t equals zero point two P. Or d T by d t equals minus k times T minus twenty.
+LUCAS: For example: d y by d x equals three x squared. Or d P by d t equals zero point two P. Or d T by d t equals minus k times T minus twenty.
 
-MAYA: And the reason they're everywhere is that nature often tells us about rates, not values. A population grows at a rate proportional to its size. A cup of tea cools at a rate proportional to how much hotter it is than the room. A drug leaves the bloodstream at a rate proportional to how much is there.
+SOFIA: And the reason they're everywhere is that nature often tells us about rates, not values. A population grows at a rate proportional to its size. A cup of tea cools at a rate proportional to how much hotter it is than the room. A drug leaves the bloodstream at a rate proportional to how much is there.
 
-JONAH: So the law of the situation is a rate equation. And solving the differential equation means finding the actual function: how big is the population after ten years, how hot is the tea after twenty minutes.
+LUCAS: So the law of the situation is a rate equation. And solving the differential equation means finding the actual function: how big is the population after ten years, how hot is the tea after twenty minutes.
 
-MAYA: Here's an analogy I like. A differential equation is like a set of directions. "At every point, head in this direction." A solution is an actual route that follows those directions.
+SOFIA: Here's an analogy I like. A differential equation is like a set of directions. "At every point, head in this direction." A solution is an actual route that follows those directions.
 
-JONAH: And you can see the directions on a slope field. At lots of points on a grid, draw a tiny line segment with the gradient the differential equation gives. Then a solution curve is a curve that follows the arrows, like a leaf floating on a stream.
+LUCAS: And you can see the directions on a slope field. At lots of points on a grid, draw a tiny line segment with the gradient the differential equation gives. Then a solution curve is a curve that follows the arrows, like a leaf floating on a stream.
 
-MAYA: The simplest differential equations are just integration. If d y by d x equals three x squared, then y equals x cubed plus c. You've been solving differential equations for a while without knowing it.
+SOFIA: The simplest differential equations are just integration. If d y by d x equals three x squared, then y equals x cubed plus c. You've been solving differential equations for a while without knowing it.
 
-JONAH: And notice the plus c. A differential equation has a whole family of solutions. The general solution includes the constant. Then an initial condition, like y equals two when x equals zero, picks out one specific curve. That's called the particular solution.
+LUCAS: And notice the plus c. A differential equation has a whole family of solutions. The general solution includes the constant. Then an initial condition, like y equals two when x equals zero, picks out one specific curve. That's called the particular solution.
 
-MAYA: Back to the leaf-on-a-stream picture. Drop the leaf at a different starting point and it follows a different route. The starting point is the initial condition.
+SOFIA: Back to the leaf-on-a-stream picture. Drop the leaf at a different starting point and it follows a different route. The starting point is the initial condition.
 
-JONAH: Now, a full worked example of a slightly harder one. Solve d y by d x equals three x squared y, with y equals two when x equals zero.
+LUCAS: Now, a full worked example of a slightly harder one. Solve d y by d x equals three x squared y, with y equals two when x equals zero.
 
-MAYA: This one has y on the right side, so we can't just integrate. But we can separate the variables: get all the y stuff on one side with d y, and all the x stuff on the other side with d x.
+SOFIA: This one has y on the right side, so we can't just integrate. But we can separate the variables: get all the y stuff on one side with d y, and all the x stuff on the other side with d x.
 
-JONAH: Divide both sides by y and "multiply" by d x. One over y d y equals three x squared d x.
+LUCAS: Divide both sides by y and "multiply" by d x. One over y d y equals three x squared d x.
 
-MAYA: Now integrate both sides. The integral of one over y d y is ln of the absolute value of y. The integral of three x squared d x is x cubed. And we add one constant, c.
+SOFIA: Now integrate both sides. The integral of one over y d y is ln of the absolute value of y. The integral of three x squared d x is x cubed. And we add one constant, c.
 
-JONAH: Just one constant. If you put a constant on both sides, you can combine them into one anyway.
+LUCAS: Just one constant. If you put a constant on both sides, you can combine them into one anyway.
 
-MAYA: So ln absolute y equals x cubed plus c. To get y, exponentiate both sides. Absolute y equals e to the x cubed plus c, which is e to the c times e to the x cubed.
+SOFIA: So ln absolute y equals x cubed plus c. To get y, exponentiate both sides. Absolute y equals e to the x cubed plus c, which is e to the c times e to the x cubed.
 
-JONAH: And e to the c is just some positive constant. Allowing for the plus or minus from the absolute value, we write y equals A e to the x cubed, where A is any constant.
+LUCAS: And e to the c is just some positive constant. Allowing for the plus or minus from the absolute value, we write y equals A e to the x cubed, where A is any constant.
 
-MAYA: Use the initial condition. At x equals zero, y equals two. So two equals A times e to the zero, which is A. So A equals two.
+SOFIA: Use the initial condition. At x equals zero, y equals two. So two equals A times e to the zero, which is A. So A equals two.
 
-JONAH: The particular solution is y equals two e to the x cubed.
+LUCAS: The particular solution is y equals two e to the x cubed.
 
-MAYA: Let's check it. Differentiate: chain rule gives two e to the x cubed times three x squared. Which is three x squared times y. Exactly the differential equation.
+SOFIA: Let's check it. Differentiate: chain rule gives two e to the x cubed times three x squared. Which is three x squared times y. Exactly the differential equation.
 
-JONAH: That's a great habit: substitute your answer back into the differential equation. If it works, you're definitely right.
+LUCAS: That's a great habit: substitute your answer back into the differential equation. If it works, you're definitely right.
 
-MAYA: And for equations we can't solve exactly, there's Euler's method: you start at the initial point, walk a small step along the gradient the equation gives you, recompute the gradient, take another step, and so on. Like following directions one block at a time. We'll do that next episode.
+SOFIA: And for equations we can't solve exactly, there's Euler's method: you start at the initial point, walk a small step along the gradient the equation gives you, recompute the gradient, take another step, and so on. Like following directions one block at a time. We'll do that next episode.
 
-JONAH: Common mistakes. Number one: forgetting the constant of integration, or adding it too late, after rearranging. Add it the moment you integrate.
+LUCAS: Common mistakes. Number one: forgetting the constant of integration, or adding it too late, after rearranging. Add it the moment you integrate.
 
-MAYA: Number two: when exponentiating, writing e to the x cubed plus e to the c. It's e to the x cubed times e to the c. Index laws.
+SOFIA: Number two: when exponentiating, writing e to the x cubed plus e to the c. It's e to the x cubed times e to the c. Index laws.
 
-JONAH: Number three: trying to separate an equation that isn't separable. d y by d x equals x plus y can't be separated, because a sum can't be split into a product. That needs a different method.
+LUCAS: Number three: trying to separate an equation that isn't separable. d y by d x equals x plus y can't be separated, because a sum can't be split into a product. That needs a different method.
 
-MAYA: Exam tip. Show the separated form clearly, as its own line, before integrating. Then show both integrals. Examiners award marks for "attempt to separate variables" and "correct integration of both sides".
+SOFIA: Exam tip. Show the separated form clearly, as its own line, before integrating. Then show both integrals. Examiners award marks for "attempt to separate variables" and "correct integration of both sides".
 
-JONAH: Recap. A differential equation tells you how something changes. Solving it means finding the function. The general solution has a constant; an initial condition gives the particular solution. For separable equations: separate, integrate both sides, add one constant, and rearrange. Check by substituting back.
+LUCAS: Recap. A differential equation tells you how something changes. Solving it means finding the function. The general solution has a constant; an initial condition gives the particular solution. For separable equations: separate, integrate both sides, add one constant, and rearrange. Check by substituting back.
 
-MAYA: Next episode: slope fields and Euler's method. See you there.
+SOFIA: Next episode: slope fields and Euler's method. See you there.

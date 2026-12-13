@@ -1,53 +1,53 @@
-JONAH: Welcome back to IBfy. I'm Jonah.
+LUCAS: Welcome back to IBfy. I'm Lucas.
 
-MAYA: I'm Maya. Last time we built Pascal's triangle and expanded small powers. But imagine an exam question asks for the coefficient of x to the five in two x minus three, all to the power eight.
+SOFIA: I'm Sofia. Last time we built Pascal's triangle and expanded small powers. But imagine an exam question asks for the coefficient of x to the five in two x minus three, all to the power eight.
 
-JONAH: Writing out nine terms would take forever, and every term is a chance to make a slip. So today we learn the general term. It's the Swiss army knife of this topic.
+LUCAS: Writing out nine terms would take forever, and every term is a chance to make a slip. So today we learn the general term. It's the Swiss army knife of this topic.
 
-MAYA: Let's build it from last episode's idea. When you expand a plus b to the n, each term comes from choosing b from some of the brackets and a from the rest.
+SOFIA: Let's build it from last episode's idea. When you expand a plus b to the n, each term comes from choosing b from some of the brackets and a from the rest.
 
-JONAH: If you choose b from r of the brackets, you choose a from the other n minus r. That gives a to the n minus r times b to the r. And the number of ways to pick those r brackets is n choose r.
+LUCAS: If you choose b from r of the brackets, you choose a from the other n minus r. That gives a to the n minus r times b to the r. And the number of ways to pick those r brackets is n choose r.
 
-MAYA: So the general term is: n choose r, times a to the power n minus r, times b to the power r. That's it. That's the whole knife.
+SOFIA: So the general term is: n choose r, times a to the power n minus r, times b to the power r. That's it. That's the whole knife.
 
-JONAH: And r runs from zero up to n. When r is zero, you get a to the n. When r is n, you get b to the n.
+LUCAS: And r runs from zero up to n. When r is zero, you get a to the n. When r is n, you get b to the n.
 
-MAYA: One thing that trips people up. When r equals zero, that's the first term. When r equals one, that's the second term. So the term with r in it is actually the r plus first term. The formula booklet doesn't spell this out, so you need to remember it. The fourth term, for example, has r equal to three.
+SOFIA: One thing that trips people up. When r equals zero, that's the first term. When r equals one, that's the second term. So the term with r in it is actually the r plus first term. The formula booklet doesn't spell this out, so you need to remember it. The fourth term, for example, has r equal to three.
 
-JONAH: Okay, let's do that scary question. Find the coefficient of x to the five in the expansion of two x minus three, all to the power eight.
+LUCAS: Okay, let's do that scary question. Find the coefficient of x to the five in the expansion of two x minus three, all to the power eight.
 
-MAYA: Step one. Identify a, b and n. a is two x. b is negative three. And n is eight. Please, please include the negative sign with the b.
+SOFIA: Step one. Identify a, b and n. a is two x. b is negative three. And n is eight. Please, please include the negative sign with the b.
 
-JONAH: Step two. Write the general term with those things in brackets. Eight choose r, times two x, in brackets, to the power eight minus r, times negative three, in brackets, to the power r.
+LUCAS: Step two. Write the general term with those things in brackets. Eight choose r, times two x, in brackets, to the power eight minus r, times negative three, in brackets, to the power r.
 
-MAYA: Step three. Work out which r gives the power you want. The only x is inside the two x bracket, so the power of x is eight minus r. We want x to the five, so eight minus r equals five, and r equals three.
+SOFIA: Step three. Work out which r gives the power you want. The only x is inside the two x bracket, so the power of x is eight minus r. We want x to the five, so eight minus r equals five, and r equals three.
 
-JONAH: Step four. Substitute r equals three. Eight choose three, times two x to the power five, times negative three cubed.
+LUCAS: Step four. Substitute r equals three. Eight choose three, times two x to the power five, times negative three cubed.
 
-MAYA: Eight choose three. Eight times seven times six over three times two times one. That's three hundred and thirty six over six, which is fifty six.
+SOFIA: Eight choose three. Eight times seven times six over three times two times one. That's three hundred and thirty six over six, which is fifty six.
 
-JONAH: Two x to the five is thirty two x to the five. Not two x to the five. The two gets raised to the power too.
+LUCAS: Two x to the five is thirty two x to the five. Not two x to the five. The two gets raised to the power too.
 
-MAYA: Negative three cubed is negative twenty seven. Odd power, so it stays negative.
+SOFIA: Negative three cubed is negative twenty seven. Odd power, so it stays negative.
 
-JONAH: So the term is fifty six times thirty two times negative twenty seven, times x to the five. Fifty six times thirty two is one thousand seven hundred and ninety two. Times twenty seven is forty eight thousand three hundred and eighty four. And it's negative.
+LUCAS: So the term is fifty six times thirty two times negative twenty seven, times x to the five. Fifty six times thirty two is one thousand seven hundred and ninety two. Times twenty seven is forty eight thousand three hundred and eighty four. And it's negative.
 
-MAYA: So the coefficient is negative forty eight thousand three hundred and eighty four. And notice the question asked for the coefficient, so we give the number without the x to the five. If it asked for the term, we'd include the x to the five.
+SOFIA: So the coefficient is negative forty eight thousand three hundred and eighty four. And notice the question asked for the coefficient, so we give the number without the x to the five. If it asked for the term, we'd include the x to the five.
 
-JONAH: That distinction, term versus coefficient, has cost a lot of people a mark over the years.
+LUCAS: That distinction, term versus coefficient, has cost a lot of people a mark over the years.
 
-MAYA: Now, a couple of common mistakes worth shouting about.
+SOFIA: Now, a couple of common mistakes worth shouting about.
 
-JONAH: Mistake one: putting the powers on the wrong side. If you write a to the r times b to the n minus r, you'll still get a correct expansion actually, but your r won't match the term number, and when they ask for the fourth term you'll grab the wrong one. Pick the standard version and stick to it.
+LUCAS: Mistake one: putting the powers on the wrong side. If you write a to the r times b to the n minus r, you'll still get a correct expansion actually, but your r won't match the term number, and when they ask for the fourth term you'll grab the wrong one. Pick the standard version and stick to it.
 
-MAYA: Mistake two: when the expression is written the other way round, like three minus two x. Then a is three and b is negative two x. The power of x is now r, not n minus r. So you set r equal to the power you want. Always look at where the x lives before setting up your equation.
+SOFIA: Mistake two: when the expression is written the other way round, like three minus two x. Then a is three and b is negative two x. The power of x is now r, not n minus r. So you set r equal to the power you want. Always look at where the x lives before setting up your equation.
 
-JONAH: Exam tip. Write the general term in full, with brackets, as your first line. Examiners give a method mark just for a correct general term, even if your arithmetic goes wrong later. It's the cheapest mark on the paper.
+LUCAS: Exam tip. Write the general term in full, with brackets, as your first line. Examiners give a method mark just for a correct general term, even if your arithmetic goes wrong later. It's the cheapest mark on the paper.
 
-MAYA: And on paper two, use the n C r function on your calculator, but still write down which r you're using.
+SOFIA: And on paper two, use the n C r function on your calculator, but still write down which r you're using.
 
-JONAH: Recap. The general term is n choose r, times a to the n minus r, times b to the r. The term with a particular r is the r plus first term. To find a coefficient: identify a, b and n with signs, write the general term with brackets, find the power of x in terms of r, solve for r, then substitute. And remember to raise the coefficients and the negative signs to the power, not just the x.
+LUCAS: Recap. The general term is n choose r, times a to the n minus r, times b to the r. The term with a particular r is the r plus first term. To find a coefficient: identify a, b and n with signs, write the general term with brackets, find the power of x in terms of r, solve for r, then substitute. And remember to raise the coefficients and the negative signs to the power, not just the x.
 
-MAYA: Next time, things get weirder. What if one of the terms is one over x? Then powers of x can cancel, and we go hunting for the term with no x at all.
+SOFIA: Next time, things get weirder. What if one of the terms is one over x? Then powers of x can cancel, and we go hunting for the term with no x at all.
 
-JONAH: See you there.
+LUCAS: See you there.

@@ -1,57 +1,57 @@
-MAYA: Episode three, and this one is for the HL crowd. We're meeting secant, cosecant and cotangent, and two new Pythagorean identities.
+SOFIA: Episode three, and this one is for the HL crowd. We're meeting secant, cosecant and cotangent, and two new Pythagorean identities.
 
-JONAH: They sound scary, but they're just reciprocals. Secant x is one over cosine x. Cosecant x is one over sine x. Cotangent x is one over tan x, which is also cosine x over sine x.
+LUCAS: They sound scary, but they're just reciprocals. Secant x is one over cosine x. Cosecant x is one over sine x. Cotangent x is one over tan x, which is also cosine x over sine x.
 
-MAYA: The classic trap is matching them by first letter. Secant does not go with sine. Cosecant does not go with cosine. They pair up the opposite way.
+SOFIA: The classic trap is matching them by first letter. Secant does not go with sine. Cosecant does not go with cosine. They pair up the opposite way.
 
-JONAH: My memory trick: each pair has exactly one "co". Cosine with secant. Sine with cosecant. Tan with cotangent. One "co" per couple.
+LUCAS: My memory trick: each pair has exactly one "co". Cosine with secant. Sine with cosecant. Tan with cotangent. One "co" per couple.
 
-MAYA: I like that. Now here's the beautiful part. We already know sine squared x plus cosine squared x equals one. What happens if we divide every term by cosine squared x?
+SOFIA: I like that. Now here's the beautiful part. We already know sine squared x plus cosine squared x equals one. What happens if we divide every term by cosine squared x?
 
-JONAH: Sine squared over cosine squared is tan squared. Cosine squared over cosine squared is one. And one over cosine squared is secant squared.
+LUCAS: Sine squared over cosine squared is tan squared. Cosine squared over cosine squared is one. And one over cosine squared is secant squared.
 
-MAYA: So we get tan squared x plus one equals secant squared x. Usually written one plus tan squared x equals secant squared x.
+SOFIA: So we get tan squared x plus one equals secant squared x. Usually written one plus tan squared x equals secant squared x.
 
-JONAH: And if we divide the original identity by sine squared x instead?
+LUCAS: And if we divide the original identity by sine squared x instead?
 
-MAYA: Sine squared over sine squared is one. Cosine squared over sine squared is cotangent squared. One over sine squared is cosecant squared. So one plus cotangent squared x equals cosecant squared x.
+SOFIA: Sine squared over sine squared is one. Cosine squared over sine squared is cotangent squared. One over sine squared is cosecant squared. So one plus cotangent squared x equals cosecant squared x.
 
-JONAH: So really there's only one identity. The other two are the same identity viewed through a different lens. It's like the same photo cropped differently.
+LUCAS: So really there's only one identity. The other two are the same identity viewed through a different lens. It's like the same photo cropped differently.
 
-MAYA: And you can see it geometrically too. On the unit circle, draw the tangent line at the point one comma zero. Extend the radius until it hits that line. The height where it hits is tan theta, and the length of that extended radius is secant theta. That's a right triangle with sides one and tan theta, and hypotenuse secant theta. Pythagoras again.
+SOFIA: And you can see it geometrically too. On the unit circle, draw the tangent line at the point one comma zero. Extend the radius until it hits that line. The height where it hits is tan theta, and the length of that extended radius is secant theta. That's a right triangle with sides one and tan theta, and hypotenuse secant theta. Pythagoras again.
 
-JONAH: Okay, worked example time. Solve secant squared x plus tan x minus three equals zero, for x between zero and pi.
+LUCAS: Okay, worked example time. Solve secant squared x plus tan x minus three equals zero, for x between zero and pi.
 
-MAYA: The first instinct is panic, because there are two different functions. But one plus tan squared equals secant squared lets us write everything in terms of tan.
+SOFIA: The first instinct is panic, because there are two different functions. But one plus tan squared equals secant squared lets us write everything in terms of tan.
 
-JONAH: Replace secant squared x with one plus tan squared x. Then we have one plus tan squared x plus tan x minus three equals zero. Tidy up: tan squared x plus tan x minus two equals zero.
+LUCAS: Replace secant squared x with one plus tan squared x. Then we have one plus tan squared x plus tan x minus three equals zero. Tidy up: tan squared x plus tan x minus two equals zero.
 
-MAYA: That's a quadratic in tan x. Let t be tan x. t squared plus t minus two factorises as t plus two times t minus one. So tan x equals one, or tan x equals minus two.
+SOFIA: That's a quadratic in tan x. Let t be tan x. t squared plus t minus two factorises as t plus two times t minus one. So tan x equals one, or tan x equals minus two.
 
-JONAH: Tan x equals one between zero and pi gives x equals pi over four.
+LUCAS: Tan x equals one between zero and pi gives x equals pi over four.
 
-MAYA: Tan x equals minus two. Tan is negative in the second quadrant within this interval. The reference angle is arctan two. So x equals pi minus arctan two. As a decimal that's about two point zero three four.
+SOFIA: Tan x equals minus two. Tan is negative in the second quadrant within this interval. The reference angle is arctan two. So x equals pi minus arctan two. As a decimal that's about two point zero three four.
 
-JONAH: And always check you haven't created a problem. Secant is undefined at pi over two, where cosine is zero. Neither of our answers is pi over two, so we're fine.
+LUCAS: And always check you haven't created a problem. Secant is undefined at pi over two, where cosine is zero. Neither of our answers is pi over two, so we're fine.
 
-MAYA: That domain check matters. Whenever reciprocal functions appear, the original expression doesn't exist where the denominator is zero. If a solution lands there, throw it out.
+SOFIA: That domain check matters. Whenever reciprocal functions appear, the original expression doesn't exist where the denominator is zero. If a solution lands there, throw it out.
 
-JONAH: Let's also do a simplification, because these appear inside proofs. Simplify cosecant x over cotangent x plus tan x.
+LUCAS: Let's also do a simplification, because these appear inside proofs. Simplify cosecant x over cotangent x plus tan x.
 
-MAYA: Turn everything into sine and cosine. That's always a safe first move. Cosecant x is one over sine x. Cotangent x plus tan x is cosine over sine plus sine over cosine.
+SOFIA: Turn everything into sine and cosine. That's always a safe first move. Cosecant x is one over sine x. Cotangent x plus tan x is cosine over sine plus sine over cosine.
 
-JONAH: Common denominator sine cosine. Numerator cosine squared plus sine squared, which is one. So cotangent plus tan equals one over sine x cosine x.
+LUCAS: Common denominator sine cosine. Numerator cosine squared plus sine squared, which is one. So cotangent plus tan equals one over sine x cosine x.
 
-MAYA: Then one over sine x, divided by one over sine x cosine x, equals sine x cosine x over sine x, which is cosine x.
+SOFIA: Then one over sine x, divided by one over sine x cosine x, equals sine x cosine x over sine x, which is cosine x.
 
-JONAH: Lovely. A big ugly fraction collapsing to cosine x.
+LUCAS: Lovely. A big ugly fraction collapsing to cosine x.
 
-MAYA: Common mistakes. One: the pairing mix-up. Two: sign errors in the identity. People write tan squared plus one equals cosecant squared, or secant squared minus one equals cotangent squared. Rederive it if you're unsure: it takes one line from sine squared plus cosine squared equals one.
+SOFIA: Common mistakes. One: the pairing mix-up. Two: sign errors in the identity. People write tan squared plus one equals cosecant squared, or secant squared minus one equals cotangent squared. Rederive it if you're unsure: it takes one line from sine squared plus cosine squared equals one.
 
-JONAH: Three: forgetting that secant squared and cosecant squared are always at least one. So if you ever get secant squared x equals a half, there's no solution. That's a nice check.
+LUCAS: Three: forgetting that secant squared and cosecant squared are always at least one. So if you ever get secant squared x equals a half, there's no solution. That's a nice check.
 
-MAYA: Exam tip. When you see secant squared and tan in the same question, that's the examiner waving a flag that says use one plus tan squared. Same with cosecant squared and cotangent. And these identities are also critical in calculus, because the derivative of tan x is secant squared x.
+SOFIA: Exam tip. When you see secant squared and tan in the same question, that's the examiner waving a flag that says use one plus tan squared. Same with cosecant squared and cotangent. And these identities are also critical in calculus, because the derivative of tan x is secant squared x.
 
-JONAH: Recap. Secant, cosecant and cotangent are reciprocals of cosine, sine and tan, one "co" per pair. Divide sine squared plus cosine squared equals one by cosine squared to get one plus tan squared equals secant squared, or by sine squared to get one plus cotangent squared equals cosecant squared. Use them to turn mixed equations into quadratics.
+LUCAS: Recap. Secant, cosecant and cotangent are reciprocals of cosine, sine and tan, one "co" per pair. Divide sine squared plus cosine squared equals one by cosine squared to get one plus tan squared equals secant squared, or by sine squared to get one plus cotangent squared equals cosecant squared. Use them to turn mixed equations into quadratics.
 
-MAYA: Next episode: what happens when you add two angles together.
+SOFIA: Next episode: what happens when you add two angles together.

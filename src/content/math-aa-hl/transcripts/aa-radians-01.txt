@@ -1,79 +1,79 @@
-MAYA: Welcome to IBfy. Jonah, quick question. Why is a full turn three hundred and sixty degrees?
+SOFIA: Welcome to IBfy. Lucas, quick question. Why is a full turn three hundred and sixty degrees?
 
-JONAH: Because... it just is? Like, it's been that way forever.
+LUCAS: Because... it just is? Like, it's been that way forever.
 
-MAYA: It's been that way since the ancient Babylonians, who loved working in base sixty, and three sixty is close to the number of days in a year. It's a lovely number to divide up, but it's arbitrary. Nothing about a circle itself says three sixty.
+SOFIA: It's been that way since the ancient Babylonians, who loved working in base sixty, and three sixty is close to the number of days in a year. It's a lovely number to divide up, but it's arbitrary. Nothing about a circle itself says three sixty.
 
-JONAH: So radians are the non-arbitrary version?
+LUCAS: So radians are the non-arbitrary version?
 
-MAYA: Exactly. A radian is an angle measured using the circle's own radius. Here's the picture. Take a pizza. Take a piece of string exactly as long as the radius, from the centre to the crust.
+SOFIA: Exactly. A radian is an angle measured using the circle's own radius. Here's the picture. Take a pizza. Take a piece of string exactly as long as the radius, from the centre to the crust.
 
-JONAH: Okay, I've got my imaginary pizza string.
+LUCAS: Okay, I've got my imaginary pizza string.
 
-MAYA: Now lay that string along the crust, curving around the edge. The angle at the centre that this piece of crust makes is one radian.
+SOFIA: Now lay that string along the crust, curving around the edge. The angle at the centre that this piece of crust makes is one radian.
 
-JONAH: So one radian means the arc is one radius long.
+LUCAS: So one radian means the arc is one radius long.
 
-MAYA: Perfect. Two radians means the arc is two radii long, and so on. The angle in radians literally tells you how many radius-lengths of crust you've walked around.
+SOFIA: Perfect. Two radians means the arc is two radii long, and so on. The angle in radians literally tells you how many radius-lengths of crust you've walked around.
 
-JONAH: How many radians fit around the whole pizza, then?
+LUCAS: How many radians fit around the whole pizza, then?
 
-MAYA: The full crust is the circumference, which is two pi r. So how many radius-lengths fit in two pi r?
+SOFIA: The full crust is the circumference, which is two pi r. So how many radius-lengths fit in two pi r?
 
-JONAH: Two pi of them. So a full turn is two pi radians.
+LUCAS: Two pi of them. So a full turn is two pi radians.
 
-MAYA: Which means three sixty degrees equals two pi radians, and the key conversion is: one eighty degrees equals pi radians. That's the one fact to tattoo on your brain.
+SOFIA: Which means three sixty degrees equals two pi radians, and the key conversion is: one eighty degrees equals pi radians. That's the one fact to tattoo on your brain.
 
-JONAH: And pi is about three point one four, so one radian is about one eighty divided by three point one four, which is about fifty-seven degrees.
+LUCAS: And pi is about three point one four, so one radian is about one eighty divided by three point one four, which is about fifty-seven degrees.
 
-MAYA: Right. One radian is a bit less than sixty degrees. That's a useful sense check. If someone says an angle is three radians, you should picture something just under one eighty degrees, almost a straight line.
+SOFIA: Right. One radian is a bit less than sixty degrees. That's a useful sense check. If someone says an angle is three radians, you should picture something just under one eighty degrees, almost a straight line.
 
-JONAH: Okay, so how do I actually convert?
+LUCAS: Okay, so how do I actually convert?
 
-MAYA: Degrees to radians: multiply by pi over one eighty. Radians to degrees: multiply by one eighty over pi. And if you forget which way round, remember that radians usually have a pi in them, so going to radians, you multiply by something with pi on top.
+SOFIA: Degrees to radians: multiply by pi over one eighty. Radians to degrees: multiply by one eighty over pi. And if you forget which way round, remember that radians usually have a pi in them, so going to radians, you multiply by something with pi on top.
 
-JONAH: Let's do some.
+LUCAS: Let's do some.
 
-MAYA: Convert one hundred and thirty-five degrees into radians.
+SOFIA: Convert one hundred and thirty-five degrees into radians.
 
-JONAH: One thirty-five times pi over one eighty. I can simplify: both divide by forty-five. One thirty-five over forty-five is three, one eighty over forty-five is four. So three pi over four.
+LUCAS: One thirty-five times pi over one eighty. I can simplify: both divide by forty-five. One thirty-five over forty-five is three, one eighty over forty-five is four. So three pi over four.
 
-MAYA: Lovely. Here's a faster mental method. Know a few landmarks. Pi over six is thirty degrees, pi over four is forty-five, pi over three is sixty, pi over two is ninety, and pi is one eighty. Then one thirty-five is three lots of forty-five, so three pi over four.
+SOFIA: Lovely. Here's a faster mental method. Know a few landmarks. Pi over six is thirty degrees, pi over four is forty-five, pi over three is sixty, pi over two is ninety, and pi is one eighty. Then one thirty-five is three lots of forty-five, so three pi over four.
 
-JONAH: Oh, that's nicer. So like, two hundred and forty degrees is four lots of sixty, so four pi over three.
+LUCAS: Oh, that's nicer. So like, two hundred and forty degrees is four lots of sixty, so four pi over three.
 
-MAYA: Exactly. Now the other direction. Convert two point five radians to degrees.
+SOFIA: Exactly. Now the other direction. Convert two point five radians to degrees.
 
-JONAH: No pi in it. That's a bit unsettling.
+LUCAS: No pi in it. That's a bit unsettling.
 
-MAYA: It's completely fine. Radians don't have to involve pi. Multiply by one eighty over pi.
+SOFIA: It's completely fine. Radians don't have to involve pi. Multiply by one eighty over pi.
 
-JONAH: Two point five times one eighty is four fifty, divided by pi... about one hundred and forty-three point two degrees.
+LUCAS: Two point five times one eighty is four fifty, divided by pi... about one hundred and forty-three point two degrees.
 
-MAYA: Good. And sense check: two point five radians is two and a half times fifty-seven, roughly one forty-three. Matches.
+SOFIA: Good. And sense check: two point five radians is two and a half times fifty-seven, roughly one forty-three. Matches.
 
-JONAH: Okay. So why do we bother? Degrees seem fine.
+LUCAS: Okay. So why do we bother? Degrees seem fine.
 
-MAYA: Two big reasons. First, circle formulas become beautiful. Arc length is just r times theta, and sector area is one half r squared theta, but only when theta is in radians. In degrees, you'd have to drag around a fraction like theta over three sixty every time.
+SOFIA: Two big reasons. First, circle formulas become beautiful. Arc length is just r times theta, and sector area is one half r squared theta, but only when theta is in radians. In degrees, you'd have to drag around a fraction like theta over three sixty every time.
 
-JONAH: Because the radian already is "how many radii of crust", so multiplying by the radius gives the length directly.
+LUCAS: Because the radian already is "how many radii of crust", so multiplying by the radius gives the length directly.
 
-MAYA: Exactly that. Second reason, which matters hugely later: in calculus, the derivative of sine x is cos x only when x is in radians. So for all of Topic 5, radians are the default.
+SOFIA: Exactly that. Second reason, which matters hugely later: in calculus, the derivative of sine x is cos x only when x is in radians. So for all of Topic 5, radians are the default.
 
-JONAH: Okay, give me the classic mistakes.
+LUCAS: Okay, give me the classic mistakes.
 
-MAYA: Mistake one: calculator mode. If a question uses radians and your calculator's in degrees, sine of one point two will come out as a tiny number and everything collapses. Check the mode at the start of every question.
+SOFIA: Mistake one: calculator mode. If a question uses radians and your calculator's in degrees, sine of one point two will come out as a tiny number and everything collapses. Check the mode at the start of every question.
 
-JONAH: Two: writing the degree symbol on a radian answer, or mixing them, like theta equals pi over three degrees.
+LUCAS: Two: writing the degree symbol on a radian answer, or mixing them, like theta equals pi over three degrees.
 
-MAYA: Yes, that's a contradiction. If there's no degree symbol, assume radians. Three: thinking radians must contain pi. One point five radians is a perfectly good angle.
+SOFIA: Yes, that's a contradiction. If there's no degree symbol, assume radians. Three: thinking radians must contain pi. One point five radians is a perfectly good angle.
 
-JONAH: And four, I guess, converting the wrong way round.
+LUCAS: And four, I guess, converting the wrong way round.
 
-MAYA: Which the sense check catches. Exam tip: on Paper 1, give answers as exact multiples of pi unless they ask otherwise. Five pi over six, not two point six two. And whenever a question about a circle doesn't mention degrees, assume radians and switch your GDC before you start.
+SOFIA: Which the sense check catches. Exam tip: on Paper 1, give answers as exact multiples of pi unless they ask otherwise. Five pi over six, not two point six two. And whenever a question about a circle doesn't mention degrees, assume radians and switch your GDC before you start.
 
-JONAH: Quick recap?
+LUCAS: Quick recap?
 
-MAYA: A radian is the angle that cuts off an arc equal to the radius. A full turn is two pi radians, so pi radians equals one eighty degrees. Multiply by pi over one eighty to go to radians, one eighty over pi to come back. One radian is about fifty-seven degrees. And always, always check your calculator mode.
+SOFIA: A radian is the angle that cuts off an arc equal to the radius. A full turn is two pi radians, so pi radians equals one eighty degrees. Multiply by pi over one eighty to go to radians, one eighty over pi to come back. One radian is about fifty-seven degrees. And always, always check your calculator mode.
 
-JONAH: Next episode, we put this to work walking around the pizza crust with arc length. See you there.
+LUCAS: Next episode, we put this to work walking around the pizza crust with arc length. See you there.

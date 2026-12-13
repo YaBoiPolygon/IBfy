@@ -1,65 +1,65 @@
-JONAH: Welcome to IBfy. Today, what happens when two waves meet.
+LUCAS: Welcome to IBfy. Today, what happens when two waves meet.
 
-MAYA: Which is honestly one of the weirdest and most beautiful things in physics. Because unlike two cars, or two snooker balls, waves don't crash. They pass straight through each other.
+SOFIA: Which is honestly one of the weirdest and most beautiful things in physics. Because unlike two cars, or two snooker balls, waves don't crash. They pass straight through each other.
 
-JONAH: Picture two people holding the ends of a long rope. Each flicks a pulse towards the other. The pulses meet in the middle, and for a moment they overlap. And then they carry on, completely unchanged, as if the other one was never there.
+LUCAS: Picture two people holding the ends of a long rope. Each flicks a pulse towards the other. The pulses meet in the middle, and for a moment they overlap. And then they carry on, completely unchanged, as if the other one was never there.
 
-MAYA: But during that moment of overlap, something interesting happens. That's what the principle of superposition describes.
+SOFIA: But during that moment of overlap, something interesting happens. That's what the principle of superposition describes.
 
-JONAH: Here it is. When two or more waves meet at a point, the resultant displacement is the sum of the individual displacements.
+LUCAS: Here it is. When two or more waves meet at a point, the resultant displacement is the sum of the individual displacements.
 
-MAYA: Just add them up. Taking signs into account. That's it.
+SOFIA: Just add them up. Taking signs into account. That's it.
 
-JONAH: So if both pulses are upward, say three centimetres and two centimetres, at the moment they overlap the rope rises to five centimetres. That's constructive interference.
+LUCAS: So if both pulses are upward, say three centimetres and two centimetres, at the moment they overlap the rope rises to five centimetres. That's constructive interference.
 
-MAYA: And if one pulse is up three centimetres and the other is down three centimetres, at the moment they overlap exactly, the rope is flat. Zero displacement. That's destructive interference.
+SOFIA: And if one pulse is up three centimetres and the other is down three centimetres, at the moment they overlap exactly, the rope is flat. Zero displacement. That's destructive interference.
 
-JONAH: Which feels like the energy has vanished. But it hasn't. At that instant, the rope is flat but moving, so the energy is all kinetic. A moment later the pulses separate and carry on.
+LUCAS: Which feels like the energy has vanished. But it hasn't. At that instant, the rope is flat but moving, so the energy is all kinetic. A moment later the pulses separate and carry on.
 
-MAYA: Now, single pulses are nice, but interference gets really interesting with continuous waves. Imagine two sources producing waves of the same frequency. At some points, crests always meet crests and troughs meet troughs. The waves are in phase, they add, and you get a big oscillation. Constructive.
+SOFIA: Now, single pulses are nice, but interference gets really interesting with continuous waves. Imagine two sources producing waves of the same frequency. At some points, crests always meet crests and troughs meet troughs. The waves are in phase, they add, and you get a big oscillation. Constructive.
 
-JONAH: At other points, a crest from one source always meets a trough from the other. They're in antiphase, they cancel, and you get little or no oscillation. Destructive.
+LUCAS: At other points, a crest from one source always meets a trough from the other. They're in antiphase, they cancel, and you get little or no oscillation. Destructive.
 
-MAYA: And the result is a fixed pattern of loud and quiet, or bright and dark, or big ripples and calm water, spread out in space.
+SOFIA: And the result is a fixed pattern of loud and quiet, or bright and dark, or big ripples and calm water, spread out in space.
 
-JONAH: Noise-cancelling headphones are the everyday example. A microphone picks up the background noise, and the headphones produce a sound wave that's the exact inverse, in antiphase. Superpose them, and the noise largely cancels.
+LUCAS: Noise-cancelling headphones are the everyday example. A microphone picks up the background noise, and the headphones produce a sound wave that's the exact inverse, in antiphase. Superpose them, and the noise largely cancels.
 
-MAYA: Okay, so what decides whether two waves arriving at a point are in phase or not? That's where path difference comes in.
+SOFIA: Okay, so what decides whether two waves arriving at a point are in phase or not? That's where path difference comes in.
 
-JONAH: Picture two loudspeakers, side by side, playing the same note in phase. You're standing somewhere in front of them. The sound from each speaker travels a different distance to reach you. The difference between those two distances is the path difference.
+LUCAS: Picture two loudspeakers, side by side, playing the same note in phase. You're standing somewhere in front of them. The sound from each speaker travels a different distance to reach you. The difference between those two distances is the path difference.
 
-MAYA: If the path difference is zero, both waves have travelled the same distance, so they arrive in phase. Constructive.
+SOFIA: If the path difference is zero, both waves have travelled the same distance, so they arrive in phase. Constructive.
 
-JONAH: If the path difference is exactly one wavelength, one wave has done one extra full cycle on the way. A full cycle brings you back to the same phase. So they still arrive in phase. Constructive.
+LUCAS: If the path difference is exactly one wavelength, one wave has done one extra full cycle on the way. A full cycle brings you back to the same phase. So they still arrive in phase. Constructive.
 
-MAYA: Two wavelengths, three wavelengths, any whole number. Constructive. So the rule is: path difference equals n lambda, where n is a whole number, gives constructive interference.
+SOFIA: Two wavelengths, three wavelengths, any whole number. Constructive. So the rule is: path difference equals n lambda, where n is a whole number, gives constructive interference.
 
-JONAH: And if the path difference is half a wavelength, one wave is half a cycle behind. Crest meets trough. Destructive. Same for one and a half wavelengths, two and a half. So path difference equals n plus a half, times lambda, gives destructive interference.
+LUCAS: And if the path difference is half a wavelength, one wave is half a cycle behind. Crest meets trough. Destructive. Same for one and a half wavelengths, two and a half. So path difference equals n plus a half, times lambda, gives destructive interference.
 
-MAYA: Worked example. Two speakers emit sound in phase, with wavelength zero point eight metres. You stand five metres from one and five point four metres from the other. Loud or quiet?
+SOFIA: Worked example. Two speakers emit sound in phase, with wavelength zero point eight metres. You stand five metres from one and five point four metres from the other. Loud or quiet?
 
-JONAH: Path difference is zero point four metres. Divide by the wavelength, zero point four over zero point eight, that's a half. Half a wavelength. Destructive. Quiet.
+LUCAS: Path difference is zero point four metres. Divide by the wavelength, zero point four over zero point eight, that's a half. Half a wavelength. Destructive. Quiet.
 
-MAYA: Now you walk to a spot that's five metres from one and five point eight from the other.
+SOFIA: Now you walk to a spot that's five metres from one and five point eight from the other.
 
-JONAH: Path difference zero point eight metres. That's one whole wavelength. Constructive. Loud.
+LUCAS: Path difference zero point eight metres. That's one whole wavelength. Constructive. Loud.
 
-MAYA: So as you walk along a line in front of the speakers, you hear loud, quiet, loud, quiet. That's an interference pattern you can literally walk through.
+SOFIA: So as you walk along a line in front of the speakers, you hear loud, quiet, loud, quiet. That's an interference pattern you can literally walk through.
 
-JONAH: Now, one important condition. For a steady pattern, the sources need to be coherent. That means same frequency and a constant phase difference.
+LUCAS: Now, one important condition. For a steady pattern, the sources need to be coherent. That means same frequency and a constant phase difference.
 
-MAYA: Two separate light bulbs aren't coherent. Their light is emitted in random little bursts with constantly changing phase. The pattern shifts around billions of times a second, so you just see even illumination. That's why two torches pointed at a wall never show interference.
+SOFIA: Two separate light bulbs aren't coherent. Their light is emitted in random little bursts with constantly changing phase. The pattern shifts around billions of times a second, so you just see even illumination. That's why two torches pointed at a wall never show interference.
 
-JONAH: Which is why, for light, we take one source and split it. Like Young did with his double slit, which is next episode's star.
+LUCAS: Which is why, for light, we take one source and split it. Like Young did with his double slit, which is next episode's star.
 
-MAYA: Misconceptions. One: thinking destructive interference destroys energy. It doesn't. Energy is redistributed, less in the dark regions, more in the bright ones.
+SOFIA: Misconceptions. One: thinking destructive interference destroys energy. It doesn't. Energy is redistributed, less in the dark regions, more in the bright ones.
 
-JONAH: Two: forgetting the sources need to be in phase for these rules. If the sources are in antiphase, the rules flip. Zero path difference gives destructive.
+LUCAS: Two: forgetting the sources need to be in phase for these rules. If the sources are in antiphase, the rules flip. Zero path difference gives destructive.
 
-MAYA: Three: thinking the waves bounce off each other. They pass through.
+SOFIA: Three: thinking the waves bounce off each other. They pass through.
 
-JONAH: Exam tip. In path difference questions, always calculate the wavelength first, then express the path difference as a multiple of the wavelength. Write it as a number times lambda. Whole number, constructive. Ends in point five, destructive. Show that division clearly.
+LUCAS: Exam tip. In path difference questions, always calculate the wavelength first, then express the path difference as a multiple of the wavelength. Write it as a number times lambda. Whole number, constructive. Ends in point five, destructive. Show that division clearly.
 
-MAYA: Recap. Superposition: displacements add. Path difference of n lambda gives constructive interference, n plus a half lambda gives destructive, for sources in phase. Sources must be coherent for a stable pattern.
+SOFIA: Recap. Superposition: displacements add. Path difference of n lambda gives constructive interference, n plus a half lambda gives destructive, for sources in phase. Sources must be coherent for a stable pattern.
 
-JONAH: Next time, Young's double slit. See you there.
+LUCAS: Next time, Young's double slit. See you there.

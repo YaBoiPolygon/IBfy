@@ -1,55 +1,55 @@
-JONAH: Episode six. Proving identities. I like to call this one "proving identities like a lawyer".
+LUCAS: Episode six. Proving identities. I like to call this one "proving identities like a lawyer".
 
-MAYA: Because a proof is a case you're presenting to a jury. The jury is the examiner, and they don't give you the benefit of the doubt.
+SOFIA: Because a proof is a case you're presenting to a jury. The jury is the examiner, and they don't give you the benefit of the doubt.
 
-JONAH: Rule one of the courtroom: you cannot assume what you're trying to prove. If the question says show that the left side equals the right side, you can't start by writing them equal and then fiddling with both.
+LUCAS: Rule one of the courtroom: you cannot assume what you're trying to prove. If the question says show that the left side equals the right side, you can't start by writing them equal and then fiddling with both.
 
-MAYA: That's like a lawyer saying "my client is innocent, therefore my client is innocent". Instead you start with one side and transform it, step by legal step, until it becomes the other side.
+SOFIA: That's like a lawyer saying "my client is innocent, therefore my client is innocent". Instead you start with one side and transform it, step by legal step, until it becomes the other side.
 
-JONAH: Rule two: start with the messier side. It's much easier to simplify something complicated than to complicate something simple. If one side has fractions, double angles and reciprocals, start there.
+LUCAS: Rule two: start with the messier side. It's much easier to simplify something complicated than to complicate something simple. If one side has fractions, double angles and reciprocals, start there.
 
-MAYA: Rule three: when in doubt, convert everything into sine and cosine. Tan, secant, cosecant, cotangent, all of them. Fewer types of function means fewer things that can go wrong.
+SOFIA: Rule three: when in doubt, convert everything into sine and cosine. Tan, secant, cosecant, cotangent, all of them. Fewer types of function means fewer things that can go wrong.
 
-JONAH: Rule four: look at the target. If the right side has only single angles, you'll need to remove the double angles. If it has only cosine, aim to eliminate sine. The target tells you which version of cosine two x to use.
+LUCAS: Rule four: look at the target. If the right side has only single angles, you'll need to remove the double angles. If it has only cosine, aim to eliminate sine. The target tells you which version of cosine two x to use.
 
-MAYA: Let's do one. Prove that sine two x over one plus cosine two x is identically equal to tan x.
+SOFIA: Let's do one. Prove that sine two x over one plus cosine two x is identically equal to tan x.
 
-JONAH: The left side is messier, with double angles. The right side has single angles only. So we expand the double angles.
+LUCAS: The left side is messier, with double angles. The right side has single angles only. So we expand the double angles.
 
-MAYA: Sine two x is two sine x cosine x. For cosine two x, which version? We've got a one plus in front. If we choose two cosine squared x minus one, the ones cancel. One plus two cosine squared x minus one is just two cosine squared x.
+SOFIA: Sine two x is two sine x cosine x. For cosine two x, which version? We've got a one plus in front. If we choose two cosine squared x minus one, the ones cancel. One plus two cosine squared x minus one is just two cosine squared x.
 
-JONAH: So the left side becomes two sine x cosine x over two cosine squared x. Cancel the two and one cosine x. You're left with sine x over cosine x, which is tan x. And that's the right-hand side.
+LUCAS: So the left side becomes two sine x cosine x over two cosine squared x. Cancel the two and one cosine x. You're left with sine x over cosine x, which is tan x. And that's the right-hand side.
 
-MAYA: Notice how choosing the right version of cosine two x did all the work. If you'd picked one minus two sine squared x, you'd get two minus two sine squared x on the bottom, which is two cosine squared x after another step. Same destination, longer road.
+SOFIA: Notice how choosing the right version of cosine two x did all the work. If you'd picked one minus two sine squared x, you'd get two minus two sine squared x on the bottom, which is two cosine squared x after another step. Same destination, longer road.
 
-JONAH: Let's do another, a bit more HL flavoured. Prove that secant x minus cosine x equals sine x tan x.
+LUCAS: Let's do another, a bit more HL flavoured. Prove that secant x minus cosine x equals sine x tan x.
 
-MAYA: Left side first. Secant x is one over cosine x. So one over cosine x minus cosine x. Common denominator cosine x: one minus cosine squared x, all over cosine x.
+SOFIA: Left side first. Secant x is one over cosine x. So one over cosine x minus cosine x. Common denominator cosine x: one minus cosine squared x, all over cosine x.
 
-JONAH: One minus cosine squared is sine squared. So sine squared x over cosine x.
+LUCAS: One minus cosine squared is sine squared. So sine squared x over cosine x.
 
-MAYA: Split it as sine x times sine x over cosine x. That's sine x times tan x. Done.
+SOFIA: Split it as sine x times sine x over cosine x. That's sine x times tan x. Done.
 
-JONAH: Okay, how do you write it up so the examiner is happy?
+LUCAS: Okay, how do you write it up so the examiner is happy?
 
-MAYA: Start with the words "left hand side equals" and then write the expression. Each new line starts with an equals sign and one clear change. At the end, write "equals right hand side" or "as required". Don't skip from the start to the end with nothing in between, because the jury needs to see every piece of evidence.
+SOFIA: Start with the words "left hand side equals" and then write the expression. Each new line starts with an equals sign and one clear change. At the end, write "equals right hand side" or "as required". Don't skip from the start to the end with nothing in between, because the jury needs to see every piece of evidence.
 
-JONAH: And no equals signs between the two sides until the very end. I've seen so many scripts that write the whole identity on every line and cross things out on both sides. That's not a proof, even if every step is true.
+LUCAS: And no equals signs between the two sides until the very end. I've seen so many scripts that write the whole identity on every line and cross things out on both sides. That's not a proof, even if every step is true.
 
-MAYA: There's one allowed alternative. You can work on the left side until you get some expression, then separately work on the right side until you get the same expression. Then say both sides equal the same thing. That's valid, because each chain is a legitimate transformation. It's just less elegant.
+SOFIA: There's one allowed alternative. You can work on the left side until you get some expression, then separately work on the right side until you get the same expression. Then say both sides equal the same thing. That's valid, because each chain is a legitimate transformation. It's just less elegant.
 
-JONAH: What tools should you have ready? Sine squared plus cosine squared equals one, in all its rearrangements. One plus tan squared equals secant squared. The double angle formulas. Factorising, especially difference of two squares. And common denominators.
+LUCAS: What tools should you have ready? Sine squared plus cosine squared equals one, in all its rearrangements. One plus tan squared equals secant squared. The double angle formulas. Factorising, especially difference of two squares. And common denominators.
 
-MAYA: Difference of two squares is a secret weapon. One minus sine x times one plus sine x is one minus sine squared, which is cosine squared. If you see one minus sine x on the bottom of a fraction, multiplying top and bottom by one plus sine x often unlocks everything.
+SOFIA: Difference of two squares is a secret weapon. One minus sine x times one plus sine x is one minus sine squared, which is cosine squared. If you see one minus sine x on the bottom of a fraction, multiplying top and bottom by one plus sine x often unlocks everything.
 
-JONAH: Like multiplying by the conjugate when you rationalise a surd. Same idea.
+LUCAS: Like multiplying by the conjugate when you rationalise a surd. Same idea.
 
-MAYA: Common mistakes. One: working on both sides at once with an equals sign. Two: dividing by something that might be zero without mentioning it. Three: making an algebra slip in the middle and then "forcing" the last line to match. Examiners spot that immediately, and you lose all the later marks.
+SOFIA: Common mistakes. One: working on both sides at once with an equals sign. Two: dividing by something that might be zero without mentioning it. Three: making an algebra slip in the middle and then "forcing" the last line to match. Examiners spot that immediately, and you lose all the later marks.
 
-JONAH: If your working doesn't reach the target, go back and look for the slip. Don't fake the ending. An honest incomplete proof often earns more than a dishonest complete one.
+LUCAS: If your working doesn't reach the target, go back and look for the slip. Don't fake the ending. An honest incomplete proof often earns more than a dishonest complete one.
 
-MAYA: Exam tip. In a "show that" question, the answer is given to you. That's a gift. Even if you can't prove it, use the result in the next part. "Hence" parts are marked independently, so you can still collect those marks.
+SOFIA: Exam tip. In a "show that" question, the answer is given to you. That's a gift. Even if you can't prove it, use the result in the next part. "Hence" parts are marked independently, so you can still collect those marks.
 
-JONAH: Recap. Start from the messier side. Convert to sine and cosine. Let the target choose your version of cosine two x. Write one change per line, never put the two sides equal until the end, and if you get stuck, move on and use the given result.
+LUCAS: Recap. Start from the messier side. Convert to sine and cosine. Let the target choose your version of cosine two x. Write one change per line, never put the two sides equal until the end, and if you get stuck, move on and use the given result.
 
-MAYA: Last episode next: exam strategy for the whole identities playlist.
+SOFIA: Last episode next: exam strategy for the whole identities playlist.

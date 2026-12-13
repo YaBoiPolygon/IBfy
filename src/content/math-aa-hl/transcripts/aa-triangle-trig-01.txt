@@ -1,77 +1,77 @@
-MAYA: Welcome to IBfy. Today, SOH CAH TOA grows up. Jonah, when did you first learn SOH CAH TOA?
+SOFIA: Welcome to IBfy. Today, SOH CAH TOA grows up. Lucas, when did you first learn SOH CAH TOA?
 
-JONAH: Probably age thirteen, chanting it like a spell. Sine is opposite over hypotenuse, cosine is adjacent over hypotenuse, tangent is opposite over adjacent.
+LUCAS: Probably age thirteen, chanting it like a spell. Sine is opposite over hypotenuse, cosine is adjacent over hypotenuse, tangent is opposite over adjacent.
 
-MAYA: And it's still useful. Any time there's a right angle, that's your fastest tool. But here's the problem. Most triangles in real life don't have a right angle.
+SOFIA: And it's still useful. Any time there's a right angle, that's your fastest tool. But here's the problem. Most triangles in real life don't have a right angle.
 
-JONAH: Like what?
+LUCAS: Like what?
 
-MAYA: Say you're standing on a beach. You can see a lighthouse and a buoy. You know how far away the lighthouse is, how far away the buoy is, and the angle between them. How far is the lighthouse from the buoy? There's no right angle anywhere.
+SOFIA: Say you're standing on a beach. You can see a lighthouse and a buoy. You know how far away the lighthouse is, how far away the buoy is, and the angle between them. How far is the lighthouse from the buoy? There's no right angle anywhere.
 
-JONAH: So SOH CAH TOA is useless there.
+LUCAS: So SOH CAH TOA is useless there.
 
-MAYA: Directly, yes. That's why we have two upgraded tools: the sine rule and the cosine rule. Both work in any triangle.
+SOFIA: Directly, yes. That's why we have two upgraded tools: the sine rule and the cosine rule. Both work in any triangle.
 
-JONAH: Okay, start with the sine rule.
+LUCAS: Okay, start with the sine rule.
 
-MAYA: First, labelling. We name the angles with capital letters, A, B and C, and the side opposite each angle gets the matching lowercase letter. So little a sits opposite big A.
+SOFIA: First, labelling. We name the angles with capital letters, A, B and C, and the side opposite each angle gets the matching lowercase letter. So little a sits opposite big A.
 
-MAYA: Now the sine rule says: a over sine A equals b over sine B equals c over sine C. Every side divided by the sine of its opposite angle gives the same number.
+SOFIA: Now the sine rule says: a over sine A equals b over sine B equals c over sine C. Every side divided by the sine of its opposite angle gives the same number.
 
-JONAH: Why would that be true?
+LUCAS: Why would that be true?
 
-MAYA: Quick intuition. Drop a perpendicular from C down to side c. That height can be written two ways. Using the left triangle, it's b times sine A. Using the right triangle, it's a times sine B. Same height, so b sine A equals a sine B, and rearranging gives a over sine A equals b over sine B.
+SOFIA: Quick intuition. Drop a perpendicular from C down to side c. That height can be written two ways. Using the left triangle, it's b times sine A. Using the right triangle, it's a times sine B. Same height, so b sine A equals a sine B, and rearranging gives a over sine A equals b over sine B.
 
-JONAH: Oh, nice. It's just SOH CAH TOA done twice on the same height.
+LUCAS: Oh, nice. It's just SOH CAH TOA done twice on the same height.
 
-MAYA: Right. So when do you use it? When you know a matching pair, a side and its opposite angle, plus one more piece of information.
+SOFIA: Right. So when do you use it? When you know a matching pair, a side and its opposite angle, plus one more piece of information.
 
-JONAH: Let's do one.
+LUCAS: Let's do one.
 
-MAYA: Triangle A B C. Angle A is fifty degrees, angle B is sixty degrees, and side a, opposite A, is nine centimetres. Find side b.
+SOFIA: Triangle A B C. Angle A is fifty degrees, angle B is sixty degrees, and side a, opposite A, is nine centimetres. Find side b.
 
-JONAH: Okay. I have a complete pair: a is nine, A is fifty degrees. I want b, which is opposite B, sixty degrees. So b over sine sixty equals nine over sine fifty.
+LUCAS: Okay. I have a complete pair: a is nine, A is fifty degrees. I want b, which is opposite B, sixty degrees. So b over sine sixty equals nine over sine fifty.
 
-MAYA: Rearrange.
+SOFIA: Rearrange.
 
-JONAH: b equals nine sine sixty divided by sine fifty. On my calculator, in degree mode, that's about ten point one seven centimetres.
+LUCAS: b equals nine sine sixty divided by sine fifty. On my calculator, in degree mode, that's about ten point one seven centimetres.
 
-MAYA: Ten point two to three significant figures. Notice that b came out longer than a, which makes sense, since sixty degrees is bigger than fifty. Bigger angle, longer opposite side. That's a free sanity check.
+SOFIA: Ten point two to three significant figures. Notice that b came out longer than a, which makes sense, since sixty degrees is bigger than fifty. Bigger angle, longer opposite side. That's a free sanity check.
 
-JONAH: Love a free check. Now the cosine rule.
+LUCAS: Love a free check. Now the cosine rule.
 
-MAYA: The cosine rule is for when you don't have a matching pair. Classic case: you know two sides and the angle sandwiched between them. That's the beach problem.
+SOFIA: The cosine rule is for when you don't have a matching pair. Classic case: you know two sides and the angle sandwiched between them. That's the beach problem.
 
-JONAH: Two distances and the angle between them.
+LUCAS: Two distances and the angle between them.
 
-MAYA: Yes. The cosine rule says c squared equals a squared plus b squared minus two a b cosine C.
+SOFIA: Yes. The cosine rule says c squared equals a squared plus b squared minus two a b cosine C.
 
-JONAH: Wait, that's Pythagoras with an extra bit stuck on the end.
+LUCAS: Wait, that's Pythagoras with an extra bit stuck on the end.
 
-MAYA: That's exactly the way to think about it. If C is ninety degrees, cosine of ninety is zero, the extra bit vanishes, and you're back to Pythagoras. The minus two a b cosine C term is a correction for when the angle isn't a right angle.
+SOFIA: That's exactly the way to think about it. If C is ninety degrees, cosine of ninety is zero, the extra bit vanishes, and you're back to Pythagoras. The minus two a b cosine C term is a correction for when the angle isn't a right angle.
 
-JONAH: So if the angle is smaller than ninety, cosine is positive, we subtract, and the opposite side is shorter than Pythagoras would predict.
+LUCAS: So if the angle is smaller than ninety, cosine is positive, we subtract, and the opposite side is shorter than Pythagoras would predict.
 
-MAYA: And if the angle is obtuse, cosine is negative, so you're subtracting a negative, and the side gets longer. That should match your intuition: open the angle wider, the far side stretches.
+SOFIA: And if the angle is obtuse, cosine is negative, so you're subtracting a negative, and the side gets longer. That should match your intuition: open the angle wider, the far side stretches.
 
-JONAH: Okay, give me the beach.
+LUCAS: Okay, give me the beach.
 
-MAYA: The lighthouse is six kilometres away, the buoy is nine kilometres away, and the angle between your lines of sight is forty degrees. How far apart are the lighthouse and the buoy?
+SOFIA: The lighthouse is six kilometres away, the buoy is nine kilometres away, and the angle between your lines of sight is forty degrees. How far apart are the lighthouse and the buoy?
 
-JONAH: So the unknown side squared equals six squared plus nine squared minus two times six times nine times cosine forty. That's thirty-six plus eighty-one minus a hundred and eight cosine forty.
+LUCAS: So the unknown side squared equals six squared plus nine squared minus two times six times nine times cosine forty. That's thirty-six plus eighty-one minus a hundred and eight cosine forty.
 
-MAYA: Calculator.
+SOFIA: Calculator.
 
-JONAH: About thirty-four point two seven. Square root gives about five point eight five kilometres.
+LUCAS: About thirty-four point two seven. Square root gives about five point eight five kilometres.
 
-MAYA: Lovely. Common mistakes now. Number one, and I cannot stress this enough: calculator in the wrong mode. If your angles are in degrees, your calculator must be in degrees.
+SOFIA: Lovely. Common mistakes now. Number one, and I cannot stress this enough: calculator in the wrong mode. If your angles are in degrees, your calculator must be in degrees.
 
-MAYA: Number two, mismatching pairs in the sine rule. Always pair a side with the angle directly across from it. Number three, in the cosine rule, people forget to square root at the end. You found c squared, not c.
+SOFIA: Number two, mismatching pairs in the sine rule. Always pair a side with the angle directly across from it. Number three, in the cosine rule, people forget to square root at the end. You found c squared, not c.
 
-MAYA: Also, type the whole thing as one expression so the multiplication stays attached to the cosine. Exam tip: before you write anything, ask what you know. A matching pair means sine rule. Two sides and the included angle, or all three sides, means cosine rule.
+SOFIA: Also, type the whole thing as one expression so the multiplication stays attached to the cosine. Exam tip: before you write anything, ask what you know. A matching pair means sine rule. Two sides and the included angle, or all three sides, means cosine rule.
 
-JONAH: And with three sides, I rearrange to find an angle: cosine C equals a squared plus b squared minus c squared, all over two a b.
+LUCAS: And with three sides, I rearrange to find an angle: cosine C equals a squared plus b squared minus c squared, all over two a b.
 
-MAYA: Exactly, and that version is in the formula booklet. Quick recap. Sine rule: side over sine of opposite angle is constant, use it when you have a matching pair. Cosine rule: Pythagoras with a correction term, use it for two sides and the included angle, or three sides. Check your calculator mode, and sanity check that bigger angles face bigger sides.
+SOFIA: Exactly, and that version is in the formula booklet. Quick recap. Sine rule: side over sine of opposite angle is constant, use it when you have a matching pair. Cosine rule: Pythagoras with a correction term, use it for two sides and the included angle, or three sides. Check your calculator mode, and sanity check that bigger angles face bigger sides.
 
-JONAH: Next time, we turn that decision into a thirty-second habit. See you there.
+LUCAS: Next time, we turn that decision into a thirty-second habit. See you there.

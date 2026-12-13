@@ -1,59 +1,59 @@
-JONAH: Welcome back to projectile motion. I'm Jonah.
+LUCAS: Welcome back to projectile motion. I'm Lucas.
 
-MAYA: And I'm Maya. Today: angled launches on level ground. Golf drives, football kicks, water fountains. We'll work out how high, how long and how far.
+SOFIA: And I'm Sofia. Today: angled launches on level ground. Golf drives, football kicks, water fountains. We'll work out how high, how long and how far.
 
-JONAH: And we'll see why forty five degrees is special, and why it's less special than people think.
+LUCAS: And we'll see why forty five degrees is special, and why it's less special than people think.
 
-MAYA: Let's set up the general case. Launch speed u, angle theta above the horizontal, launched from the ground and landing back at the same level. No air resistance.
+SOFIA: Let's set up the general case. Launch speed u, angle theta above the horizontal, launched from the ground and landing back at the same level. No air resistance.
 
-JONAH: Components first. Horizontal u cos theta, vertical u sin theta.
+LUCAS: Components first. Horizontal u cos theta, vertical u sin theta.
 
-MAYA: Now the key feature of a level-ground flight: it's symmetric. The way up is a mirror image of the way down. The time to rise to the top equals the time to fall back. The ball lands with the same speed it was launched with, at the same angle, just pointing downward.
+SOFIA: Now the key feature of a level-ground flight: it's symmetric. The way up is a mirror image of the way down. The time to rise to the top equals the time to fall back. The ball lands with the same speed it was launched with, at the same angle, just pointing downward.
 
-JONAH: So we can find the time to the top, and double it.
+LUCAS: So we can find the time to the top, and double it.
 
-MAYA: At the top, the vertical velocity is zero. Using v equals u plus a t vertically: zero equals u sin theta minus g t, so the time to the top is u sin theta over g. Total time of flight is twice that: two u sin theta over g.
+SOFIA: At the top, the vertical velocity is zero. Using v equals u plus a t vertically: zero equals u sin theta minus g t, so the time to the top is u sin theta over g. Total time of flight is twice that: two u sin theta over g.
 
-JONAH: Maximum height. Using v squared equals u squared plus two a s vertically: zero equals u sin theta, squared, minus two g H. So H equals u squared sin squared theta, over two g.
+LUCAS: Maximum height. Using v squared equals u squared plus two a s vertically: zero equals u sin theta, squared, minus two g H. So H equals u squared sin squared theta, over two g.
 
-MAYA: And the range is horizontal speed times total time. u cos theta times two u sin theta over g. Using the identity two sin theta cos theta equals sin two theta, that becomes u squared sin two theta over g.
+SOFIA: And the range is horizontal speed times total time. u cos theta times two u sin theta over g. Using the identity two sin theta cos theta equals sin two theta, that becomes u squared sin two theta over g.
 
-JONAH: These three formulas are not in the data booklet, so either derive them quickly or work from the SUVAT equations each time.
+LUCAS: These three formulas are not in the data booklet, so either derive them quickly or work from the SUVAT equations each time.
 
-MAYA: Let's do a full worked example. A golfer hits a ball at thirty metres per second at forty degrees above the horizontal, on a flat course.
+SOFIA: Let's do a full worked example. A golfer hits a ball at thirty metres per second at forty degrees above the horizontal, on a flat course.
 
-JONAH: Components. Thirty cos forty is about twenty three point zero metres per second horizontally. Thirty sin forty is about nineteen point three metres per second vertically.
+LUCAS: Components. Thirty cos forty is about twenty three point zero metres per second horizontally. Thirty sin forty is about nineteen point three metres per second vertically.
 
-MAYA: Time to the top: nineteen point three divided by nine point eight one, about one point nine seven seconds. Total time of flight: double that, about three point nine three seconds.
+SOFIA: Time to the top: nineteen point three divided by nine point eight one, about one point nine seven seconds. Total time of flight: double that, about three point nine three seconds.
 
-JONAH: Maximum height: nineteen point three squared over two times nine point eight one. Nineteen point three squared is about three hundred and seventy two, divided by nineteen point six two gives about nineteen point zero metres.
+LUCAS: Maximum height: nineteen point three squared over two times nine point eight one. Nineteen point three squared is about three hundred and seventy two, divided by nineteen point six two gives about nineteen point zero metres.
 
-MAYA: And the range: twenty three point zero times three point nine three, about ninety point three metres.
+SOFIA: And the range: twenty three point zero times three point nine three, about ninety point three metres.
 
-JONAH: Let's check it with the formula. Thirty squared is nine hundred, times sin eighty degrees, which is about zero point nine eight five, divided by nine point eight one. That's about ninety point three. Matches.
+LUCAS: Let's check it with the formula. Thirty squared is nine hundred, times sin eighty degrees, which is about zero point nine eight five, divided by nine point eight one. That's about ninety point three. Matches.
 
-MAYA: Now, the famous forty five degrees. The range is u squared sin two theta over g. Sin two theta is biggest, equal to one, when two theta is ninety degrees, so theta is forty five degrees.
+SOFIA: Now, the famous forty five degrees. The range is u squared sin two theta over g. Sin two theta is biggest, equal to one, when two theta is ninety degrees, so theta is forty five degrees.
 
-JONAH: For our golfer at thirty metres per second, the maximum possible range would be nine hundred over nine point eight one, about ninety one point seven metres. Forty degrees gets ninety point three, really close.
+LUCAS: For our golfer at thirty metres per second, the maximum possible range would be nine hundred over nine point eight one, about ninety one point seven metres. Forty degrees gets ninety point three, really close.
 
-MAYA: And here's the pretty bit. Angles that add up to ninety degrees give the same range. Forty and fifty degrees. Thirty and sixty. Because sin of eighty degrees equals sin of a hundred degrees.
+SOFIA: And here's the pretty bit. Angles that add up to ninety degrees give the same range. Forty and fifty degrees. Thirty and sixty. Because sin of eighty degrees equals sin of a hundred degrees.
 
-JONAH: But they're very different flights. The fifty degree shot goes higher and stays up longer, but moves more slowly horizontally. The forty degree shot is lower and quicker.
+LUCAS: But they're very different flights. The fifty degree shot goes higher and stays up longer, but moves more slowly horizontally. The forty degree shot is lower and quicker.
 
-JONAH: Now why did I say forty five is less special than people think?
+LUCAS: Now why did I say forty five is less special than people think?
 
-MAYA: Two reasons. First, it only gives maximum range when launch and landing are at the same height. A shot putter releases the ball about two metres above the ground, so their best angle is lower than forty five, often around thirty eight to forty degrees. Second, air resistance changes everything, and we'll cover that next episode.
+SOFIA: Two reasons. First, it only gives maximum range when launch and landing are at the same height. A shot putter releases the ball about two metres above the ground, so their best angle is lower than forty five, often around thirty eight to forty degrees. Second, air resistance changes everything, and we'll cover that next episode.
 
-JONAH: Misconception time. One: "at the top, the speed is zero." No. At the top the speed equals the horizontal component, u cos theta. For our golfer, twenty three metres per second at the very top.
+LUCAS: Misconception time. One: "at the top, the speed is zero." No. At the top the speed equals the horizontal component, u cos theta. For our golfer, twenty three metres per second at the very top.
 
-MAYA: Two: "a higher launch angle always goes further." Only up to forty five degrees on level ground, then the range drops again.
+SOFIA: Two: "a higher launch angle always goes further." Only up to forty five degrees on level ground, then the range drops again.
 
-JONAH: Three: using the range formula when the landing height differs from the launch height. The formula assumes the ball comes back to the same level. If it lands on a hill, on a roof or below a cliff, the formula is wrong, and you go back to SUVAT.
+LUCAS: Three: using the range formula when the landing height differs from the launch height. The formula assumes the ball comes back to the same level. If it lands on a hill, on a roof or below a cliff, the formula is wrong, and you go back to SUVAT.
 
-MAYA: Exam tip. When a question asks for the maximum height, check whether it means above the launch point or above the ground. If the launch was from a platform, you need to add the platform height. That's an easy mark to lose.
+SOFIA: Exam tip. When a question asks for the maximum height, check whether it means above the launch point or above the ground. If the launch was from a platform, you need to add the platform height. That's an easy mark to lose.
 
-JONAH: Also, know the proportionalities. Range and maximum height go as u squared, time of flight goes as u.
+LUCAS: Also, know the proportionalities. Range and maximum height go as u squared, time of flight goes as u.
 
-MAYA: Recap. On level ground the flight is symmetric. Time to top is u sin theta over g, total time is double. Maximum height is u squared sin squared theta over two g. Range is u squared sin two theta over g, biggest at forty five degrees, with complementary angles giving equal ranges.
+SOFIA: Recap. On level ground the flight is symmetric. Time to top is u sin theta over g, total time is double. Maximum height is u squared sin squared theta over two g. Range is u squared sin two theta over g, biggest at forty five degrees, with complementary angles giving equal ranges.
 
-JONAH: Next episode, we let the air fight back. See you there.
+LUCAS: Next episode, we let the air fight back. See you there.

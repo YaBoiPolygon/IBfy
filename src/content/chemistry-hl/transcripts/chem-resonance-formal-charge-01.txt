@@ -1,63 +1,63 @@
-MAYA: Welcome back. I'm Maya, and this is a higher level episode.
+SOFIA: Welcome back. I'm Sofia, and this is a higher level episode.
 
-JONAH: I'm Jonah. Today we meet the moment where Lewis formulas, our trusty drawing tool, simply break. And the fix is called resonance.
+LUCAS: I'm Lucas. Today we meet the moment where Lewis formulas, our trusty drawing tool, simply break. And the fix is called resonance.
 
-MAYA: Let's start with ozone, O three. The gas in the stratosphere that absorbs ultraviolet. Jonah, draw me its Lewis formula.
+SOFIA: Let's start with ozone, O three. The gas in the stratosphere that absorbs ultraviolet. Lucas, draw me its Lewis formula.
 
-JONAH: Okay. Three oxygens, six valence electrons each, eighteen in total, nine pairs. Central oxygen bonded to the two outer ones. To give everyone an octet, I need one double bond. So, O double bond O single bond O. The central oxygen gets one lone pair, the double-bonded outer one gets two, and the single-bonded outer one gets three.
+LUCAS: Okay. Three oxygens, six valence electrons each, eighteen in total, nine pairs. Central oxygen bonded to the two outer ones. To give everyone an octet, I need one double bond. So, O double bond O single bond O. The central oxygen gets one lone pair, the double-bonded outer one gets two, and the single-bonded outer one gets three.
 
-MAYA: Perfect. But you could have put the double bond on either side. Both drawings are equally valid. And if either one were the real molecule, ozone would have one short double bond and one long single bond. But experiments show both oxygen-oxygen bonds in ozone are identical, around one hundred and twenty-eight picometres, sitting between a typical single bond at one forty-eight and a double bond at one twenty-one.
+SOFIA: Perfect. But you could have put the double bond on either side. Both drawings are equally valid. And if either one were the real molecule, ozone would have one short double bond and one long single bond. But experiments show both oxygen-oxygen bonds in ozone are identical, around one hundred and twenty-eight picometres, sitting between a typical single bond at one forty-eight and a double bond at one twenty-one.
 
-JONAH: So neither drawing is the truth.
+LUCAS: So neither drawing is the truth.
 
-MAYA: Right. Each drawing is a resonance structure, and the real molecule is a resonance hybrid, a blend of them. We connect resonance structures with a double-headed arrow.
+SOFIA: Right. Each drawing is a resonance structure, and the real molecule is a resonance hybrid, a blend of them. We connect resonance structures with a double-headed arrow.
 
-JONAH: I've heard people say the molecule "switches back and forth" between the two forms.
+LUCAS: I've heard people say the molecule "switches back and forth" between the two forms.
 
-MAYA: That's the misconception we have to kill immediately. It doesn't flip. Here's the analogy I like. Imagine describing a rhinoceros to someone who has only ever seen pictures of a dragon and a unicorn. You might say "it's a bit like a dragon, a bit like a unicorn". The rhino isn't a dragon on Mondays and a unicorn on Tuesdays. It's always a rhino. Our Lewis drawings are the dragon and the unicorn, the only vocabulary we have. The real molecule is the rhino.
+SOFIA: That's the misconception we have to kill immediately. It doesn't flip. Here's the analogy I like. Imagine describing a rhinoceros to someone who has only ever seen pictures of a dragon and a unicorn. You might say "it's a bit like a dragon, a bit like a unicorn". The rhino isn't a dragon on Mondays and a unicorn on Tuesdays. It's always a rhino. Our Lewis drawings are the dragon and the unicorn, the only vocabulary we have. The real molecule is the rhino.
 
-JONAH: So what's physically going on?
+LUCAS: So what's physically going on?
 
-MAYA: Delocalisation. In a normal bond, a shared pair is localised between two specific atoms. In ozone, one pair of electrons, from the pi part of the double bond, isn't stuck between two particular atoms. It's spread across all three oxygen atoms. Electrons that are spread over more than two nuclei are called delocalised.
+SOFIA: Delocalisation. In a normal bond, a shared pair is localised between two specific atoms. In ozone, one pair of electrons, from the pi part of the double bond, isn't stuck between two particular atoms. It's spread across all three oxygen atoms. Electrons that are spread over more than two nuclei are called delocalised.
 
-JONAH: And delocalisation lowers the energy?
+LUCAS: And delocalisation lowers the energy?
 
-MAYA: Yes. Spreading electrons over a larger region makes the molecule more stable than any single resonance structure suggests. Benzene is the most famous example, and we'll give it a whole track.
+SOFIA: Yes. Spreading electrons over a larger region makes the molecule more stable than any single resonance structure suggests. Benzene is the most famous example, and we'll give it a whole track.
 
-JONAH: How do I spot when resonance is needed?
+LUCAS: How do I spot when resonance is needed?
 
-MAYA: A great test: if you can move a double bond to a different position without moving any atoms, and both structures are equally valid, you have resonance. Typical cases: ozone, nitrate, nitrite, carbonate, carboxylate ions like ethanoate, and benzene.
+SOFIA: A great test: if you can move a double bond to a different position without moving any atoms, and both structures are equally valid, you have resonance. Typical cases: ozone, nitrate, nitrite, carbonate, carboxylate ions like ethanoate, and benzene.
 
-JONAH: Let's do a full worked example. Nitrate, N O three minus.
+LUCAS: Let's do a full worked example. Nitrate, N O three minus.
 
-MAYA: Twenty-four valence electrons including the extra one for the charge. Nitrogen central, three oxygens. One N O double bond, two single bonds. The double-bonded oxygen has two lone pairs, the single-bonded ones three each. Nitrogen has no lone pair.
+SOFIA: Twenty-four valence electrons including the extra one for the charge. Nitrogen central, three oxygens. One N O double bond, two single bonds. The double-bonded oxygen has two lone pairs, the single-bonded ones three each. Nitrogen has no lone pair.
 
-JONAH: And the double bond can be on any of the three oxygens.
+LUCAS: And the double bond can be on any of the three oxygens.
 
-MAYA: So there are three resonance structures. Draw all three in square brackets, each with the minus charge, linked by double-headed arrows. In reality, all three N O bonds are identical.
+SOFIA: So there are three resonance structures. Draw all three in square brackets, each with the minus charge, linked by double-headed arrows. In reality, all three N O bonds are identical.
 
-JONAH: And how strong are they? Somewhere between single and double?
+LUCAS: And how strong are they? Somewhere between single and double?
 
-MAYA: We can be precise with bond order. Across the three resonance structures, there's always one double bond and two singles. That's a total bond order of four, shared over three bonds. Four divided by three is one point three three. So each N O bond in nitrate has a bond order of one and a third.
+SOFIA: We can be precise with bond order. Across the three resonance structures, there's always one double bond and two singles. That's a total bond order of four, shared over three bonds. Four divided by three is one point three three. So each N O bond in nitrate has a bond order of one and a third.
 
-JONAH: And for ozone, it'd be three divided by two, one and a half.
+LUCAS: And for ozone, it'd be three divided by two, one and a half.
 
-MAYA: Exactly. And higher bond order means a shorter, stronger bond. The nitrite ion, N O two minus, has two resonance structures, so its N O bond order is one point five. That makes nitrite's N O bonds shorter and stronger than nitrate's. We'll practise those comparisons in the next track.
+SOFIA: Exactly. And higher bond order means a shorter, stronger bond. The nitrite ion, N O two minus, has two resonance structures, so its N O bond order is one point five. That makes nitrite's N O bonds shorter and stronger than nitrate's. We'll practise those comparisons in the next track.
 
-JONAH: Misconception time, beyond the flipping one.
+LUCAS: Misconception time, beyond the flipping one.
 
-MAYA: Second: "Resonance means the atoms move." No. Only electrons are rearranged between resonance structures. If you move an atom, that's a different molecule, an isomer, not a resonance structure.
+SOFIA: Second: "Resonance means the atoms move." No. Only electrons are rearranged between resonance structures. If you move an atom, that's a different molecule, an isomer, not a resonance structure.
 
-JONAH: Third: thinking every molecule with a double bond has resonance. Ethene has a double bond, but there's nowhere else for it to go.
+LUCAS: Third: thinking every molecule with a double bond has resonance. Ethene has a double bond, but there's nowhere else for it to go.
 
-MAYA: Right. Resonance needs alternative, equivalent positions.
+SOFIA: Right. Resonance needs alternative, equivalent positions.
 
-JONAH: Exam tip.
+LUCAS: Exam tip.
 
-MAYA: When asked to "explain why the bonds are the same length", examiners want: one, the electrons are delocalised, spread over more than two atoms; two, so each bond has the same, intermediate bond order; three, so all bonds are the same length, between single and double. Also, when drawing resonance structures, use the double-headed arrow, not equilibrium arrows. Equilibrium arrows suggest two real species converting, which is exactly wrong.
+SOFIA: When asked to "explain why the bonds are the same length", examiners want: one, the electrons are delocalised, spread over more than two atoms; two, so each bond has the same, intermediate bond order; three, so all bonds are the same length, between single and double. Also, when drawing resonance structures, use the double-headed arrow, not equilibrium arrows. Equilibrium arrows suggest two real species converting, which is exactly wrong.
 
-JONAH: Recap.
+LUCAS: Recap.
 
-MAYA: When more than one valid Lewis formula exists with the electrons in different places but the atoms fixed, those are resonance structures. The real species is a single hybrid, never flipping. Delocalised electrons are spread over more than two atoms and stabilise the species. Bond order equals total bond order divided by number of bonds: one point five in ozone, one point three three in nitrate and carbonate. And bonds in a resonance hybrid are identical and intermediate in length.
+SOFIA: When more than one valid Lewis formula exists with the electrons in different places but the atoms fixed, those are resonance structures. The real species is a single hybrid, never flipping. Delocalised electrons are spread over more than two atoms and stabilise the species. Bond order equals total bond order divided by number of bonds: one point five in ozone, one point three three in nitrate and carbonate. And bonds in a resonance hybrid are identical and intermediate in length.
 
-JONAH: Next track: bond order in action, and the halfway bond. See you there.
+LUCAS: Next track: bond order in action, and the halfway bond. See you there.

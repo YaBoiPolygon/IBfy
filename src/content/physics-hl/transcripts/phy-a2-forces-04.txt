@@ -1,0 +1,57 @@
+SOFIA: Welcome back to IBfy. Here's a puzzle to start. A steel paperclip sinks in water. But a steel ship weighing a hundred thousand tonnes floats. How?
+
+LUCAS: The answer is buoyancy. Any object in a fluid, a liquid or a gas, feels an upward force from that fluid. It's called buoyancy, or upthrust.
+
+SOFIA: And the rule for how big it is goes back more than two thousand years, to Archimedes. Archimedes' principle says the buoyant force on an object equals the weight of the fluid it displaces.
+
+LUCAS: Displaces means pushes out of the way. Put an object into water, and it shoves some water aside. Buoyancy equals the weight of exactly that shoved-aside water.
+
+SOFIA: In the data booklet it's F b equals rho V g. Rho is the density of the fluid. V is the volume of fluid displaced. And g is the gravitational field strength.
+
+LUCAS: Here's the single most common mistake. Rho is the density of the fluid, not the object. Buoyancy has nothing to do with what the object is made of. A steel ball and a wooden ball of the same size, both fully under water, feel exactly the same buoyant force.
+
+SOFIA: Why does buoyancy exist at all? Because pressure in a fluid increases with depth. The bottom of an object is deeper than the top, so the fluid pushes up on the bottom harder than it pushes down on the top. The difference is an upward force.
+
+LUCAS: So now we can explain floating and sinking. Compare the buoyant force to the weight.
+
+SOFIA: Fully submerged, if the object is denser than the fluid, its weight is bigger than the buoyancy, and it sinks. If it's less dense, buoyancy wins, and it rises. And if it floats, it settles at the level where the buoyant force exactly equals its weight.
+
+LUCAS: So a floating object only sinks into the water as far as it needs to. Just enough to displace its own weight of water.
+
+SOFIA: And that solves the ship puzzle. A ship isn't solid steel. It's a steel shell full of air. Its average density, steel plus all that air inside, is less than water. And its huge hull displaces an enormous volume of water. That displaced water weighs as much as the ship.
+
+LUCAS: Let's work a classic exam problem. A block of wood, volume two point zero times ten to the minus three cubic metres, density six hundred and fifty kilograms per cubic metre, floats in water of density one thousand.
+
+SOFIA: Part a, its weight. Mass is density times volume. Six fifty times two point zero times ten to the minus three is one point three kilograms. Times nine point eight one, about twelve point eight newtons.
+
+LUCAS: Part b, how much of it is under the water? It's floating, so buoyancy equals weight. One thousand times V submerged times nine point eight one equals twelve point seven five.
+
+SOFIA: Solve, and V submerged is about one point three times ten to the minus three cubic metres. That's sixty five percent of the block.
+
+LUCAS: And notice that sixty five percent is just six fifty over one thousand. The ratio of the densities. For any floating object, the fraction under the surface equals the object's density divided by the fluid's density.
+
+SOFIA: That's why about ninety percent of an iceberg is hidden underwater. Ice has a density about nine tenths of seawater.
+
+LUCAS: Part c, how much extra force is needed to push the block completely under water?
+
+SOFIA: Fully submerged, it displaces its whole volume. Buoyancy is one thousand times two point zero times ten to the minus three times nine point eight one. About nineteen point six newtons.
+
+LUCAS: The weight is still twelve point seven five. So the extra downward push needed is nineteen point six two minus twelve point seven five. About six point nine newtons.
+
+SOFIA: You've felt this. Try holding a beach ball under the water in a pool. You have to push hard, and it shoots up when you let go.
+
+LUCAS: One more nice application. Buoyancy works in air too, because air is a fluid. A helium balloon rises because the air it displaces weighs more than the balloon plus its helium.
+
+SOFIA: And there's a subtle effect in liquids that matters for the next episode. When a small sphere falls through a thick liquid like glycerol, buoyancy is a noticeable chunk of the forces. Leaving it out of your free-body diagram changes the answer.
+
+LUCAS: So on any free-body diagram for an object in a fluid, you should ask: is there buoyancy? Usually yes. In air it's often tiny, so we ignore it. In a liquid, include it.
+
+SOFIA: Common mistakes. One: using the object's density in F equals rho V g. It's always the fluid's density. Two: using the whole volume of a floating object. Only the submerged volume displaces fluid.
+
+LUCAS: Three: thinking heavier things always sink. It's density that decides, compared with the fluid. Four: forgetting that buoyancy is a force, so it goes on the free-body diagram as an arrow pointing up.
+
+SOFIA: Exam tip. For any floating problem, the first line of working is always: "Floating, so buoyancy equals weight." That one sentence usually earns a mark by itself, and it sets up the rest of the calculation.
+
+LUCAS: Recap. Buoyancy equals the weight of fluid displaced, F b equals rho V g, with rho the fluid's density and V the displaced volume. Denser than the fluid, it sinks. Less dense, it floats, with the submerged fraction equal to the density ratio.
+
+SOFIA: Next time, honey, marbles, and Stokes' law.

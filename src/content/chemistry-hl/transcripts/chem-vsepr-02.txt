@@ -1,61 +1,61 @@
-MAYA: Hi, Maya here, back with Jonah for track two of molecular shapes.
+SOFIA: Hi, Sofia here, back with Lucas for track two of molecular shapes.
 
-JONAH: Last time we met the big idea: electron domains repel and spread out. Today we turn that into a table you can rebuild from scratch in an exam, without memorising it blind.
+LUCAS: Last time we met the big idea: electron domains repel and spread out. Today we turn that into a table you can rebuild from scratch in an exam, without memorising it blind.
 
-MAYA: Let's start with a mental image for each of the three standard level geometries. Two domains is a tug of war rope: the central atom in the middle, the two domains pulling in exactly opposite directions. One hundred and eighty degrees. Linear.
+SOFIA: Let's start with a mental image for each of the three standard level geometries. Two domains is a tug of war rope: the central atom in the middle, the two domains pulling in exactly opposite directions. One hundred and eighty degrees. Linear.
 
-JONAH: Three domains is a Mercedes logo, or a three-bladed ceiling fan. All in one flat plane, each one hundred and twenty degrees from the next. Trigonal planar.
+LUCAS: Three domains is a Mercedes logo, or a three-bladed ceiling fan. All in one flat plane, each one hundred and twenty degrees from the next. Trigonal planar.
 
-MAYA: And four domains is a camera tripod with an extra leg pointing straight up. That's the tetrahedron, one hundred and nine point five degrees between any pair.
+SOFIA: And four domains is a camera tripod with an extra leg pointing straight up. That's the tetrahedron, one hundred and nine point five degrees between any pair.
 
-JONAH: Why one hundred and nine point five specifically? It sounds random.
+LUCAS: Why one hundred and nine point five specifically? It sounds random.
 
-MAYA: It's just geometry. It's the angle you get when four points are spread perfectly evenly over a sphere. You don't need to derive it, but it's a reminder that the number comes from maximum separation, not from chemistry magic.
+SOFIA: It's just geometry. It's the angle you get when four points are spread perfectly evenly over a sphere. You don't need to derive it, but it's a reminder that the number comes from maximum separation, not from chemistry magic.
 
-JONAH: Okay, let's build examples, starting with the cases where every domain is a bond, so the shape name matches the domain geometry.
+LUCAS: Okay, let's build examples, starting with the cases where every domain is a bond, so the shape name matches the domain geometry.
 
-MAYA: Two domains: carbon dioxide. We showed last playlist that its Lewis formula is O double bond C double bond O. Carbon has two double bonds and no lone pairs. Each double bond is one domain, so two domains. Linear, one hundred and eighty degrees.
+SOFIA: Two domains: carbon dioxide. We showed last playlist that its Lewis formula is O double bond C double bond O. Carbon has two double bonds and no lone pairs. Each double bond is one domain, so two domains. Linear, one hundred and eighty degrees.
 
-JONAH: Three domains: boron trifluoride, B F three. Boron has three valence electrons, makes three single bonds to fluorine, and has no lone pair. Three domains, trigonal planar, one hundred and twenty degrees.
+LUCAS: Three domains: boron trifluoride, B F three. Boron has three valence electrons, makes three single bonds to fluorine, and has no lone pair. Three domains, trigonal planar, one hundred and twenty degrees.
 
-MAYA: Four domains: methane, which we did, and also the ammonium ion, N H four plus. Nitrogen makes four bonds to hydrogen, one of them a coordination bond, but once formed they're all identical. No lone pairs. Four domains, tetrahedral, one hundred and nine point five.
+SOFIA: Four domains: methane, which we did, and also the ammonium ion, N H four plus. Nitrogen makes four bonds to hydrogen, one of them a coordination bond, but once formed they're all identical. No lone pairs. Four domains, tetrahedral, one hundred and nine point five.
 
-JONAH: Now let me do a full worked example out loud, the way I would in the exam. Methanal, H C H O. The molecule in formalin.
+LUCAS: Now let me do a full worked example out loud, the way I would in the exam. Methanal, H C H O. The molecule in formalin.
 
-MAYA: Go.
+SOFIA: Go.
 
-JONAH: Step one, valence electrons. Carbon four, two hydrogens two, oxygen six, total twelve, which is six pairs. Step two, carbon in the centre, since it can make the most bonds. Step three, single bonds to H, H and O. That's three pairs used, three left. Step four, oxygen needs six more electrons to complete its octet, so three lone pairs on oxygen. All pairs used. Step five, check carbon: three bonds, six electrons. Not an octet.
+LUCAS: Step one, valence electrons. Carbon four, two hydrogens two, oxygen six, total twelve, which is six pairs. Step two, carbon in the centre, since it can make the most bonds. Step three, single bonds to H, H and O. That's three pairs used, three left. Step four, oxygen needs six more electrons to complete its octet, so three lone pairs on oxygen. All pairs used. Step five, check carbon: three bonds, six electrons. Not an octet.
 
-MAYA: So?
+SOFIA: So?
 
-JONAH: Move one lone pair from oxygen into a C O double bond. Now carbon has two single bonds and one double bond: eight electrons. Oxygen has a double bond and two lone pairs: eight electrons.
+LUCAS: Move one lone pair from oxygen into a C O double bond. Now carbon has two single bonds and one double bond: eight electrons. Oxygen has a double bond and two lone pairs: eight electrons.
 
-MAYA: And the shape?
+SOFIA: And the shape?
 
-JONAH: Around carbon: two single bonds plus one double bond. Three domains. No lone pairs on carbon. Trigonal planar, about one hundred and twenty degrees.
+LUCAS: Around carbon: two single bonds plus one double bond. Three domains. No lone pairs on carbon. Trigonal planar, about one hundred and twenty degrees.
 
-MAYA: Spot on. And there's a nice subtlety for the keen listener: the double bond has more electron density than a single bond, so it pushes slightly harder. The real H C H angle in methanal is a little less than one hundred and twenty. But in IB, "approximately one hundred and twenty degrees" is what you write.
+SOFIA: Spot on. And there's a nice subtlety for the keen listener: the double bond has more electron density than a single bond, so it pushes slightly harder. The real H C H angle in methanal is a little less than one hundred and twenty. But in IB, "approximately one hundred and twenty degrees" is what you write.
 
-MAYA: Now let's talk about the difference between how many atoms are attached and how many domains there are. A really common error is to count the atoms attached to the central atom and go straight to a shape.
+SOFIA: Now let's talk about the difference between how many atoms are attached and how many domains there are. A really common error is to count the atoms attached to the central atom and go straight to a shape.
 
-JONAH: Like seeing water has two hydrogens and saying "two things attached, linear".
+LUCAS: Like seeing water has two hydrogens and saying "two things attached, linear".
 
-MAYA: Exactly the trap. Water has two bonds but also two lone pairs, so four domains. It is not linear. We'll do lone pairs properly next track. The rule is: domains decide the arrangement, atoms decide the name.
+SOFIA: Exactly the trap. Water has two bonds but also two lone pairs, so four domains. It is not linear. We'll do lone pairs properly next track. The rule is: domains decide the arrangement, atoms decide the name.
 
-JONAH: Let me throw in one more example that mixes everything. Ethyne, H C triple bond C H.
+LUCAS: Let me throw in one more example that mixes everything. Ethyne, H C triple bond C H.
 
-MAYA: Here there are two central atoms. That's fine: you just apply VSEPR to each one in turn. Each carbon has one single bond to hydrogen and one triple bond to the other carbon. Two domains. Linear around each carbon. And since both are linear along the same axis, the whole molecule is a straight line, all four atoms in a row, one hundred and eighty degrees.
+SOFIA: Here there are two central atoms. That's fine: you just apply VSEPR to each one in turn. Each carbon has one single bond to hydrogen and one triple bond to the other carbon. Two domains. Linear around each carbon. And since both are linear along the same axis, the whole molecule is a straight line, all four atoms in a row, one hundred and eighty degrees.
 
-JONAH: And ethene, H two C double bond C H two?
+LUCAS: And ethene, H two C double bond C H two?
 
-MAYA: Each carbon has two single bonds and a double bond: three domains, trigonal planar, about one hundred and twenty around each carbon. The whole molecule is flat.
+SOFIA: Each carbon has two single bonds and a double bond: three domains, trigonal planar, about one hundred and twenty around each carbon. The whole molecule is flat.
 
-JONAH: Exam tip?
+LUCAS: Exam tip?
 
-MAYA: Two of them. First, for larger molecules, the question will say "the shape around atom X" or "the bond angle labelled alpha". Find that atom, count its domains, and answer only for it. Second, when drawing a tetrahedral shape, show 3D using wedges and dashes: two bonds in the plane of the paper, one wedge coming towards you, one dash going away. A flat cross with the label "tetrahedral" can lose the drawing mark.
+SOFIA: Two of them. First, for larger molecules, the question will say "the shape around atom X" or "the bond angle labelled alpha". Find that atom, count its domains, and answer only for it. Second, when drawing a tetrahedral shape, show 3D using wedges and dashes: two bonds in the plane of the paper, one wedge coming towards you, one dash going away. A flat cross with the label "tetrahedral" can lose the drawing mark.
 
-JONAH: Recap time.
+LUCAS: Recap time.
 
-MAYA: Two domains, linear, one eighty, like carbon dioxide and ethyne. Three domains, trigonal planar, one twenty, like boron trifluoride, methanal and ethene. Four domains, tetrahedral, one oh nine point five, like methane and the ammonium ion. Multiple bonds count as one domain. And for molecules with several centres, apply VSEPR one atom at a time.
+SOFIA: Two domains, linear, one eighty, like carbon dioxide and ethyne. Three domains, trigonal planar, one twenty, like boron trifluoride, methanal and ethene. Four domains, tetrahedral, one oh nine point five, like methane and the ammonium ion. Multiple bonds count as one domain. And for molecules with several centres, apply VSEPR one atom at a time.
 
-JONAH: Next up: lone pairs, the invisible bullies that squeeze bond angles. See you there.
+LUCAS: Next up: lone pairs, the invisible bullies that squeeze bond angles. See you there.

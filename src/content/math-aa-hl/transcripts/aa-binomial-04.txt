@@ -1,63 +1,63 @@
-JONAH: Hi, welcome to IBfy. I'm Jonah.
+LUCAS: Hi, welcome to IBfy. I'm Lucas.
 
-MAYA: I'm Maya. Today, two of the most popular binomial question styles. Multiplying an expansion by another bracket, and working backwards to find an unknown constant.
+SOFIA: I'm Sofia. Today, two of the most popular binomial question styles. Multiplying an expansion by another bracket, and working backwards to find an unknown constant.
 
-JONAH: Let's start with the two bracket problem. Find the coefficient of x squared in the expansion of three minus x, times one plus two x to the power five.
+LUCAS: Let's start with the two bracket problem. Find the coefficient of x squared in the expansion of three minus x, times one plus two x to the power five.
 
-MAYA: The trap is to expand everything. You don't need to. You only need the bits that can combine to make x squared.
+SOFIA: The trap is to expand everything. You don't need to. You only need the bits that can combine to make x squared.
 
-JONAH: Think of it like making a sum of money with two coins. You need x squared in total. From the first bracket you can take the three, which has no x, or the negative x, which has one x.
+LUCAS: Think of it like making a sum of money with two coins. You need x squared in total. From the first bracket you can take the three, which has no x, or the negative x, which has one x.
 
-MAYA: If you take the three, you need an x squared from the big expansion. If you take the negative x, you need just an x from the big expansion. Those are the only two ways to make x squared.
+SOFIA: If you take the three, you need an x squared from the big expansion. If you take the negative x, you need just an x from the big expansion. Those are the only two ways to make x squared.
 
-JONAH: So we need two terms from one plus two x to the five: the x term and the x squared term.
+LUCAS: So we need two terms from one plus two x to the five: the x term and the x squared term.
 
-MAYA: The x term: five choose one, times two x. That's ten x.
+SOFIA: The x term: five choose one, times two x. That's ten x.
 
-JONAH: The x squared term: five choose two, times two x squared. Five choose two is ten, two x squared is four x squared. So forty x squared.
+LUCAS: The x squared term: five choose two, times two x squared. Five choose two is ten, two x squared is four x squared. So forty x squared.
 
-MAYA: Now combine. Three times forty x squared is one hundred and twenty x squared. Negative x times ten x is negative ten x squared.
+SOFIA: Now combine. Three times forty x squared is one hundred and twenty x squared. Negative x times ten x is negative ten x squared.
 
-JONAH: Total: one hundred and twenty minus ten, which is one hundred and ten. The coefficient of x squared is one hundred and ten.
+LUCAS: Total: one hundred and twenty minus ten, which is one hundred and ten. The coefficient of x squared is one hundred and ten.
 
-MAYA: Now unknown constants. In the expansion of one plus k x, to the power six, the coefficient of x squared is sixty. Find the possible values of k.
+SOFIA: Now unknown constants. In the expansion of one plus k x, to the power six, the coefficient of x squared is sixty. Find the possible values of k.
 
-JONAH: General term with r equals two: six choose two, times k x squared. Six choose two is fifteen. k x, squared, is k squared x squared. So the coefficient is fifteen k squared.
+LUCAS: General term with r equals two: six choose two, times k x squared. Six choose two is fifteen. k x, squared, is k squared x squared. So the coefficient is fifteen k squared.
 
-MAYA: Set it equal to sixty. Fifteen k squared equals sixty, k squared equals four, so k is plus or minus two.
+SOFIA: Set it equal to sixty. Fifteen k squared equals sixty, k squared equals four, so k is plus or minus two.
 
-JONAH: And if the question says k is positive, k is two. If it doesn't, you give both. A square in the coefficient is a big flashing sign that there might be two answers.
+LUCAS: And if the question says k is positive, k is two. If it doesn't, you give both. A square in the coefficient is a big flashing sign that there might be two answers.
 
-MAYA: The mistake here is writing fifteen k equals sixty. You forget that k gets squared along with the x, because it's inside the bracket.
+SOFIA: The mistake here is writing fifteen k equals sixty. You forget that k gets squared along with the x, because it's inside the bracket.
 
-JONAH: Now let's find an unknown power, n. The coefficient of x squared in one plus x to the n is twenty eight. Find n.
+LUCAS: Now let's find an unknown power, n. The coefficient of x squared in one plus x to the n is twenty eight. Find n.
 
-MAYA: The coefficient of x squared is n choose two. And n choose two in algebra is n times n minus one over two. That's a formula worth knowing by heart.
+SOFIA: The coefficient of x squared is n choose two. And n choose two in algebra is n times n minus one over two. That's a formula worth knowing by heart.
 
-JONAH: So n times n minus one over two equals twenty eight. Multiply by two: n times n minus one equals fifty six. That's n squared minus n minus fifty six equals zero, which factorises as n minus eight times n plus seven.
+LUCAS: So n times n minus one over two equals twenty eight. Multiply by two: n times n minus one equals fifty six. That's n squared minus n minus fifty six equals zero, which factorises as n minus eight times n plus seven.
 
-MAYA: n is eight or negative seven. But n has to be a positive integer here, so n equals eight. Always reject the impossible solution, and say why.
+SOFIA: n is eight or negative seven. But n has to be a positive integer here, so n equals eight. Always reject the impossible solution, and say why.
 
-JONAH: Let's combine everything into a classic Section B style. The first three terms of one plus a x to the n are one minus ten x plus forty x squared. Find a and n.
+LUCAS: Let's combine everything into a classic Section B style. The first three terms of one plus a x to the n are one minus ten x plus forty x squared. Find a and n.
 
-MAYA: Write the first three terms in general. One, plus n a x, plus n choose two times a squared x squared.
+SOFIA: Write the first three terms in general. One, plus n a x, plus n choose two times a squared x squared.
 
-JONAH: Match the coefficients. n a equals negative ten. And n times n minus one over two times a squared equals forty.
+LUCAS: Match the coefficients. n a equals negative ten. And n times n minus one over two times a squared equals forty.
 
-MAYA: Two equations, two unknowns. Here's a neat trick. In the second equation, split n times n minus one times a squared into n a times n minus one times a.
+SOFIA: Two equations, two unknowns. Here's a neat trick. In the second equation, split n times n minus one times a squared into n a times n minus one times a.
 
-JONAH: Oh nice. Then substitute n a equals negative ten. So negative ten times n minus one times a, over two, equals forty. That gives n minus one times a equals negative eight.
+LUCAS: Oh nice. Then substitute n a equals negative ten. So negative ten times n minus one times a, over two, equals forty. That gives n minus one times a equals negative eight.
 
-MAYA: Expand: n a minus a equals negative eight. But n a is negative ten. So negative ten minus a equals negative eight, and a equals negative two.
+SOFIA: Expand: n a minus a equals negative eight. But n a is negative ten. So negative ten minus a equals negative eight, and a equals negative two.
 
-JONAH: Then n equals negative ten divided by negative two, which is five. So it's one minus two x, to the power five.
+LUCAS: Then n equals negative ten divided by negative two, which is five. So it's one minus two x, to the power five.
 
-MAYA: And check it: five times negative two is negative ten. Ten times four is forty. Both match.
+SOFIA: And check it: five times negative two is negative ten. Ten times four is forty. Both match.
 
-JONAH: Exam tip. When a question says "hence", it means use what you just found. So if part a finds a and n, part b will often ask for the next coefficient, and you just plug in. Don't start from scratch.
+LUCAS: Exam tip. When a question says "hence", it means use what you just found. So if part a finds a and n, part b will often ask for the next coefficient, and you just plug in. Don't start from scratch.
 
-MAYA: Recap. For two brackets, list every pair of terms whose powers add to the one you want, then add their products. For unknown constants, write the coefficient in terms of the unknown, remembering that constants inside the bracket get raised to the power. Watch for plus or minus answers. For unknown n, use n choose two equals n times n minus one over two, and reject non integer or negative values.
+SOFIA: Recap. For two brackets, list every pair of terms whose powers add to the one you want, then add their products. For unknown constants, write the coefficient in terms of the unknown, remembering that constants inside the bracket get raised to the power. Watch for plus or minus answers. For unknown n, use n choose two equals n times n minus one over two, and reject non integer or negative values.
 
-JONAH: Next time, the HL extension. What happens when the power isn't a positive whole number?
+LUCAS: Next time, the HL extension. What happens when the power isn't a positive whole number?
 
-MAYA: See you there.
+SOFIA: See you there.

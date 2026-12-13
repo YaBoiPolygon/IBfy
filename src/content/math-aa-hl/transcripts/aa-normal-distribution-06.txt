@@ -1,55 +1,55 @@
-JONAH: Episode six. Normal meets binomial. This is where Section B questions get their extra marks, because they chain two or three ideas together.
+LUCAS: Episode six. Normal meets binomial. This is where Section B questions get their extra marks, because they chain two or three ideas together.
 
-MAYA: The setting is usually like this. You have a continuous measurement, which is normal. Then you ask a yes or no question about each item, like "is it too heavy?" Then you look at a whole batch of items and count how many say yes.
+SOFIA: The setting is usually like this. You have a continuous measurement, which is normal. Then you ask a yes or no question about each item, like "is it too heavy?" Then you look at a whole batch of items and count how many say yes.
 
-JONAH: And that count is binomial. So the normal distribution gives you the p, and the binomial does the counting.
+LUCAS: And that count is binomial. So the normal distribution gives you the p, and the binomial does the counting.
 
-MAYA: Let's do a full example. A coffee machine pours volumes normally distributed with mean two hundred and fifty millilitres and standard deviation six. A cup overflows if it gets more than two hundred and sixty two millilitres.
+SOFIA: Let's do a full example. A coffee machine pours volumes normally distributed with mean two hundred and fifty millilitres and standard deviation six. A cup overflows if it gets more than two hundred and sixty two millilitres.
 
-JONAH: Part one: the probability that a cup overflows. Two hundred and sixty two is exactly two standard deviations above the mean. Normal cdf, lower bound two hundred and sixty two, upper bound a huge number, mean two hundred and fifty, standard deviation six. That gives zero point zero two two seven five.
+LUCAS: Part one: the probability that a cup overflows. Two hundred and sixty two is exactly two standard deviations above the mean. Normal cdf, lower bound two hundred and sixty two, upper bound a huge number, mean two hundred and fifty, standard deviation six. That gives zero point zero two two seven five.
 
-MAYA: Keep that full value. It's about to become the p of a binomial.
+SOFIA: Keep that full value. It's about to become the p of a binomial.
 
-JONAH: Part two: on one morning the machine fills forty cups. What's the probability that at least two overflow?
+LUCAS: Part two: on one morning the machine fills forty cups. What's the probability that at least two overflow?
 
-MAYA: Let's check the binomial conditions. A fixed number of trials, forty cups. Each trial has two outcomes, overflow or not. The probability is the same for each cup, zero point zero two two seven five. And we assume the cups are independent.
+SOFIA: Let's check the binomial conditions. A fixed number of trials, forty cups. Each trial has two outcomes, overflow or not. The probability is the same for each cup, zero point zero two two seven five. And we assume the cups are independent.
 
-JONAH: So Y, the number of overflowing cups, is binomial with n equals forty and p equals zero point zero two two seven five.
+LUCAS: So Y, the number of overflowing cups, is binomial with n equals forty and p equals zero point zero two two seven five.
 
-MAYA: "At least two" means two or more. The easiest way is the complement: one minus the probability of at most one. Binomial cdf with n forty, p zero point zero two two seven five, up to one, gives zero point seven six nine two. So the answer is one minus that, zero point two three one.
+SOFIA: "At least two" means two or more. The easiest way is the complement: one minus the probability of at most one. Binomial cdf with n forty, p zero point zero two two seven five, up to one, gives zero point seven six nine two. So the answer is one minus that, zero point two three one.
 
-JONAH: So roughly a twenty three percent chance of at least two messy spills in a morning.
+LUCAS: So roughly a twenty three percent chance of at least two messy spills in a morning.
 
-MAYA: Now, a conditional twist. Given that a cup receives more than two hundred and fifty millilitres, what's the probability it overflows?
+SOFIA: Now, a conditional twist. Given that a cup receives more than two hundred and fifty millilitres, what's the probability it overflows?
 
-JONAH: Conditional probability: P of A given B equals P of A and B, over P of B. Here A is "more than two hundred and sixty two" and B is "more than two hundred and fifty".
+LUCAS: Conditional probability: P of A given B equals P of A and B, over P of B. Here A is "more than two hundred and sixty two" and B is "more than two hundred and fifty".
 
-MAYA: And the intersection is the key insight. If a cup has more than two hundred and sixty two, it automatically has more than two hundred and fifty. So A and B together is just A.
+SOFIA: And the intersection is the key insight. If a cup has more than two hundred and sixty two, it automatically has more than two hundred and fifty. So A and B together is just A.
 
-JONAH: So it's zero point zero two two seven five divided by P of more than two hundred and fifty. And by symmetry, the probability of being above the mean is exactly a half.
+LUCAS: So it's zero point zero two two seven five divided by P of more than two hundred and fifty. And by symmetry, the probability of being above the mean is exactly a half.
 
-MAYA: Zero point zero two two seven five divided by zero point five is zero point zero four five five. So knowing the cup is on the full side doubles the chance of overflow.
+SOFIA: Zero point zero two two seven five divided by zero point five is zero point zero four five five. So knowing the cup is on the full side doubles the chance of overflow.
 
-JONAH: Picture it on the sketch. We throw away the whole left half of the curve, and ask what fraction of the right half is in the far tail.
+LUCAS: Picture it on the sketch. We throw away the whole left half of the curve, and ask what fraction of the right half is in the far tail.
 
-MAYA: Final twist: the manager wants only half a percent of cups to overflow, keeping the standard deviation at six. What should the mean be?
+SOFIA: Final twist: the manager wants only half a percent of cups to overflow, keeping the standard deviation at six. What should the mean be?
 
-JONAH: That's the unknown mean technique from last episode. P of V greater than two hundred and sixty two equals zero point zero zero five, so P of V less than two hundred and sixty two is zero point nine nine five. Inverse normal on Z gives two point five seven six.
+LUCAS: That's the unknown mean technique from last episode. P of V greater than two hundred and sixty two equals zero point zero zero five, so P of V less than two hundred and sixty two is zero point nine nine five. Inverse normal on Z gives two point five seven six.
 
-MAYA: So two hundred and sixty two minus mu, over six, equals two point five seven six. Mu equals two hundred and sixty two minus six times two point five seven six, which is about two hundred and forty six point five millilitres.
+SOFIA: So two hundred and sixty two minus mu, over six, equals two point five seven six. Mu equals two hundred and sixty two minus six times two point five seven six, which is about two hundred and forty six point five millilitres.
 
-JONAH: Four parts, three different techniques, one story. That's a typical Section B.
+LUCAS: Four parts, three different techniques, one story. That's a typical Section B.
 
-MAYA: Common mistakes. One: rounding p to something like zero point zero two before using it in the binomial. Over forty trials that error grows. Keep the full value.
+SOFIA: Common mistakes. One: rounding p to something like zero point zero two before using it in the binomial. Over forty trials that error grows. Keep the full value.
 
-JONAH: Two: "at least two" written as one minus P of Y less than or equal to two. That removes the two you wanted. At least two means subtract zero and one only.
+LUCAS: Two: "at least two" written as one minus P of Y less than or equal to two. That removes the two you wanted. At least two means subtract zero and one only.
 
-MAYA: Three: in the conditional part, multiplying instead of dividing, or forgetting that the intersection simplifies.
+SOFIA: Three: in the conditional part, multiplying instead of dividing, or forgetting that the intersection simplifies.
 
-JONAH: Four: forgetting to state the binomial distribution. Write Y is binomial with n equals forty and p equals zero point zero two two seven five. That line usually earns a method mark by itself.
+LUCAS: Four: forgetting to state the binomial distribution. Write Y is binomial with n equals forty and p equals zero point zero two two seven five. That line usually earns a method mark by itself.
 
-MAYA: Exam tip. When a question switches from "a cup" to "forty cups" or "a box of twelve", alarm bells should ring: binomial. When it says "given that", think conditional probability: restrict the sample space and divide.
+SOFIA: Exam tip. When a question switches from "a cup" to "forty cups" or "a box of twelve", alarm bells should ring: binomial. When it says "given that", think conditional probability: restrict the sample space and divide.
 
-JONAH: Recap. The normal distribution gives the probability of an event for one item. That probability becomes p in a binomial when you count successes across n independent items. Conditional probability on a normal curve is a ratio of areas. And unknown parameters come from inverse normal through Z.
+LUCAS: Recap. The normal distribution gives the probability of an event for one item. That probability becomes p in a binomial when you count successes across n independent items. Conditional probability on a normal curve is a ratio of areas. And unknown parameters come from inverse normal through Z.
 
-MAYA: Last episode next: exam strategy for the whole normal distribution topic.
+SOFIA: Last episode next: exam strategy for the whole normal distribution topic.

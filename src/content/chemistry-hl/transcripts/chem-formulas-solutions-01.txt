@@ -1,67 +1,67 @@
-MAYA: Welcome back to IBfy. Today we're putting the mole to work on a very practical question. If a chemist makes a brand new compound, how do they figure out its formula?
+SOFIA: Welcome back to IBfy. Today we're putting the mole to work on a very practical question. If a chemist makes a brand new compound, how do they figure out its formula?
 
-JONAH: And the first answer they get is usually not the full formula, but something called the empirical formula. So today is empirical versus molecular formulas.
+LUCAS: And the first answer they get is usually not the full formula, but something called the empirical formula. So today is empirical versus molecular formulas.
 
-MAYA: Let's define them. The empirical formula is the simplest whole-number ratio of atoms of each element in a compound. The molecular formula is the actual number of atoms of each element in one molecule.
+SOFIA: Let's define them. The empirical formula is the simplest whole-number ratio of atoms of each element in a compound. The molecular formula is the actual number of atoms of each element in one molecule.
 
-JONAH: Glucose is the classic example. The molecular formula is C six H twelve O six. Six carbons, twelve hydrogens, six oxygens. But divide everything by six, and you get C H two O. That's the empirical formula.
+LUCAS: Glucose is the classic example. The molecular formula is C six H twelve O six. Six carbons, twelve hydrogens, six oxygens. But divide everything by six, and you get C H two O. That's the empirical formula.
 
-MAYA: So the empirical formula tells you the recipe ratio, but not the batch size. Like knowing a pancake recipe uses two eggs for every one cup of flour, but not knowing whether someone made a small batch or a huge stack.
+SOFIA: So the empirical formula tells you the recipe ratio, but not the batch size. Like knowing a pancake recipe uses two eggs for every one cup of flour, but not knowing whether someone made a small batch or a huge stack.
 
-JONAH: And here's a fun consequence. Lots of different compounds can share the same empirical formula. Methanal, C H two O. Ethanoic acid, C two H four O two. Glucose, C six H twelve O six. All have the empirical formula C H two O.
+LUCAS: And here's a fun consequence. Lots of different compounds can share the same empirical formula. Methanal, C H two O. Ethanoic acid, C two H four O two. Glucose, C six H twelve O six. All have the empirical formula C H two O.
 
-MAYA: And for ionic compounds, we only ever use the empirical formula, because there are no molecules. Sodium chloride, N a C l, is just the ratio of ions in the lattice.
+SOFIA: And for ionic compounds, we only ever use the empirical formula, because there are no molecules. Sodium chloride, N a C l, is just the ratio of ions in the lattice.
 
-JONAH: So, how do you find an empirical formula from experimental data? There's a four-step method, and I want everyone to have it on autopilot.
+LUCAS: So, how do you find an empirical formula from experimental data? There's a four-step method, and I want everyone to have it on autopilot.
 
-MAYA: Step one. Write down the mass of each element. If you're given percentages, assume you have one hundred grams, so the percentages become grams.
+SOFIA: Step one. Write down the mass of each element. If you're given percentages, assume you have one hundred grams, so the percentages become grams.
 
-JONAH: Step two. Convert each mass to moles, by dividing by the relative atomic mass of that element.
+LUCAS: Step two. Convert each mass to moles, by dividing by the relative atomic mass of that element.
 
-MAYA: Step three. Divide every mole value by the smallest one, to get a ratio.
+SOFIA: Step three. Divide every mole value by the smallest one, to get a ratio.
 
-JONAH: Step four. If the ratio isn't whole numbers, multiply everything by a small integer until it is.
+LUCAS: Step four. If the ratio isn't whole numbers, multiply everything by a small integer until it is.
 
-MAYA: Let's do a full worked example. A compound contains eighty-five point six percent carbon and fourteen point four percent hydrogen by mass. Its molar mass is about fifty-six grams per mole. Find the empirical and molecular formulas.
+SOFIA: Let's do a full worked example. A compound contains eighty-five point six percent carbon and fourteen point four percent hydrogen by mass. Its molar mass is about fifty-six grams per mole. Find the empirical and molecular formulas.
 
-JONAH: Step one. Assume one hundred grams. So eighty-five point six grams of carbon and fourteen point four grams of hydrogen.
+LUCAS: Step one. Assume one hundred grams. So eighty-five point six grams of carbon and fourteen point four grams of hydrogen.
 
-MAYA: Step two. Moles. Carbon, eighty-five point six divided by twelve point oh one, is seven point one three moles. Hydrogen, fourteen point four divided by one point oh one, is fourteen point two six moles.
+SOFIA: Step two. Moles. Carbon, eighty-five point six divided by twelve point oh one, is seven point one three moles. Hydrogen, fourteen point four divided by one point oh one, is fourteen point two six moles.
 
-JONAH: Step three. Divide by the smallest, which is seven point one three. Carbon gives one. Hydrogen gives fourteen point two six divided by seven point one three, which is two point oh oh.
+LUCAS: Step three. Divide by the smallest, which is seven point one three. Carbon gives one. Hydrogen gives fourteen point two six divided by seven point one three, which is two point oh oh.
 
-MAYA: So the ratio is one to two. Empirical formula, C H two.
+SOFIA: So the ratio is one to two. Empirical formula, C H two.
 
-JONAH: Now to the molecular formula. The empirical formula mass of C H two is twelve point oh one plus two point oh two, so fourteen point oh three.
+LUCAS: Now to the molecular formula. The empirical formula mass of C H two is twelve point oh one plus two point oh two, so fourteen point oh three.
 
-MAYA: The real molar mass is fifty-six. Fifty-six divided by fourteen point oh three is about four. So the molecular formula is four times C H two, which is C four H eight.
+SOFIA: The real molar mass is fifty-six. Fifty-six divided by fourteen point oh three is about four. So the molecular formula is four times C H two, which is C four H eight.
 
-JONAH: A butene, or something with that formula. Nice.
+LUCAS: A butene, or something with that formula. Nice.
 
-MAYA: Let's do a trickier ratio, because step four is where people get stuck. Suppose your mole ratio comes out as one to one point five.
+SOFIA: Let's do a trickier ratio, because step four is where people get stuck. Suppose your mole ratio comes out as one to one point five.
 
-JONAH: You can't have one and a half atoms. So multiply both by two. Two to three. Like iron three oxide, F e two O three.
+LUCAS: You can't have one and a half atoms. So multiply both by two. Two to three. Like iron three oxide, F e two O three.
 
-MAYA: And what about one to one point three three?
+SOFIA: And what about one to one point three three?
 
-JONAH: One point three three is four thirds. Multiply by three. Three to four. Like F e three O four.
+LUCAS: One point three three is four thirds. Multiply by three. Three to four. Like F e three O four.
 
-MAYA: So learn your common decimals. Point five, multiply by two. Point three three or point six seven, multiply by three. Point two five or point seven five, multiply by four.
+SOFIA: So learn your common decimals. Point five, multiply by two. Point three three or point six seven, multiply by three. Point two five or point seven five, multiply by four.
 
-JONAH: Now, the misconceptions. Number one. Rounding too aggressively. If you get one to one point four eight, that's experimental error around one point five, so multiply by two. But don't round one point five to two. That's a different compound.
+LUCAS: Now, the misconceptions. Number one. Rounding too aggressively. If you get one to one point four eight, that's experimental error around one point five, so multiply by two. But don't round one point five to two. That's a different compound.
 
-MAYA: Number two. Dividing by the atomic number instead of the relative atomic mass. Carbon's atomic number is six, but its relative atomic mass is twelve point oh one. Use the mass.
+SOFIA: Number two. Dividing by the atomic number instead of the relative atomic mass. Carbon's atomic number is six, but its relative atomic mass is twelve point oh one. Use the mass.
 
-JONAH: Number three. Forgetting oxygen. In combustion analysis or percentage problems, if a compound contains carbon, hydrogen and oxygen, sometimes the oxygen percentage isn't given directly. You find it by subtracting the others from one hundred.
+LUCAS: Number three. Forgetting oxygen. In combustion analysis or percentage problems, if a compound contains carbon, hydrogen and oxygen, sometimes the oxygen percentage isn't given directly. You find it by subtracting the others from one hundred.
 
-MAYA: And number four. Thinking the empirical formula and the molecular formula are always different. For water, H two O, they're the same. For carbon dioxide, they're the same. The molecular formula is a whole-number multiple of the empirical formula, and sometimes that multiple is just one.
+SOFIA: And number four. Thinking the empirical formula and the molecular formula are always different. For water, H two O, they're the same. For carbon dioxide, they're the same. The molecular formula is a whole-number multiple of the empirical formula, and sometimes that multiple is just one.
 
-JONAH: Exam tip. In Paper 2, set your working out as a table. Rows for mass, moles and ratio, columns for each element. It makes your working crystal clear for the examiner, and it stops you mixing up numbers.
+LUCAS: Exam tip. In Paper 2, set your working out as a table. Rows for mass, moles and ratio, columns for each element. It makes your working crystal clear for the examiner, and it stops you mixing up numbers.
 
-MAYA: And keep at least three significant figures in your mole values. If you round seven point one three to seven, your ratio can drift and you might pick the wrong multiplier.
+SOFIA: And keep at least three significant figures in your mole values. If you round seven point one three to seven, your ratio can drift and you might pick the wrong multiplier.
 
-JONAH: Recap. The empirical formula is the simplest whole-number ratio of atoms. The molecular formula is the actual number of atoms in a molecule, and it's a whole-number multiple of the empirical formula. To find the empirical formula, go mass, moles, divide by smallest, make whole. To find the molecular formula, divide the molar mass by the empirical formula mass.
+LUCAS: Recap. The empirical formula is the simplest whole-number ratio of atoms. The molecular formula is the actual number of atoms in a molecule, and it's a whole-number multiple of the empirical formula. To find the empirical formula, go mass, moles, divide by smallest, make whole. To find the molecular formula, divide the molar mass by the empirical formula mass.
 
-MAYA: Next episode, we get detective-level. Burning an unknown compound and working out its formula from the products.
+SOFIA: Next episode, we get detective-level. Burning an unknown compound and working out its formula from the products.
 
-JONAH: See you then.
+LUCAS: See you then.

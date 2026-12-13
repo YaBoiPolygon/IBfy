@@ -1,69 +1,69 @@
-MAYA: Welcome back to IBfy. I'm Maya.
+SOFIA: Welcome back to IBfy. I'm Sofia.
 
-JONAH: I'm Jonah. Today, a puzzle. What's the integral of ln x?
+LUCAS: I'm Lucas. Today, a puzzle. What's the integral of ln x?
 
-MAYA: It looks like it should be in the formula booklet next to all the other basic integrals. But it isn't. And there's no product here, so it doesn't look like an integration by parts question either.
+SOFIA: It looks like it should be in the formula booklet next to all the other basic integrals. But it isn't. And there's no product here, so it doesn't look like an integration by parts question either.
 
-JONAH: Here's the trick, and it feels like cheating the first time you see it. Multiply by one. Write ln x as ln x times one.
+LUCAS: Here's the trick, and it feels like cheating the first time you see it. Multiply by one. Write ln x as ln x times one.
 
-MAYA: Now it's a product! A log times an algebraic function. And LIATE says the log is u.
+SOFIA: Now it's a product! A log times an algebraic function. And LIATE says the log is u.
 
-JONAH: So u equals ln x and d v by d x equals one.
+LUCAS: So u equals ln x and d v by d x equals one.
 
-MAYA: The table. u equals ln x, d u by d x equals one over x. d v by d x equals one, so v equals x.
+SOFIA: The table. u equals ln x, d u by d x equals one over x. d v by d x equals one, so v equals x.
 
-JONAH: Formula: u v minus the integral of v d u. That's x ln x, minus the integral of x times one over x.
+LUCAS: Formula: u v minus the integral of v d u. That's x ln x, minus the integral of x times one over x.
 
-MAYA: And x times one over x is just one. The integral of one is x.
+SOFIA: And x times one over x is just one. The integral of one is x.
 
-JONAH: So the integral of ln x is x ln x minus x, plus c.
+LUCAS: So the integral of ln x is x ln x minus x, plus c.
 
-MAYA: Let's check, because it's such a weird-looking answer. Differentiate x ln x with the product rule: ln x plus x times one over x, which is ln x plus one. Then subtract the derivative of x, which is one. Left with ln x. Perfect.
+SOFIA: Let's check, because it's such a weird-looking answer. Differentiate x ln x with the product rule: ln x plus x times one over x, which is ln x plus one. Then subtract the derivative of x, which is one. Left with ln x. Perfect.
 
-JONAH: I think of this trick like a magician pulling a rabbit from an empty hat. There was no second factor, so we invented one. And the whole point is that one is trivially easy to integrate, so it makes a perfect d v by d x.
+LUCAS: I think of this trick like a magician pulling a rabbit from an empty hat. There was no second factor, so we invented one. And the whole point is that one is trivially easy to integrate, so it makes a perfect d v by d x.
 
-MAYA: Now the same trick for arctan x. The integral of arctan x d x.
+SOFIA: Now the same trick for arctan x. The integral of arctan x d x.
 
-JONAH: Write it as arctan x times one. u equals arctan x, d v by d x equals one.
+LUCAS: Write it as arctan x times one. u equals arctan x, d v by d x equals one.
 
-MAYA: Table. u equals arctan x, so d u by d x equals one over one plus x squared. d v by d x equals one, so v equals x.
+SOFIA: Table. u equals arctan x, so d u by d x equals one over one plus x squared. d v by d x equals one, so v equals x.
 
-JONAH: Formula: x arctan x, minus the integral of x over one plus x squared.
+LUCAS: Formula: x arctan x, minus the integral of x over one plus x squared.
 
-MAYA: And now we have a new integral that isn't parts at all. Look at x over one plus x squared. The derivative of the bottom is two x. The top is x, which is half of that.
+SOFIA: And now we have a new integral that isn't parts at all. Look at x over one plus x squared. The derivative of the bottom is two x. The top is x, which is half of that.
 
-JONAH: So it's a half times the integral of two x over one plus x squared. Derivative of the bottom over the bottom. That integrates to a half ln of one plus x squared.
+LUCAS: So it's a half times the integral of two x over one plus x squared. Derivative of the bottom over the bottom. That integrates to a half ln of one plus x squared.
 
-MAYA: No modulus needed, because one plus x squared is always positive.
+SOFIA: No modulus needed, because one plus x squared is always positive.
 
-JONAH: Final answer: x arctan x minus a half ln of one plus x squared, plus c.
+LUCAS: Final answer: x arctan x minus a half ln of one plus x squared, plus c.
 
-MAYA: That's a really common exam pattern: integration by parts creates a new integral, and that new integral needs a different technique, like substitution or recognising a log.
+SOFIA: That's a really common exam pattern: integration by parts creates a new integral, and that new integral needs a different technique, like substitution or recognising a log.
 
-JONAH: Let's do a definite version as a full worked example. Find the exact value of the integral from zero to one of arctan x d x.
+LUCAS: Let's do a definite version as a full worked example. Find the exact value of the integral from zero to one of arctan x d x.
 
-MAYA: Use our antiderivative. x arctan x minus a half ln of one plus x squared, evaluated from zero to one.
+SOFIA: Use our antiderivative. x arctan x minus a half ln of one plus x squared, evaluated from zero to one.
 
-JONAH: At x equals one: one times arctan one, which is pi over four. Minus a half ln two. So pi over four minus a half ln two.
+LUCAS: At x equals one: one times arctan one, which is pi over four. Minus a half ln two. So pi over four minus a half ln two.
 
-MAYA: At x equals zero: zero times arctan zero is zero. Minus a half ln one, and ln one is zero. So zero.
+SOFIA: At x equals zero: zero times arctan zero is zero. Minus a half ln one, and ln one is zero. So zero.
 
-JONAH: Answer: pi over four minus a half ln two. That's about zero point four three nine.
+LUCAS: Answer: pi over four minus a half ln two. That's about zero point four three nine.
 
-MAYA: Sanity check: arctan x goes from zero up to about zero point seven eight five over the interval from zero to one. So the area should be somewhere between zero and zero point seven eight five, closer to the middle. Zero point four four is perfectly reasonable.
+SOFIA: Sanity check: arctan x goes from zero up to about zero point seven eight five over the interval from zero to one. So the area should be somewhere between zero and zero point seven eight five, closer to the middle. Zero point four four is perfectly reasonable.
 
-JONAH: The same trick works for arcsin x as well, and for ln of anything linear, like ln of two x plus one.
+LUCAS: The same trick works for arcsin x as well, and for ln of anything linear, like ln of two x plus one.
 
-MAYA: Common mistakes. Number one: trying to find v from d v by d x equals ln x. That's the wrong way round. The log must be u.
+SOFIA: Common mistakes. Number one: trying to find v from d v by d x equals ln x. That's the wrong way round. The log must be u.
 
-JONAH: Number two: in the arctan integral, forgetting the half when integrating x over one plus x squared.
+LUCAS: Number two: in the arctan integral, forgetting the half when integrating x over one plus x squared.
 
-MAYA: Number three: writing ln x times x minus one as the final answer, but then forgetting the plus c. And in definite integrals, forgetting that ln one is zero, which makes evaluations simple.
+SOFIA: Number three: writing ln x times x minus one as the final answer, but then forgetting the plus c. And in definite integrals, forgetting that ln one is zero, which makes evaluations simple.
 
-JONAH: Exam tip. Questions often guide you with wording like "by writing ln x as one times ln x". If you see that hint, the examiner is literally handing you the method. Follow it exactly.
+LUCAS: Exam tip. Questions often guide you with wording like "by writing ln x as one times ln x". If you see that hint, the examiner is literally handing you the method. Follow it exactly.
 
-MAYA: Second tip. Memorise the result for the integral of ln x: x ln x minus x. It turns up inside bigger questions so often, like volumes and areas, that knowing it instantly saves time. But always be ready to derive it if asked to "show" it.
+SOFIA: Second tip. Memorise the result for the integral of ln x: x ln x minus x. It turns up inside bigger questions so often, like volumes and areas, that knowing it instantly saves time. But always be ready to derive it if asked to "show" it.
 
-JONAH: Recap. To integrate ln x or arctan x on its own, write it as itself times one. Let u be the log or inverse trig function, and d v by d x be one, so v equals x. Then deal with the new integral, which is often a log or substitution. Integral of ln x is x ln x minus x. Integral of arctan x is x arctan x minus a half ln of one plus x squared.
+LUCAS: Recap. To integrate ln x or arctan x on its own, write it as itself times one. Let u be the log or inverse trig function, and d v by d x be one, so v equals x. Then deal with the new integral, which is often a log or substitution. Integral of ln x is x ln x minus x. Integral of arctan x is x arctan x minus a half ln of one plus x squared.
 
-MAYA: Next time: repeated integration by parts, for when one round isn't enough. See you there.
+SOFIA: Next time: repeated integration by parts, for when one round isn't enough. See you there.

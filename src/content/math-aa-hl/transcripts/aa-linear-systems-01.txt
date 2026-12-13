@@ -1,59 +1,59 @@
-JONAH: Welcome back to IBfy. I'm Jonah.
+LUCAS: Welcome back to IBfy. I'm Lucas.
 
-MAYA: And I'm Maya. Today we're solving systems of linear equations: three equations, three unknowns.
+SOFIA: And I'm Sofia. Today we're solving systems of linear equations: three equations, three unknowns.
 
-JONAH: Let's start with a puzzle. At a café, two coffees, a tea and three juices cost sixteen fifty. One coffee, three teas and two juices cost fourteen fifty. And three coffees, two teas and one juice cost seventeen dollars. What does each drink cost?
+LUCAS: Let's start with a puzzle. At a café, two coffees, a tea and three juices cost sixteen fifty. One coffee, three teas and two juices cost fourteen fifty. And three coffees, two teas and one juice cost seventeen dollars. What does each drink cost?
 
-MAYA: Three unknowns: the price of a coffee, a tea and a juice. Call them c, t and j. And we have three clues, which become three equations.
+SOFIA: Three unknowns: the price of a coffee, a tea and a juice. Call them c, t and j. And we have three clues, which become three equations.
 
-JONAH: Here's the intuition for why we need three. With one equation, like two c plus t plus three j equals sixteen fifty, there are loads of possible prices that work. Each new independent clue narrows things down. Three unknowns need three independent clues to pin down a single answer.
+LUCAS: Here's the intuition for why we need three. With one equation, like two c plus t plus three j equals sixteen fifty, there are loads of possible prices that work. Each new independent clue narrows things down. Three unknowns need three independent clues to pin down a single answer.
 
-MAYA: Now, how do we solve it? The core method is elimination. You combine equations to get rid of one variable at a time, until you have one equation with one unknown.
+SOFIA: Now, how do we solve it? The core method is elimination. You combine equations to get rid of one variable at a time, until you have one equation with one unknown.
 
-JONAH: Let's use a cleaner example to see the steps. Equation one: x plus y plus z equals four. Equation two: x minus y plus two z equals nine. Equation three: two x plus y minus z equals zero.
+LUCAS: Let's use a cleaner example to see the steps. Equation one: x plus y plus z equals four. Equation two: x minus y plus two z equals nine. Equation three: two x plus y minus z equals zero.
 
-MAYA: Step one: pick a variable to eliminate. x is easy, because equation one has just one x.
+SOFIA: Step one: pick a variable to eliminate. x is easy, because equation one has just one x.
 
-JONAH: Equation two minus equation one: x minus x is zero. Minus y minus y is negative two y. Two z minus z is z. Nine minus four is five. So negative two y plus z equals five. Call that equation A.
+LUCAS: Equation two minus equation one: x minus x is zero. Minus y minus y is negative two y. Two z minus z is z. Nine minus four is five. So negative two y plus z equals five. Call that equation A.
 
-MAYA: Equation three minus two times equation one. Two x minus two x is zero. y minus two y is negative y. Negative z minus two z is negative three z. Zero minus eight is negative eight. So negative y minus three z equals negative eight. Call that equation B.
+SOFIA: Equation three minus two times equation one. Two x minus two x is zero. y minus two y is negative y. Negative z minus two z is negative three z. Zero minus eight is negative eight. So negative y minus three z equals negative eight. Call that equation B.
 
-JONAH: Now we've got two equations in two unknowns. That's the simultaneous equations you've done since middle school.
+LUCAS: Now we've got two equations in two unknowns. That's the simultaneous equations you've done since middle school.
 
-MAYA: Step two: eliminate y. Equation A has negative two y, equation B has negative y. So A minus two times B.
+SOFIA: Step two: eliminate y. Equation A has negative two y, equation B has negative y. So A minus two times B.
 
-JONAH: Negative two y minus negative two y is zero. z minus negative six z is seven z. Five minus negative sixteen is twenty one. So seven z equals twenty one, and z equals three.
+LUCAS: Negative two y minus negative two y is zero. z minus negative six z is seven z. Five minus negative sixteen is twenty one. So seven z equals twenty one, and z equals three.
 
-MAYA: Step three: back substitute. Put z equals three into equation B. Negative y minus nine equals negative eight. So negative y equals one, and y equals negative one.
+SOFIA: Step three: back substitute. Put z equals three into equation B. Negative y minus nine equals negative eight. So negative y equals one, and y equals negative one.
 
-JONAH: Then put both into equation one. x minus one plus three equals four. So x equals two.
+LUCAS: Then put both into equation one. x minus one plus three equals four. So x equals two.
 
-MAYA: Solution: x equals two, y equals negative one, z equals three.
+SOFIA: Solution: x equals two, y equals negative one, z equals three.
 
-JONAH: And step four, which too many people skip: check in an equation you didn't use at the end. Equation three: two times two plus negative one minus three. Four minus one minus three is zero. Correct!
+LUCAS: And step four, which too many people skip: check in an equation you didn't use at the end. Equation three: two times two plus negative one minus three. Four minus one minus three is zero. Correct!
 
-MAYA: The general strategy is a triangle shape. You turn the system into one where the last equation has only z, the middle one has y and z, and the top one has all three. Then you solve from the bottom up.
+SOFIA: The general strategy is a triangle shape. You turn the system into one where the last equation has only z, the middle one has y and z, and the top one has all three. Then you solve from the bottom up.
 
-JONAH: Now there's a geometric picture that helps a lot. In three dimensions, each linear equation in x, y and z is a flat plane. Solving the system means finding the points that lie on all three planes at once.
+LUCAS: Now there's a geometric picture that helps a lot. In three dimensions, each linear equation in x, y and z is a flat plane. Solving the system means finding the points that lie on all three planes at once.
 
-MAYA: Usually, three planes meet at a single point, like the corner of a room where two walls and the floor meet. That's a unique solution.
+SOFIA: Usually, three planes meet at a single point, like the corner of a room where two walls and the floor meet. That's a unique solution.
 
-JONAH: But sometimes they don't. Three planes might all pass through the same line, like pages of a book meeting at the spine. Then there are infinitely many solutions.
+LUCAS: But sometimes they don't. Three planes might all pass through the same line, like pages of a book meeting at the spine. Then there are infinitely many solutions.
 
-MAYA: Or they might never all meet together, like three walls forming a triangular tube, or two parallel floors. Then there's no solution.
+SOFIA: Or they might never all meet together, like three walls forming a triangular tube, or two parallel floors. Then there's no solution.
 
-JONAH: We'll dig into those cases in episode three. For now, just know that elimination will reveal them. If you end up with something like zero equals zero, there are infinitely many solutions. If you end up with zero equals five, there are none.
+LUCAS: We'll dig into those cases in episode three. For now, just know that elimination will reveal them. If you end up with something like zero equals zero, there are infinitely many solutions. If you end up with zero equals five, there are none.
 
-MAYA: Common mistakes. First, sign errors when subtracting a whole equation. Every term flips sign, including the constant on the right. I write the subtraction out in full on its own line.
+SOFIA: Common mistakes. First, sign errors when subtracting a whole equation. Every term flips sign, including the constant on the right. I write the subtraction out in full on its own line.
 
-JONAH: Second, eliminating different variables in different pairs. If you get rid of x from one pair, you must get rid of x from the other pair too. Otherwise you end up with two equations that still have three unknowns between them.
+LUCAS: Second, eliminating different variables in different pairs. If you get rid of x from one pair, you must get rid of x from the other pair too. Otherwise you end up with two equations that still have three unknowns between them.
 
-MAYA: Third, not checking. It takes twenty seconds and catches almost everything.
+SOFIA: Third, not checking. It takes twenty seconds and catches almost everything.
 
-JONAH: Exam tip. On paper two, your GDC can solve a three by three system instantly. Write down the system clearly, say you used the GDC, and state the answer. On paper one, you need elimination by hand, so show each combination of equations, like "equation two minus equation one", so the examiner can follow you.
+LUCAS: Exam tip. On paper two, your GDC can solve a three by three system instantly. Write down the system clearly, say you used the GDC, and state the answer. On paper one, you need elimination by hand, so show each combination of equations, like "equation two minus equation one", so the examiner can follow you.
 
-MAYA: Recap. Three unknowns need three independent equations. Eliminate one variable from two different pairs to get two equations in two unknowns. Then eliminate a second variable, solve, and back substitute. Always check in an original equation. Geometrically, each equation is a plane, and the solution is where all three planes meet.
+SOFIA: Recap. Three unknowns need three independent equations. Eliminate one variable from two different pairs to get two equations in two unknowns. Then eliminate a second variable, solve, and back substitute. Always check in an original equation. Geometrically, each equation is a plane, and the solution is where all three planes meet.
 
-JONAH: Next episode, row reduction with augmented matrices.
+LUCAS: Next episode, row reduction with augmented matrices.
 
-MAYA: See you there.
+SOFIA: See you there.

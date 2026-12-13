@@ -1,55 +1,55 @@
-MAYA: Hydrogen ion concentrations in everyday solutions range from about one mole per decimetre cubed in strong acid, down to about one times ten to the minus fourteen in strong alkali. That's a range of a hundred trillion.
+SOFIA: Hydrogen ion concentrations in everyday solutions range from about one mole per decimetre cubed in strong acid, down to about one times ten to the minus fourteen in strong alkali. That's a range of a hundred trillion.
 
-JONAH: Writing numbers like zero point zero zero zero zero zero zero one all the time would be miserable. So chemists invented a shortcut. The pH scale.
+LUCAS: Writing numbers like zero point zero zero zero zero zero zero one all the time would be miserable. So chemists invented a shortcut. The pH scale.
 
-MAYA: The definition: pH equals minus log base ten of the hydrogen ion concentration. pH equals minus log of H plus.
+SOFIA: The definition: pH equals minus log base ten of the hydrogen ion concentration. pH equals minus log of H plus.
 
-JONAH: What does the log actually do? It counts powers of ten. If H plus is ten to the minus three, the log is minus three, and the minus sign flips it, so the pH is three. If H plus is ten to the minus nine, the pH is nine.
+LUCAS: What does the log actually do? It counts powers of ten. If H plus is ten to the minus three, the log is minus three, and the minus sign flips it, so the pH is three. If H plus is ten to the minus nine, the pH is nine.
 
-MAYA: So pH is basically "the power of ten, without the minus sign". That's a great way to sanity-check your calculator.
+SOFIA: So pH is basically "the power of ten, without the minus sign". That's a great way to sanity-check your calculator.
 
-JONAH: And it explains the most important feature of the scale. Each pH unit is a factor of ten. Going from pH three to pH four, the hydrogen ion concentration gets ten times smaller. From pH three to pH five, a hundred times smaller.
+LUCAS: And it explains the most important feature of the scale. Each pH unit is a factor of ten. Going from pH three to pH four, the hydrogen ion concentration gets ten times smaller. From pH three to pH five, a hundred times smaller.
 
-MAYA: It's like the Richter scale for earthquakes, or decibels for sound. Small differences in the number mean big differences in reality.
+SOFIA: It's like the Richter scale for earthquakes, or decibels for sound. Small differences in the number mean big differences in reality.
 
-JONAH: Also notice the inverse relationship. Higher H plus means lower pH. Lots of hydrogen ions, low number, strong acid. That trips people up at first.
+LUCAS: Also notice the inverse relationship. Higher H plus means lower pH. Lots of hydrogen ions, low number, strong acid. That trips people up at first.
 
-MAYA: So at twenty-five degrees: pH below seven is acidic, seven is neutral, above seven is alkaline. We'll see next episode why seven, and why it's only seven at twenty-five degrees.
+SOFIA: So at twenty-five degrees: pH below seven is acidic, seven is neutral, above seven is alkaline. We'll see next episode why seven, and why it's only seven at twenty-five degrees.
 
-JONAH: Let's do some worked examples. First, from concentration to pH. Hydrochloric acid at zero point zero one zero moles per decimetre cubed. H C l is a strong acid, fully dissociated, so H plus is also zero point zero one zero.
+LUCAS: Let's do some worked examples. First, from concentration to pH. Hydrochloric acid at zero point zero one zero moles per decimetre cubed. H C l is a strong acid, fully dissociated, so H plus is also zero point zero one zero.
 
-MAYA: Zero point zero one zero is ten to the minus two. So the pH is two.
+SOFIA: Zero point zero one zero is ten to the minus two. So the pH is two.
 
-JONAH: Second, a non-round number. H plus is three point five times ten to the minus four. Type minus log of three point five E minus four into your calculator.
+LUCAS: Second, a non-round number. H plus is three point five times ten to the minus four. Type minus log of three point five E minus four into your calculator.
 
-MAYA: You get three point four six. And a sanity check: ten to the minus four would be pH four, and three point five times bigger should be a bit more acidic, so a bit lower than four. Three point four six. Makes sense.
+SOFIA: You get three point four six. And a sanity check: ten to the minus four would be pH four, and three point five times bigger should be a bit more acidic, so a bit lower than four. Three point four six. Makes sense.
 
-JONAH: Third, going backwards, from pH to concentration. If pH is five point two, what's H plus? Rearrange: H plus equals ten to the power of minus pH.
+LUCAS: Third, going backwards, from pH to concentration. If pH is five point two, what's H plus? Rearrange: H plus equals ten to the power of minus pH.
 
-MAYA: Ten to the minus five point two. On your calculator, that's about six point three times ten to the minus six moles per decimetre cubed.
+SOFIA: Ten to the minus five point two. On your calculator, that's about six point three times ten to the minus six moles per decimetre cubed.
 
-JONAH: And sanity check: pH five would be ten to the minus five, pH six would be ten to the minus six. Five point two is in between, closer to five, so about six times ten to the minus six. Good.
+LUCAS: And sanity check: pH five would be ten to the minus five, pH six would be ten to the minus six. Five point two is in between, closer to five, so about six times ten to the minus six. Good.
 
-MAYA: Fourth example, a classic exam twist. You dilute a solution of hydrochloric acid at pH one by a factor of ten. What's the new pH?
+SOFIA: Fourth example, a classic exam twist. You dilute a solution of hydrochloric acid at pH one by a factor of ten. What's the new pH?
 
-JONAH: Diluting by ten means H plus goes down by ten. One power of ten. So the pH goes up by one, to pH two.
+LUCAS: Diluting by ten means H plus goes down by ten. One power of ten. So the pH goes up by one, to pH two.
 
-MAYA: And if you diluted it a hundred-fold, pH three. A thousand-fold, pH four.
+SOFIA: And if you diluted it a hundred-fold, pH three. A thousand-fold, pH four.
 
-JONAH: But here's a subtle point. Keep diluting an acid, and the pH approaches seven, but it never goes above seven. You can't make an acid alkaline just by adding water. At very high dilution, the H plus from water itself takes over.
+LUCAS: But here's a subtle point. Keep diluting an acid, and the pH approaches seven, but it never goes above seven. You can't make an acid alkaline just by adding water. At very high dilution, the H plus from water itself takes over.
 
-MAYA: Now, significant figures with pH. This is a lovely quirk. In a pH value, only the digits after the decimal point count as significant. So if H plus is given to two significant figures, the pH should have two decimal places.
+SOFIA: Now, significant figures with pH. This is a lovely quirk. In a pH value, only the digits after the decimal point count as significant. So if H plus is given to two significant figures, the pH should have two decimal places.
 
-JONAH: So H plus of three point five times ten to the minus four, two significant figures, gives pH three point four six, two decimal places.
+LUCAS: So H plus of three point five times ten to the minus four, two significant figures, gives pH three point four six, two decimal places.
 
-MAYA: Misconceptions. One: thinking pH is linear. pH four is not twice as acidic as pH eight. It's ten thousand times more concentrated in H plus.
+SOFIA: Misconceptions. One: thinking pH is linear. pH four is not twice as acidic as pH eight. It's ten thousand times more concentrated in H plus.
 
-JONAH: Two: thinking pH can't go below zero or above fourteen. It can. Very concentrated strong acids can have a negative pH. The zero to fourteen scale just covers most everyday solutions.
+LUCAS: Two: thinking pH can't go below zero or above fourteen. It can. Very concentrated strong acids can have a negative pH. The zero to fourteen scale just covers most everyday solutions.
 
-MAYA: Three: forgetting that pH measures H plus concentration, not acid concentration. A weak acid at the same concentration as a strong acid has a higher pH, because it releases fewer H plus ions. That's episode five.
+SOFIA: Three: forgetting that pH measures H plus concentration, not acid concentration. A weak acid at the same concentration as a strong acid has a higher pH, because it releases fewer H plus ions. That's episode five.
 
-JONAH: Four: rounding H plus before taking the log. Keep the full value in your calculator.
+LUCAS: Four: rounding H plus before taking the log. Keep the full value in your calculator.
 
-MAYA: Exam tip. For Paper 1, where there's no calculator, you need to handle powers of ten in your head. Practise questions like "by what factor does H plus change between pH two and pH five?" The answer is ten to the power three, a thousand. Just subtract the pH values and use that as the power of ten. Recap. pH equals minus log of H plus. Each pH unit is a factor of ten. Lower pH means more H plus. H plus equals ten to the minus pH. And the number of decimal places in a pH matches the significant figures in the concentration.
+SOFIA: Exam tip. For Paper 1, where there's no calculator, you need to handle powers of ten in your head. Practise questions like "by what factor does H plus change between pH two and pH five?" The answer is ten to the power three, a thousand. Just subtract the pH values and use that as the power of ten. Recap. pH equals minus log of H plus. Each pH unit is a factor of ten. Lower pH means more H plus. H plus equals ten to the minus pH. And the number of decimal places in a pH matches the significant figures in the concentration.
 
-JONAH: Next time: water's own equilibrium, K w, and how we find the pH of alkalis. See you there.
+LUCAS: Next time: water's own equilibrium, K w, and how we find the pH of alkalis. See you there.

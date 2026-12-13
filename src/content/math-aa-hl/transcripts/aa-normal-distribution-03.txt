@@ -1,53 +1,53 @@
-MAYA: Episode three: inverse normal. Last time we went from a value to a probability. Today we go the other way.
+SOFIA: Episode three: inverse normal. Last time we went from a value to a probability. Today we go the other way.
 
-JONAH: It's like the difference between asking "what grade did I get with this score?" and "what score do I need to get into the top ten percent?"
+LUCAS: It's like the difference between asking "what grade did I get with this score?" and "what score do I need to get into the top ten percent?"
 
-MAYA: Perfect example. The second question is an inverse normal question. You know the probability, the area, and you want the value that cuts it off.
+SOFIA: Perfect example. The second question is an inverse normal question. You know the probability, the area, and you want the value that cuts it off.
 
-JONAH: Let's go back to our tomato seedlings. Heights normal with mean twelve point four centimetres and standard deviation one point eight.
+LUCAS: Let's go back to our tomato seedlings. Heights normal with mean twelve point four centimetres and standard deviation one point eight.
 
-MAYA: The nursery wants to label the tallest five percent as "premium". What's the minimum height for a premium seedling?
+SOFIA: The nursery wants to label the tallest five percent as "premium". What's the minimum height for a premium seedling?
 
-JONAH: Sketch first. Bell curve, mean in the middle. The tallest five percent is a thin tail on the right. There's some value, call it h, and five percent of the area is to the right of h.
+LUCAS: Sketch first. Bell curve, mean in the middle. The tallest five percent is a thin tail on the right. There's some value, call it h, and five percent of the area is to the right of h.
 
-MAYA: Now, the calculator function is called inverse normal, or invNorm. On most models you enter the area, the mean and the standard deviation. Some models also ask for the tail: left, right or centre.
+SOFIA: Now, the calculator function is called inverse normal, or invNorm. On most models you enter the area, the mean and the standard deviation. Some models also ask for the tail: left, right or centre.
 
-JONAH: And this is the crucial bit. On the classic setting, the area you enter is the area to the left of the value. So if five percent is to the right, ninety five percent is to the left.
+LUCAS: And this is the crucial bit. On the classic setting, the area you enter is the area to the left of the value. So if five percent is to the right, ninety five percent is to the left.
 
-MAYA: So inverse normal with area zero point nine five, mean twelve point four, standard deviation one point eight. That gives fifteen point three six. So a premium seedling must be at least about fifteen point four centimetres.
+SOFIA: So inverse normal with area zero point nine five, mean twelve point four, standard deviation one point eight. That gives fifteen point three six. So a premium seedling must be at least about fifteen point four centimetres.
 
-JONAH: Sanity check: it's above the mean, which it should be, because we're talking about the tallest ones. About one point six standard deviations above. That feels right for the top five percent.
+LUCAS: Sanity check: it's above the mean, which it should be, because we're talking about the tallest ones. About one point six standard deviations above. That feels right for the top five percent.
 
-MAYA: Now the reverse twist. The nursery only sells the tallest ninety percent. What's the minimum height of a seedling that is sold?
+SOFIA: Now the reverse twist. The nursery only sells the tallest ninety percent. What's the minimum height of a seedling that is sold?
 
-JONAH: This is where people trip. They see ninety percent and type zero point nine. But sketch it. The sold seedlings are the tallest ninety percent, so they're to the right of the cut-off. The ones that aren't sold are the shortest ten percent, to the left.
+LUCAS: This is where people trip. They see ninety percent and type zero point nine. But sketch it. The sold seedlings are the tallest ninety percent, so they're to the right of the cut-off. The ones that aren't sold are the shortest ten percent, to the left.
 
-MAYA: So the area to the left of the cut-off is zero point one. Inverse normal, area zero point one, mean twelve point four, standard deviation one point eight. That gives ten point one centimetres.
+SOFIA: So the area to the left of the cut-off is zero point one. Inverse normal, area zero point one, mean twelve point four, standard deviation one point eight. That gives ten point one centimetres.
 
-JONAH: And sanity check: it's below the mean. Of course it is, because we're keeping most of the seedlings, so the cut-off must be low.
+LUCAS: And sanity check: it's below the mean. Of course it is, because we're keeping most of the seedlings, so the cut-off must be low.
 
-MAYA: If you'd typed zero point nine, you'd get fourteen point seven, which is above the mean. That would mean you're only selling about ten percent of them. The sketch would tell you that's nonsense.
+SOFIA: If you'd typed zero point nine, you'd get fourteen point seven, which is above the mean. That would mean you're only selling about ten percent of them. The sketch would tell you that's nonsense.
 
-JONAH: What about the middle? Say we want the interval that contains the middle fifty percent of seedling heights.
+LUCAS: What about the middle? Say we want the interval that contains the middle fifty percent of seedling heights.
 
-MAYA: That leaves twenty five percent in each tail. The lower end has area zero point two five to its left, which gives eleven point two centimetres. The upper end has area zero point seven five to its left, which gives thirteen point six centimetres.
+SOFIA: That leaves twenty five percent in each tail. The lower end has area zero point two five to its left, which gives eleven point two centimetres. The upper end has area zero point seven five to its left, which gives thirteen point six centimetres.
 
-JONAH: And those two values are actually the lower and upper quartiles of the distribution. So the interquartile range is about two point four three centimetres.
+LUCAS: And those two values are actually the lower and upper quartiles of the distribution. So the interquartile range is about two point four three centimetres.
 
-MAYA: Nice link back to the statistics playlists. And notice the two values are symmetric about the mean: twelve point four minus one point two one, and twelve point four plus one point two one.
+SOFIA: Nice link back to the statistics playlists. And notice the two values are symmetric about the mean: twelve point four minus one point two one, and twelve point four plus one point two one.
 
-JONAH: Another everyday example. A university only interviews applicants scoring in the top fifteen percent on an admissions test, with mean sixty and standard deviation twelve. What's the cut-off?
+LUCAS: Another everyday example. A university only interviews applicants scoring in the top fifteen percent on an admissions test, with mean sixty and standard deviation twelve. What's the cut-off?
 
-MAYA: Area to the left is zero point eight five. Inverse normal, zero point eight five, mean sixty, standard deviation twelve. That gives about seventy two point four. So you'd need roughly seventy three or more, depending on whether scores are whole numbers.
+SOFIA: Area to the left is zero point eight five. Inverse normal, zero point eight five, mean sixty, standard deviation twelve. That gives about seventy two point four. So you'd need roughly seventy three or more, depending on whether scores are whole numbers.
 
-JONAH: Let's do the mistakes. One: entering the right-tail area when your calculator expects a left-tail area. Two: misreading phrases like "the tallest ninety percent" or "all but the lightest five percent". Translate every phrase into a sketch with a shaded region before touching the calculator.
+LUCAS: Let's do the mistakes. One: entering the right-tail area when your calculator expects a left-tail area. Two: misreading phrases like "the tallest ninety percent" or "all but the lightest five percent". Translate every phrase into a sketch with a shaded region before touching the calculator.
 
-MAYA: Three: forgetting the standard deviation, not the variance, goes in. Same as before. And four: giving the probability as the answer. In inverse normal questions, the answer is a value with units, like ten point one centimetres, not a probability.
+SOFIA: Three: forgetting the standard deviation, not the variance, goes in. Same as before. And four: giving the probability as the answer. In inverse normal questions, the answer is a value with units, like ten point one centimetres, not a probability.
 
-JONAH: Exam tip. Inverse normal questions are often hidden in words like "find the value of k such that ninety percent of bags weigh more than k grams". Whenever the unknown is inside the probability statement and the probability is given, that's inverse normal.
+LUCAS: Exam tip. Inverse normal questions are often hidden in words like "find the value of k such that ninety percent of bags weigh more than k grams". Whenever the unknown is inside the probability statement and the probability is given, that's inverse normal.
 
-MAYA: And write the probability statement down first. P of H less than h equals zero point one. Then the examiner can follow your logic, and you can check you've got the right tail.
+SOFIA: And write the probability statement down first. P of H less than h equals zero point one. Then the examiner can follow your logic, and you can check you've got the right tail.
 
-JONAH: Recap. Inverse normal goes from an area to a value. Sketch, work out the area to the left of the unknown, enter that with the mean and standard deviation, and sanity check whether the answer should be above or below the mean.
+LUCAS: Recap. Inverse normal goes from an area to a value. Sketch, work out the area to the left of the unknown, enter that with the mean and standard deviation, and sanity check whether the answer should be above or below the mean.
 
-MAYA: Next episode: z scores, the universal translator.
+SOFIA: Next episode: z scores, the universal translator.

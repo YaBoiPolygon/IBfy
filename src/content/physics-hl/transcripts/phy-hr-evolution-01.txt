@@ -1,55 +1,55 @@
-MAYA: Welcome to IBfy. Today we're looking at what might be the most important chart in astronomy. The Hertzsprung-Russell diagram, or HR diagram for short.
+SOFIA: Welcome to IBfy. Today we're looking at what might be the most important chart in astronomy. The Hertzsprung-Russell diagram, or HR diagram for short.
 
-JONAH: It was developed independently by Ejnar Hertzsprung in Denmark and Henry Norris Russell in the United States, around nineteen ten. And it's basically a map of the stars, plotted by two properties.
+LUCAS: It was developed independently by Ejnar Hertzsprung in Denmark and Henry Norris Russell in the United States, around nineteen ten. And it's basically a map of the stars, plotted by two properties.
 
-MAYA: On the vertical axis, luminosity. The total power a star emits, in watts. Usually written relative to the Sun, so the Sun is at one. And because stars range from about ten thousand times dimmer than the Sun to a million times brighter, the scale is logarithmic. Each step up is a factor of ten.
+SOFIA: On the vertical axis, luminosity. The total power a star emits, in watts. Usually written relative to the Sun, so the Sun is at one. And because stars range from about ten thousand times dimmer than the Sun to a million times brighter, the scale is logarithmic. Each step up is a factor of ten.
 
-JONAH: On the horizontal axis, surface temperature. But here's the famous weirdness. Temperature increases to the left. Hot stars on the left, cool stars on the right.
+LUCAS: On the horizontal axis, surface temperature. But here's the famous weirdness. Temperature increases to the left. Hot stars on the left, cool stars on the right.
 
-MAYA: It's backwards! And it's a historical accident. The original diagrams used spectral class, the colour of the star, and the ordering stuck. Blue on the left, red on the right. Just accept it and never forget it, because it costs people marks every year.
+SOFIA: It's backwards! And it's a historical accident. The original diagrams used spectral class, the colour of the star, and the ordering stuck. Blue on the left, red on the right. Just accept it and never forget it, because it costs people marks every year.
 
-JONAH: The temperature axis is also logarithmic, roughly from forty thousand kelvin on the left to about two and a half thousand on the right.
+LUCAS: The temperature axis is also logarithmic, roughly from forty thousand kelvin on the left to about two and a half thousand on the right.
 
-MAYA: Now, when you plot thousands of stars, they don't scatter randomly. They fall into clear groups. And the biggest group, by far, is a diagonal band running from the top left to the bottom right.
+SOFIA: Now, when you plot thousands of stars, they don't scatter randomly. They fall into clear groups. And the biggest group, by far, is a diagonal band running from the top left to the bottom right.
 
-JONAH: That's the main sequence. About ninety percent of stars are on it. Including the Sun, sitting roughly in the middle.
+LUCAS: That's the main sequence. About ninety percent of stars are on it. Including the Sun, sitting roughly in the middle.
 
-MAYA: Main sequence stars are all doing the same thing: fusing hydrogen into helium in their cores. Where a star sits on the main sequence depends mainly on its mass.
+SOFIA: Main sequence stars are all doing the same thing: fusing hydrogen into helium in their cores. Where a star sits on the main sequence depends mainly on its mass.
 
-JONAH: Massive main sequence stars are at the top left. Very hot, very luminous, blue-white. Low-mass ones are at the bottom right. Cool, dim, red. Red dwarfs.
+LUCAS: Massive main sequence stars are at the top left. Very hot, very luminous, blue-white. Low-mass ones are at the bottom right. Cool, dim, red. Red dwarfs.
 
-MAYA: Then there are two other important regions. Above the main sequence, on the right: red giants, and even higher up, red supergiants.
+SOFIA: Then there are two other important regions. Above the main sequence, on the right: red giants, and even higher up, red supergiants.
 
-JONAH: They're cool, so red, but very luminous. How can something cool be so bright? Remember L equals sigma A T to the fourth. If the temperature is low, the only way to have a big luminosity is a huge surface area. These stars are enormous. Red supergiants can be hundreds or even a thousand times the radius of the Sun.
+LUCAS: They're cool, so red, but very luminous. How can something cool be so bright? Remember L equals sigma A T to the fourth. If the temperature is low, the only way to have a big luminosity is a huge surface area. These stars are enormous. Red supergiants can be hundreds or even a thousand times the radius of the Sun.
 
-MAYA: And then at the bottom left: white dwarfs. Hot, so white, but very dim. Same logic reversed. Hot but dim means tiny. White dwarfs are about the size of the Earth.
+SOFIA: And then at the bottom left: white dwarfs. Hot, so white, but very dim. Same logic reversed. Hot but dim means tiny. White dwarfs are about the size of the Earth.
 
-JONAH: So here's a superb trick for reading the diagram. Lines of constant radius run diagonally, from top left to bottom right. Moving up and to the right means a bigger star. Down and to the left, a smaller star.
+LUCAS: So here's a superb trick for reading the diagram. Lines of constant radius run diagonally, from top left to bottom right. Moving up and to the right means a bigger star. Down and to the left, a smaller star.
 
-MAYA: Let's do a worked example. A red giant has the same surface temperature as the Sun, about five thousand eight hundred kelvin, but a luminosity one hundred times the Sun's. How big is it compared with the Sun?
+SOFIA: Let's do a worked example. A red giant has the same surface temperature as the Sun, about five thousand eight hundred kelvin, but a luminosity one hundred times the Sun's. How big is it compared with the Sun?
 
-JONAH: L equals four pi R squared sigma T to the fourth. Same temperature, so luminosity is proportional to R squared. One hundred times the luminosity means R squared is one hundred times bigger. So R is ten times bigger.
+LUCAS: L equals four pi R squared sigma T to the fourth. Same temperature, so luminosity is proportional to R squared. One hundred times the luminosity means R squared is one hundred times bigger. So R is ten times bigger.
 
-MAYA: Ten solar radii. Now, a white dwarf with a temperature of twelve thousand kelvin, roughly twice the Sun's, but only a hundredth of the Sun's luminosity. Radius?
+SOFIA: Ten solar radii. Now, a white dwarf with a temperature of twelve thousand kelvin, roughly twice the Sun's, but only a hundredth of the Sun's luminosity. Radius?
 
-JONAH: Luminosity ratio equals radius ratio squared times temperature ratio to the fourth. So zero point zero one equals R ratio squared times about two point one to the fourth. Two point one to the fourth is about nineteen... more precisely, twelve thousand over five thousand eight hundred is about two point zero seven, and to the fourth that's about eighteen point three.
+LUCAS: Luminosity ratio equals radius ratio squared times temperature ratio to the fourth. So zero point zero one equals R ratio squared times about two point one to the fourth. Two point one to the fourth is about nineteen... more precisely, twelve thousand over five thousand eight hundred is about two point zero seven, and to the fourth that's about eighteen point three.
 
-MAYA: So R ratio squared equals zero point zero one over eighteen point three, about five point five times ten to the minus four. Square root, about zero point zero two three. The white dwarf is about two percent of the Sun's radius. Earth-sized.
+SOFIA: So R ratio squared equals zero point zero one over eighteen point three, about five point five times ten to the minus four. Square root, about zero point zero two three. The white dwarf is about two percent of the Sun's radius. Earth-sized.
 
-JONAH: Now, the HR diagram isn't just a snapshot. It tells stories. Stars move across it as they age. A star is born and settles onto the main sequence, spends most of its life there, then moves off.
+LUCAS: Now, the HR diagram isn't just a snapshot. It tells stories. Stars move across it as they age. A star is born and settles onto the main sequence, spends most of its life there, then moves off.
 
-MAYA: A Sun-like star moves up and to the right to become a red giant, then eventually sheds its outer layers and leaves a white dwarf, which ends up at the bottom left.
+SOFIA: A Sun-like star moves up and to the right to become a red giant, then eventually sheds its outer layers and leaves a white dwarf, which ends up at the bottom left.
 
-JONAH: Much more massive stars become red supergiants, then explode as supernovae, leaving neutron stars or black holes. Those are too dim and small to really appear on a standard HR diagram.
+LUCAS: Much more massive stars become red supergiants, then explode as supernovae, leaving neutron stars or black holes. Those are too dim and small to really appear on a standard HR diagram.
 
-MAYA: We'll follow those life stories in the rest of this playlist.
+SOFIA: We'll follow those life stories in the rest of this playlist.
 
-JONAH: Misconceptions. One: drawing temperature increasing to the right. It increases to the left. Two: thinking the main sequence is an evolutionary track that stars slide along. It isn't. A star stays at roughly the same spot on the main sequence for most of its life. Its position is set by its mass.
+LUCAS: Misconceptions. One: drawing temperature increasing to the right. It increases to the left. Two: thinking the main sequence is an evolutionary track that stars slide along. It isn't. A star stays at roughly the same spot on the main sequence for most of its life. Its position is set by its mass.
 
-MAYA: Three: thinking red giants are red because they're far away, or because they're dim. They're red because their surfaces are cool. Four: thinking white dwarfs are cold. They're very hot, they're just tiny.
+SOFIA: Three: thinking red giants are red because they're far away, or because they're dim. They're red because their surfaces are cool. Four: thinking white dwarfs are cold. They're very hot, they're just tiny.
 
-JONAH: Exam tip. When sketching an HR diagram, label both axes with quantities and directions, show the main sequence as a diagonal band from top left to bottom right, red giants and supergiants top right, white dwarfs bottom left, and put the Sun about midway along the main sequence. Mark at least one scale value, like L equals one and T around six thousand kelvin, to anchor it.
+LUCAS: Exam tip. When sketching an HR diagram, label both axes with quantities and directions, show the main sequence as a diagonal band from top left to bottom right, red giants and supergiants top right, white dwarfs bottom left, and put the Sun about midway along the main sequence. Mark at least one scale value, like L equals one and T around six thousand kelvin, to anchor it.
 
-MAYA: Recap. The HR diagram plots luminosity against temperature, with temperature decreasing to the right. Most stars are on the main sequence, fusing hydrogen. Giants and supergiants are top right, cool but huge. White dwarfs are bottom left, hot but tiny. And radius grows towards the top right.
+SOFIA: Recap. The HR diagram plots luminosity against temperature, with temperature decreasing to the right. Most stars are on the main sequence, fusing hydrogen. Giants and supergiants are top right, cool but huge. White dwarfs are bottom left, hot but tiny. And radius grows towards the top right.
 
-JONAH: Next episode, how stars are born.
+LUCAS: Next episode, how stars are born.

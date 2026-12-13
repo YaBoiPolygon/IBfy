@@ -1,0 +1,65 @@
+SOFIA: Welcome to the forces exam strategy episode. Today, equilibrium and resolving. Slopes, hanging lamps, and how to split forces up so the maths becomes easy.
+
+LUCAS: First, the definition. An object is in translational equilibrium when the resultant force on it is zero. That means it's either at rest, or moving at constant velocity. Both count.
+
+SOFIA: And because force is a vector, "resultant force zero" really means the forces cancel in every direction at once. In two dimensions, we split everything into two perpendicular directions, and make sure each direction balances separately.
+
+LUCAS: That splitting is called resolving. A force F at an angle theta to a direction has a component F cos theta along that direction, and F sine theta perpendicular to it.
+
+SOFIA: The trick is choosing smart axes. On flat ground, horizontal and vertical. On a slope, along the slope and perpendicular to it. Then most forces line up with an axis, and only the weight needs resolving.
+
+LUCAS: Let's do the slope properly, with our harder question. A five kilogram block on a rough slope at twenty five degrees. Coefficient of static friction zero point four zero, dynamic zero point three zero.
+
+SOFIA: Weight is five times nine point eight one, about forty nine newtons. Component along the slope: m g sine twenty five, about twenty point seven newtons. Component into the slope: m g cos twenty five, about forty four point five newtons.
+
+LUCAS: The block doesn't move into the slope, so the normal force balances that. N is forty four point five newtons.
+
+SOFIA: Part a: show the block won't stay at rest. Maximum static friction is zero point four times forty four point five, about seventeen point eight newtons. But it would need twenty point seven to hold the block. Not enough. It slides.
+
+LUCAS: Or the quick version: it slips if tan theta is bigger than mu s. Tan twenty five is zero point four seven, bigger than zero point four zero.
+
+SOFIA: Part b: acceleration down the slope. Now it's sliding, so dynamic friction, acting up the slope. Zero point three zero times forty four point five, about thirteen point three newtons. Resultant: twenty point seven minus thirteen point three, about seven point four newtons. Divide by five. About one point five metres per second squared.
+
+LUCAS: Part c: the minimum force up the slope needed to hold the block still. Static friction helps, up to its maximum of seventeen point eight. So we only need twenty point seven minus seventeen point eight. About two point nine newtons.
+
+SOFIA: Part d is the twist. What force pushes the block up the slope at constant speed?
+
+LUCAS: Now the block moves up. Friction opposes motion, so it now acts down the slope. Both the weight component and friction are against you. Twenty point seven plus thirteen point three. About thirty four newtons.
+
+SOFIA: Constant speed means equilibrium, so the push exactly balances both. And notice friction flipped direction between parts c and d. Friction always opposes the actual or attempted motion. Re-think its direction in every part.
+
+LUCAS: Now the hanging lamp. A six kilogram lamp hangs from two cables. Cable one is at thirty degrees to the horizontal, cable two is at fifty degrees on the other side. Find the tensions.
+
+SOFIA: Draw the free-body diagram for the point where the cables meet. Three forces. Weight, about fifty eight point nine newtons, straight down. T one along cable one. T two along cable two.
+
+LUCAS: Horizontal and vertical axes here. Horizontally, the two tensions pull in opposite directions and must cancel. T one cos thirty equals T two cos fifty. That gives T one equals about zero point seven four two T two.
+
+SOFIA: Vertically, the upward components of both tensions hold up the weight. T one sine thirty plus T two sine fifty equals fifty eight point nine.
+
+LUCAS: Substitute the first equation into the second. Zero point seven four two times zero point five, plus zero point seven six six, times T two, equals fifty eight point nine. So one point one three seven T two equals fifty eight point nine.
+
+SOFIA: T two is about fifty one point eight newtons. And T one is zero point seven four two times that, about thirty eight point four newtons.
+
+LUCAS: Sanity check. The steeper cable, closer to vertical, carries more of the weight. Fifty two versus thirty eight. Makes sense.
+
+SOFIA: And notice both tensions together add up to more than the weight. That always happens with angled cables, because some of each tension is wasted pulling sideways against the other cable.
+
+LUCAS: The classic wrong answer is to give each cable half the weight. That only works if the cables are vertical.
+
+SOFIA: Let's pull together a strategy for any equilibrium question. One: draw a clear free-body diagram. One arrow per force, starting on the object, labelled.
+
+LUCAS: Two: pick axes that line up with as many forces as possible. Along and perpendicular to a slope. Horizontal and vertical for hanging things.
+
+SOFIA: Three: resolve the forces that don't line up. Cos for the component next to the angle, sine for the component opposite it. Check with a sketch, because the angle might be from the vertical, not the horizontal.
+
+LUCAS: Four: write "sum of forces equals zero" for each axis. Two equations. Solve them simultaneously.
+
+SOFIA: Five: sanity check. Are the tensions positive? Is the steeper cable doing more work? Does the friction direction make sense?
+
+LUCAS: Common mistakes. Mixing up sine and cos when the angle is measured from the vertical. Forgetting the normal force changes on a slope. Keeping friction in the same direction in every part. And drawing forces on the free-body diagram that act on something else.
+
+SOFIA: Exam tip. Free-body diagram marks are about clarity. Arrows from the object, correct directions, sensible relative lengths, and every force labelled with a name like "weight" or "normal force", not just "F".
+
+LUCAS: Recap. Equilibrium means zero resultant force, at rest or constant velocity. Resolve into two perpendicular directions and balance each one. Choose smart axes. Friction opposes motion, so check its direction every time.
+
+SOFIA: That's the forces playlist done. Go and try the question bank, and draw those diagrams first.

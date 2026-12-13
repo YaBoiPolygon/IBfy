@@ -1,77 +1,77 @@
-MAYA: Welcome back to IBfy. I'm Maya.
+SOFIA: Welcome back to IBfy. I'm Sofia.
 
-JONAH: And I'm Jonah. Today we're starting discrete random variables, which sounds intimidating, but honestly it's one of the friendliest ideas in the whole statistics topic.
+LUCAS: And I'm Lucas. Today we're starting discrete random variables, which sounds intimidating, but honestly it's one of the friendliest ideas in the whole statistics topic.
 
-MAYA: Let's start with the name, because the name is doing a lot of work. A random variable is just a number whose value is decided by chance.
+SOFIA: Let's start with the name, because the name is doing a lot of work. A random variable is just a number whose value is decided by chance.
 
-JONAH: So, like, the score when you roll a die.
+LUCAS: So, like, the score when you roll a die.
 
-MAYA: Perfect example. Before you roll, you don't know the score. But you do know the possible values, one to six, and you know how likely each one is. That's a random variable. We usually call it capital X.
+SOFIA: Perfect example. Before you roll, you don't know the score. But you do know the possible values, one to six, and you know how likely each one is. That's a random variable. We usually call it capital X.
 
-JONAH: And discrete means?
+LUCAS: And discrete means?
 
-MAYA: Discrete means the values are separate, countable points. You can list them. One, two, three. You can't roll a two point seven. Compare that with something like the exact time it takes you to run a hundred metres, which could be any decimal. That's continuous, and it's a different playlist.
+SOFIA: Discrete means the values are separate, countable points. You can list them. One, two, three. You can't roll a two point seven. Compare that with something like the exact time it takes you to run a hundred metres, which could be any decimal. That's continuous, and it's a different playlist.
 
-JONAH: Okay, so here's my everyday version. Say I'm a barista and X is the number of shots of espresso the next customer orders. Could be zero, one, two or three.
+LUCAS: Okay, so here's my everyday version. Say I'm a barista and X is the number of shots of espresso the next customer orders. Could be zero, one, two or three.
 
-MAYA: Lovely. And from your sales records, you might know that zero shots happens ten percent of the time, one shot forty percent, two shots thirty-five percent, three shots fifteen percent.
+SOFIA: Lovely. And from your sales records, you might know that zero shots happens ten percent of the time, one shot forty percent, two shots thirty-five percent, three shots fifteen percent.
 
-JONAH: And if I write that as a table, values along the top and probabilities underneath, that's the probability distribution.
+LUCAS: And if I write that as a table, values along the top and probabilities underneath, that's the probability distribution.
 
-MAYA: Exactly. The distribution is the full list of possible values together with their probabilities.
+SOFIA: Exactly. The distribution is the full list of possible values together with their probabilities.
 
-JONAH: And the one rule to tattoo somewhere?
+LUCAS: And the one rule to tattoo somewhere?
 
-MAYA: The probabilities must add up to one. Ten percent plus forty plus thirty-five plus fifteen is a hundred percent. Something has to happen, so the total is one. And every individual probability must be between zero and one.
+SOFIA: The probabilities must add up to one. Ten percent plus forty plus thirty-five plus fifteen is a hundred percent. Something has to happen, so the total is one. And every individual probability must be between zero and one.
 
-JONAH: Which powers half the exam questions, right? A table with a k in it.
+LUCAS: Which powers half the exam questions, right? A table with a k in it.
 
-MAYA: All the time. Let's do one. Suppose X can be one, two, three or four, and the probabilities are given by a formula: the probability that X equals x is k times x.
+SOFIA: All the time. Let's do one. Suppose X can be one, two, three or four, and the probabilities are given by a formula: the probability that X equals x is k times x.
 
-JONAH: So I'd just write them out. When x is one, it's k. When x is two, it's two k. Then three k, then four k.
+LUCAS: So I'd just write them out. When x is one, it's k. When x is two, it's two k. Then three k, then four k.
 
-MAYA: And then?
+SOFIA: And then?
 
-JONAH: Add them up and set it equal to one. k plus two k plus three k plus four k is ten k. Ten k equals one, so k is one tenth.
+LUCAS: Add them up and set it equal to one. k plus two k plus three k plus four k is ten k. Ten k equals one, so k is one tenth.
 
-MAYA: Beautiful. So the probabilities are one tenth, two tenths, three tenths, four tenths. And notice the shape: bigger values are more likely here, because the formula grows with x.
+SOFIA: Beautiful. So the probabilities are one tenth, two tenths, three tenths, four tenths. And notice the shape: bigger values are more likely here, because the formula grows with x.
 
-JONAH: What if they ask for the probability that X is at least three?
+LUCAS: What if they ask for the probability that X is at least three?
 
-MAYA: Translate the words into values first. At least three means three or four. So that's three tenths plus four tenths, which is seven tenths.
+SOFIA: Translate the words into values first. At least three means three or four. So that's three tenths plus four tenths, which is seven tenths.
 
-JONAH: And the classic slip there is reading at least three as more than three and forgetting the three itself.
+LUCAS: And the classic slip there is reading at least three as more than three and forgetting the three itself.
 
-MAYA: Yes. I always tell people: list the actual values that satisfy the inequality before you add anything.
+SOFIA: Yes. I always tell people: list the actual values that satisfy the inequality before you add anything.
 
-JONAH: Okay, now the headline idea. Expected value.
+LUCAS: Okay, now the headline idea. Expected value.
 
-MAYA: The expected value, written E of X, is the long-run average. If you repeated the experiment thousands of times and averaged all the results, you'd get close to E of X.
+SOFIA: The expected value, written E of X, is the long-run average. If you repeated the experiment thousands of times and averaged all the results, you'd get close to E of X.
 
-JONAH: And the method is multiply each value by its probability, then add.
+LUCAS: And the method is multiply each value by its probability, then add.
 
-MAYA: Right. So for our k times x example: one times one tenth, plus two times two tenths, plus three times three tenths, plus four times four tenths. That's one tenth plus four tenths plus nine tenths plus sixteen tenths, which is thirty tenths. So E of X is three.
+SOFIA: Right. So for our k times x example: one times one tenth, plus two times two tenths, plus three times three tenths, plus four times four tenths. That's one tenth plus four tenths plus nine tenths plus sixteen tenths, which is thirty tenths. So E of X is three.
 
-JONAH: And that's a possible value here, but it doesn't have to be, right?
+LUCAS: And that's a possible value here, but it doesn't have to be, right?
 
-MAYA: Right. An expected two point three children per family is fine, even though nobody has two point three children.
+SOFIA: Right. An expected two point three children per family is fine, even though nobody has two point three children.
 
-JONAH: Here's a mistake I see. People find E of X by adding up the values and dividing by how many there are.
+LUCAS: Here's a mistake I see. People find E of X by adding up the values and dividing by how many there are.
 
-MAYA: That's the ordinary average, and it only works if every value is equally likely. With a distribution, the probabilities do the weighting for you. You never divide by the number of values.
+SOFIA: That's the ordinary average, and it only works if every value is equally likely. With a distribution, the probabilities do the weighting for you. You never divide by the number of values.
 
-JONAH: Let's do the barista one quickly. Zero times point one, plus one times point four, plus two times point three five, plus three times point one five.
+LUCAS: Let's do the barista one quickly. Zero times point one, plus one times point four, plus two times point three five, plus three times point one five.
 
-MAYA: That's zero, plus point four, plus point seven, plus point four five. One point five five shots per customer, on average. So if a hundred customers come in, you'd expect about a hundred and fifty-five shots.
+SOFIA: That's zero, plus point four, plus point seven, plus point four five. One point five five shots per customer, on average. So if a hundred customers come in, you'd expect about a hundred and fifty-five shots.
 
-JONAH: Exam tip time.
+LUCAS: Exam tip time.
 
-MAYA: Whenever there's a table with unknowns, write the sum-to-one equation immediately, even before reading the rest. It's almost always the first mark. And if they also give you the mean, that's your second equation, so you can solve simultaneously.
+SOFIA: Whenever there's a table with unknowns, write the sum-to-one equation immediately, even before reading the rest. It's almost always the first mark. And if they also give you the mean, that's your second equation, so you can solve simultaneously.
 
-JONAH: And on paper two, you can put values in one list and probabilities in another and use one-variable statistics on the GDC to get the mean quickly. Just use the probabilities as the frequency list.
+LUCAS: And on paper two, you can put values in one list and probabilities in another and use one-variable statistics on the GDC to get the mean quickly. Just use the probabilities as the frequency list.
 
-MAYA: Great tip. Quick recap. A discrete random variable is a number decided by chance with countable values. Its distribution lists every value and its probability. The probabilities add to one. And E of X, the long-run average, is the sum of each value times its probability.
+SOFIA: Great tip. Quick recap. A discrete random variable is a number decided by chance with countable values. Its distribution lists every value and its probability. The probabilities add to one. And E of X, the long-run average, is the sum of each value times its probability.
 
-JONAH: Next episode, we put money on the table and talk about fair games.
+LUCAS: Next episode, we put money on the table and talk about fair games.
 
-MAYA: See you there.
+SOFIA: See you there.

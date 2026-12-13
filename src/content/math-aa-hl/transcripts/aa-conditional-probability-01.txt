@@ -1,65 +1,65 @@
-JONAH: Maya, I'm going to say two words, and I want you to tell me what happens in your brain. "Given that."
+LUCAS: Sofia, I'm going to say two words, and I want you to tell me what happens in your brain. "Given that."
 
-MAYA: Honestly? A little alarm goes off. Because "given that" is the moment a probability question changes shape.
+SOFIA: Honestly? A little alarm goes off. Because "given that" is the moment a probability question changes shape.
 
-JONAH: Let's make that alarm useful. Today is conditional probability, and the one idea I want everyone to leave with is this: "given that" shrinks the world.
+LUCAS: Let's make that alarm useful. Today is conditional probability, and the one idea I want everyone to leave with is this: "given that" shrinks the world.
 
-MAYA: Shrinks the world. Okay, explain.
+SOFIA: Shrinks the world. Okay, explain.
 
-JONAH: Imagine you're standing outside a school at eight in the morning. A hundred and twenty students arrive. Some walk, some take the bus, some get dropped off by car. And they're split between Year eleven and Year twelve.
+LUCAS: Imagine you're standing outside a school at eight in the morning. A hundred and twenty students arrive. Some walk, some take the bus, some get dropped off by car. And they're split between Year eleven and Year twelve.
 
-MAYA: So we've got a two-way table. Rows are year groups, columns are how they travel.
+SOFIA: So we've got a two-way table. Rows are year groups, columns are how they travel.
 
-JONAH: Right. Let's say sixty in each year. In Year eleven, eighteen walk, twenty five take the bus, seventeen come by car. In Year twelve, twelve walk, thirty take the bus, eighteen come by car.
+LUCAS: Right. Let's say sixty in each year. In Year eleven, eighteen walk, twenty five take the bus, seventeen come by car. In Year twelve, twelve walk, thirty take the bus, eighteen come by car.
 
-MAYA: So the column totals are thirty walkers, fifty five on the bus, thirty five by car. And a hundred and twenty altogether.
+SOFIA: So the column totals are thirty walkers, fifty five on the bus, thirty five by car. And a hundred and twenty altogether.
 
-JONAH: Question one. Pick a student at random. What's the probability they take the bus?
+LUCAS: Question one. Pick a student at random. What's the probability they take the bus?
 
-MAYA: Fifty five out of a hundred and twenty. That's an ordinary probability, the whole school is our world.
+SOFIA: Fifty five out of a hundred and twenty. That's an ordinary probability, the whole school is our world.
 
-JONAH: Question two. A bus pulls up, a student steps off. Given that they came by bus, what's the probability they're in Year twelve?
+LUCAS: Question two. A bus pulls up, a student steps off. Given that they came by bus, what's the probability they're in Year twelve?
 
-MAYA: Ah, now I'm not looking at a hundred and twenty people anymore. I'm only looking at the people who got off the bus. That's fifty five people. And of those, thirty are Year twelve. So it's thirty over fifty five, which is six elevenths.
+SOFIA: Ah, now I'm not looking at a hundred and twenty people anymore. I'm only looking at the people who got off the bus. That's fifty five people. And of those, thirty are Year twelve. So it's thirty over fifty five, which is six elevenths.
 
-JONAH: That's it. That's the whole idea. The world shrank from a hundred and twenty to fifty five, because we were told something. The condition becomes the new denominator.
+LUCAS: That's it. That's the whole idea. The world shrank from a hundred and twenty to fifty five, because we were told something. The condition becomes the new denominator.
 
-MAYA: I like picturing it as a spotlight. "Given bus" means switch off the lights everywhere except the bus column. Then count inside the spotlight.
+SOFIA: I like picturing it as a spotlight. "Given bus" means switch off the lights everywhere except the bus column. Then count inside the spotlight.
 
-JONAH: And notation. We write P of Y twelve, vertical bar, bus. The bar is read as "given". Whatever comes after the bar is the spotlight.
+LUCAS: And notation. We write P of Y twelve, vertical bar, bus. The bar is read as "given". Whatever comes after the bar is the spotlight.
 
-MAYA: And this is where people slip, so let's flip it. What's the probability a student takes the bus, given they're in Year twelve?
+SOFIA: And this is where people slip, so let's flip it. What's the probability a student takes the bus, given they're in Year twelve?
 
-JONAH: Different spotlight. Now I'm only looking at the Year twelve row, sixty students, and thirty of them take the bus. So thirty over sixty, one half.
+LUCAS: Different spotlight. Now I'm only looking at the Year twelve row, sixty students, and thirty of them take the bus. So thirty over sixty, one half.
 
-MAYA: Same thirty students on top, but a different denominator. Six elevenths versus one half. P of A given B is not the same as P of B given A.
+SOFIA: Same thirty students on top, but a different denominator. Six elevenths versus one half. P of A given B is not the same as P of B given A.
 
-JONAH: That reversal mistake is probably the single most common error in this whole topic. Doctors make it, juries make it, newspapers make it.
+LUCAS: That reversal mistake is probably the single most common error in this whole topic. Doctors make it, juries make it, newspapers make it.
 
-MAYA: Let's write the general rule, because tables aren't always available. The formula booklet gives P of A given B equals P of A and B, divided by P of B.
+SOFIA: Let's write the general rule, because tables aren't always available. The formula booklet gives P of A given B equals P of A and B, divided by P of B.
 
-JONAH: And it's exactly what we just did. P of Y twelve and bus is thirty over a hundred and twenty. P of bus is fifty five over a hundred and twenty. Divide them, the hundred and twenties cancel, and you're left with thirty over fifty five.
+LUCAS: And it's exactly what we just did. P of Y twelve and bus is thirty over a hundred and twenty. P of bus is fifty five over a hundred and twenty. Divide them, the hundred and twenties cancel, and you're left with thirty over fifty five.
 
-MAYA: So the formula is just the spotlight idea written in probabilities instead of counts. That's reassuring.
+SOFIA: So the formula is just the spotlight idea written in probabilities instead of counts. That's reassuring.
 
-JONAH: Now a second scenario, with a tree. It rains on thirty percent of mornings. If it rains, the bus is late with probability zero point four. If it's dry, the bus is late with probability zero point one.
+LUCAS: Now a second scenario, with a tree. It rains on thirty percent of mornings. If it rains, the bus is late with probability zero point four. If it's dry, the bus is late with probability zero point one.
 
-MAYA: Notice those zero point fours and zero point ones are already conditional. They're "late, given rain" and "late, given dry". On a tree diagram, every branch after the first one is a conditional probability.
+SOFIA: Notice those zero point fours and zero point ones are already conditional. They're "late, given rain" and "late, given dry". On a tree diagram, every branch after the first one is a conditional probability.
 
-JONAH: So the probability of rain and late is zero point three times zero point four, which is zero point one two. Dry and late is zero point seven times zero point one, zero point zero seven. Total probability of late is zero point one nine.
+LUCAS: So the probability of rain and late is zero point three times zero point four, which is zero point one two. Dry and late is zero point seven times zero point one, zero point zero seven. Total probability of late is zero point one nine.
 
-MAYA: And now the exam twist: given the bus is late, what's the probability it rained?
+SOFIA: And now the exam twist: given the bus is late, what's the probability it rained?
 
-JONAH: Spotlight on "late". The late world has total probability zero point one nine, and the rainy part of it is zero point one two. So zero point one two over zero point one nine, which is twelve nineteenths, about zero point six three.
+LUCAS: Spotlight on "late". The late world has total probability zero point one nine, and the rainy part of it is zero point one two. So zero point one two over zero point one nine, which is twelve nineteenths, about zero point six three.
 
-MAYA: So before we knew anything, rain was thirty percent. Once we know the bus was late, rain jumps to about sixty three percent. Information changed our belief.
+SOFIA: So before we knew anything, rain was thirty percent. Once we know the bus was late, rain jumps to about sixty three percent. Information changed our belief.
 
-JONAH: Common mistakes. One, using the whole sample space as the denominator after "given that". Two, flipping the condition, answering P of late given rain when they asked for rain given late.
+LUCAS: Common mistakes. One, using the whole sample space as the denominator after "given that". Two, flipping the condition, answering P of late given rain when they asked for rain given late.
 
-MAYA: Three, on a tree, forgetting that the second-stage branches are already conditional, and multiplying by an extra probability you don't need.
+SOFIA: Three, on a tree, forgetting that the second-stage branches are already conditional, and multiplying by an extra probability you don't need.
 
-JONAH: Exam tip. Before you calculate anything, underline the event after "given that" and say to yourself, "this is my denominator." It takes two seconds and it prevents the reversal error.
+LUCAS: Exam tip. Before you calculate anything, underline the event after "given that" and say to yourself, "this is my denominator." It takes two seconds and it prevents the reversal error.
 
-MAYA: Recap. "Given that" shrinks the sample space to the condition. P of A given B equals P of A and B over P of B. In tables, the condition picks a row or column. On trees, later branches are conditional, and reversing a tree means dividing one path by the total of the paths that match the condition.
+SOFIA: Recap. "Given that" shrinks the sample space to the condition. P of A given B equals P of A and B over P of B. In tables, the condition picks a row or column. On trees, later branches are conditional, and reversing a tree means dividing one path by the total of the paths that match the condition.
 
-JONAH: Next time, we'll put that formula to work and meet its best friend: independence.
+LUCAS: Next time, we'll put that formula to work and meet its best friend: independence.

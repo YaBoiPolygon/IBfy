@@ -1,67 +1,67 @@
-MAYA: Welcome back to IBfy. I'm Maya.
+SOFIA: Welcome back to IBfy. I'm Sofia.
 
-JONAH: And I'm Jonah. Today we're starting what is honestly the most useful idea in the whole chemistry course. The mole.
+LUCAS: And I'm Lucas. Today we're starting what is honestly the most useful idea in the whole chemistry course. The mole.
 
-MAYA: The mole. Which sounds like a small furry animal, and for a lot of students feels about as friendly as one that's dug up your garden.
+SOFIA: The mole. Which sounds like a small furry animal, and for a lot of students feels about as friendly as one that's dug up your garden.
 
-JONAH: Fair. But I promise by the end of this episode it'll feel obvious. So let me start with a question. Maya, if I asked you to count out exactly one million grains of rice, how would you do it?
+LUCAS: Fair. But I promise by the end of this episode it'll feel obvious. So let me start with a question. Sofia, if I asked you to count out exactly one million grains of rice, how would you do it?
 
-MAYA: I would absolutely not count them one by one. I'd weigh a hundred grains, find the mass of one grain on average, and then weigh out whatever mass a million grains should have.
+SOFIA: I would absolutely not count them one by one. I'd weigh a hundred grains, find the mass of one grain on average, and then weigh out whatever mass a million grains should have.
 
-JONAH: That is exactly what chemists do. Atoms are so small that counting them individually is impossible. But a balance is cheap and accurate. So we count by weighing.
+LUCAS: That is exactly what chemists do. Atoms are so small that counting them individually is impossible. But a balance is cheap and accurate. So we count by weighing.
 
-MAYA: And the mole is the counting unit we use. Same idea as a dozen meaning twelve, or a ream of paper meaning five hundred sheets.
+SOFIA: And the mole is the counting unit we use. Same idea as a dozen meaning twelve, or a ream of paper meaning five hundred sheets.
 
-JONAH: Except a mole is a much bigger number. One mole contains six point oh two times ten to the twenty-three particles. That number is called the Avogadro constant, and in the IB data booklet it's given the symbol L, or sometimes N A.
+LUCAS: Except a mole is a much bigger number. One mole contains six point oh two times ten to the twenty-three particles. That number is called the Avogadro constant, and in the IB data booklet it's given the symbol L, or sometimes N A.
 
-MAYA: Six point oh two times ten to the twenty-three. Let's try to feel how big that is. If you had a mole of grains of sand, you could cover an entire country in a deep layer of sand.
+SOFIA: Six point oh two times ten to the twenty-three. Let's try to feel how big that is. If you had a mole of grains of sand, you could cover an entire country in a deep layer of sand.
 
-JONAH: And yet a mole of water molecules is about eighteen grams. That's roughly one big mouthful. So in one sip of water you've got more molecules than there are grains of sand on many beaches.
+LUCAS: And yet a mole of water molecules is about eighteen grams. That's roughly one big mouthful. So in one sip of water you've got more molecules than there are grains of sand on many beaches.
 
-MAYA: Which tells you just how tiny molecules are. Okay, so why that particular number? Why not a nice round ten to the twenty-four?
+SOFIA: Which tells you just how tiny molecules are. Okay, so why that particular number? Why not a nice round ten to the twenty-four?
 
-JONAH: Because it was chosen to make the masses work out beautifully. The number was originally set so that one mole of carbon twelve atoms has a mass of exactly twelve grams. Today the mole is defined by fixing the Avogadro constant itself, but the consequence is the same. One mole of any substance has a mass in grams equal to its relative formula mass.
+LUCAS: Because it was chosen to make the masses work out beautifully. The number was originally set so that one mole of carbon twelve atoms has a mass of exactly twelve grams. Today the mole is defined by fixing the Avogadro constant itself, but the consequence is the same. One mole of any substance has a mass in grams equal to its relative formula mass.
 
-MAYA: So that's the trick. The relative mass of a carbon atom is about twelve, so a mole of carbon is about twelve grams. The relative mass of an oxygen molecule is thirty-two, so a mole of oxygen gas is thirty-two grams.
+SOFIA: So that's the trick. The relative mass of a carbon atom is about twelve, so a mole of carbon is about twelve grams. The relative mass of an oxygen molecule is thirty-two, so a mole of oxygen gas is thirty-two grams.
 
-JONAH: Exactly. The Avogadro constant is the conversion factor that links the atomic scale, where we talk about individual particles, to the lab scale, where we talk about grams.
+LUCAS: Exactly. The Avogadro constant is the conversion factor that links the atomic scale, where we talk about individual particles, to the lab scale, where we talk about grams.
 
-MAYA: Let's make the definition precise, because examiners do ask for it. The mole is the SI unit of amount of substance. One mole contains exactly six point oh two two one four zero seven six times ten to the twenty-three elementary entities. In your calculations you'll just use six point oh two times ten to the twenty-three.
+SOFIA: Let's make the definition precise, because examiners do ask for it. The mole is the SI unit of amount of substance. One mole contains exactly six point oh two two one four zero seven six times ten to the twenty-three elementary entities. In your calculations you'll just use six point oh two times ten to the twenty-three.
 
-JONAH: And notice that phrase, elementary entities. A mole of what? You always have to say. A mole of atoms, a mole of molecules, a mole of ions, a mole of electrons.
+LUCAS: And notice that phrase, elementary entities. A mole of what? You always have to say. A mole of atoms, a mole of molecules, a mole of ions, a mole of electrons.
 
-MAYA: That's the first big misconception. People say "one mole of oxygen" without saying whether they mean oxygen atoms or oxygen molecules. One mole of O two molecules contains two moles of oxygen atoms.
+SOFIA: That's the first big misconception. People say "one mole of oxygen" without saying whether they mean oxygen atoms or oxygen molecules. One mole of O two molecules contains two moles of oxygen atoms.
 
-JONAH: Right. A dozen pairs of socks contains two dozen socks. Same logic.
+LUCAS: Right. A dozen pairs of socks contains two dozen socks. Same logic.
 
-MAYA: Okay, let's do a really simple worked example to lock this in. How many molecules are in zero point two five zero moles of water?
+SOFIA: Okay, let's do a really simple worked example to lock this in. How many molecules are in zero point two five zero moles of water?
 
-JONAH: Amount in moles times the Avogadro constant gives number of particles. So zero point two five zero times six point oh two times ten to the twenty-three. That's one point five oh five times ten to the twenty-three, which we'd round to one point five one times ten to the twenty-three molecules.
+LUCAS: Amount in moles times the Avogadro constant gives number of particles. So zero point two five zero times six point oh two times ten to the twenty-three. That's one point five oh five times ten to the twenty-three, which we'd round to one point five one times ten to the twenty-three molecules.
 
-MAYA: Three significant figures, because zero point two five zero has three.
+SOFIA: Three significant figures, because zero point two five zero has three.
 
-JONAH: Good. And now the twist. How many atoms is that?
+LUCAS: Good. And now the twist. How many atoms is that?
 
-MAYA: Each water molecule, H two O, has three atoms. So multiply by three. Four point five two times ten to the twenty-three atoms.
+SOFIA: Each water molecule, H two O, has three atoms. So multiply by three. Four point five two times ten to the twenty-three atoms.
 
-JONAH: And how many hydrogen atoms specifically?
+LUCAS: And how many hydrogen atoms specifically?
 
-MAYA: Two per molecule, so three point oh one times ten to the twenty-three hydrogen atoms.
+SOFIA: Two per molecule, so three point oh one times ten to the twenty-three hydrogen atoms.
 
-JONAH: Perfect. So the relationship you need is N equals n times L. Capital N is the number of particles, little n is the amount in moles, and L is the Avogadro constant.
+LUCAS: Perfect. So the relationship you need is N equals n times L. Capital N is the number of particles, little n is the amount in moles, and L is the Avogadro constant.
 
-MAYA: And going backwards, if you know the number of particles, n equals N divided by L.
+SOFIA: And going backwards, if you know the number of particles, n equals N divided by L.
 
-JONAH: One more misconception worth flagging. Students sometimes think the mole is a mass. It isn't. It's an amount, a count. A mole of hydrogen molecules and a mole of gold atoms contain the same number of particles, but have wildly different masses. About two grams versus nearly two hundred grams.
+LUCAS: One more misconception worth flagging. Students sometimes think the mole is a mass. It isn't. It's an amount, a count. A mole of hydrogen molecules and a mole of gold atoms contain the same number of particles, but have wildly different masses. About two grams versus nearly two hundred grams.
 
-MAYA: Like a dozen feathers versus a dozen bowling balls. Same count, very different weight.
+SOFIA: Like a dozen feathers versus a dozen bowling balls. Same count, very different weight.
 
-JONAH: Exam tip time. In Paper 1, multiple choice, you'll see questions like "which sample contains the greatest number of atoms". The traps are always about forgetting to multiply by the number of atoms in each formula. So write the formula, count the atoms, then compare.
+LUCAS: Exam tip time. In Paper 1, multiple choice, you'll see questions like "which sample contains the greatest number of atoms". The traps are always about forgetting to multiply by the number of atoms in each formula. So write the formula, count the atoms, then compare.
 
-MAYA: And in Paper 2, always show the units. Mol for amount, mol to the minus one for the Avogadro constant, and no unit for a pure count of particles.
+SOFIA: And in Paper 2, always show the units. Mol for amount, mol to the minus one for the Avogadro constant, and no unit for a pure count of particles.
 
-JONAH: Quick recap. Chemists count particles by weighing. The mole is the unit of amount of substance, containing six point oh two times ten to the twenty-three particles. N equals n times L. Always state what kind of particle you're counting. And a mole is a count, not a mass.
+LUCAS: Quick recap. Chemists count particles by weighing. The mole is the unit of amount of substance, containing six point oh two times ten to the twenty-three particles. N equals n times L. Always state what kind of particle you're counting. And a mole is a count, not a mass.
 
-MAYA: Next episode, we'll look at where those relative masses come from in the first place. The carbon twelve yardstick.
+SOFIA: Next episode, we'll look at where those relative masses come from in the first place. The carbon twelve yardstick.
 
-JONAH: See you there.
+LUCAS: See you there.

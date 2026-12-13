@@ -1,59 +1,59 @@
-MAYA: Welcome to IBfy. I'm Maya.
+SOFIA: Welcome to IBfy. I'm Sofia.
 
-JONAH: And I'm Jonah. In the last playlist we wrote complex numbers as a plus b i. Today, a completely different way of describing the same numbers: polar form.
+LUCAS: And I'm Lucas. In the last playlist we wrote complex numbers as a plus b i. Today, a completely different way of describing the same numbers: polar form.
 
-MAYA: Here's an everyday analogy. Suppose you're giving directions to a friend in a big open park. You could say, "walk three hundred metres east, then four hundred metres north". That's Cartesian form: across, then up.
+SOFIA: Here's an everyday analogy. Suppose you're giving directions to a friend in a big open park. You could say, "walk three hundred metres east, then four hundred metres north". That's Cartesian form: across, then up.
 
-JONAH: Or you could say, "walk five hundred metres in that direction", and point. Distance and direction. That's polar form.
+LUCAS: Or you could say, "walk five hundred metres in that direction", and point. Distance and direction. That's polar form.
 
-MAYA: So for a complex number, the distance is the modulus, r, and the direction is the argument, theta. We met both on the Argand diagram.
+SOFIA: So for a complex number, the distance is the modulus, r, and the direction is the argument, theta. We met both on the Argand diagram.
 
-JONAH: Now, if you know r and theta, how do you get back to a and b? Draw the right angled triangle. The hypotenuse is r, the angle at the origin is theta. Then the horizontal side, a, is r cos theta. And the vertical side, b, is r sin theta.
+LUCAS: Now, if you know r and theta, how do you get back to a and b? Draw the right angled triangle. The hypotenuse is r, the angle at the origin is theta. Then the horizontal side, a, is r cos theta. And the vertical side, b, is r sin theta.
 
-MAYA: So a plus b i equals r cos theta plus i r sin theta, which we write as r times, open bracket, cos theta plus i sin theta.
+SOFIA: So a plus b i equals r cos theta plus i r sin theta, which we write as r times, open bracket, cos theta plus i sin theta.
 
-JONAH: That's modulus argument form, or polar form. And because writing cos theta plus i sin theta gets tiring, there's a shorthand: cis theta. C for cos, i, s for sin.
+LUCAS: That's modulus argument form, or polar form. And because writing cos theta plus i sin theta gets tiring, there's a shorthand: cis theta. C for cos, i, s for sin.
 
-MAYA: So two cis pi over three means two times cos pi over three plus i sin pi over three.
+SOFIA: So two cis pi over three means two times cos pi over three plus i sin pi over three.
 
-JONAH: Let's convert that to Cartesian. Cos pi over three is a half. Sin pi over three is root three over two. So it's two times a half plus root three over two i, which is one plus root three i.
+LUCAS: Let's convert that to Cartesian. Cos pi over three is a half. Sin pi over three is root three over two. So it's two times a half plus root three over two i, which is one plus root three i.
 
-MAYA: Now the other direction. Write negative one plus i in polar form.
+SOFIA: Now the other direction. Write negative one plus i in polar form.
 
-JONAH: Sketch first. Negative one across, one up. Second quadrant.
+LUCAS: Sketch first. Negative one across, one up. Second quadrant.
 
-MAYA: Modulus: square root of one plus one, root two.
+SOFIA: Modulus: square root of one plus one, root two.
 
-JONAH: Reference angle: inverse tan of one over one, pi over four. Second quadrant, so the argument is pi minus pi over four, which is three pi over four.
+LUCAS: Reference angle: inverse tan of one over one, pi over four. Second quadrant, so the argument is pi minus pi over four, which is three pi over four.
 
-MAYA: So negative one plus i is root two cis three pi over four.
+SOFIA: So negative one plus i is root two cis three pi over four.
 
-JONAH: And a check: root two times cos three pi over four is root two times negative root two over two, which is negative one. Root two times sin three pi over four is root two times root two over two, which is one. So we get back negative one plus i. Perfect.
+LUCAS: And a check: root two times cos three pi over four is root two times negative root two over two, which is negative one. Root two times sin three pi over four is root two times root two over two, which is one. So we get back negative one plus i. Perfect.
 
-MAYA: Now, the big question. Why bother? We already had a perfectly good form.
+SOFIA: Now, the big question. Why bother? We already had a perfectly good form.
 
-JONAH: Because multiplication becomes ridiculously easy in polar form. Watch this. Multiply two cis pi over six by three cis pi over three.
+LUCAS: Because multiplication becomes ridiculously easy in polar form. Watch this. Multiply two cis pi over six by three cis pi over three.
 
-MAYA: In Cartesian form you'd convert both, expand brackets, collect terms. In polar form: multiply the moduli, two times three is six. And add the arguments, pi over six plus pi over three is pi over two. So the answer is six cis pi over two.
+SOFIA: In Cartesian form you'd convert both, expand brackets, collect terms. In polar form: multiply the moduli, two times three is six. And add the arguments, pi over six plus pi over three is pi over two. So the answer is six cis pi over two.
 
-JONAH: Why does that work? The proof uses the compound angle formulas. When you expand cos A plus i sin A, times cos B plus i sin B, the real part becomes cos A cos B minus sin A sin B, which is cos of A plus B. And the imaginary part becomes sin A cos B plus cos A sin B, which is sin of A plus B.
+LUCAS: Why does that work? The proof uses the compound angle formulas. When you expand cos A plus i sin A, times cos B plus i sin B, the real part becomes cos A cos B minus sin A sin B, which is cos of A plus B. And the imaginary part becomes sin A cos B plus cos A sin B, which is sin of A plus B.
 
-MAYA: And division is the mirror image: divide the moduli and subtract the arguments.
+SOFIA: And division is the mirror image: divide the moduli and subtract the arguments.
 
-JONAH: Let me give the geometric picture, because it's the whole point. Multiplying by a complex number with modulus r and argument theta does two things to a point on the Argand diagram. It stretches its distance from the origin by a factor of r, and it rotates it by theta anticlockwise.
+LUCAS: Let me give the geometric picture, because it's the whole point. Multiplying by a complex number with modulus r and argument theta does two things to a point on the Argand diagram. It stretches its distance from the origin by a factor of r, and it rotates it by theta anticlockwise.
 
-MAYA: That's why multiplying by i is a quarter turn. i has modulus one, so no stretching, and argument pi over two, so it rotates by ninety degrees.
+SOFIA: That's why multiplying by i is a quarter turn. i has modulus one, so no stretching, and argument pi over two, so it rotates by ninety degrees.
 
-JONAH: Common mistakes. First, the quadrant trap with the argument, just like before. Always sketch.
+LUCAS: Common mistakes. First, the quadrant trap with the argument, just like before. Always sketch.
 
-MAYA: Second, the principal argument. When you add arguments, you can end up outside the range negative pi to pi. Like five pi over six plus five pi over six, which is five pi over three. To get back in range, subtract two pi, giving negative pi over three. Same direction, correct range.
+SOFIA: Second, the principal argument. When you add arguments, you can end up outside the range negative pi to pi. Like five pi over six plus five pi over six, which is five pi over three. To get back in range, subtract two pi, giving negative pi over three. Same direction, correct range.
 
-JONAH: Third, a sneaky one. In polar form, r must be positive. Something like negative two cis pi over four is not in polar form. You'd need to rewrite it as two cis of pi over four plus pi, which is two cis negative three pi over four after adjusting.
+LUCAS: Third, a sneaky one. In polar form, r must be positive. Something like negative two cis pi over four is not in polar form. You'd need to rewrite it as two cis of pi over four plus pi, which is two cis negative three pi over four after adjusting.
 
-MAYA: Exam tip. On paper one, the angles will almost always be nice: multiples of pi over six or pi over four. Know your exact values for those, cold. On paper two, your GDC can convert between forms, but double check it's in radians.
+SOFIA: Exam tip. On paper one, the angles will almost always be nice: multiples of pi over six or pi over four. Know your exact values for those, cold. On paper two, your GDC can convert between forms, but double check it's in radians.
 
-JONAH: Recap. Polar form describes a complex number by distance and direction: r cis theta, which means r times cos theta plus i sin theta. Convert using a equals r cos theta and b equals r sin theta, and back using Pythagoras and a sketch. To multiply, multiply the moduli and add the arguments. To divide, divide and subtract. Geometrically, multiplication is a stretch plus a rotation.
+LUCAS: Recap. Polar form describes a complex number by distance and direction: r cis theta, which means r times cos theta plus i sin theta. Convert using a equals r cos theta and b equals r sin theta, and back using Pythagoras and a sketch. To multiply, multiply the moduli and add the arguments. To divide, divide and subtract. Geometrically, multiplication is a stretch plus a rotation.
 
-MAYA: Next time, Euler's form, and an equation that people get tattooed on their arms.
+SOFIA: Next time, Euler's form, and an equation that people get tattooed on their arms.
 
-JONAH: See you there.
+LUCAS: See you there.

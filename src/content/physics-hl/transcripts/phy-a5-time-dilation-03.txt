@@ -1,65 +1,65 @@
-MAYA: Here's my confession, Jonah. When I first learned time dilation, the formula was the easy part. What I kept getting wrong was deciding which time was which.
+SOFIA: Here's my confession, Lucas. When I first learned time dilation, the formula was the easy part. What I kept getting wrong was deciding which time was which.
 
-JONAH: The proper time question. Which number is delta t naught and which is delta t.
+LUCAS: The proper time question. Which number is delta t naught and which is delta t.
 
-MAYA: Exactly. Get that wrong and you'll multiply when you should divide, and every answer flips. So this whole episode is about one skill: spotting the proper time.
+SOFIA: Exactly. Get that wrong and you'll multiply when you should divide, and every answer flips. So this whole episode is about one skill: spotting the proper time.
 
-JONAH: Let's start with the definition, slowly.
+LUCAS: Let's start with the definition, slowly.
 
-MAYA: The proper time between two events is the time measured in the inertial frame in which both events happen at the same place. Equivalently, it's the time measured by a single clock that is present at both events.
+SOFIA: The proper time between two events is the time measured in the inertial frame in which both events happen at the same place. Equivalently, it's the time measured by a single clock that is present at both events.
 
-JONAH: Why does "same place" matter so much?
+LUCAS: Why does "same place" matter so much?
 
-MAYA: Because one clock can record both events directly, with no need to synchronise clocks at different places. Every other observer sees the events at different places and measures a longer time. Delta t equals gamma delta t naught, and gamma is at least one.
+SOFIA: Because one clock can record both events directly, with no need to synchronise clocks at different places. Every other observer sees the events at different places and measures a longer time. Delta t equals gamma delta t naught, and gamma is at least one.
 
-JONAH: So proper time is always the shortest time between two events.
+LUCAS: So proper time is always the shortest time between two events.
 
-MAYA: Always. And "proper" doesn't mean "correct"; it means the clock's own time.
+SOFIA: Always. And "proper" doesn't mean "correct"; it means the clock's own time.
 
-JONAH: Okay, let's practise. I'll give you scenarios. Scenario one: an astronaut on a spaceship measures her own pulse, seventy beats per minute.
+LUCAS: Okay, let's practise. I'll give you scenarios. Scenario one: an astronaut on a spaceship measures her own pulse, seventy beats per minute.
 
-MAYA: Two events: one heartbeat and the next. Both happen inside her chest, which is at rest on the spaceship. So she measures the proper time. Someone on Earth, watching her fly by, measures a longer time between beats.
+SOFIA: Two events: one heartbeat and the next. Both happen inside her chest, which is at rest on the spaceship. So she measures the proper time. Someone on Earth, watching her fly by, measures a longer time between beats.
 
-JONAH: Scenario two: a spaceship flies from Earth to a distant star. Which observer measures proper time for the journey?
+LUCAS: Scenario two: a spaceship flies from Earth to a distant star. Which observer measures proper time for the journey?
 
-MAYA: The events are "leaving Earth" and "arriving at the star". In the Earth frame, those happen at two different places, light-years apart. But in the spaceship frame, both happen right at the spaceship. So the crew measures the proper time. Earth measures the dilated, longer time.
+SOFIA: The events are "leaving Earth" and "arriving at the star". In the Earth frame, those happen at two different places, light-years apart. But in the spaceship frame, both happen right at the spaceship. So the crew measures the proper time. Earth measures the dilated, longer time.
 
-JONAH: That one trips people up. It feels like Earth is the "real" frame.
+LUCAS: That one trips people up. It feels like Earth is the "real" frame.
 
-MAYA: There's no real frame, just "where do the events happen?" Scenario three.
+SOFIA: There's no real frame, just "where do the events happen?" Scenario three.
 
-JONAH: Scenario three: a lighthouse on Earth flashes every two point zero seconds. A spaceship flies past at zero point eight c. What interval does the crew measure?
+LUCAS: Scenario three: a lighthouse on Earth flashes every two point zero seconds. A spaceship flies past at zero point eight c. What interval does the crew measure?
 
-MAYA: This is the sneaky reversal. The flashes happen at the lighthouse, which is at rest on Earth. So now Earth measures the proper time, two point zero seconds. The crew sees the lighthouse moving, so they measure a dilated time.
+SOFIA: This is the sneaky reversal. The flashes happen at the lighthouse, which is at rest on Earth. So now Earth measures the proper time, two point zero seconds. The crew sees the lighthouse moving, so they measure a dilated time.
 
-JONAH: Let me do it. Gamma at zero point eight c: one minus zero point six four is zero point three six, square root is zero point six, gamma is one over zero point six, which is five thirds, about one point six seven.
+LUCAS: Let me do it. Gamma at zero point eight c: one minus zero point six four is zero point three six, square root is zero point six, gamma is one over zero point six, which is five thirds, about one point six seven.
 
-MAYA: Then?
+SOFIA: Then?
 
-JONAH: Delta t equals gamma times delta t naught. One point six seven times two point zero. About three point three seconds. So the crew measures three point three seconds between flashes.
+LUCAS: Delta t equals gamma times delta t naught. One point six seven times two point zero. About three point three seconds. So the crew measures three point three seconds between flashes.
 
-MAYA: Spot on. In relativity questions, "measures" means after correcting for light travel time.
+SOFIA: Spot on. In relativity questions, "measures" means after correcting for light travel time.
 
-JONAH: Scenario four, the evil one: two firecrackers explode on Earth, one in London and one in Paris. A spaceship flies over. Who measures proper time?
+LUCAS: Scenario four, the evil one: two firecrackers explode on Earth, one in London and one in Paris. A spaceship flies over. Who measures proper time?
 
-MAYA: Ooh. In Earth's frame, the explosions happen at different places. In the spaceship frame, also different places. In fact there may be no frame where they happen at the same place, for example if they're simultaneous on Earth. So nobody measures proper time, and delta t equals gamma delta t naught doesn't apply.
+SOFIA: Ooh. In Earth's frame, the explosions happen at different places. In the spaceship frame, also different places. In fact there may be no frame where they happen at the same place, for example if they're simultaneous on Earth. So nobody measures proper time, and delta t equals gamma delta t naught doesn't apply.
 
-JONAH: So what do we do?
+LUCAS: So what do we do?
 
-MAYA: Use the Lorentz transformation for time, delta t prime equals gamma times delta t minus v delta x over c squared. The time dilation formula is really a special case of that, when delta x is zero in one frame.
+SOFIA: Use the Lorentz transformation for time, delta t prime equals gamma times delta t minus v delta x over c squared. The time dilation formula is really a special case of that, when delta x is zero in one frame.
 
-JONAH: That's a nice way to see it. So the checklist is?
+LUCAS: That's a nice way to see it. So the checklist is?
 
-MAYA: Step one: name the two events in words. Step two: find the frame where they happen at the same place. Step three: that frame's time is delta t naught. Step four: any frame moving relative to it measures gamma times delta t naught. And if no such frame is obvious, reach for the Lorentz transformations instead.
+SOFIA: Step one: name the two events in words. Step two: find the frame where they happen at the same place. Step three: that frame's time is delta t naught. Step four: any frame moving relative to it measures gamma times delta t naught. And if no such frame is obvious, reach for the Lorentz transformations instead.
 
-JONAH: Common mistakes, in your experience?
+LUCAS: Common mistakes, in your experience?
 
-MAYA: The biggest: assuming the "stationary" observer, usually Earth, has the proper time. Second: mixing up proper time with proper length. They often belong to different observers. In the star journey, the crew has the proper time, but Earth has the proper length of the journey, because the Earth and star are at rest in Earth's frame.
+SOFIA: The biggest: assuming the "stationary" observer, usually Earth, has the proper time. Second: mixing up proper time with proper length. They often belong to different observers. In the star journey, the crew has the proper time, but Earth has the proper length of the journey, because the Earth and star are at rest in Earth's frame.
 
-JONAH: Useful link.
+LUCAS: Useful link.
 
-MAYA: Exam tip: write a short sentence like "Events occur at the same place in the spaceship frame, so the spaceship measures proper time." Examiners often award a mark for that identification alone, even if your arithmetic slips.
+SOFIA: Exam tip: write a short sentence like "Events occur at the same place in the spaceship frame, so the spaceship measures proper time." Examiners often award a mark for that identification alone, even if your arithmetic slips.
 
-JONAH: Recap. Proper time is the time between two events in the frame where they happen at the same place, measured by one clock present at both. It's always the shortest. Everyone else measures gamma times it. Identify the events first, then the frame. And if the events are at different places in every frame you're given, use the Lorentz transformation.
+LUCAS: Recap. Proper time is the time between two events in the frame where they happen at the same place, measured by one clock present at both. It's always the shortest. Everyone else measures gamma times it. Identify the events first, then the frame. And if the events are at different places in every frame you're given, use the Lorentz transformation.
 
-MAYA: Next episode: our favourite particle. The muon, and how it proves all of this is real.
+SOFIA: Next episode: our favourite particle. The muon, and how it proves all of this is real.

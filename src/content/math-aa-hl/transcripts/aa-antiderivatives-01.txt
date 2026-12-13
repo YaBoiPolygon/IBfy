@@ -1,67 +1,67 @@
-MAYA: Welcome to IBfy. I'm Maya.
+SOFIA: Welcome to IBfy. I'm Sofia.
 
-JONAH: I'm Jonah. We've spent a long time differentiating. Today we flip the whole thing around. Antidifferentiation, also called integration.
+LUCAS: I'm Lucas. We've spent a long time differentiating. Today we flip the whole thing around. Antidifferentiation, also called integration.
 
-MAYA: Here's the question. If I tell you the derivative of a function, can you tell me what the function was?
+SOFIA: Here's the question. If I tell you the derivative of a function, can you tell me what the function was?
 
-JONAH: It's like watching a film backwards. Differentiation takes you from a function to its gradient. Integration runs the film in reverse: from the gradient back to the function.
+LUCAS: It's like watching a film backwards. Differentiation takes you from a function to its gradient. Integration runs the film in reverse: from the gradient back to the function.
 
-MAYA: Let's try one by thinking. What function has derivative two x?
+SOFIA: Let's try one by thinking. What function has derivative two x?
 
-JONAH: x squared. Because the derivative of x squared is two x.
+LUCAS: x squared. Because the derivative of x squared is two x.
 
-MAYA: Good. But is that the only answer?
+SOFIA: Good. But is that the only answer?
 
-JONAH: No! x squared plus five also has derivative two x. So does x squared minus a hundred. Any constant disappears when you differentiate.
+LUCAS: No! x squared plus five also has derivative two x. So does x squared minus a hundred. Any constant disappears when you differentiate.
 
-MAYA: Exactly. So the answer is x squared plus c, where c is any constant. That's called the constant of integration, and it's the most famous plus sign in mathematics.
+SOFIA: Exactly. So the answer is x squared plus c, where c is any constant. That's called the constant of integration, and it's the most famous plus sign in mathematics.
 
-JONAH: Picture it on a graph. y equals x squared plus c is a whole family of parabolas, all the same shape, stacked vertically. They all have exactly the same gradient at each x value. Knowing the gradient alone doesn't tell you which one is yours.
+LUCAS: Picture it on a graph. y equals x squared plus c is a whole family of parabolas, all the same shape, stacked vertically. They all have exactly the same gradient at each x value. Knowing the gradient alone doesn't tell you which one is yours.
 
-MAYA: Now, the general rule for powers. To differentiate, you bring the power down and knock one off. To integrate, you do the reverse in the reverse order: add one to the power, then divide by the new power.
+SOFIA: Now, the general rule for powers. To differentiate, you bring the power down and knock one off. To integrate, you do the reverse in the reverse order: add one to the power, then divide by the new power.
 
-JONAH: So the integral of x to the n is x to the n plus one, over n plus one, plus c. That works for every n except minus one, because then you'd divide by zero.
+LUCAS: So the integral of x to the n is x to the n plus one, over n plus one, plus c. That works for every n except minus one, because then you'd divide by zero.
 
-MAYA: And for n equals minus one, the integral of one over x is ln of the absolute value of x, plus c. We'll come back to that.
+SOFIA: And for n equals minus one, the integral of one over x is ln of the absolute value of x, plus c. We'll come back to that.
 
-JONAH: Let's check the rule with an example. Integral of x cubed. Add one to the power: x to the fourth. Divide by the new power: x to the fourth over four. Plus c.
+LUCAS: Let's check the rule with an example. Integral of x cubed. Add one to the power: x to the fourth. Divide by the new power: x to the fourth over four. Plus c.
 
-MAYA: And check by differentiating: bring down the four, knock one off: four x cubed over four, which is x cubed. It works. And that's a habit worth building: you can always check an integral by differentiating your answer.
+SOFIA: And check by differentiating: bring down the four, knock one off: four x cubed over four, which is x cubed. It works. And that's a habit worth building: you can always check an integral by differentiating your answer.
 
-JONAH: The notation. We write a long S shape, called the integral sign, then the function, then d x. The d x tells you which variable you're integrating with respect to. Think of the integral sign and the d x as the opening and closing brackets.
+LUCAS: The notation. We write a long S shape, called the integral sign, then the function, then d x. The d x tells you which variable you're integrating with respect to. Think of the integral sign and the d x as the opening and closing brackets.
 
-MAYA: Full worked example. Find the integral of six x squared minus four over x cubed, plus one over root x.
+SOFIA: Full worked example. Find the integral of six x squared minus four over x cubed, plus one over root x.
 
-JONAH: Step one, same as for differentiation: rewrite everything as powers of x. Six x squared stays. Minus four over x cubed is minus four x to the minus three. One over root x is x to the minus a half.
+LUCAS: Step one, same as for differentiation: rewrite everything as powers of x. Six x squared stays. Minus four over x cubed is minus four x to the minus three. One over root x is x to the minus a half.
 
-MAYA: Step two: integrate term by term. Six x squared: add one, x cubed, divide by three, six over three is two. So two x cubed.
+SOFIA: Step two: integrate term by term. Six x squared: add one, x cubed, divide by three, six over three is two. So two x cubed.
 
-JONAH: Minus four x to the minus three: add one to the power, minus three plus one is minus two. Divide by minus two. Minus four divided by minus two is two. So two x to the minus two.
+LUCAS: Minus four x to the minus three: add one to the power, minus three plus one is minus two. Divide by minus two. Minus four divided by minus two is two. So two x to the minus two.
 
-MAYA: x to the minus a half: add one, so x to the plus a half. Divide by a half, which is the same as multiplying by two. So two x to the half, which is two root x.
+SOFIA: x to the minus a half: add one, so x to the plus a half. Divide by a half, which is the same as multiplying by two. So two x to the half, which is two root x.
 
-JONAH: Step three: plus c. So the answer is two x cubed, plus two over x squared, plus two root x, plus c.
+LUCAS: Step three: plus c. So the answer is two x cubed, plus two over x squared, plus two root x, plus c.
 
-MAYA: Now, how do we find c? With a boundary condition: a point the curve passes through.
+SOFIA: Now, how do we find c? With a boundary condition: a point the curve passes through.
 
-JONAH: Example. The gradient of a curve is three x squared minus two x plus one, and the curve passes through the point one, four. Find the equation of the curve.
+LUCAS: Example. The gradient of a curve is three x squared minus two x plus one, and the curve passes through the point one, four. Find the equation of the curve.
 
-MAYA: Integrate: x cubed minus x squared plus x plus c. Then substitute x equals one and y equals four. One minus one plus one plus c equals four. So c equals three.
+SOFIA: Integrate: x cubed minus x squared plus x plus c. Then substitute x equals one and y equals four. One minus one plus one plus c equals four. So c equals three.
 
-JONAH: And the curve is y equals x cubed minus x squared plus x plus three. Out of the whole family of curves, the point picked out exactly one.
+LUCAS: And the curve is y equals x cubed minus x squared plus x plus three. Out of the whole family of curves, the point picked out exactly one.
 
-MAYA: Common mistakes. Number one: forgetting plus c. In an indefinite integral, it costs a mark almost every time.
+SOFIA: Common mistakes. Number one: forgetting plus c. In an indefinite integral, it costs a mark almost every time.
 
-JONAH: Number two: dividing by the old power instead of the new one. Integral of x cubed is x to the fourth over four, not over three.
+LUCAS: Number two: dividing by the old power instead of the new one. Integral of x cubed is x to the fourth over four, not over three.
 
-MAYA: Number three: negative and fractional powers. Minus three plus one is minus two, not minus four. Take it slowly.
+SOFIA: Number three: negative and fractional powers. Minus three plus one is minus two, not minus four. Take it slowly.
 
-JONAH: Number four: trying to integrate a product by integrating each factor. The integral of x times x squared is not x squared over two times x cubed over three. Multiply out first: x cubed, then integrate.
+LUCAS: Number four: trying to integrate a product by integrating each factor. The integral of x times x squared is not x squared over two times x cubed over three. Multiply out first: x cubed, then integrate.
 
-MAYA: Exam tip. Write the rewritten version with powers as its own line before you integrate. Examiners often give a method mark for the correct rewriting, and it massively reduces errors.
+SOFIA: Exam tip. Write the rewritten version with powers as its own line before you integrate. Examiners often give a method mark for the correct rewriting, and it massively reduces errors.
 
-JONAH: And a second tip: when a question gives you a point, it's telling you to find c. Don't leave the answer with a plus c in it if you've been given a point.
+LUCAS: And a second tip: when a question gives you a point, it's telling you to find c. Don't leave the answer with a plus c in it if you've been given a point.
 
-MAYA: Recap. Integration reverses differentiation. Add one to the power, divide by the new power. Always add plus c for indefinite integrals, and use a given point to find c. Check your answer by differentiating.
+SOFIA: Recap. Integration reverses differentiation. Add one to the power, divide by the new power. Always add plus c for indefinite integrals, and use a given point to find c. Check your answer by differentiating.
 
-JONAH: Next episode: the standard integrals you must know, including e to the x, sine and cos. See you there.
+LUCAS: Next episode: the standard integrals you must know, including e to the x, sine and cos. See you there.

@@ -1,65 +1,65 @@
-MAYA: Welcome back to IBfy. Jonah, imagine I hand you a sheet of paper with two hundred numbers on it. The masses of two hundred apples, in grams. What do you see?
+SOFIA: Welcome back to IBfy. Lucas, imagine I hand you a sheet of paper with two hundred numbers on it. The masses of two hundred apples, in grams. What do you see?
 
-JONAH: Honestly? A wall of digits. I can see that one is a hundred and forty-three and the next is a hundred and fifty-eight, but I have no idea what the apples are like overall.
+LUCAS: Honestly? A wall of digits. I can see that one is a hundred and forty-three and the next is a hundred and fifty-eight, but I have no idea what the apples are like overall.
 
-MAYA: Right. And that is the whole point of this playlist. Raw data is like hearing every instrument in an orchestra separately. A good diagram lets you hear the tune.
+SOFIA: Right. And that is the whole point of this playlist. Raw data is like hearing every instrument in an orchestra separately. A good diagram lets you hear the tune.
 
-JONAH: So where do we start?
+LUCAS: So where do we start?
 
-MAYA: With a frequency table. Instead of listing every value, you count how often each value, or each group of values, appears. For discrete data with only a few possible values, like the number of siblings, you list each value with its frequency. Zero siblings, seven students. One sibling, twelve students. And so on.
+SOFIA: With a frequency table. Instead of listing every value, you count how often each value, or each group of values, appears. For discrete data with only a few possible values, like the number of siblings, you list each value with its frequency. Zero siblings, seven students. One sibling, twelve students. And so on.
 
-JONAH: And for continuous data, like the apple masses, every value is a bit different, so you group them into classes.
+LUCAS: And for continuous data, like the apple masses, every value is a bit different, so you group them into classes.
 
-MAYA: Exactly. For example, more than a hundred grams up to a hundred and twenty grams. Then more than a hundred and twenty up to a hundred and forty. Notice the boundaries do not overlap. A hundred and twenty belongs to exactly one class, the first one.
+SOFIA: Exactly. For example, more than a hundred grams up to a hundred and twenty grams. Then more than a hundred and twenty up to a hundred and forty. Notice the boundaries do not overlap. A hundred and twenty belongs to exactly one class, the first one.
 
-JONAH: That "more than" and "less than or equal to" business always looks fussy, but I guess it stops you counting an apple twice.
+LUCAS: That "more than" and "less than or equal to" business always looks fussy, but I guess it stops you counting an apple twice.
 
-MAYA: That is exactly why. Now, once you have a grouped frequency table, you can draw a histogram.
+SOFIA: That is exactly why. Now, once you have a grouped frequency table, you can draw a histogram.
 
-JONAH: Which is a bar chart, right?
+LUCAS: Which is a bar chart, right?
 
-MAYA: It looks like one, but there is an important difference. In a bar chart the categories are separate, like favourite colours, so the bars have gaps. In a histogram the horizontal axis is a continuous number line, so the bars touch. There are no gaps, because there are no gaps between the classes.
+SOFIA: It looks like one, but there is an important difference. In a bar chart the categories are separate, like favourite colours, so the bars have gaps. In a histogram the horizontal axis is a continuous number line, so the bars touch. There are no gaps, because there are no gaps between the classes.
 
-JONAH: And in the IB course the classes have equal widths, so the height of each bar is just the frequency.
+LUCAS: And in the IB course the classes have equal widths, so the height of each bar is just the frequency.
 
-MAYA: Correct. Let's build one together. Say a teacher times eighty students doing a homework task. From zero to ten minutes, six students. Ten to twenty, twelve. Twenty to thirty, twenty-three. Thirty to forty, twenty-one. Forty to fifty, twelve. Fifty to sixty, six.
+SOFIA: Correct. Let's build one together. Say a teacher times eighty students doing a homework task. From zero to ten minutes, six students. Ten to twenty, twelve. Twenty to thirty, twenty-three. Thirty to forty, twenty-one. Forty to fifty, twelve. Fifty to sixty, six.
 
-JONAH: Okay, so horizontal axis from zero to sixty minutes, a bar every ten minutes. Heights six, twelve, twenty-three, twenty-one, twelve, six.
+LUCAS: Okay, so horizontal axis from zero to sixty minutes, a bar every ten minutes. Heights six, twelve, twenty-three, twenty-one, twelve, six.
 
-MAYA: And what shape do you get?
+SOFIA: And what shape do you get?
 
-JONAH: Low at the edges, tallest in the middle, and fairly balanced. Six and six at the ends, twelve and twelve next to them. It is roughly symmetric, with a peak around twenty to thirty minutes.
+LUCAS: Low at the edges, tallest in the middle, and fairly balanced. Six and six at the ends, twelve and twelve next to them. It is roughly symmetric, with a peak around twenty to thirty minutes.
 
-MAYA: So the tune of this data is "most students took between about twenty and forty minutes, and very few were extremely quick or extremely slow". You got that in seconds from the picture, which you never would from eighty raw times.
+SOFIA: So the tune of this data is "most students took between about twenty and forty minutes, and very few were extremely quick or extremely slow". You got that in seconds from the picture, which you never would from eighty raw times.
 
-JONAH: What is the modal class?
+LUCAS: What is the modal class?
 
-MAYA: The class with the highest frequency, so the tallest bar: twenty to thirty minutes, with twenty-three students. Notice we say modal class, not mode, because with grouped data we have thrown away the exact values.
+SOFIA: The class with the highest frequency, so the tallest bar: twenty to thirty minutes, with twenty-three students. Notice we say modal class, not mode, because with grouped data we have thrown away the exact values.
 
-JONAH: You mentioned shape. What other shapes should we recognise?
+LUCAS: You mentioned shape. What other shapes should we recognise?
 
-MAYA: Two important ones. Positively skewed, also called right skewed, is when most of the data is bunched at the low end and there is a long tail stretching to the right. Think of household incomes, or the time people spend waiting for a bus. Most waits are short, but a few are very long.
+SOFIA: Two important ones. Positively skewed, also called right skewed, is when most of the data is bunched at the low end and there is a long tail stretching to the right. Think of household incomes, or the time people spend waiting for a bus. Most waits are short, but a few are very long.
 
-JONAH: And negatively skewed is the mirror image. Long tail to the left. Like marks on an easy test, where most people score high and a few score low.
+LUCAS: And negatively skewed is the mirror image. Long tail to the left. Like marks on an easy test, where most people score high and a few score low.
 
-MAYA: A nice way to remember it: the skew is named after the tail, not the hump. The tail points towards the positive or negative direction.
+SOFIA: A nice way to remember it: the skew is named after the tail, not the hump. The tail points towards the positive or negative direction.
 
-JONAH: Okay, common mistakes. What do examiners see go wrong with histograms?
+LUCAS: Okay, common mistakes. What do examiners see go wrong with histograms?
 
-MAYA: First, gaps between bars. That turns it into a bar chart and loses the idea of continuous data. Second, uneven scales on the axes, where someone squashes the numbers together to make it fit. Use a ruler, label both axes, and give the units, like "time in minutes" and "frequency".
+SOFIA: First, gaps between bars. That turns it into a bar chart and loses the idea of continuous data. Second, uneven scales on the axes, where someone squashes the numbers together to make it fit. Use a ruler, label both axes, and give the units, like "time in minutes" and "frequency".
 
-JONAH: Third, I bet, is plotting the bar in the wrong place. Like starting the first bar at five instead of at zero.
+LUCAS: Third, I bet, is plotting the bar in the wrong place. Like starting the first bar at five instead of at zero.
 
-MAYA: Yes, the bars sit between the class boundaries. And fourth, confusing frequency with cumulative frequency, which is the running total we'll meet in the next track.
+SOFIA: Yes, the bars sit between the class boundaries. And fourth, confusing frequency with cumulative frequency, which is the running total we'll meet in the next track.
 
-JONAH: Exam tip?
+LUCAS: Exam tip?
 
-MAYA: When a question gives you a histogram and asks for a frequency, read the height carefully against the gridlines, and always check that your frequencies add up to the total number of observations. If they add to seventy-nine and the question said eighty, you have misread a bar.
+SOFIA: When a question gives you a histogram and asks for a frequency, read the height carefully against the gridlines, and always check that your frequencies add up to the total number of observations. If they add to seventy-nine and the question said eighty, you have misread a bar.
 
-JONAH: That check has saved me more than once. Quick recap?
+LUCAS: That check has saved me more than once. Quick recap?
 
-MAYA: A frequency table counts how often each value or class occurs. For continuous data we use classes that do not overlap. A histogram has touching bars over a continuous scale, and with equal class widths the height is the frequency. The tallest bar is the modal class. And the shape tells a story: symmetric, positively skewed with a tail to the right, or negatively skewed with a tail to the left.
+SOFIA: A frequency table counts how often each value or class occurs. For continuous data we use classes that do not overlap. A histogram has touching bars over a continuous scale, and with equal class widths the height is the frequency. The tallest bar is the modal class. And the shape tells a story: symmetric, positively skewed with a tail to the right, or negatively skewed with a tail to the left.
 
-JONAH: Next up: the cumulative frequency curve, the data's running total.
+LUCAS: Next up: the cumulative frequency curve, the data's running total.
 
-MAYA: See you there.
+SOFIA: See you there.

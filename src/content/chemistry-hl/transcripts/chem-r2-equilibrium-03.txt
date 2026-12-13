@@ -1,51 +1,51 @@
-MAYA: Here's a question that sounds simple. If someone tells you a reaction has a K c of ten to the power thirty, what does that tell you?
+SOFIA: Here's a question that sounds simple. If someone tells you a reaction has a K c of ten to the power thirty, what does that tell you?
 
-JONAH: And the answer is: the reaction basically goes to completion. Let's see why.
+LUCAS: And the answer is: the reaction basically goes to completion. Let's see why.
 
-MAYA: Remember, K c is products over reactants. So if K c is huge, the top of the fraction must be much bigger than the bottom. At equilibrium, there are lots of products and hardly any reactants left.
+SOFIA: Remember, K c is products over reactants. So if K c is huge, the top of the fraction must be much bigger than the bottom. At equilibrium, there are lots of products and hardly any reactants left.
 
-JONAH: We say the position of equilibrium lies far to the right. The right-hand side of the equation, the products, dominates.
+LUCAS: We say the position of equilibrium lies far to the right. The right-hand side of the equation, the products, dominates.
 
-MAYA: And if K c is tiny, like ten to the minus twenty, the bottom of the fraction dominates. Mostly reactants, hardly any products. The position lies far to the left. The reaction barely happens at all.
+SOFIA: And if K c is tiny, like ten to the minus twenty, the bottom of the fraction dominates. Mostly reactants, hardly any products. The position lies far to the left. The reaction barely happens at all.
 
-JONAH: And if K c is around one, there are significant amounts of both. A genuine mixture.
+LUCAS: And if K c is around one, there are significant amounts of both. A genuine mixture.
 
-MAYA: A rough guide that works well for exams. K c much greater than one, products favoured, reaction goes nearly to completion. K c much less than one, reactants favoured, reaction hardly proceeds. K c close to one, appreciable amounts of both.
+SOFIA: A rough guide that works well for exams. K c much greater than one, products favoured, reaction goes nearly to completion. K c much less than one, reactants favoured, reaction hardly proceeds. K c close to one, appreciable amounts of both.
 
-JONAH: Let's make it concrete with real examples. Hydrogen burning in oxygen to make water at room temperature has a K c that's astronomically large, around ten to the eighty. Once it reacts, you're never getting the hydrogen and oxygen back.
+LUCAS: Let's make it concrete with real examples. Hydrogen burning in oxygen to make water at room temperature has a K c that's astronomically large, around ten to the eighty. Once it reacts, you're never getting the hydrogen and oxygen back.
 
-MAYA: On the other hand, nitrogen and oxygen in the air forming nitrogen monoxide at room temperature has a tiny K c, around ten to the minus thirty. Which is lucky for us, because otherwise the atmosphere would turn into toxic nitrogen oxides. Now, a crucial point. K c tells you how far, not how fast. A huge K c doesn't mean the reaction is quick.
+SOFIA: On the other hand, nitrogen and oxygen in the air forming nitrogen monoxide at room temperature has a tiny K c, around ten to the minus thirty. Which is lucky for us, because otherwise the atmosphere would turn into toxic nitrogen oxides. Now, a crucial point. K c tells you how far, not how fast. A huge K c doesn't mean the reaction is quick.
 
-JONAH: Hydrogen and oxygen again. K c of ten to the eighty. But a balloon of hydrogen and oxygen mixed together can sit there for years without reacting, until you supply a spark. The activation energy is high, so the rate is tiny. Thermodynamics says "yes, eventually", kinetics says "not today".
+LUCAS: Hydrogen and oxygen again. K c of ten to the eighty. But a balloon of hydrogen and oxygen mixed together can sit there for years without reacting, until you supply a spark. The activation energy is high, so the rate is tiny. Thermodynamics says "yes, eventually", kinetics says "not today".
 
-MAYA: That's a favourite exam distinction. Equilibrium constant is about extent. Rate is about speed. Completely separate questions.
+SOFIA: That's a favourite exam distinction. Equilibrium constant is about extent. Rate is about speed. Completely separate questions.
 
-JONAH: Okay, part two of today. What happens to K when you change the way you write the equation? Because the same reaction can be written in different ways.
+LUCAS: Okay, part two of today. What happens to K when you change the way you write the equation? Because the same reaction can be written in different ways.
 
-MAYA: Rule one: reversing the equation. If you write the reaction backwards, products and reactants swap, so the K c expression flips upside down. The new K is one over the old K.
+SOFIA: Rule one: reversing the equation. If you write the reaction backwards, products and reactants swap, so the K c expression flips upside down. The new K is one over the old K.
 
-JONAH: Rule two: multiplying the equation. If you double every coefficient, every power in the expression doubles, so the new K is the old K squared. If you halve every coefficient, you take the square root.
+LUCAS: Rule two: multiplying the equation. If you double every coefficient, every power in the expression doubles, so the new K is the old K squared. If you halve every coefficient, you take the square root.
 
-MAYA: Let's do a worked example. The reaction two S O two plus O two in equilibrium with two S O three has a K c of two hundred and eighty at a particular temperature.
+SOFIA: Let's do a worked example. The reaction two S O two plus O two in equilibrium with two S O three has a K c of two hundred and eighty at a particular temperature.
 
-JONAH: First: what's K c for the reverse reaction, two S O three in equilibrium with two S O two plus O two? Flip it: one over two hundred and eighty. That's about three point five seven times ten to the minus three.
+LUCAS: First: what's K c for the reverse reaction, two S O three in equilibrium with two S O two plus O two? Flip it: one over two hundred and eighty. That's about three point five seven times ten to the minus three.
 
-MAYA: Second: what's K c for S O three in equilibrium with S O two plus half an O two? That's the reverse reaction, halved. So take the reverse value and square-root it.
+SOFIA: Second: what's K c for S O three in equilibrium with S O two plus half an O two? That's the reverse reaction, halved. So take the reverse value and square-root it.
 
-JONAH: Square root of three point five seven times ten to the minus three is about zero point zero five nine eight. So about zero point zero six zero. So the quick summary: flip the equation, take the reciprocal. Multiply the coefficients by n, raise K to the power n.
+LUCAS: Square root of three point five seven times ten to the minus three is about zero point zero five nine eight. So about zero point zero six zero. So the quick summary: flip the equation, take the reciprocal. Multiply the coefficients by n, raise K to the power n.
 
-MAYA: Misconceptions. First: "a large K means a fast reaction." No, it means a large extent. Speed depends on activation energy.
+SOFIA: Misconceptions. First: "a large K means a fast reaction." No, it means a large extent. Speed depends on activation energy.
 
-JONAH: Second: "if K is greater than one, the reaction has gone to completion." Not quite. K of two means a mixture. You need K to be very large, typically above about ten to the ten, for the reaction to be effectively complete.
+LUCAS: Second: "if K is greater than one, the reaction has gone to completion." Not quite. K of two means a mixture. You need K to be very large, typically above about ten to the ten, for the reaction to be effectively complete.
 
-MAYA: Third: when the equation is doubled, students double K instead of squaring it. It's a power relationship, because the coefficients are powers in the expression.
+SOFIA: Third: when the equation is doubled, students double K instead of squaring it. It's a power relationship, because the coefficients are powers in the expression.
 
-JONAH: Fourth: thinking the position of equilibrium and K are the same thing. K is a constant at a given temperature. The position of equilibrium, the actual mixture you have, can shift when you change concentrations or pressure, while K stays the same. We'll see that in the Le Chatelier episode.
+LUCAS: Fourth: thinking the position of equilibrium and K are the same thing. K is a constant at a given temperature. The position of equilibrium, the actual mixture you have, can shift when you change concentrations or pressure, while K stays the same. We'll see that in the Le Chatelier episode.
 
-MAYA: Exam tip. If a question asks you to "deduce" something from the value of K, always link it to the position of equilibrium and to the relative concentrations. For example: "K c is much greater than one, so the position of equilibrium lies to the right, and the equilibrium mixture contains mainly products."
+SOFIA: Exam tip. If a question asks you to "deduce" something from the value of K, always link it to the position of equilibrium and to the relative concentrations. For example: "K c is much greater than one, so the position of equilibrium lies to the right, and the equilibrium mixture contains mainly products."
 
-JONAH: And in multiple-choice questions about manipulated equations, write down the operation before doing any maths. "Reversed and halved: one over K, then square root." That one line prevents most errors.
+LUCAS: And in multiple-choice questions about manipulated equations, write down the operation before doing any maths. "Reversed and halved: one over K, then square root." That one line prevents most errors.
 
-MAYA: Recap. Large K means products dominate and equilibrium lies to the right. Small K means reactants dominate. K tells you how far, not how fast. Reversing an equation gives one over K. Multiplying coefficients by n gives K to the power n.
+SOFIA: Recap. Large K means products dominate and equilibrium lies to the right. Small K means reactants dominate. K tells you how far, not how fast. Reversing an equation gives one over K. Multiplying coefficients by n gives K to the power n.
 
-JONAH: Next time, the star of the show. Le Chatelier's principle. What happens when you push a system at equilibrium? See you there.
+LUCAS: Next time, the star of the show. Le Chatelier's principle. What happens when you push a system at equilibrium? See you there.

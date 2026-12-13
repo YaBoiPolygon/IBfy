@@ -1,61 +1,61 @@
-MAYA: Welcome back to IBfy. I'm Maya.
+SOFIA: Welcome back to IBfy. I'm Sofia.
 
-JONAH: And I'm Jonah. Today we're looking at the graphs of exponential functions. Growth and decay.
+LUCAS: And I'm Lucas. Today we're looking at the graphs of exponential functions. Growth and decay.
 
-MAYA: Let's start with a story. You hear a rumour at school. You tell two friends. Each of them tells two more the next hour. Then each of those tells two more.
+SOFIA: Let's start with a story. You hear a rumour at school. You tell two friends. Each of them tells two more the next hour. Then each of those tells two more.
 
-JONAH: One, two, four, eight, sixteen. After ten hours, over a thousand people have heard it. After twenty hours, over a million. That's exponential growth.
+LUCAS: One, two, four, eight, sixteen. After ten hours, over a thousand people have heard it. After twenty hours, over a million. That's exponential growth.
 
-MAYA: The function is y equals two to the x. The variable is in the exponent, which is what makes it exponential. Not x squared, where the variable is the base.
+SOFIA: The function is y equals two to the x. The variable is in the exponent, which is what makes it exponential. Not x squared, where the variable is the base.
 
-JONAH: Let's sketch y equals two to the x. At x equals zero, two to the zero is one. So the y intercept is one. And that's true for any positive base: a to the zero is always one.
+LUCAS: Let's sketch y equals two to the x. At x equals zero, two to the zero is one. So the y intercept is one. And that's true for any positive base: a to the zero is always one.
 
-MAYA: At x equals one, it's two. At x equals two, four. At x equals three, eight. It shoots up faster and faster.
+SOFIA: At x equals one, it's two. At x equals two, four. At x equals three, eight. It shoots up faster and faster.
 
-JONAH: And for negative x? Two to the negative one is a half. Two to the negative two is a quarter. Two to the negative ten is about one thousandth.
+LUCAS: And for negative x? Two to the negative one is a half. Two to the negative two is a quarter. Two to the negative ten is about one thousandth.
 
-MAYA: So as x goes to negative infinity, the graph gets closer and closer to zero, but never reaches it. Because no power of two is ever zero or negative.
+SOFIA: So as x goes to negative infinity, the graph gets closer and closer to zero, but never reaches it. Because no power of two is ever zero or negative.
 
-JONAH: So the x axis, y equals zero, is a horizontal asymptote. And the range is y greater than zero. The domain is all real numbers.
+LUCAS: So the x axis, y equals zero, is a horizontal asymptote. And the range is y greater than zero. The domain is all real numbers.
 
-MAYA: Now decay. Imagine a hot drink losing half its excess heat every ten minutes, or a medicine where half is removed from the bloodstream every few hours. That's y equals a half to the x.
+SOFIA: Now decay. Imagine a hot drink losing half its excess heat every ten minutes, or a medicine where half is removed from the bloodstream every few hours. That's y equals a half to the x.
 
-JONAH: Which is the mirror image. It starts high on the left, passes through zero, one, and decreases towards zero on the right. Same asymptote, y equals zero.
+LUCAS: Which is the mirror image. It starts high on the left, passes through zero, one, and decreases towards zero on the right. Same asymptote, y equals zero.
 
-MAYA: In general, for y equals a to the x: if a is bigger than one, it's growth. If a is between zero and one, it's decay. And the bigger a is, the steeper the growth.
+SOFIA: In general, for y equals a to the x: if a is bigger than one, it's growth. If a is between zero and one, it's decay. And the bigger a is, the steeper the growth.
 
-JONAH: Now let's meet the most important base of all: e. It's an irrational number, about two point seven one eight.
+LUCAS: Now let's meet the most important base of all: e. It's an irrational number, about two point seven one eight.
 
-MAYA: Why that strange number? Here's one way in. Imagine a bank that pays one hundred percent interest per year. Compounded once, one dollar becomes two dollars. Compounded twice, at fifty percent each half year, you get one point five squared, which is two point two five.
+SOFIA: Why that strange number? Here's one way in. Imagine a bank that pays one hundred percent interest per year. Compounded once, one dollar becomes two dollars. Compounded twice, at fifty percent each half year, you get one point five squared, which is two point two five.
 
-JONAH: Compounded monthly, you get about two point six one. Daily, about two point seven one five. And if you compound every instant, continuously, you get exactly e dollars. Two point seven one eight and a bit.
+LUCAS: Compounded monthly, you get about two point six one. Daily, about two point seven one five. And if you compound every instant, continuously, you get exactly e dollars. Two point seven one eight and a bit.
 
-MAYA: So e is the natural number for continuous growth. And in calculus you'll discover its superpower: the gradient of y equals e to the x at any point equals its height at that point.
+SOFIA: So e is the natural number for continuous growth. And in calculus you'll discover its superpower: the gradient of y equals e to the x at any point equals its height at that point.
 
-JONAH: The graph of y equals e to the x sits between two to the x and three to the x. Same features: y intercept one, asymptote y equals zero, always positive.
+LUCAS: The graph of y equals e to the x sits between two to the x and three to the x. Same features: y intercept one, asymptote y equals zero, always positive.
 
-MAYA: Now let's do a transformed one, because that's what exams love. Sketch y equals three plus two e to the negative x.
+SOFIA: Now let's do a transformed one, because that's what exams love. Sketch y equals three plus two e to the negative x.
 
-JONAH: Start with e to the negative x: decay, through zero, one, asymptote y equals zero. Multiply by two: through zero, two, asymptote still zero. Add three: everything moves up three. So it passes through zero, five, and the asymptote moves to y equals three.
+LUCAS: Start with e to the negative x: decay, through zero, one, asymptote y equals zero. Multiply by two: through zero, two, asymptote still zero. Add three: everything moves up three. So it passes through zero, five, and the asymptote moves to y equals three.
 
-MAYA: So the range is y greater than three. As x gets large, the graph flattens out towards three from above.
+SOFIA: So the range is y greater than three. As x gets large, the graph flattens out towards three from above.
 
-JONAH: The key insight: the number added on the end is the long term value, the horizontal asymptote. The coefficient in front tells you how far above or below the asymptote you start.
+LUCAS: The key insight: the number added on the end is the long term value, the horizontal asymptote. The coefficient in front tells you how far above or below the asymptote you start.
 
-MAYA: And here's a version that grows towards a limit: y equals ten minus ten e to the negative x. It starts at zero, rises, and levels off at ten. That models things like a phone battery charging, or learning a skill: fast at first, then slowing down.
+SOFIA: And here's a version that grows towards a limit: y equals ten minus ten e to the negative x. It starts at zero, rises, and levels off at ten. That models things like a phone battery charging, or learning a skill: fast at first, then slowing down.
 
-JONAH: Common mistakes. First, drawing an exponential graph that touches or crosses its horizontal asymptote. It never does.
+LUCAS: Common mistakes. First, drawing an exponential graph that touches or crosses its horizontal asymptote. It never does.
 
-MAYA: Second, forgetting that the y intercept of a to the x is one, not zero. Students sometimes draw it through the origin.
+SOFIA: Second, forgetting that the y intercept of a to the x is one, not zero. Students sometimes draw it through the origin.
 
-JONAH: Third, confusing two to the x with x squared. The graph of x squared is a parabola, symmetric and passing through the origin. Two to the x is not symmetric at all.
+LUCAS: Third, confusing two to the x with x squared. The graph of x squared is a parabola, symmetric and passing through the origin. Two to the x is not symmetric at all.
 
-MAYA: Fourth, getting the asymptote wrong after a transformation. Always ask: what happens to the exponential part as x goes to infinity or negative infinity? It goes to zero, so whatever is left is the asymptote.
+SOFIA: Fourth, getting the asymptote wrong after a transformation. Always ask: what happens to the exponential part as x goes to infinity or negative infinity? It goes to zero, so whatever is left is the asymptote.
 
-JONAH: Exam tip. When you sketch an exponential, label three things: the y intercept, the asymptote as a dashed line with its equation, and the general direction. Those are where the marks are.
+LUCAS: Exam tip. When you sketch an exponential, label three things: the y intercept, the asymptote as a dashed line with its equation, and the general direction. Those are where the marks are.
 
-MAYA: Recap. y equals a to the x has domain all reals, range y greater than zero, y intercept one, and asymptote y equals zero. a bigger than one is growth, between zero and one is decay. e, about two point seven one eight, is the natural base for continuous growth. In transformed models like a plus b e to the negative k x, the asymptote is y equals a.
+SOFIA: Recap. y equals a to the x has domain all reals, range y greater than zero, y intercept one, and asymptote y equals zero. a bigger than one is growth, between zero and one is decay. e, about two point seven one eight, is the natural base for continuous growth. In transformed models like a plus b e to the negative k x, the asymptote is y equals a.
 
-JONAH: Next time, the mirror image of exponentials: logarithmic functions.
+LUCAS: Next time, the mirror image of exponentials: logarithmic functions.
 
-MAYA: See you there.
+SOFIA: See you there.

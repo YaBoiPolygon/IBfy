@@ -1,51 +1,51 @@
-MAYA: Most electrons in stable molecules come in pairs. Bonding pairs, lone pairs. Electrons like to pair up. So what happens when one is left on its own?
+SOFIA: Most electrons in stable molecules come in pairs. Bonding pairs, lone pairs. Electrons like to pair up. So what happens when one is left on its own?
 
-JONAH: You get a radical. A radical is a species with an unpaired electron. And that lonely electron makes it extremely reactive. It's desperate to pair up, and it'll grab an electron from almost anything it bumps into.
+LUCAS: You get a radical. A radical is a species with an unpaired electron. And that lonely electron makes it extremely reactive. It's desperate to pair up, and it'll grab an electron from almost anything it bumps into.
 
-MAYA: I think of radicals as lone wolves. Restless, unpredictable, and they don't care much what they attack.
+SOFIA: I think of radicals as lone wolves. Restless, unpredictable, and they don't care much what they attack.
 
-JONAH: In formulas, we show the unpaired electron with a dot. A chlorine radical is written C l with a dot. A methyl radical is C H three with a dot.
+LUCAS: In formulas, we show the unpaired electron with a dot. A chlorine radical is written C l with a dot. A methyl radical is C H three with a dot.
 
-MAYA: Notice that a radical is not an ion. A chlorine radical is a neutral chlorine atom with seven outer electrons, one of them unpaired. A chloride ion has eight outer electrons and a negative charge. Completely different species.
+SOFIA: Notice that a radical is not an ion. A chlorine radical is a neutral chlorine atom with seven outer electrons, one of them unpaired. A chloride ion has eight outer electrons and a negative charge. Completely different species.
 
-JONAH: So how do radicals form? By breaking a covalent bond in a particular way, called homolytic fission. Homo meaning "same". The two electrons in the bond split evenly, one going to each atom.
+LUCAS: So how do radicals form? By breaking a covalent bond in a particular way, called homolytic fission. Homo meaning "same". The two electrons in the bond split evenly, one going to each atom.
 
-MAYA: Compare that with heterolytic fission, hetero meaning "different", where one atom takes both electrons, and you get a positive ion and a negative ion. We'll meet that in the next playlist.
+SOFIA: Compare that with heterolytic fission, hetero meaning "different", where one atom takes both electrons, and you get a positive ion and a negative ion. We'll meet that in the next playlist.
 
-JONAH: In mechanisms, we show homolytic fission with a special arrow. A fishhook arrow, or half-arrow, with only one barb on the head. It represents the movement of a single electron. A normal curly arrow, with a full head, represents a pair of electrons.
+LUCAS: In mechanisms, we show homolytic fission with a special arrow. A fishhook arrow, or half-arrow, with only one barb on the head. It represents the movement of a single electron. A normal curly arrow, with a full head, represents a pair of electrons.
 
-MAYA: For chlorine, you draw two fishhook arrows starting at the middle of the C l–C l bond, one pointing to each chlorine atom. Each chlorine walks away with one electron.
+SOFIA: For chlorine, you draw two fishhook arrows starting at the middle of the C l–C l bond, one pointing to each chlorine atom. Each chlorine walks away with one electron.
 
-JONAH: Now, breaking a bond takes energy. For chlorine, that's two hundred and forty-two kilojoules per mole. Where does it come from? Usually ultraviolet light. A UV photon has just the right amount of energy to snap the chlorine–chlorine bond.
+LUCAS: Now, breaking a bond takes energy. For chlorine, that's two hundred and forty-two kilojoules per mole. Where does it come from? Usually ultraviolet light. A UV photon has just the right amount of energy to snap the chlorine–chlorine bond.
 
-MAYA: Which is why the classic radical reaction, methane plus chlorine, needs UV light. Mix them in the dark at room temperature, and nothing happens. Shine sunlight or a UV lamp on them, and the reaction starts. Sometimes explosively.
+SOFIA: Which is why the classic radical reaction, methane plus chlorine, needs UV light. Mix them in the dark at room temperature, and nothing happens. Shine sunlight or a UV lamp on them, and the reaction starts. Sometimes explosively.
 
-JONAH: Let's do a worked example of spotting radicals and fission types, the kind of thing you see on Paper 1. Which of these show homolytic fission? One: bromine going to two bromine radicals. Two: hydrogen bromide going to H plus and B r minus. Three: hydrogen peroxide going to two hydroxyl radicals.
+LUCAS: Let's do a worked example of spotting radicals and fission types, the kind of thing you see on Paper 1. Which of these show homolytic fission? One: bromine going to two bromine radicals. Two: hydrogen bromide going to H plus and B r minus. Three: hydrogen peroxide going to two hydroxyl radicals.
 
-MAYA: One: two bromine radicals, each with an unpaired electron. Even split. Homolytic.
+SOFIA: One: two bromine radicals, each with an unpaired electron. Even split. Homolytic.
 
-JONAH: Two: H plus and B r minus. Bromine took both electrons. Ions formed. Heterolytic.
+LUCAS: Two: H plus and B r minus. Bromine took both electrons. Ions formed. Heterolytic.
 
-MAYA: Three: H O O H splitting at the oxygen–oxygen bond into two O H radicals. Even split. Homolytic. And that's actually important in biology. Hydroxyl radicals are some of the most damaging species in your cells.
+SOFIA: Three: H O O H splitting at the oxygen–oxygen bond into two O H radicals. Even split. Homolytic. And that's actually important in biology. Hydroxyl radicals are some of the most damaging species in your cells.
 
-JONAH: Let's check the electron counting on the hydroxyl radical, since that's a nice test. Oxygen has six outer electrons. In O H, one is shared with hydrogen in a bond. The other five are around oxygen: two lone pairs and one unpaired electron. That unpaired electron makes it a radical.
+LUCAS: Let's check the electron counting on the hydroxyl radical, since that's a nice test. Oxygen has six outer electrons. In O H, one is shared with hydrogen in a bond. The other five are around oxygen: two lone pairs and one unpaired electron. That unpaired electron makes it a radical.
 
-MAYA: Now, why do radicals react so readily? Because forming a new bond, pairing that lonely electron, releases energy. So radical reactions typically have very low activation energies. Once radicals exist, they react almost on contact.
+SOFIA: Now, why do radicals react so readily? Because forming a new bond, pairing that lonely electron, releases energy. So radical reactions typically have very low activation energies. Once radicals exist, they react almost on contact.
 
-JONAH: And there's a twist that makes radical reactions so powerful, and sometimes so dangerous. When a radical reacts with a normal molecule, it often produces a new radical. Which reacts with another molecule, which makes another radical. That's a chain reaction.
+LUCAS: And there's a twist that makes radical reactions so powerful, and sometimes so dangerous. When a radical reacts with a normal molecule, it often produces a new radical. Which reacts with another molecule, which makes another radical. That's a chain reaction.
 
-MAYA: Like a line of dominoes. Knock over one, and it keeps going. We'll walk through the full chain mechanism in the next episode.
+SOFIA: Like a line of dominoes. Knock over one, and it keeps going. We'll walk through the full chain mechanism in the next episode.
 
-JONAH: Misconceptions. One: "radicals are charged." No. Radicals are usually neutral. The defining feature is the unpaired electron, not a charge.
+LUCAS: Misconceptions. One: "radicals are charged." No. Radicals are usually neutral. The defining feature is the unpaired electron, not a charge.
 
-MAYA: Two: drawing a full curly arrow for homolytic fission. A full arrow means two electrons moving together. For radicals you need fishhook arrows, one electron each.
+SOFIA: Two: drawing a full curly arrow for homolytic fission. A full arrow means two electrons moving together. For radicals you need fishhook arrows, one electron each.
 
-JONAH: Three: forgetting the dot. In the IB, you must show the unpaired electron with a dot in radical formulas. C l without a dot is ambiguous, and examiners can withhold the mark.
+LUCAS: Three: forgetting the dot. In the IB, you must show the unpaired electron with a dot in radical formulas. C l without a dot is ambiguous, and examiners can withhold the mark.
 
-MAYA: Four: thinking UV is needed for every step. UV is only needed to start the chain, to make the first radicals. After that, the chain runs on its own.
+SOFIA: Four: thinking UV is needed for every step. UV is only needed to start the chain, to make the first radicals. After that, the chain runs on its own.
 
-JONAH: Exam tip. If asked to "state the meaning of the term radical", the full answer is "a species with an unpaired electron". And for homolytic fission: "breaking of a covalent bond where each atom takes one electron from the bonding pair". Learn both word for word.
+LUCAS: Exam tip. If asked to "state the meaning of the term radical", the full answer is "a species with an unpaired electron". And for homolytic fission: "breaking of a covalent bond where each atom takes one electron from the bonding pair". Learn both word for word.
 
-MAYA: Recap. Radicals have an unpaired electron, shown with a dot. They form by homolytic fission, where a bond splits evenly, shown with fishhook arrows. UV light provides the energy to break bonds like chlorine–chlorine. And radicals are highly reactive, often triggering chain reactions.
+SOFIA: Recap. Radicals have an unpaired electron, shown with a dot. They form by homolytic fission, where a bond splits evenly, shown with fishhook arrows. UV light provides the energy to break bonds like chlorine–chlorine. And radicals are highly reactive, often triggering chain reactions.
 
-JONAH: Next time: initiation, propagation and termination. The full chain mechanism. See you there.
+LUCAS: Next time: initiation, propagation and termination. The full chain mechanism. See you there.

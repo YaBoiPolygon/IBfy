@@ -1,43 +1,43 @@
-JONAH: Pick up a grain of table salt. It's tiny, it's boring, you sprinkle it on chips. But inside it, every sodium ion is gripped by six chloride ions, and every chloride by six sodiums, in a perfectly repeating three-dimensional grid.
+LUCAS: Pick up a grain of table salt. It's tiny, it's boring, you sprinkle it on chips. But inside it, every sodium ion is gripped by six chloride ions, and every chloride by six sodiums, in a perfectly repeating three-dimensional grid.
 
-MAYA: And today's question is: how tightly is that grid held together? How much energy would it take to pull one mole of salt completely apart into separate ions, floating far away from each other as a gas?
+SOFIA: And today's question is: how tightly is that grid held together? How much energy would it take to pull one mole of salt completely apart into separate ions, floating far away from each other as a gas?
 
-JONAH: That quantity is called the lattice enthalpy. In the IB, it's defined as the enthalpy change when one mole of a solid ionic compound is separated into its gaseous ions. For sodium chloride, that's N a C l solid going to N a plus gas plus C l minus gas.
+LUCAS: That quantity is called the lattice enthalpy. In the IB, it's defined as the enthalpy change when one mole of a solid ionic compound is separated into its gaseous ions. For sodium chloride, that's N a C l solid going to N a plus gas plus C l minus gas.
 
-MAYA: Separating opposite charges always takes energy, so lattice enthalpy is always positive. Endothermic. For sodium chloride it's around seven hundred and ninety kilojoules per mole. That's a lot. That's why salt melts at over eight hundred degrees.
+SOFIA: Separating opposite charges always takes energy, so lattice enthalpy is always positive. Endothermic. For sodium chloride it's around seven hundred and ninety kilojoules per mole. That's a lot. That's why salt melts at over eight hundred degrees.
 
-JONAH: Here's the problem. You can't actually do this experiment. You can't put salt in a calorimeter and turn it into a gas of separate ions. So how do we know the number?
+LUCAS: Here's the problem. You can't actually do this experiment. You can't put salt in a calorimeter and turn it into a gas of separate ions. So how do we know the number?
 
-MAYA: We go around it. That's the trick of the Born–Haber cycle. It's Hess's law, applied to ionic compounds. We find a different route from the same start to the same finish, where every other step can be measured.
+SOFIA: We go around it. That's the trick of the Born–Haber cycle. It's Hess's law, applied to ionic compounds. We find a different route from the same start to the same finish, where every other step can be measured.
 
-JONAH: Let me set up the two routes. The start is the elements in their standard states: solid sodium metal and chlorine gas. The finish is the gaseous ions, N a plus and C l minus.
+LUCAS: Let me set up the two routes. The start is the elements in their standard states: solid sodium metal and chlorine gas. The finish is the gaseous ions, N a plus and C l minus.
 
-MAYA: Route one: go through the solid salt. First form sodium chloride from its elements, that's the enthalpy of formation, minus four hundred and eleven kilojoules per mole. Then break the lattice apart into gaseous ions. That's the lattice enthalpy we want.
+SOFIA: Route one: go through the solid salt. First form sodium chloride from its elements, that's the enthalpy of formation, minus four hundred and eleven kilojoules per mole. Then break the lattice apart into gaseous ions. That's the lattice enthalpy we want.
 
-JONAH: Route two is the scenic route, step by step. First, turn solid sodium into gaseous sodium atoms. That's atomisation, plus one hundred and seven.
+LUCAS: Route two is the scenic route, step by step. First, turn solid sodium into gaseous sodium atoms. That's atomisation, plus one hundred and seven.
 
-MAYA: Then rip an electron off each gaseous sodium atom. That's the first ionisation energy, plus four hundred and ninety-six. Endothermic, because you're pulling a negative electron away from a positive nucleus.
+SOFIA: Then rip an electron off each gaseous sodium atom. That's the first ionisation energy, plus four hundred and ninety-six. Endothermic, because you're pulling a negative electron away from a positive nucleus.
 
-JONAH: Then chlorine. We only need one mole of chlorine atoms, so we take half a mole of C l two and split it. Atomisation of chlorine, plus one hundred and twenty-one.
+LUCAS: Then chlorine. We only need one mole of chlorine atoms, so we take half a mole of C l two and split it. Atomisation of chlorine, plus one hundred and twenty-one.
 
-MAYA: And finally, each chlorine atom grabs an electron to become chloride. That's the first electron affinity, and for chlorine it's minus three hundred and forty-nine. Exothermic, because the incoming electron is attracted by the chlorine nucleus.
+SOFIA: And finally, each chlorine atom grabs an electron to become chloride. That's the first electron affinity, and for chlorine it's minus three hundred and forty-nine. Exothermic, because the incoming electron is attracted by the chlorine nucleus.
 
-JONAH: So add route two up. One hundred and seven, plus four hundred and ninety-six, plus one hundred and twenty-one, minus three hundred and forty-nine. That's plus three hundred and seventy-five kilojoules.
+LUCAS: So add route two up. One hundred and seven, plus four hundred and ninety-six, plus one hundred and twenty-one, minus three hundred and forty-nine. That's plus three hundred and seventy-five kilojoules.
 
-MAYA: And Hess's law says route one must equal route two. Route one is minus four hundred and eleven plus the lattice enthalpy. So minus four hundred and eleven plus lattice enthalpy equals three hundred and seventy-five.
+SOFIA: And Hess's law says route one must equal route two. Route one is minus four hundred and eleven plus the lattice enthalpy. So minus four hundred and eleven plus lattice enthalpy equals three hundred and seventy-five.
 
-JONAH: Rearrange: lattice enthalpy equals three hundred and seventy-five plus four hundred and eleven, which is plus seven hundred and eighty-six kilojoules per mole. Very close to the data booklet's seven hundred and ninety.
+LUCAS: Rearrange: lattice enthalpy equals three hundred and seventy-five plus four hundred and eleven, which is plus seven hundred and eighty-six kilojoules per mole. Very close to the data booklet's seven hundred and ninety.
 
-MAYA: I love this result, because look at what it's telling us. Making sodium chloride from atoms is actually uphill at first. Ionising sodium costs more than chlorine gives back from gaining an electron. On their own, those gaseous ions are less stable than the atoms. What makes the whole thing worthwhile is the lattice. When those gaseous ions snap together into a crystal, they release seven hundred and eighty-six kilojoules. That's the payoff that makes the formation of salt exothermic overall.
+SOFIA: I love this result, because look at what it's telling us. Making sodium chloride from atoms is actually uphill at first. Ionising sodium costs more than chlorine gives back from gaining an electron. On their own, those gaseous ions are less stable than the atoms. What makes the whole thing worthwhile is the lattice. When those gaseous ions snap together into a crystal, they release seven hundred and eighty-six kilojoules. That's the payoff that makes the formation of salt exothermic overall.
 
-JONAH: That's the big conceptual takeaway. Ionic compounds are stable mainly because of the lattice energy, not because of some atomic desire for a full shell.
+LUCAS: That's the big conceptual takeaway. Ionic compounds are stable mainly because of the lattice energy, not because of some atomic desire for a full shell.
 
-MAYA: Let's do misconceptions. One: the sign of the lattice enthalpy. In the IB convention, it's the breaking apart, so it's positive. Some textbooks define it the other way round, as formation of the lattice, which is negative. Stick to the IB definition and draw your arrow pointing up from the solid to the ions.
+SOFIA: Let's do misconceptions. One: the sign of the lattice enthalpy. In the IB convention, it's the breaking apart, so it's positive. Some textbooks define it the other way round, as formation of the lattice, which is negative. Stick to the IB definition and draw your arrow pointing up from the solid to the ions.
 
-JONAH: Two: forgetting the half. You only need one mole of chlorine atoms, which comes from half a mole of C l two. If you use the bond enthalpy of C l two directly, that's the energy for two moles of atoms, and you'll be out by a factor of two.
+LUCAS: Two: forgetting the half. You only need one mole of chlorine atoms, which comes from half a mole of C l two. If you use the bond enthalpy of C l two directly, that's the energy for two moles of atoms, and you'll be out by a factor of two.
 
-MAYA: Three: mixing up atomisation and ionisation. Atomisation makes gaseous atoms from the element. Ionisation makes ions from gaseous atoms. They're different steps and both are needed.
+SOFIA: Three: mixing up atomisation and ionisation. Atomisation makes gaseous atoms from the element. Ionisation makes ions from gaseous atoms. They're different steps and both are needed.
 
-JONAH: Exam tip. When you draw a Born–Haber cycle, put endothermic steps as arrows pointing up, exothermic steps as arrows pointing down, and label every level with the species and state symbols. Examiners often award a mark per correct level, so a neat, labelled diagram can be worth three or four marks on its own. Recap. Lattice enthalpy is the energy to separate one mole of ionic solid into gaseous ions, and it's positive. We can't measure it directly, so we use a Born–Haber cycle: atomisation, ionisation energy, atomisation of the non-metal, electron affinity, and the enthalpy of formation.
+LUCAS: Exam tip. When you draw a Born–Haber cycle, put endothermic steps as arrows pointing up, exothermic steps as arrows pointing down, and label every level with the species and state symbols. Examiners often award a mark per correct level, so a neat, labelled diagram can be worth three or four marks on its own. Recap. Lattice enthalpy is the energy to separate one mole of ionic solid into gaseous ions, and it's positive. We can't measure it directly, so we use a Born–Haber cycle: atomisation, ionisation energy, atomisation of the non-metal, electron affinity, and the enthalpy of formation.
 
-MAYA: And the lattice is the real hero that makes ionic compounds stable. Next time, we build the cycle arrow by arrow, so you can draw one from memory. See you there.
+SOFIA: And the lattice is the real hero that makes ionic compounds stable. Next time, we build the cycle arrow by arrow, so you can draw one from memory. See you there.

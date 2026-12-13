@@ -1,57 +1,57 @@
-MAYA: Welcome to IBfy. I'm Maya.
+SOFIA: Welcome to IBfy. I'm Sofia.
 
-JONAH: I'm Jonah. Today: Maclaurin series. How to build complicated functions like e to the x, sine x and ln of one plus x, using nothing but polynomials.
+LUCAS: I'm Lucas. Today: Maclaurin series. How to build complicated functions like e to the x, sine x and ln of one plus x, using nothing but polynomials.
 
-MAYA: Here's a question to start. How does your calculator know what sine of zero point three is? It can't draw a triangle. It can only add, subtract, multiply and divide.
+SOFIA: Here's a question to start. How does your calculator know what sine of zero point three is? It can't draw a triangle. It can only add, subtract, multiply and divide.
 
-JONAH: And the answer, roughly, is that it uses a polynomial that behaves almost exactly like sine near zero. Polynomials only need adding and multiplying. Calculators love them.
+LUCAS: And the answer, roughly, is that it uses a polynomial that behaves almost exactly like sine near zero. Polynomials only need adding and multiplying. Calculators love them.
 
-MAYA: So the big idea of a Maclaurin series: approximate a function f of x by a polynomial that matches f really well near x equals zero.
+SOFIA: So the big idea of a Maclaurin series: approximate a function f of x by a polynomial that matches f really well near x equals zero.
 
-JONAH: How do we make a polynomial "match" a function? Step by step. First, match the value at zero. Then match the gradient at zero. Then match the curvature, the second derivative, at zero. Then the third derivative, and so on.
+LUCAS: How do we make a polynomial "match" a function? Step by step. First, match the value at zero. Then match the gradient at zero. Then match the curvature, the second derivative, at zero. Then the third derivative, and so on.
 
-MAYA: It's like forging a signature. First you get the starting point right. Then the direction of the first stroke. Then how it curves. The more details you copy, the more convincing the forgery.
+SOFIA: It's like forging a signature. First you get the starting point right. Then the direction of the first stroke. Then how it curves. The more details you copy, the more convincing the forgery.
 
-JONAH: Let's do it for e to the x. We want a polynomial a plus b x plus c x squared plus d x cubed and so on.
+LUCAS: Let's do it for e to the x. We want a polynomial a plus b x plus c x squared plus d x cubed and so on.
 
-MAYA: Match the value. At zero, e to the zero is one. The polynomial at zero is just a. So a equals one.
+SOFIA: Match the value. At zero, e to the zero is one. The polynomial at zero is just a. So a equals one.
 
-JONAH: Match the first derivative. The derivative of e to the x is e to the x, which is one at zero. The derivative of the polynomial is b plus two c x plus three d x squared, which is b at zero. So b equals one.
+LUCAS: Match the first derivative. The derivative of e to the x is e to the x, which is one at zero. The derivative of the polynomial is b plus two c x plus three d x squared, which is b at zero. So b equals one.
 
-MAYA: Match the second derivative. e to the x again gives one. The polynomial's second derivative is two c plus six d x, which is two c at zero. So two c equals one, c equals one half.
+SOFIA: Match the second derivative. e to the x again gives one. The polynomial's second derivative is two c plus six d x, which is two c at zero. So two c equals one, c equals one half.
 
-JONAH: Third derivative. One again. Polynomial: six d. So d equals one sixth.
+LUCAS: Third derivative. One again. Polynomial: six d. So d equals one sixth.
 
-MAYA: And there's the pattern. The coefficient of x to the n is the nth derivative at zero, divided by n factorial. Because differentiating x to the n, n times, gives n factorial.
+SOFIA: And there's the pattern. The coefficient of x to the n is the nth derivative at zero, divided by n factorial. Because differentiating x to the n, n times, gives n factorial.
 
-JONAH: So the general Maclaurin series is: f of zero, plus f dash of zero x, plus f double dash of zero over two factorial x squared, plus the third derivative at zero over three factorial x cubed, and so on forever.
+LUCAS: So the general Maclaurin series is: f of zero, plus f dash of zero x, plus f double dash of zero over two factorial x squared, plus the third derivative at zero over three factorial x cubed, and so on forever.
 
-MAYA: For e to the x, every derivative at zero is one. So e to the x equals one plus x plus x squared over two factorial plus x cubed over three factorial plus and so on.
+SOFIA: For e to the x, every derivative at zero is one. So e to the x equals one plus x plus x squared over two factorial plus x cubed over three factorial plus and so on.
 
-JONAH: Let's test it. Estimate e, which is e to the one. One plus one plus a half plus a sixth plus one over twenty four. That's two point seven zero eight. The real value of e is two point seven one eight. Five terms and we're already close. Add more terms and it gets as close as you like.
+LUCAS: Let's test it. Estimate e, which is e to the one. One plus one plus a half plus a sixth plus one over twenty four. That's two point seven zero eight. The real value of e is two point seven one eight. Five terms and we're already close. Add more terms and it gets as close as you like.
 
-MAYA: Now a full worked example. Find the Maclaurin series for sine x.
+SOFIA: Now a full worked example. Find the Maclaurin series for sine x.
 
-JONAH: List the derivatives at zero. f is sine x, at zero that's zero. f dash is cos x, at zero that's one. f double dash is minus sine x, zero. Third derivative is minus cos x, minus one. Fourth derivative is sine x again, zero. And then the cycle repeats.
+LUCAS: List the derivatives at zero. f is sine x, at zero that's zero. f dash is cos x, at zero that's one. f double dash is minus sine x, zero. Third derivative is minus cos x, minus one. Fourth derivative is sine x again, zero. And then the cycle repeats.
 
-MAYA: So the values go zero, one, zero, minus one, zero, one, zero, minus one.
+SOFIA: So the values go zero, one, zero, minus one, zero, one, zero, minus one.
 
-JONAH: Plug in. Zero, plus one times x, plus zero, plus minus one over three factorial x cubed, plus zero, plus one over five factorial x to the fifth.
+LUCAS: Plug in. Zero, plus one times x, plus zero, plus minus one over three factorial x cubed, plus zero, plus one over five factorial x to the fifth.
 
-MAYA: So sine x equals x minus x cubed over six plus x to the fifth over a hundred and twenty minus and so on.
+SOFIA: So sine x equals x minus x cubed over six plus x to the fifth over a hundred and twenty minus and so on.
 
-JONAH: And look at the first term. Near zero, sine x is approximately x. That's why the limit of sine x over x as x goes to zero is one. The series explains it instantly.
+LUCAS: And look at the first term. Near zero, sine x is approximately x. That's why the limit of sine x over x as x goes to zero is one. The series explains it instantly.
 
-MAYA: Let's test it. Sine of zero point three. x is zero point three. x cubed over six is zero point zero two seven over six, which is zero point zero zero four five. So sine of zero point three is about zero point two nine five five. The real value is zero point two nine five five two. Two terms, four decimal places.
+SOFIA: Let's test it. Sine of zero point three. x is zero point three. x cubed over six is zero point zero two seven over six, which is zero point zero zero four five. So sine of zero point three is about zero point two nine five five. The real value is zero point two nine five five two. Two terms, four decimal places.
 
-JONAH: Common mistakes. Number one: forgetting the factorials. Each term is the derivative divided by n factorial.
+LUCAS: Common mistakes. Number one: forgetting the factorials. Each term is the derivative divided by n factorial.
 
-MAYA: Number two: evaluating derivatives at x instead of at zero. The coefficients are numbers, the derivatives at zero, not functions.
+SOFIA: Number two: evaluating derivatives at x instead of at zero. The coefficients are numbers, the derivatives at zero, not functions.
 
-JONAH: Number three: losing track of signs in the derivative cycle for sine and cos. Write the derivatives in a list before substituting.
+LUCAS: Number three: losing track of signs in the derivative cycle for sine and cos. Write the derivatives in a list before substituting.
 
-MAYA: Exam tip. The series for e to the x, sine x, cos x, ln of one plus x, and one plus x to the power p are in the formula booklet. So most exam questions ask you to adapt them, by substituting, multiplying, or differentiating. But you still need to be able to derive a series from scratch when they say "by finding derivatives" or "from first principles".
+SOFIA: Exam tip. The series for e to the x, sine x, cos x, ln of one plus x, and one plus x to the power p are in the formula booklet. So most exam questions ask you to adapt them, by substituting, multiplying, or differentiating. But you still need to be able to derive a series from scratch when they say "by finding derivatives" or "from first principles".
 
-JONAH: Recap. A Maclaurin series approximates a function near zero by matching its value and all its derivatives at zero. The coefficient of x to the n is the nth derivative at zero over n factorial. e to the x is one plus x plus x squared over two factorial and so on. Sine x is x minus x cubed over three factorial plus x to the fifth over five factorial.
+LUCAS: Recap. A Maclaurin series approximates a function near zero by matching its value and all its derivatives at zero. The coefficient of x to the n is the nth derivative at zero over n factorial. e to the x is one plus x plus x squared over two factorial and so on. Sine x is x minus x cubed over three factorial plus x to the fifth over five factorial.
 
-MAYA: Next episode: the big five series, and how to remember them all. See you there.
+SOFIA: Next episode: the big five series, and how to remember them all. See you there.

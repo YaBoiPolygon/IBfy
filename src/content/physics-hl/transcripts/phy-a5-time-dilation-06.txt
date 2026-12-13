@@ -1,75 +1,75 @@
-JONAH: Final episode of the time dilation playlist, all about the exam. Maya, what should people hear before Paper Two?
+LUCAS: Final episode of the time dilation playlist, all about the exam. Sofia, what should people hear before Paper Two?
 
-MAYA: A method. Time dilation questions look different on the surface, but underneath they all follow the same four steps.
+SOFIA: A method. Time dilation questions look different on the surface, but underneath they all follow the same four steps.
 
-JONAH: Step one?
+LUCAS: Step one?
 
-MAYA: Step one: name the two events in words, like "the ship leaves Earth" and "the ship reaches the star". That forces you to think about where each one happens.
+SOFIA: Step one: name the two events in words, like "the ship leaves Earth" and "the ship reaches the star". That forces you to think about where each one happens.
 
-JONAH: Step two?
+LUCAS: Step two?
 
-MAYA: Identify the frame in which both events happen at the same place. That frame measures the proper time, delta t naught. Write a sentence saying so. That sentence often earns a mark on its own.
+SOFIA: Identify the frame in which both events happen at the same place. That frame measures the proper time, delta t naught. Write a sentence saying so. That sentence often earns a mark on its own.
 
-JONAH: Step three?
+LUCAS: Step three?
 
-MAYA: Calculate gamma, carefully, and keep at least three or four significant figures. Gamma equals one over the square root of one minus v squared over c squared. If v is given as a fraction of c, like zero point nine five c, just use zero point nine five. If v is in metres per second, divide by three point zero zero times ten to the eight first.
+SOFIA: Calculate gamma, carefully, and keep at least three or four significant figures. Gamma equals one over the square root of one minus v squared over c squared. If v is given as a fraction of c, like zero point nine five c, just use zero point nine five. If v is in metres per second, divide by three point zero zero times ten to the eight first.
 
-JONAH: And step four?
+LUCAS: And step four?
 
-MAYA: Apply delta t equals gamma delta t naught, and immediately sanity-check: the dilated time must be bigger than the proper time. If not, you've flipped it.
+SOFIA: Apply delta t equals gamma delta t naught, and immediately sanity-check: the dilated time must be bigger than the proper time. If not, you've flipped it.
 
-JONAH: Let's put it to work.
+LUCAS: Let's put it to work.
 
-MAYA: Here's an original one. A beam of pions is produced in a laboratory, moving at zero point nine five c. The mean lifetime of a pion at rest is twenty-six nanoseconds. Part a: calculate the mean lifetime of the pions measured in the laboratory. Part b: calculate the mean distance they travel in the laboratory before decaying.
+SOFIA: Here's an original one. A beam of pions is produced in a laboratory, moving at zero point nine five c. The mean lifetime of a pion at rest is twenty-six nanoseconds. Part a: calculate the mean lifetime of the pions measured in the laboratory. Part b: calculate the mean distance they travel in the laboratory before decaying.
 
-JONAH: Okay, method. Step one, events: the pion is created, and the pion decays.
+LUCAS: Okay, method. Step one, events: the pion is created, and the pion decays.
 
-MAYA: Step two?
+SOFIA: Step two?
 
-JONAH: In the pion's rest frame, both happen at the same place, the pion itself. So twenty-six nanoseconds is the proper time, delta t naught.
+LUCAS: In the pion's rest frame, both happen at the same place, the pion itself. So twenty-six nanoseconds is the proper time, delta t naught.
 
-MAYA: Step three.
+SOFIA: Step three.
 
-JONAH: Gamma. Zero point nine five squared is zero point nine zero two five. One minus that is zero point zero nine seven five. Square root is about zero point three one two two. One over that is about three point two zero.
+LUCAS: Gamma. Zero point nine five squared is zero point nine zero two five. One minus that is zero point zero nine seven five. Square root is about zero point three one two two. One over that is about three point two zero.
 
-MAYA: Step four.
+SOFIA: Step four.
 
-JONAH: Delta t equals gamma times delta t naught: three point two zero times twenty-six nanoseconds. About eighty-three nanoseconds. And that's bigger than twenty-six, so the sanity check passes.
+LUCAS: Delta t equals gamma times delta t naught: three point two zero times twenty-six nanoseconds. About eighty-three nanoseconds. And that's bigger than twenty-six, so the sanity check passes.
 
-MAYA: Lovely. Part b?
+SOFIA: Lovely. Part b?
 
-JONAH: Distance in the lab equals lab speed times lab time. Zero point nine five times three times ten to the eight is two point eight five times ten to the eight metres per second. Times eighty-three point three times ten to the minus nine seconds. That's about twenty-four metres.
+LUCAS: Distance in the lab equals lab speed times lab time. Zero point nine five times three times ten to the eight is two point eight five times ten to the eight metres per second. Times eighty-three point three times ten to the minus nine seconds. That's about twenty-four metres.
 
-MAYA: Perfect: twenty-four metres to two significant figures. And notice the trap. If you used the proper lifetime, twenty-six nanoseconds, with the lab speed, you'd get about seven point four metres, which is wrong. Distances in the lab frame need times in the lab frame.
+SOFIA: Perfect: twenty-four metres to two significant figures. And notice the trap. If you used the proper lifetime, twenty-six nanoseconds, with the lab speed, you'd get about seven point four metres, which is wrong. Distances in the lab frame need times in the lab frame.
 
-JONAH: So "don't mix frames" is the golden rule.
+LUCAS: So "don't mix frames" is the golden rule.
 
-MAYA: The golden rule. Now let's talk units, because this is where easy marks leak away. First, nanoseconds and microseconds. Write the power of ten every time you substitute: twenty-six times ten to the minus nine, not just twenty-six.
+SOFIA: The golden rule. Now let's talk units, because this is where easy marks leak away. First, nanoseconds and microseconds. Write the power of ten every time you substitute: twenty-six times ten to the minus nine, not just twenty-six.
 
-JONAH: And light-years?
+LUCAS: And light-years?
 
-MAYA: Light-years are lovely if you use them consistently. A light-year is the distance light travels in one year, so the speed of light is exactly one light-year per year. So a twelve light-year journey at zero point eight c takes fifteen years, no conversions needed. Just don't mix light-years with metres or seconds in the same line.
+SOFIA: Light-years are lovely if you use them consistently. A light-year is the distance light travels in one year, so the speed of light is exactly one light-year per year. So a twelve light-year journey at zero point eight c takes fifteen years, no conversions needed. Just don't mix light-years with metres or seconds in the same line.
 
-JONAH: Significant figures?
+LUCAS: Significant figures?
 
-MAYA: Match the data: zero point nine five c has two significant figures, so give two or three. Keep extra figures in gamma during the working and round only at the end.
+SOFIA: Match the data: zero point nine five c has two significant figures, so give two or three. Keep extra figures in gamma during the working and round only at the end.
 
-JONAH: What about "show that" questions?
+LUCAS: What about "show that" questions?
 
-MAYA: In a "show that", the answer is given, so the marks are for the working. Show every substitution and give your result to one more significant figure than the value quoted. If they say "show that gamma is about ten", write ten point zero.
+SOFIA: In a "show that", the answer is given, so the marks are for the working. Show every substitution and give your result to one more significant figure than the value quoted. If they say "show that gamma is about ten", write ten point zero.
 
-JONAH: Other question styles?
+LUCAS: Other question styles?
 
-MAYA: Three more to recognise. One: the reverse question, where you're told the time dilation and asked for the speed. Rearrange: v over c equals the square root of one minus one over gamma squared. Two: the "explain" question, like "explain how muon observations support time dilation". Use the words "more muons detected than expected classically" and "consistent with the dilated half-life". Three: the combined question that also asks for length contraction. That's where you remember proper time and proper length often belong to different observers.
+SOFIA: Three more to recognise. One: the reverse question, where you're told the time dilation and asked for the speed. Rearrange: v over c equals the square root of one minus one over gamma squared. Two: the "explain" question, like "explain how muon observations support time dilation". Use the words "more muons detected than expected classically" and "consistent with the dilated half-life". Three: the combined question that also asks for length contraction. That's where you remember proper time and proper length often belong to different observers.
 
-JONAH: And the data booklet?
+LUCAS: And the data booklet?
 
-MAYA: It gives the gamma formula, time dilation, length contraction, the Lorentz transformations, velocity addition and the spacetime interval. Find that page during reading time.
+SOFIA: It gives the gamma formula, time dilation, length contraction, the Lorentz transformations, velocity addition and the spacetime interval. Find that page during reading time.
 
-JONAH: Lightning recap of the method.
+LUCAS: Lightning recap of the method.
 
-MAYA: Name the events. Find the frame where they're at the same place: that's the proper time. Calculate gamma to several significant figures. Multiply, and check the dilated time is bigger. Never mix frames.
+SOFIA: Name the events. Find the frame where they're at the same place: that's the proper time. Calculate gamma to several significant figures. Multiply, and check the dilated time is bigger. Never mix frames.
 
-JONAH: And for units: powers of ten every time, light-years per year means c equals one, and round only at the end.
+LUCAS: And for units: powers of ten every time, light-years per year means c equals one, and round only at the end.
 
-MAYA: That's the whole playlist. Moving clocks run slow, the light clock shows why, proper time is the shortest, muons prove it, the twins test our understanding, and this method turns it into marks. Good luck, and see you in length contraction.
+SOFIA: That's the whole playlist. Moving clocks run slow, the light clock shows why, proper time is the shortest, muons prove it, the twins test our understanding, and this method turns it into marks. Good luck, and see you in length contraction.

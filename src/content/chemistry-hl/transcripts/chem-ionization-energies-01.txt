@@ -1,55 +1,55 @@
-JONAH: Welcome to an HL episode of IBfy. Today we're asking a simple but powerful question. How much energy does it take to rip an electron right out of an atom?
+LUCAS: Welcome to an HL episode of IBfy. Today we're asking a simple but powerful question. How much energy does it take to rip an electron right out of an atom?
 
-MAYA: That energy is called the ionization energy. And the amazing thing is that we can measure it just by looking carefully at the light atoms give out. So this episode is the bridge between emission spectra and ionization energies.
+SOFIA: That energy is called the ionization energy. And the amazing thing is that we can measure it just by looking carefully at the light atoms give out. So this episode is the bridge between emission spectra and ionization energies.
 
-JONAH: Let's start with a definition, because examiners ask for it word for word. The first ionization energy is the minimum energy required to remove one electron from each atom in one mole of gaseous atoms, in their ground state.
+LUCAS: Let's start with a definition, because examiners ask for it word for word. The first ionization energy is the minimum energy required to remove one electron from each atom in one mole of gaseous atoms, in their ground state.
 
-MAYA: There's a lot packed into that. Let's unpack it. One mole, because we report it in kilojoules per mole. Gaseous atoms, because in a solid or liquid you'd also need energy to separate the atoms from each other. And ground state, meaning the electrons start in their lowest energy arrangement.
+SOFIA: There's a lot packed into that. Let's unpack it. One mole, because we report it in kilojoules per mole. Gaseous atoms, because in a solid or liquid you'd also need energy to separate the atoms from each other. And ground state, meaning the electrons start in their lowest energy arrangement.
 
-JONAH: And we can write it as an equation. For sodium: N a, gas, goes to N a plus, gas, plus an electron. Notice both state symbols are g for gas.
+LUCAS: And we can write it as an equation. For sodium: N a, gas, goes to N a plus, gas, plus an electron. Notice both state symbols are g for gas.
 
-MAYA: Now, how does this connect to spectra? Let's go back to hydrogen. Remember the staircase picture, with energy levels getting closer together as you go up?
+SOFIA: Now, how does this connect to spectra? Let's go back to hydrogen. Remember the staircase picture, with energy levels getting closer together as you go up?
 
-JONAH: Yes. Level one at the bottom, then a big gap to level two, a smaller gap to three, smaller to four, and so on. The steps get shallower and shallower.
+LUCAS: Yes. Level one at the bottom, then a big gap to level two, a smaller gap to three, smaller to four, and so on. The steps get shallower and shallower.
 
-MAYA: Keep going up that staircase, and the steps get so small that they basically merge into a smooth slope. And at the very top, you reach the edge of the atom. We call that n equals infinity. An electron at n equals infinity is no longer attached to the atom at all. It's been removed.
+SOFIA: Keep going up that staircase, and the steps get so small that they basically merge into a smooth slope. And at the very top, you reach the edge of the atom. We call that n equals infinity. An electron at n equals infinity is no longer attached to the atom at all. It's been removed.
 
-JONAH: So moving an electron from n equals one all the way to n equals infinity is exactly ionization, for a hydrogen atom in its ground state.
+LUCAS: So moving an electron from n equals one all the way to n equals infinity is exactly ionization, for a hydrogen atom in its ground state.
 
-MAYA: Now think about the emission spectrum. Look at the series of lines produced when electrons fall down to n equals one. That's in the ultraviolet for hydrogen. The lines get closer and closer together at higher frequencies, because the levels above are getting closer together.
+SOFIA: Now think about the emission spectrum. Look at the series of lines produced when electrons fall down to n equals one. That's in the ultraviolet for hydrogen. The lines get closer and closer together at higher frequencies, because the levels above are getting closer together.
 
-JONAH: And eventually the lines merge into a continuum. The point where they merge is called the convergence limit.
+LUCAS: And eventually the lines merge into a continuum. The point where they merge is called the convergence limit.
 
-MAYA: And the convergence limit corresponds to an electron falling from n equals infinity to n equals one. Which is the reverse of ionization. So the energy of a photon at the convergence limit equals the ionization energy of one atom.
+SOFIA: And the convergence limit corresponds to an electron falling from n equals infinity to n equals one. Which is the reverse of ionization. So the energy of a photon at the convergence limit equals the ionization energy of one atom.
 
-JONAH: That's the key insight. I like to picture a ball rolling down a hill into a valley. The highest point the ball can fall from, while still landing in the valley, is the rim. The energy from the rim to the bottom is exactly the energy you'd need to push the ball out.
+LUCAS: That's the key insight. I like to picture a ball rolling down a hill into a valley. The highest point the ball can fall from, while still landing in the valley, is the rim. The energy from the rim to the bottom is exactly the energy you'd need to push the ball out.
 
-MAYA: Lovely. Let's do a worked example. The convergence limit for the hydrogen series ending at n equals one is at a frequency of three point two nine times ten to the fifteen hertz. Calculate the ionization energy of hydrogen in kilojoules per mole.
+SOFIA: Lovely. Let's do a worked example. The convergence limit for the hydrogen series ending at n equals one is at a frequency of three point two nine times ten to the fifteen hertz. Calculate the ionization energy of hydrogen in kilojoules per mole.
 
-JONAH: Step one. Energy of one photon. The data booklet gives E equals h f, where h is the Planck constant, six point six three times ten to the minus thirty-four joule seconds.
+LUCAS: Step one. Energy of one photon. The data booklet gives E equals h f, where h is the Planck constant, six point six three times ten to the minus thirty-four joule seconds.
 
-MAYA: So E equals six point six three times ten to the minus thirty-four, times three point two nine times ten to the fifteen. That's two point one eight times ten to the minus eighteen joules.
+SOFIA: So E equals six point six three times ten to the minus thirty-four, times three point two nine times ten to the fifteen. That's two point one eight times ten to the minus eighteen joules.
 
-JONAH: That's the energy to ionize one atom. Step two. Scale up to a mole. Multiply by the Avogadro constant, six point oh two times ten to the twenty-three.
+LUCAS: That's the energy to ionize one atom. Step two. Scale up to a mole. Multiply by the Avogadro constant, six point oh two times ten to the twenty-three.
 
-MAYA: Two point one eight one times ten to the minus eighteen, times six point oh two times ten to the twenty-three, gives one point three one times ten to the six joules per mole.
+SOFIA: Two point one eight one times ten to the minus eighteen, times six point oh two times ten to the twenty-three, gives one point three one times ten to the six joules per mole.
 
-JONAH: Step three. Convert to kilojoules. Divide by a thousand. One thousand three hundred and ten kilojoules per mole, to three significant figures.
+LUCAS: Step three. Convert to kilojoules. Divide by a thousand. One thousand three hundred and ten kilojoules per mole, to three significant figures.
 
-MAYA: And the data booklet value for hydrogen is one thousand three hundred and twelve. So that's a beautiful match. We measured the energy to remove an electron just by looking at light.
+SOFIA: And the data booklet value for hydrogen is one thousand three hundred and twelve. So that's a beautiful match. We measured the energy to remove an electron just by looking at light.
 
-JONAH: Let's do the misconceptions. Number one. Using the wrong series. The series of lines ending at n equals two, the visible one, also has a convergence limit. But that gives the energy to remove an electron from n equals two, an excited state. For the ionization energy, you need the series ending at the ground state, n equals one for hydrogen.
+LUCAS: Let's do the misconceptions. Number one. Using the wrong series. The series of lines ending at n equals two, the visible one, also has a convergence limit. But that gives the energy to remove an electron from n equals two, an excited state. For the ionization energy, you need the series ending at the ground state, n equals one for hydrogen.
 
-MAYA: Number two. Forgetting the two conversions. Multiply by the Avogadro constant, and divide by one thousand. If your ionization energy comes out as something times ten to the minus eighteen kilojoules per mole, you've missed a step.
+SOFIA: Number two. Forgetting the two conversions. Multiply by the Avogadro constant, and divide by one thousand. If your ionization energy comes out as something times ten to the minus eighteen kilojoules per mole, you've missed a step.
 
-JONAH: Number three. Thinking ionization energy is released. It's always absorbed. Ionization is endothermic, because you're pulling a negative electron away from a positive nucleus.
+LUCAS: Number three. Thinking ionization energy is released. It's always absorbed. Ionization is endothermic, because you're pulling a negative electron away from a positive nucleus.
 
-MAYA: Number four. Leaving out state symbols in the equation. "N a goes to N a plus plus e minus" without the g's is not the definition. The g's are worth the mark.
+SOFIA: Number four. Leaving out state symbols in the equation. "N a goes to N a plus plus e minus" without the g's is not the definition. The g's are worth the mark.
 
-JONAH: Exam tip. If a question gives you a wavelength instead of a frequency, first use c equals f lambda to get the frequency, with the wavelength in metres. Nanometres times ten to the minus nine. Then E equals h f, then times L, then divide by a thousand. Four steps, write each one down.
+LUCAS: Exam tip. If a question gives you a wavelength instead of a frequency, first use c equals f lambda to get the frequency, with the wavelength in metres. Nanometres times ten to the minus nine. Then E equals h f, then times L, then divide by a thousand. Four steps, write each one down.
 
-MAYA: Recap. First ionization energy is the minimum energy to remove one electron from each atom in a mole of gaseous ground-state atoms. Energy levels converge to n equals infinity, the edge of the atom. The convergence limit in the emission spectrum corresponds to ionization. Use E equals h f, multiply by L, and convert to kilojoules per mole.
+SOFIA: Recap. First ionization energy is the minimum energy to remove one electron from each atom in a mole of gaseous ground-state atoms. Energy levels converge to n equals infinity, the edge of the atom. The convergence limit in the emission spectrum corresponds to ionization. Use E equals h f, multiply by L, and convert to kilojoules per mole.
 
-JONAH: Next time, we'll practise that calculation with more examples, including wavelengths.
+LUCAS: Next time, we'll practise that calculation with more examples, including wavelengths.
 
-MAYA: See you there.
+SOFIA: See you there.

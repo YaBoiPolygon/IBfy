@@ -1,55 +1,55 @@
-MAYA: Welcome to IBfy. Today we're starting the standing waves and resonance playlist.
+SOFIA: Welcome to IBfy. Today we're starting the standing waves and resonance playlist.
 
-JONAH: And we're starting with a puzzle. Pluck a guitar string. It vibrates. But does a wave travel anywhere?
+LUCAS: And we're starting with a puzzle. Pluck a guitar string. It vibrates. But does a wave travel anywhere?
 
-MAYA: If you look closely, especially with slow-motion video, the string doesn't look like a wave racing along it. It looks like a shape that just swells up and down in place. The ends don't move at all, and the middle moves the most.
+SOFIA: If you look closely, especially with slow-motion video, the string doesn't look like a wave racing along it. It looks like a shape that just swells up and down in place. The ends don't move at all, and the middle moves the most.
 
-JONAH: That's a standing wave. Sometimes called a stationary wave. And it's built from two travelling waves.
+LUCAS: That's a standing wave. Sometimes called a stationary wave. And it's built from two travelling waves.
 
-MAYA: Here's how. When you pluck the string, waves travel out towards each end. At each fixed end they reflect and come back. So now you have two waves of the same frequency and the same amplitude travelling in opposite directions along the same string.
+SOFIA: Here's how. When you pluck the string, waves travel out towards each end. At each fixed end they reflect and come back. So now you have two waves of the same frequency and the same amplitude travelling in opposite directions along the same string.
 
-JONAH: And they superpose. Remember superposition: at every point, the displacements add.
+LUCAS: And they superpose. Remember superposition: at every point, the displacements add.
 
-MAYA: At certain points, the two waves always cancel. One is always pushing up exactly when the other is pushing down. Those points never move. They're called nodes.
+SOFIA: At certain points, the two waves always cancel. One is always pushing up exactly when the other is pushing down. Those points never move. They're called nodes.
 
-JONAH: And halfway between the nodes are points where the two waves always reinforce, giving the biggest oscillation. Those are antinodes.
+LUCAS: And halfway between the nodes are points where the two waves always reinforce, giving the biggest oscillation. Those are antinodes.
 
-MAYA: So you get this fixed pattern of loops. Nodes, then a swelling loop with an antinode in its middle, then another node, another loop, and so on.
+SOFIA: So you get this fixed pattern of loops. Nodes, then a swelling loop with an antinode in its middle, then another node, another loop, and so on.
 
-JONAH: I like to imagine two conveyor belts of waves running in opposite directions past each other. Neither pattern stays still, but the sum of them does. The pattern stands still, even though each component is moving.
+LUCAS: I like to imagine two conveyor belts of waves running in opposite directions past each other. Neither pattern stays still, but the sum of them does. The pattern stands still, even though each component is moving.
 
-MAYA: Let's get the key measurements. The distance between two adjacent nodes is half a wavelength. Same for two adjacent antinodes. And from a node to the nearest antinode is a quarter of a wavelength.
+SOFIA: Let's get the key measurements. The distance between two adjacent nodes is half a wavelength. Same for two adjacent antinodes. And from a node to the nearest antinode is a quarter of a wavelength.
 
-JONAH: That's lambda over two between nodes. Very commonly tested. If a question shows you a standing wave with three loops on a string ninety centimetres long, each loop is thirty centimetres, and that's half a wavelength. So the wavelength is sixty centimetres.
+LUCAS: That's lambda over two between nodes. Very commonly tested. If a question shows you a standing wave with three loops on a string ninety centimetres long, each loop is thirty centimetres, and that's half a wavelength. So the wavelength is sixty centimetres.
 
-MAYA: Now, standing waves are genuinely different from travelling waves, and examiners love asking you to compare them. Let's go through the differences.
+SOFIA: Now, standing waves are genuinely different from travelling waves, and examiners love asking you to compare them. Let's go through the differences.
 
-JONAH: First, amplitude. In a travelling wave, every point oscillates with the same amplitude. In a standing wave, the amplitude depends on where you are. Zero at nodes, maximum at antinodes, and in between, somewhere in the middle.
+LUCAS: First, amplitude. In a travelling wave, every point oscillates with the same amplitude. In a standing wave, the amplitude depends on where you are. Zero at nodes, maximum at antinodes, and in between, somewhere in the middle.
 
-MAYA: Second, phase. In a travelling wave, the phase changes smoothly as you move along the wave. Each point is a bit behind its neighbour. In a standing wave, all the points within one loop move together, perfectly in phase. They all go up together, all reach their peak together.
+SOFIA: Second, phase. In a travelling wave, the phase changes smoothly as you move along the wave. Each point is a bit behind its neighbour. In a standing wave, all the points within one loop move together, perfectly in phase. They all go up together, all reach their peak together.
 
-JONAH: And points in adjacent loops are in antiphase. When one loop is up, the next loop is down. Like a row of people doing alternate jumping jacks.
+LUCAS: And points in adjacent loops are in antiphase. When one loop is up, the next loop is down. Like a row of people doing alternate jumping jacks.
 
-MAYA: Third, energy. A travelling wave transfers energy from one place to another. A standing wave doesn't transfer energy along the string. The energy is stored in the pattern, sloshing between kinetic and potential, but it isn't going anywhere.
+SOFIA: Third, energy. A travelling wave transfers energy from one place to another. A standing wave doesn't transfer energy along the string. The energy is stored in the pattern, sloshing between kinetic and potential, but it isn't going anywhere.
 
-JONAH: Fourth, the wavelength. For a travelling wave, it's the distance between adjacent points in phase. For a standing wave, the wavelength is twice the distance between adjacent nodes. It's the wavelength of the two travelling waves that made it.
+LUCAS: Fourth, the wavelength. For a travelling wave, it's the distance between adjacent points in phase. For a standing wave, the wavelength is twice the distance between adjacent nodes. It's the wavelength of the two travelling waves that made it.
 
-MAYA: Let's do a quick worked example. A string is fixed at both ends, and vibrates in a pattern with four loops. The string is one point two metres long and the frequency is one hundred hertz. Find the wavelength and the wave speed.
+SOFIA: Let's do a quick worked example. A string is fixed at both ends, and vibrates in a pattern with four loops. The string is one point two metres long and the frequency is one hundred hertz. Find the wavelength and the wave speed.
 
-JONAH: Four loops, each loop is half a wavelength. So four times lambda over two equals one point two. Two lambda equals one point two, so lambda equals zero point six metres.
+LUCAS: Four loops, each loop is half a wavelength. So four times lambda over two equals one point two. Two lambda equals one point two, so lambda equals zero point six metres.
 
-MAYA: Speed is f lambda. One hundred times zero point six is sixty metres per second. And that's the speed of the travelling waves that make up the standing wave.
+SOFIA: Speed is f lambda. One hundred times zero point six is sixty metres per second. And that's the speed of the travelling waves that make up the standing wave.
 
-JONAH: Now, a really important point. Not every frequency can produce a standing wave on a given string. Because both ends are fixed, they must be nodes. So only patterns that fit a whole number of loops into the string's length are allowed.
+LUCAS: Now, a really important point. Not every frequency can produce a standing wave on a given string. Because both ends are fixed, they must be nodes. So only patterns that fit a whole number of loops into the string's length are allowed.
 
-MAYA: Those allowed patterns are called harmonics, and they're what give instruments their sound. We'll go through them properly in the next two episodes, on strings and then pipes.
+SOFIA: Those allowed patterns are called harmonics, and they're what give instruments their sound. We'll go through them properly in the next two episodes, on strings and then pipes.
 
-JONAH: Common misconceptions. One: saying the distance between nodes is a wavelength. It's half. Two: saying a standing wave transfers energy. It doesn't, at least not overall. Three: saying the points at a node are momentarily still. No, they're always still.
+LUCAS: Common misconceptions. One: saying the distance between nodes is a wavelength. It's half. Two: saying a standing wave transfers energy. It doesn't, at least not overall. Three: saying the points at a node are momentarily still. No, they're always still.
 
-MAYA: And four, a subtle one. At certain instants the whole string is perfectly flat. Students think the wave has disappeared. But the string is still moving. At that instant all the energy is kinetic.
+SOFIA: And four, a subtle one. At certain instants the whole string is perfectly flat. Students think the wave has disappeared. But the string is still moving. At that instant all the energy is kinetic.
 
-JONAH: Exam tip. If asked to describe how a standing wave forms, you need three ingredients for full marks: two waves travelling in opposite directions, with the same frequency and similar amplitude, superposing. Usually one is a reflection of the other.
+LUCAS: Exam tip. If asked to describe how a standing wave forms, you need three ingredients for full marks: two waves travelling in opposite directions, with the same frequency and similar amplitude, superposing. Usually one is a reflection of the other.
 
-MAYA: Recap. Standing waves form when two identical waves travel in opposite directions and superpose. Nodes never move, antinodes have maximum amplitude. Nodes are half a wavelength apart. Points in one loop are in phase, adjacent loops are in antiphase. And there's no net energy transfer.
+SOFIA: Recap. Standing waves form when two identical waves travel in opposite directions and superpose. Nodes never move, antinodes have maximum amplitude. Nodes are half a wavelength apart. Points in one loop are in phase, adjacent loops are in antiphase. And there's no net energy transfer.
 
-JONAH: Next episode, strings and harmonics.
+LUCAS: Next episode, strings and harmonics.

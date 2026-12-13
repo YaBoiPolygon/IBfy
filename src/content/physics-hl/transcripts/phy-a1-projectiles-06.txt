@@ -1,69 +1,69 @@
-JONAH: Welcome to the projectile exam lab. I'm Jonah.
+LUCAS: Welcome to the projectile exam lab. I'm Lucas.
 
-MAYA: And I'm Maya. This is the final episode of the playlist, and it's all about turning understanding into marks. We'll do one full exam-style problem out loud, then build a checklist.
+SOFIA: And I'm Sofia. This is the final episode of the playlist, and it's all about turning understanding into marks. We'll do one full exam-style problem out loud, then build a checklist.
 
-JONAH: Here's the problem. A ball is thrown from a height of two metres above level ground, at fifteen metres per second, at thirty degrees above the horizontal. Find the time of flight, the horizontal distance travelled, and the speed on landing. Ignore air resistance.
+LUCAS: Here's the problem. A ball is thrown from a height of two metres above level ground, at fifteen metres per second, at thirty degrees above the horizontal. Find the time of flight, the horizontal distance travelled, and the speed on landing. Ignore air resistance.
 
-MAYA: Notice straight away: launch height and landing height are different. So the symmetric shortcuts and the range formula are off the table. We go back to SUVAT.
+SOFIA: Notice straight away: launch height and landing height are different. So the symmetric shortcuts and the range formula are off the table. We go back to SUVAT.
 
-JONAH: Step one: choose directions and an origin. I'll put the origin at the launch point, take up as positive, so g is minus nine point eight one. The ground is then at a vertical displacement of minus two metres.
+LUCAS: Step one: choose directions and an origin. I'll put the origin at the launch point, take up as positive, so g is minus nine point eight one. The ground is then at a vertical displacement of minus two metres.
 
-MAYA: Step two: components. Horizontal: fifteen cos thirty, which is about thirteen point zero metres per second. Vertical: fifteen sin thirty, which is exactly seven point five metres per second, since sin thirty is a half.
+SOFIA: Step two: components. Horizontal: fifteen cos thirty, which is about thirteen point zero metres per second. Vertical: fifteen sin thirty, which is exactly seven point five metres per second, since sin thirty is a half.
 
-JONAH: Step three: find the time from the vertical. We know s, u and a, and we want t. That's s equals u t plus a half a t squared.
+LUCAS: Step three: find the time from the vertical. We know s, u and a, and we want t. That's s equals u t plus a half a t squared.
 
-MAYA: So minus two equals seven point five t minus four point nine zero five t squared. Rearranged: four point nine zero five t squared minus seven point five t minus two equals zero.
+SOFIA: So minus two equals seven point five t minus four point nine zero five t squared. Rearranged: four point nine zero five t squared minus seven point five t minus two equals zero.
 
-JONAH: A quadratic. Use the formula or your calculator's solver.
+LUCAS: A quadratic. Use the formula or your calculator's solver.
 
-MAYA: t equals seven point five plus or minus the square root of seven point five squared plus four times four point nine zero five times two, all over two times four point nine zero five.
+SOFIA: t equals seven point five plus or minus the square root of seven point five squared plus four times four point nine zero five times two, all over two times four point nine zero five.
 
-JONAH: Inside the root: fifty six point two five plus thirty nine point two four, which is ninety five point four nine. Square root is about nine point seven seven.
+LUCAS: Inside the root: fifty six point two five plus thirty nine point two four, which is ninety five point four nine. Square root is about nine point seven seven.
 
-MAYA: So t equals seven point five plus nine point seven seven, over nine point eight one. That's seventeen point two seven over nine point eight one, about one point seven six seconds.
+SOFIA: So t equals seven point five plus nine point seven seven, over nine point eight one. That's seventeen point two seven over nine point eight one, about one point seven six seconds.
 
-JONAH: And the other root?
+LUCAS: And the other root?
 
-MAYA: Seven point five minus nine point seven seven is negative, giving a negative time. Physically, that's when the ball would have been at ground level if its path extended backward before the throw. We reject it, and it's worth writing one short phrase saying so.
+SOFIA: Seven point five minus nine point seven seven is negative, giving a negative time. Physically, that's when the ball would have been at ground level if its path extended backward before the throw. We reject it, and it's worth writing one short phrase saying so.
 
-JONAH: Step four: horizontal distance. Thirteen point zero times one point seven six, which is about twenty two point nine metres.
+LUCAS: Step four: horizontal distance. Thirteen point zero times one point seven six, which is about twenty two point nine metres.
 
-MAYA: Step five: speed on landing. We could find the vertical velocity at landing and use Pythagoras. But there's a quicker route: energy.
+SOFIA: Step five: speed on landing. We could find the vertical velocity at landing and use Pythagoras. But there's a quicker route: energy.
 
-JONAH: The energy shortcut. Kinetic energy gained equals gravitational potential energy lost. After cancelling mass, v squared equals u squared plus two g h.
+LUCAS: The energy shortcut. Kinetic energy gained equals gravitational potential energy lost. After cancelling mass, v squared equals u squared plus two g h.
 
-MAYA: v squared equals fifteen squared plus two times nine point eight one times two, so two hundred and twenty five plus thirty nine point two four, which is two hundred and sixty four point two four. Square root, about sixteen point three metres per second.
+SOFIA: v squared equals fifteen squared plus two times nine point eight one times two, so two hundred and twenty five plus thirty nine point two four, which is two hundred and sixty four point two four. Square root, about sixteen point three metres per second.
 
-JONAH: And the energy method didn't care about the angle at all. Any direction gives the same landing speed.
+LUCAS: And the energy method didn't care about the angle at all. Any direction gives the same landing speed.
 
-MAYA: If the question also wanted the direction, then you'd need the components. Vertical velocity at landing is minus the square root of seven point five squared plus two times nine point eight one times two, which is minus nine point seven seven. The angle below horizontal is inverse tan of nine point seven seven over thirteen point zero, about thirty seven degrees.
+SOFIA: If the question also wanted the direction, then you'd need the components. Vertical velocity at landing is minus the square root of seven point five squared plus two times nine point eight one times two, which is minus nine point seven seven. The angle below horizontal is inverse tan of nine point seven seven over thirteen point zero, about thirty seven degrees.
 
-JONAH: Steeper than the thirty degree launch, because it fell further than it rose.
+LUCAS: Steeper than the thirty degree launch, because it fell further than it rose.
 
-MAYA: Okay, let's build the checklist.
+SOFIA: Okay, let's build the checklist.
 
-JONAH: One: draw a quick sketch, mark the launch point, landing point, and your positive direction.
+LUCAS: One: draw a quick sketch, mark the launch point, landing point, and your positive direction.
 
-MAYA: Two: resolve the launch velocity and write the components clearly, with units.
+SOFIA: Two: resolve the launch velocity and write the components clearly, with units.
 
-JONAH: Three: two columns, horizontal and vertical. Horizontal acceleration zero. Vertical acceleration g with the right sign.
+LUCAS: Three: two columns, horizontal and vertical. Horizontal acceleration zero. Vertical acceleration g with the right sign.
 
-MAYA: Four: decide which column gives you the time. Usually vertical. If the horizontal distance is given, like a wall a certain distance away, then the horizontal column gives the time instead.
+SOFIA: Four: decide which column gives you the time. Usually vertical. If the horizontal distance is given, like a wall a certain distance away, then the horizontal column gives the time instead.
 
-JONAH: Five: check whether launch and landing heights match. If not, no range formula, no "double the time to the top".
+LUCAS: Five: check whether launch and landing heights match. If not, no range formula, no "double the time to the top".
 
-MAYA: Six: if only speed is needed, consider energy. It's fast and avoids rounding errors.
+SOFIA: Six: if only speed is needed, consider energy. It's fast and avoids rounding errors.
 
-JONAH: Seven: present answers with sensible significant figures. The data had two or three significant figures, so give two or three. Don't write sixteen point two five five four six.
+LUCAS: Seven: present answers with sensible significant figures. The data had two or three significant figures, so give two or three. Don't write sixteen point two five five four six.
 
-MAYA: Eight: sanity checks. Positive time? Landing speed bigger than launch speed if it landed lower?
+SOFIA: Eight: sanity checks. Positive time? Landing speed bigger than launch speed if it landed lower?
 
-JONAH: And two classic traps. "The velocity at the highest point" is not zero, it's u cos theta, horizontal. And in "show that" questions, reach a value with more precision than the one given, and show the working.
+LUCAS: And two classic traps. "The velocity at the highest point" is not zero, it's u cos theta, horizontal. And in "show that" questions, reach a value with more precision than the one given, and show the working.
 
-MAYA: And about the data booklet. The SUVAT equations are in it. The projectile range and height formulas are not. So practise deriving them, or better, practise solving directly from components.
+SOFIA: And about the data booklet. The SUVAT equations are in it. The projectile range and height formulas are not. So practise deriving them, or better, practise solving directly from components.
 
-JONAH: Final recap of the whole playlist?
+LUCAS: Final recap of the whole playlist?
 
-MAYA: Projectiles are two motions sharing one clock. Constant velocity horizontally, constant acceleration g vertically. Resolve, pick the column with three knowns, solve for time, then use it in the other column. Use energy for quick speed checks. And with air resistance, expect lower, shorter, lopsided paths.
+SOFIA: Projectiles are two motions sharing one clock. Constant velocity horizontally, constant acceleration g vertically. Resolve, pick the column with three knowns, solve for time, then use it in the other column. Use energy for quick speed checks. And with air resistance, expect lower, shorter, lopsided paths.
 
-JONAH: That's projectile motion. Go try the question bank attached to this playlist. See you next time.
+LUCAS: That's projectile motion. Go try the question bank attached to this playlist. See you next time.

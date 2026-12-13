@@ -1,55 +1,55 @@
-JONAH: Welcome to the exam clinic, the last episode of our equilibrium series. Today we're not learning new chemistry. We're learning how to turn the chemistry you know into marks.
+LUCAS: Welcome to the exam clinic, the last episode of our equilibrium series. Today we're not learning new chemistry. We're learning how to turn the chemistry you know into marks.
 
-MAYA: Because equilibrium is one of those topics where students often understand it perfectly, and still drop marks, because their explanations miss one keyword.
+SOFIA: Because equilibrium is one of those topics where students often understand it perfectly, and still drop marks, because their explanations miss one keyword.
 
-JONAH: So let's do it like a real exam. I'll read a question, we'll talk through a model answer, and then we'll look at what typically goes wrong.
+LUCAS: So let's do it like a real exam. I'll read a question, we'll talk through a model answer, and then we'll look at what typically goes wrong.
 
-MAYA: Question one. Sulfur dioxide reacts with oxygen to form sulfur trioxide. Two S O two plus O two in equilibrium with two S O three. Delta H is negative. State and explain the effect on the equilibrium yield of sulfur trioxide of increasing the temperature. Two marks.
+SOFIA: Question one. Sulfur dioxide reacts with oxygen to form sulfur trioxide. Two S O two plus O two in equilibrium with two S O three. Delta H is negative. State and explain the effect on the equilibrium yield of sulfur trioxide of increasing the temperature. Two marks.
 
-JONAH: Model answer. "The yield of sulfur trioxide decreases. The forward reaction is exothermic, so increasing the temperature shifts the position of equilibrium to the left, in the endothermic direction, to absorb the added heat."
+LUCAS: Model answer. "The yield of sulfur trioxide decreases. The forward reaction is exothermic, so increasing the temperature shifts the position of equilibrium to the left, in the endothermic direction, to absorb the added heat."
 
-MAYA: Mark one for the effect, yield decreases. Mark two for the reason, linked to the forward reaction being exothermic and the endothermic direction being favoured.
+SOFIA: Mark one for the effect, yield decreases. Mark two for the reason, linked to the forward reaction being exothermic and the endothermic direction being favoured.
 
-JONAH: Common mistake: writing "the equilibrium shifts left because of Le Chatelier's principle". That's not an explanation, that's a name. You need to say why it shifts left: because the reverse direction is endothermic.
+LUCAS: Common mistake: writing "the equilibrium shifts left because of Le Chatelier's principle". That's not an explanation, that's a name. You need to say why it shifts left: because the reverse direction is endothermic.
 
-MAYA: Question two. Same reaction. State the effect of increasing the pressure on the value of K c. One mark.
+SOFIA: Question two. Same reaction. State the effect of increasing the pressure on the value of K c. One mark.
 
-JONAH: Model answer: "No change. K c only depends on temperature."
+LUCAS: Model answer: "No change. K c only depends on temperature."
 
-MAYA: That's a one-word trap. So many students write "K c increases, because the equilibrium shifts right." The equilibrium does shift right, but K c is constant.
+SOFIA: That's a one-word trap. So many students write "K c increases, because the equilibrium shifts right." The equilibrium does shift right, but K c is constant.
 
-JONAH: Question three. Data-based. A student measured the equilibrium constant for a reaction at three temperatures. At three hundred kelvin, K c was ten point five. At four hundred kelvin, it was two point one. At five hundred kelvin, zero point six. Deduce, giving a reason, whether the forward reaction is exothermic or endothermic.
+LUCAS: Question three. Data-based. A student measured the equilibrium constant for a reaction at three temperatures. At three hundred kelvin, K c was ten point five. At four hundred kelvin, it was two point one. At five hundred kelvin, zero point six. Deduce, giving a reason, whether the forward reaction is exothermic or endothermic.
 
-MAYA: Model answer: "K c decreases as temperature increases, so increasing temperature shifts the equilibrium to the left. Since increasing temperature favours the endothermic direction, the reverse reaction is endothermic, so the forward reaction is exothermic."
+SOFIA: Model answer: "K c decreases as temperature increases, so increasing temperature shifts the equilibrium to the left. Since increasing temperature favours the endothermic direction, the reverse reaction is endothermic, so the forward reaction is exothermic."
 
-JONAH: Notice the chain of logic. Data trend, direction of shift, link to the endothermic direction, conclusion. Each link is often worth a mark.
+LUCAS: Notice the chain of logic. Data trend, direction of shift, link to the endothermic direction, conclusion. Each link is often worth a mark.
 
-MAYA: Question four, a colour-change question. Chromate ions, yellow, plus hydrogen ions, in equilibrium with dichromate ions, orange, plus water. Describe what is observed when sodium hydroxide solution is added, and explain.
+SOFIA: Question four, a colour-change question. Chromate ions, yellow, plus hydrogen ions, in equilibrium with dichromate ions, orange, plus water. Describe what is observed when sodium hydroxide solution is added, and explain.
 
-JONAH: Model answer: "The solution turns from orange to yellow. Hydroxide ions react with hydrogen ions to form water, decreasing the concentration of H plus. The position of equilibrium shifts to the left to replace the H plus ions, forming more yellow chromate ions."
+LUCAS: Model answer: "The solution turns from orange to yellow. Hydroxide ions react with hydrogen ions to form water, decreasing the concentration of H plus. The position of equilibrium shifts to the left to replace the H plus ions, forming more yellow chromate ions."
 
-MAYA: The step students miss is the middle one. Sodium hydroxide isn't in the equation. So you have to explain how it affects something that is: it removes H plus.
+SOFIA: The step students miss is the middle one. Sodium hydroxide isn't in the equation. So you have to explain how it affects something that is: it removes H plus.
 
-JONAH: Question five, comparison. Explain why the industrial production of ammonia uses an iron catalyst, even though the catalyst does not affect the equilibrium yield.
+LUCAS: Question five, comparison. Explain why the industrial production of ammonia uses an iron catalyst, even though the catalyst does not affect the equilibrium yield.
 
-MAYA: Model answer: "The catalyst provides an alternative pathway with a lower activation energy, increasing the rate of both the forward and reverse reactions equally. So equilibrium is reached more quickly, allowing a reasonable rate at a lower temperature, which gives a higher equilibrium yield than would be possible at the higher temperature needed without a catalyst."
+SOFIA: Model answer: "The catalyst provides an alternative pathway with a lower activation energy, increasing the rate of both the forward and reverse reactions equally. So equilibrium is reached more quickly, allowing a reasonable rate at a lower temperature, which gives a higher equilibrium yield than would be possible at the higher temperature needed without a catalyst."
 
-JONAH: That last clause is the clever bit. The catalyst indirectly improves the yield, because it lets you use a lower temperature. But it does not shift the equilibrium itself.
+LUCAS: That last clause is the clever bit. The catalyst indirectly improves the yield, because it lets you use a lower temperature. But it does not shift the equilibrium itself.
 
-MAYA: Let's summarise the five deadly traps we've seen. Trap one: saying the concentrations are equal at equilibrium, instead of constant.
+SOFIA: Let's summarise the five deadly traps we've seen. Trap one: saying the concentrations are equal at equilibrium, instead of constant.
 
-JONAH: Trap two: saying K changes with pressure or concentration. Only temperature changes K.
+LUCAS: Trap two: saying K changes with pressure or concentration. Only temperature changes K.
 
-MAYA: Trap three: saying a catalyst increases the yield.
+SOFIA: Trap three: saying a catalyst increases the yield.
 
-JONAH: Trap four: naming Le Chatelier without explaining the direction. Always say which direction is favoured and why.
+LUCAS: Trap four: naming Le Chatelier without explaining the direction. Always say which direction is favoured and why.
 
-MAYA: Trap five: forgetting that only gases count for pressure, and only when the moles of gas differ.
+SOFIA: Trap five: forgetting that only gases count for pressure, and only when the moles of gas differ.
 
-JONAH: Command terms matter here too. "State" means a short answer, no explanation needed. "Explain" means you must give the reason. "Deduce" means reach a conclusion from data you're given, so quote the data. "Predict" means give the expected result, sometimes with a reason. Answer the command term, not just the topic.
+LUCAS: Command terms matter here too. "State" means a short answer, no explanation needed. "Explain" means you must give the reason. "Deduce" means reach a conclusion from data you're given, so quote the data. "Predict" means give the expected result, sometimes with a reason. Answer the command term, not just the topic.
 
-MAYA: And for multiple-choice equilibrium questions, my tip is: decide the direction of shift and the effect on K separately. Write them as two little notes in the margin. Many of the distractors combine a correct shift with a wrong K, or the other way round.
+SOFIA: And for multiple-choice equilibrium questions, my tip is: decide the direction of shift and the effect on K separately. Write them as two little notes in the margin. Many of the distractors combine a correct shift with a wrong K, or the other way round.
 
-JONAH: Final recap for the whole series. Equilibrium is dynamic: equal rates, constant concentrations. K c is products over reactants, raised to their coefficients. A big K means products dominate. Le Chatelier: the position shifts to partially counteract a change. Concentration and pressure shift the position but leave K unchanged. Temperature changes K. Catalysts change neither, only the rate.
+LUCAS: Final recap for the whole series. Equilibrium is dynamic: equal rates, constant concentrations. K c is products over reactants, raised to their coefficients. A big K means products dominate. Le Chatelier: the position shifts to partially counteract a change. Concentration and pressure shift the position but leave K unchanged. Temperature changes K. Catalysts change neither, only the rate.
 
-MAYA: If you can say all of that confidently, you're ready for any equilibrium question at standard level. And if you're higher level, the next playlist takes you into reaction quotients and ICE tables. Thanks for listening, and see you there.
+SOFIA: If you can say all of that confidently, you're ready for any equilibrium question at standard level. And if you're higher level, the next playlist takes you into reaction quotients and ICE tables. Thanks for listening, and see you there.

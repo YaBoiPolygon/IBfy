@@ -1,63 +1,63 @@
-MAYA: Welcome to IBfy. I'm Maya.
+SOFIA: Welcome to IBfy. I'm Sofia.
 
-JONAH: And I'm Jonah. We're starting Topic Two, Functions, with the simplest function of all: the straight line.
+LUCAS: And I'm Lucas. We're starting Topic Two, Functions, with the simplest function of all: the straight line.
 
-MAYA: And even though you've seen lines for years, there are a few precise ideas the IB expects you to nail. So let's build them up properly.
+SOFIA: And even though you've seen lines for years, there are a few precise ideas the IB expects you to nail. So let's build them up properly.
 
-JONAH: Let's start with gradient, also called slope. Imagine you're cycling up a hill. What makes a hill hard?
+LUCAS: Let's start with gradient, also called slope. Imagine you're cycling up a hill. What makes a hill hard?
 
-MAYA: How much it goes up for every bit you go forward. A hill that rises two metres for every ten metres forward is gentle. One that rises five metres for every ten forward is a real struggle.
+SOFIA: How much it goes up for every bit you go forward. A hill that rises two metres for every ten metres forward is gentle. One that rises five metres for every ten forward is a real struggle.
 
-JONAH: That's gradient. Rise over run. The change in y divided by the change in x.
+LUCAS: That's gradient. Rise over run. The change in y divided by the change in x.
 
-MAYA: So between two points, x one, y one and x two, y two, the gradient m is y two minus y one, over x two minus x one.
+SOFIA: So between two points, x one, y one and x two, y two, the gradient m is y two minus y one, over x two minus x one.
 
-JONAH: Let's do one. The line through negative two, five and four, negative seven.
+LUCAS: Let's do one. The line through negative two, five and four, negative seven.
 
-MAYA: y two minus y one: negative seven minus five, which is negative twelve. x two minus x one: four minus negative two, which is six. So the gradient is negative twelve over six, which is negative two.
+SOFIA: y two minus y one: negative seven minus five, which is negative twelve. x two minus x one: four minus negative two, which is six. So the gradient is negative twelve over six, which is negative two.
 
-JONAH: Negative gradient means the line goes downhill as you move right. Positive means uphill. Zero means flat, a horizontal line. And a vertical line has an undefined gradient, because the run is zero and you can't divide by zero.
+LUCAS: Negative gradient means the line goes downhill as you move right. Positive means uphill. Zero means flat, a horizontal line. And a vertical line has an undefined gradient, because the run is zero and you can't divide by zero.
 
-MAYA: The most common slip is mixing the order. If you do y two minus y one on top, you must do x two minus x one on the bottom, same order. If you flip one but not the other, you get the wrong sign.
+SOFIA: The most common slip is mixing the order. If you do y two minus y one on top, you must do x two minus x one on the bottom, same order. If you flip one but not the other, you get the wrong sign.
 
-JONAH: Now, the three forms of a straight line. The IB formula booklet lists them, and questions will ask for specific ones.
+LUCAS: Now, the three forms of a straight line. The IB formula booklet lists them, and questions will ask for specific ones.
 
-MAYA: Form one: gradient intercept form. y equals m x plus c. m is the gradient, and c is the y intercept, where the line crosses the y axis.
+SOFIA: Form one: gradient intercept form. y equals m x plus c. m is the gradient, and c is the y intercept, where the line crosses the y axis.
 
-JONAH: Form two: point gradient form. y minus y one equals m times x minus x one. You use this when you know the gradient and one point on the line. It's the most useful form for finding equations.
+LUCAS: Form two: point gradient form. y minus y one equals m times x minus x one. You use this when you know the gradient and one point on the line. It's the most useful form for finding equations.
 
-MAYA: Form three: general form. a x plus b y plus d equals zero. Usually the question says a, b and d should be integers, so no fractions allowed.
+SOFIA: Form three: general form. a x plus b y plus d equals zero. Usually the question says a, b and d should be integers, so no fractions allowed.
 
-JONAH: Let's find the equation of our line through negative two, five with gradient negative two.
+LUCAS: Let's find the equation of our line through negative two, five with gradient negative two.
 
-MAYA: Point gradient form. y minus five equals negative two times x minus negative two. That's y minus five equals negative two times x plus two.
+SOFIA: Point gradient form. y minus five equals negative two times x minus negative two. That's y minus five equals negative two times x plus two.
 
-JONAH: Careful with the double negative. x minus negative two is x plus two.
+LUCAS: Careful with the double negative. x minus negative two is x plus two.
 
-MAYA: Expand: y minus five equals negative two x minus four. Add five: y equals negative two x plus one.
+SOFIA: Expand: y minus five equals negative two x minus four. Add five: y equals negative two x plus one.
 
-JONAH: And let's check it with the other point, four, negative seven. Negative two times four plus one is negative seven. It works.
+LUCAS: And let's check it with the other point, four, negative seven. Negative two times four plus one is negative seven. It works.
 
-MAYA: In general form, we'd move everything to one side: two x plus y minus one equals zero.
+SOFIA: In general form, we'd move everything to one side: two x plus y minus one equals zero.
 
-JONAH: Now let's go the other way. If someone gives you three x minus four y plus twelve equals zero, what's the gradient?
+LUCAS: Now let's go the other way. If someone gives you three x minus four y plus twelve equals zero, what's the gradient?
 
-MAYA: A lot of students say three. But that's wrong. You need y on its own. Rearrange: four y equals three x plus twelve. So y equals three quarters x plus three.
+SOFIA: A lot of students say three. But that's wrong. You need y on its own. Rearrange: four y equals three x plus twelve. So y equals three quarters x plus three.
 
-JONAH: So the gradient is three quarters, and the y intercept is three. For the x intercept, set y equal to zero: three x plus twelve equals zero, so x is negative four.
+LUCAS: So the gradient is three quarters, and the y intercept is three. For the x intercept, set y equal to zero: three x plus twelve equals zero, so x is negative four.
 
-MAYA: Let's do an everyday example, because the IB loves linear models. A phone plan costs fifteen dollars a month plus five cents per megabyte of data.
+SOFIA: Let's do an everyday example, because the IB loves linear models. A phone plan costs fifteen dollars a month plus five cents per megabyte of data.
 
-JONAH: So the cost C equals zero point zero five times d, plus fifteen, where d is megabytes. The gradient, zero point zero five, is the rate: the extra cost for each extra megabyte. The intercept, fifteen, is the fixed cost: what you pay even with no data.
+LUCAS: So the cost C equals zero point zero five times d, plus fifteen, where d is megabytes. The gradient, zero point zero five, is the rate: the extra cost for each extra megabyte. The intercept, fifteen, is the fixed cost: what you pay even with no data.
 
-MAYA: Questions often ask you to interpret the gradient or the intercept in context. And the answer must mention units and the actual situation. Not "the gradient is the slope", but "each additional megabyte costs five cents".
+SOFIA: Questions often ask you to interpret the gradient or the intercept in context. And the answer must mention units and the actual situation. Not "the gradient is the slope", but "each additional megabyte costs five cents".
 
-JONAH: Common mistakes, quickly. Sign errors in point gradient form when the point has negative coordinates. Reading the gradient straight from general form without rearranging. And leaving fractions in general form when the question wants integers. Multiply through to clear them.
+LUCAS: Common mistakes, quickly. Sign errors in point gradient form when the point has negative coordinates. Reading the gradient straight from general form without rearranging. And leaving fractions in general form when the question wants integers. Multiply through to clear them.
 
-MAYA: Exam tip. Read the last line of the question carefully to see which form they want. If it says "in the form a x plus b y plus d equals zero where a, b and d are integers", then y equals three quarters x plus three will lose a mark, even though it's the same line.
+SOFIA: Exam tip. Read the last line of the question carefully to see which form they want. If it says "in the form a x plus b y plus d equals zero where a, b and d are integers", then y equals three quarters x plus three will lose a mark, even though it's the same line.
 
-JONAH: Recap. Gradient is rise over run, change in y over change in x, in the same order. There are three forms: y equals m x plus c, y minus y one equals m times x minus x one, and a x plus b y plus d equals zero. Use point gradient form to find equations. Rearrange to y equals form to read off the gradient. And in context, the gradient is a rate and the intercept is a starting value.
+LUCAS: Recap. Gradient is rise over run, change in y over change in x, in the same order. There are three forms: y equals m x plus c, y minus y one equals m times x minus x one, and a x plus b y plus d equals zero. Use point gradient form to find equations. Rearrange to y equals form to read off the gradient. And in context, the gradient is a rate and the intercept is a starting value.
 
-MAYA: Next episode: parallel and perpendicular lines, and that famous negative reciprocal.
+SOFIA: Next episode: parallel and perpendicular lines, and that famous negative reciprocal.
 
-JONAH: See you there.
+LUCAS: See you there.

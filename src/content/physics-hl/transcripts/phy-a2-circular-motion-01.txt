@@ -1,79 +1,79 @@
-MAYA: Welcome back to IBfy. I'm Maya.
+SOFIA: Welcome back to IBfy. I'm Sofia.
 
-JONAH: I'm Jonah. Today we're going round in circles. On purpose.
+LUCAS: I'm Lucas. Today we're going round in circles. On purpose.
 
-MAYA: Circular motion. And it starts with what sounds like a contradiction. An object moving in a circle at constant speed is accelerating.
+SOFIA: Circular motion. And it starts with what sounds like a contradiction. An object moving in a circle at constant speed is accelerating.
 
-JONAH: Which feels wrong. If the speedometer isn't changing, how can I be accelerating?
+LUCAS: Which feels wrong. If the speedometer isn't changing, how can I be accelerating?
 
-MAYA: Because acceleration is the rate of change of velocity, not speed. And velocity is a vector. It has a direction. In a circle, the direction of motion is constantly changing, so the velocity is constantly changing, so there's an acceleration.
+SOFIA: Because acceleration is the rate of change of velocity, not speed. And velocity is a vector. It has a direction. In a circle, the direction of motion is constantly changing, so the velocity is constantly changing, so there's an acceleration.
 
-JONAH: So a car on a roundabout heading north, then north-east, then east, at the same speed, has a different velocity every instant.
+LUCAS: So a car on a roundabout heading north, then north-east, then east, at the same speed, has a different velocity every instant.
 
-MAYA: Exactly. So which way does that acceleration point?
+SOFIA: Exactly. So which way does that acceleration point?
 
-JONAH: I'll take a guess, towards the centre?
+LUCAS: I'll take a guess, towards the centre?
 
-MAYA: Towards the centre. That's why it's called centripetal acceleration. Centripetal literally means centre-seeking.
+SOFIA: Towards the centre. That's why it's called centripetal acceleration. Centripetal literally means centre-seeking.
 
-JONAH: Can we see why it points inward?
+LUCAS: Can we see why it points inward?
 
-MAYA: Try this. Imagine a ball on a string, swung in a horizontal circle. At each instant, the velocity points along the tangent, at right angles to the string. If the string snapped, the ball would fly off along that tangent in a straight line, by Newton's first law.
+SOFIA: Try this. Imagine a ball on a string, swung in a horizontal circle. At each instant, the velocity points along the tangent, at right angles to the string. If the string snapped, the ball would fly off along that tangent in a straight line, by Newton's first law.
 
-JONAH: So the string is constantly pulling the ball inward, away from that straight line, bending its path into a circle.
+LUCAS: So the string is constantly pulling the ball inward, away from that straight line, bending its path into a circle.
 
-MAYA: Yes. And the change in velocity over a short time always points towards the centre. So the acceleration points to the centre, and by Newton's second law, the resultant force points to the centre too.
+SOFIA: Yes. And the change in velocity over a short time always points towards the centre. So the acceleration points to the centre, and by Newton's second law, the resultant force points to the centre too.
 
-JONAH: What's the size of that acceleration?
+LUCAS: What's the size of that acceleration?
 
-MAYA: Centripetal acceleration equals v squared over r, where v is the speed and r is the radius of the circle.
+SOFIA: Centripetal acceleration equals v squared over r, where v is the speed and r is the radius of the circle.
 
-JONAH: So faster means much more acceleration, because it's squared. And a tighter circle, smaller radius, also means more acceleration.
+LUCAS: So faster means much more acceleration, because it's squared. And a tighter circle, smaller radius, also means more acceleration.
 
-JONAH: Let's do a worked example.
+LUCAS: Let's do a worked example.
 
-MAYA: A car drives around a roundabout of radius twenty metres at ten metres per second. That's thirty six kilometres per hour. What's its centripetal acceleration?
+SOFIA: A car drives around a roundabout of radius twenty metres at ten metres per second. That's thirty six kilometres per hour. What's its centripetal acceleration?
 
-JONAH: v squared over r. Ten squared is a hundred. Divided by twenty. Five metres per second squared.
+LUCAS: v squared over r. Ten squared is a hundred. Divided by twenty. Five metres per second squared.
 
-MAYA: Now suppose the car has a mass of a thousand kilograms. What resultant force does it need?
+SOFIA: Now suppose the car has a mass of a thousand kilograms. What resultant force does it need?
 
-JONAH: F equals m a, a thousand times five, five thousand newtons, towards the centre of the roundabout.
+LUCAS: F equals m a, a thousand times five, five thousand newtons, towards the centre of the roundabout.
 
-MAYA: And here's the key question that comes up every time. Where does that five thousand newtons actually come from?
+SOFIA: And here's the key question that comes up every time. Where does that five thousand newtons actually come from?
 
-JONAH: It's not a new kind of force, is it?
+LUCAS: It's not a new kind of force, is it?
 
-MAYA: No. And this is crucial. Centripetal force is not a separate force that appears on a free-body diagram. It's the name for whatever real force, or combination of forces, happens to point towards the centre. For the car, it's friction between the tyres and the road.
+SOFIA: No. And this is crucial. Centripetal force is not a separate force that appears on a free-body diagram. It's the name for whatever real force, or combination of forces, happens to point towards the centre. For the car, it's friction between the tyres and the road.
 
-JONAH: For the ball on the string, it's tension. For the Moon orbiting Earth, it's gravity.
+LUCAS: For the ball on the string, it's tension. For the Moon orbiting Earth, it's gravity.
 
-MAYA: Exactly. Now let's look at a second way to describe circular motion, using time. A child sits on a playground roundabout, two metres from the centre, and it takes four seconds to go around once.
+SOFIA: Exactly. Now let's look at a second way to describe circular motion, using time. A child sits on a playground roundabout, two metres from the centre, and it takes four seconds to go around once.
 
-JONAH: Four seconds is the period, T. And in one period, the child travels the circumference, two pi r.
+LUCAS: Four seconds is the period, T. And in one period, the child travels the circumference, two pi r.
 
-MAYA: So the speed is two pi r over T. Two pi times two, about twelve point six metres, divided by four seconds, which is about three point one four metres per second.
+SOFIA: So the speed is two pi r over T. Two pi times two, about twelve point six metres, divided by four seconds, which is about three point one four metres per second.
 
-JONAH: And the acceleration is v squared over r. Three point one four squared is about nine point eight seven, divided by two, about four point nine metres per second squared.
+LUCAS: And the acceleration is v squared over r. Three point one four squared is about nine point eight seven, divided by two, about four point nine metres per second squared.
 
-MAYA: Half of g. That's a pretty lively roundabout. There's also a neat alternative form: acceleration equals four pi squared r over T squared, which gives the same answer directly from the period.
+SOFIA: Half of g. That's a pretty lively roundabout. There's also a neat alternative form: acceleration equals four pi squared r over T squared, which gives the same answer directly from the period.
 
-JONAH: We'll go deeper into angular speed, omega, in the next episode.
+LUCAS: We'll go deeper into angular speed, omega, in the next episode.
 
-MAYA: Now, misconceptions. And this topic has a famous one.
+SOFIA: Now, misconceptions. And this topic has a famous one.
 
-JONAH: Centrifugal force.
+LUCAS: Centrifugal force.
 
-MAYA: Right. When a car turns sharply left, you feel thrown to the right. It feels like an outward force. But from the road's point of view, nothing is pushing you outward. Your body is simply trying to continue in a straight line, by inertia, and the car turns underneath you. The door then pushes you inward, providing your centripetal force.
+SOFIA: Right. When a car turns sharply left, you feel thrown to the right. It feels like an outward force. But from the road's point of view, nothing is pushing you outward. Your body is simply trying to continue in a straight line, by inertia, and the car turns underneath you. The door then pushes you inward, providing your centripetal force.
 
-JONAH: So on a free-body diagram, there is never an outward "centrifugal" force. Examiners will penalise it.
+LUCAS: So on a free-body diagram, there is never an outward "centrifugal" force. Examiners will penalise it.
 
-MAYA: Misconception two: "if speed is constant, the resultant force is zero." No, the resultant force is centripetal, mv squared over r, pointing inward.
+SOFIA: Misconception two: "if speed is constant, the resultant force is zero." No, the resultant force is centripetal, mv squared over r, pointing inward.
 
-JONAH: Misconception three: "an object released from circular motion flies outward, radially." No. It flies off along the tangent, in the direction it was moving at that instant.
+LUCAS: Misconception three: "an object released from circular motion flies outward, radially." No. It flies off along the tangent, in the direction it was moving at that instant.
 
-MAYA: Think of sparks from a grinding wheel. They fly off tangentially, not straight out from the centre. Exam tip: when you see a circular motion question, first ask "what provides the centripetal force?" Name the real force. Then write that real force, or the resultant of real forces towards the centre, equals m v squared over r. That one line sets up almost every problem.
+SOFIA: Think of sparks from a grinding wheel. They fly off tangentially, not straight out from the centre. Exam tip: when you see a circular motion question, first ask "what provides the centripetal force?" Name the real force. Then write that real force, or the resultant of real forces towards the centre, equals m v squared over r. That one line sets up almost every problem.
 
-JONAH: Recap. Moving in a circle means accelerating, even at constant speed, because the velocity's direction changes. The acceleration points to the centre, with size v squared over r. The centripetal force is provided by real forces, like tension, friction or gravity, never by an extra outward force. And objects released from circles fly off along the tangent.
+LUCAS: Recap. Moving in a circle means accelerating, even at constant speed, because the velocity's direction changes. The acceleration points to the centre, with size v squared over r. The centripetal force is provided by real forces, like tension, friction or gravity, never by an extra outward force. And objects released from circles fly off along the tangent.
 
-MAYA: Next time: radians, angular speed and period. See you there.
+SOFIA: Next time: radians, angular speed and period. See you there.

@@ -1,51 +1,51 @@
-MAYA: Welcome back to IBfy. Today we are starting lines in vector form, and Jonah, I want to begin with a question. How would you describe a straight line to someone who has never seen a graph?
+SOFIA: Welcome back to IBfy. Today we are starting lines in vector form, and Lucas, I want to begin with a question. How would you describe a straight line to someone who has never seen a graph?
 
-JONAH: Honestly, I'd probably say, stand here, face that way, and keep walking.
+LUCAS: Honestly, I'd probably say, stand here, face that way, and keep walking.
 
-MAYA: That is exactly the vector equation of a line. A starting point, a direction, and a dial that says how far you have walked. Everything else today is just making that sentence precise.
+SOFIA: That is exactly the vector equation of a line. A starting point, a direction, and a dial that says how far you have walked. Everything else today is just making that sentence precise.
 
-JONAH: Okay, so in symbols, the thing we see in the formula booklet is r equals a plus lambda b.
+LUCAS: Okay, so in symbols, the thing we see in the formula booklet is r equals a plus lambda b.
 
-MAYA: Right. Let's say it slowly. r is the position vector of any point on the line, the point you are trying to describe. a is the position vector of one known point on the line, your starting spot. b is a direction vector, the way you are facing. And lambda is a real number, the parameter, which tells you how many copies of b to walk.
+SOFIA: Right. Let's say it slowly. r is the position vector of any point on the line, the point you are trying to describe. a is the position vector of one known point on the line, your starting spot. b is a direction vector, the way you are facing. And lambda is a real number, the parameter, which tells you how many copies of b to walk.
 
-JONAH: So lambda equals zero means I haven't moved, I'm just at a.
+LUCAS: So lambda equals zero means I haven't moved, I'm just at a.
 
-MAYA: Yes. Lambda equals one, you have walked one full step of b. Lambda equals two and a half, two and a half steps. And lambda equals minus three means you turned around and walked three steps backwards. Because lambda can be any real number, positive, negative, fraction, you sweep out the whole infinite line in both directions.
+SOFIA: Yes. Lambda equals one, you have walked one full step of b. Lambda equals two and a half, two and a half steps. And lambda equals minus three means you turned around and walked three steps backwards. Because lambda can be any real number, positive, negative, fraction, you sweep out the whole infinite line in both directions.
 
-JONAH: I like thinking of it as a train on a straight track. The station is a, the track points along b, and lambda is the timetable telling you where the train is.
+LUCAS: I like thinking of it as a train on a straight track. The station is a, the track points along b, and lambda is the timetable telling you where the train is.
 
-MAYA: Lovely. And it works in two dimensions or three, which y equals m x plus c never could.
+SOFIA: Lovely. And it works in two dimensions or three, which y equals m x plus c never could.
 
-JONAH: Let's do one properly. Say a line goes through A, with coordinates two, minus one, three, and B, with coordinates five, one, minus one.
+LUCAS: Let's do one properly. Say a line goes through A, with coordinates two, minus one, three, and B, with coordinates five, one, minus one.
 
-MAYA: Great. First the direction. The direction from A to B is the vector AB, which is B minus A. So five minus two is three, one minus minus one is two, and minus one minus three is minus four. Direction three, two, minus four.
+SOFIA: Great. First the direction. The direction from A to B is the vector AB, which is B minus A. So five minus two is three, one minus minus one is two, and minus one minus three is minus four. Direction three, two, minus four.
 
-JONAH: And the starting point can just be A.
+LUCAS: And the starting point can just be A.
 
-MAYA: Yes. So r equals the vector two, minus one, three, plus lambda times the vector three, two, minus four. That's a complete answer.
+SOFIA: Yes. So r equals the vector two, minus one, three, plus lambda times the vector three, two, minus four. That's a complete answer.
 
-JONAH: Here's what always bugged me though. My friend used B as the starting point and the direction minus three, minus two, four. Her answer looked totally different. Who's right?
+LUCAS: Here's what always bugged me though. My friend used B as the starting point and the direction minus three, minus two, four. Her answer looked totally different. Who's right?
 
-MAYA: You both are. A line has infinitely many vector equations: any point on it, any non-zero multiple of the direction. Examiners accept all of them.
+SOFIA: You both are. A line has infinitely many vector equations: any point on it, any non-zero multiple of the direction. Examiners accept all of them.
 
-JONAH: Okay, so how do I check if some other point is on the line? Say C is eleven, five, minus nine.
+LUCAS: Okay, so how do I check if some other point is on the line? Say C is eleven, five, minus nine.
 
-MAYA: You ask: is there one single value of lambda that produces C? Look at the x coordinate first. Two plus three lambda equals eleven, so three lambda equals nine, lambda equals three. Now the important part. Test lambda equals three in the other two coordinates. y: minus one plus two times three is five. Matches. z: three minus four times three is minus nine. Matches.
+SOFIA: You ask: is there one single value of lambda that produces C? Look at the x coordinate first. Two plus three lambda equals eleven, so three lambda equals nine, lambda equals three. Now the important part. Test lambda equals three in the other two coordinates. y: minus one plus two times three is five. Matches. z: three minus four times three is minus nine. Matches.
 
-JONAH: So C is on the line, at lambda equals three.
+LUCAS: So C is on the line, at lambda equals three.
 
-MAYA: Exactly. And here's the first big mistake. Students find lambda from the x coordinate and declare victory. But if the y or z coordinate needed a different lambda, the point is not on the line. One lambda has to work for every component.
+SOFIA: Exactly. And here's the first big mistake. Students find lambda from the x coordinate and declare victory. But if the y or z coordinate needed a different lambda, the point is not on the line. One lambda has to work for every component.
 
-MAYA: Perfect. Now, a second way to see the same line is to split the vector equation into its components. x equals two plus three lambda, y equals minus one plus two lambda, z equals three minus four lambda. Those are the parametric equations. Same information, just written as three separate lines.
+SOFIA: Perfect. Now, a second way to see the same line is to split the vector equation into its components. x equals two plus three lambda, y equals minus one plus two lambda, z equals three minus four lambda. Those are the parametric equations. Same information, just written as three separate lines.
 
-JONAH: And there's a third form, the Cartesian one, with the fractions.
+LUCAS: And there's a third form, the Cartesian one, with the fractions.
 
-MAYA: Yes, more on that next episode. Make lambda the subject of each parametric equation and set them equal. x minus two over three equals y plus one over two equals z minus three over minus four. The point sits on top with its signs flipped, and the direction sits underneath.
+SOFIA: Yes, more on that next episode. Make lambda the subject of each parametric equation and set them equal. x minus two over three equals y plus one over two equals z minus three over minus four. The point sits on top with its signs flipped, and the direction sits underneath.
 
-JONAH: Any exam tip before we wrap?
+LUCAS: Any exam tip before we wrap?
 
-MAYA: Two. First, always write r equals at the start. Writing just "a plus lambda b" without r equals is not an equation, and on some markschemes it costs you the final mark. Second, when you have two lines in the same question, give them different parameters, lambda for one and mu for the other. Using the same letter for both is a classic way to get an intersection question completely wrong.
+SOFIA: Two. First, always write r equals at the start. Writing just "a plus lambda b" without r equals is not an equation, and on some markschemes it costs you the final mark. Second, when you have two lines in the same question, give them different parameters, lambda for one and mu for the other. Using the same letter for both is a classic way to get an intersection question completely wrong.
 
-JONAH: Let me try the recap. A line in vector form is r equals a plus lambda b: a is a point on the line, b is the direction, lambda is how far you walk. To get the direction from two points, subtract them. Any point and any multiple of the direction gives a valid equation. To test whether a point is on the line, find lambda from one component and check it works in all the others.
+LUCAS: Let me try the recap. A line in vector form is r equals a plus lambda b: a is a point on the line, b is the direction, lambda is how far you walk. To get the direction from two points, subtract them. Any point and any multiple of the direction gives a valid equation. To test whether a point is on the line, find lambda from one component and check it works in all the others.
 
-MAYA: And the same line can be written in vector, parametric or Cartesian form. Next time we'll practise switching between those three outfits. See you there.
+SOFIA: And the same line can be written in vector, parametric or Cartesian form. Next time we'll practise switching between those three outfits. See you there.

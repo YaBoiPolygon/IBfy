@@ -1,73 +1,73 @@
-MAYA: Welcome back to IBfy. Today we are stepping off the flat page and into actual space. Jonah, I want you to look around the room you're in right now.
+SOFIA: Welcome back to IBfy. Today we are stepping off the flat page and into actual space. Lucas, I want you to look around the room you're in right now.
 
-JONAH: Okay. I'm looking at a desk, a lamp, and a very sad houseplant.
+LUCAS: Okay. I'm looking at a desk, a lamp, and a very sad houseplant.
 
-MAYA: Perfect. Imagine a fly sitting on the tip of that lamp, and another fly on a leaf of the houseplant. How far apart are they?
+SOFIA: Perfect. Imagine a fly sitting on the tip of that lamp, and another fly on a leaf of the houseplant. How far apart are they?
 
-JONAH: In a straight line? Like, if one fly flew directly to the other?
+LUCAS: In a straight line? Like, if one fly flew directly to the other?
 
-MAYA: Exactly. That straight-line distance is what we're computing today. And the good news is, it's just Pythagoras, used twice.
+SOFIA: Exactly. That straight-line distance is what we're computing today. And the good news is, it's just Pythagoras, used twice.
 
-MAYA: So, in two dimensions, the distance between two points is the square root of the change in x squared plus the change in y squared. You draw a right-angled triangle where the horizontal leg is the change in x and the vertical leg is the change in y.
+SOFIA: So, in two dimensions, the distance between two points is the square root of the change in x squared plus the change in y squared. You draw a right-angled triangle where the horizontal leg is the change in x and the vertical leg is the change in y.
 
-JONAH: And the hypotenuse is the distance. Fine. But in three dimensions we've got a third direction, height, or z.
+LUCAS: And the hypotenuse is the distance. Fine. But in three dimensions we've got a third direction, height, or z.
 
-MAYA: Right. So here's the picture. Think of a shoebox. You want the distance from one bottom corner to the opposite top corner. First you walk diagonally across the floor of the box. That floor diagonal is the square root of length squared plus width squared.
+SOFIA: Right. So here's the picture. Think of a shoebox. You want the distance from one bottom corner to the opposite top corner. First you walk diagonally across the floor of the box. That floor diagonal is the square root of length squared plus width squared.
 
-JONAH: Then from the end of that diagonal I go straight up.
+LUCAS: Then from the end of that diagonal I go straight up.
 
-MAYA: Straight up, at right angles to the floor. So now you have a new right-angled triangle. One leg is the floor diagonal, the other leg is the height. Square the floor diagonal and the square root disappears, so you just get length squared plus width squared. Add the height squared, take the square root.
+SOFIA: Straight up, at right angles to the floor. So now you have a new right-angled triangle. One leg is the floor diagonal, the other leg is the height. Square the floor diagonal and the square root disappears, so you just get length squared plus width squared. Add the height squared, take the square root.
 
-JONAH: So the distance in 3D is the square root of the change in x squared, plus the change in y squared, plus the change in z squared.
+LUCAS: So the distance in 3D is the square root of the change in x squared, plus the change in y squared, plus the change in z squared.
 
-MAYA: That's the whole formula. And it's in your formula booklet, but I want you to understand it as two Pythagoras steps stacked together, because the same idea comes back when we find angles in solids.
+SOFIA: That's the whole formula. And it's in your formula booklet, but I want you to understand it as two Pythagoras steps stacked together, because the same idea comes back when we find angles in solids.
 
-JONAH: Okay, let's do a real one.
+LUCAS: Okay, let's do a real one.
 
-MAYA: Point A is two, negative one, three. Point B is five, three, negative nine. Find the distance A B.
+SOFIA: Point A is two, negative one, three. Point B is five, three, negative nine. Find the distance A B.
 
-JONAH: Right, so first I subtract. Five minus two is three. Three minus negative one is four. Negative nine minus three is negative twelve.
+LUCAS: Right, so first I subtract. Five minus two is three. Three minus negative one is four. Negative nine minus three is negative twelve.
 
-MAYA: Good, and I love that you wrote down each difference first. That's where most mistakes happen, especially with the negatives.
+SOFIA: Good, and I love that you wrote down each difference first. That's where most mistakes happen, especially with the negatives.
 
-JONAH: Then I square them. Three squared is nine, four squared is sixteen, negative twelve squared is a hundred and forty-four. Total is a hundred and sixty-nine.
+LUCAS: Then I square them. Three squared is nine, four squared is sixteen, negative twelve squared is a hundred and forty-four. Total is a hundred and sixty-nine.
 
-MAYA: And the square root of a hundred and sixty-nine?
+SOFIA: And the square root of a hundred and sixty-nine?
 
-JONAH: Thirteen. Oh, that's satisfying. It's like the three four five triangle and the five twelve thirteen triangle had a baby.
+LUCAS: Thirteen. Oh, that's satisfying. It's like the three four five triangle and the five twelve thirteen triangle had a baby.
 
-MAYA: That's exactly what happened. The floor diagonal is five, from three and four, and then five and twelve give thirteen.
+SOFIA: That's exactly what happened. The floor diagonal is five, from three and four, and then five and twelve give thirteen.
 
-JONAH: Okay, now the midpoint. I'm guessing it's just averaging, like in 2D?
+LUCAS: Okay, now the midpoint. I'm guessing it's just averaging, like in 2D?
 
-MAYA: Yes. The midpoint is halfway along in every direction at the same time, so you average the x coordinates, average the y coordinates, average the z coordinates.
+SOFIA: Yes. The midpoint is halfway along in every direction at the same time, so you average the x coordinates, average the y coordinates, average the z coordinates.
 
-JONAH: So two plus five over two is three point five. Negative one plus three over two is one. Three plus negative nine over two is negative three. Midpoint is three point five, one, negative three.
+LUCAS: So two plus five over two is three point five. Negative one plus three over two is one. Three plus negative nine over two is negative three. Midpoint is three point five, one, negative three.
 
-MAYA: Lovely. Now here's a twist the exam likes. Suppose they tell you the midpoint and one endpoint, and ask for the other endpoint.
+SOFIA: Lovely. Now here's a twist the exam likes. Suppose they tell you the midpoint and one endpoint, and ask for the other endpoint.
 
-JONAH: Then I'd work backwards. If the midpoint's x coordinate is three and one endpoint has x equals one, the other must be five, because the midpoint is the average.
+LUCAS: Then I'd work backwards. If the midpoint's x coordinate is three and one endpoint has x equals one, the other must be five, because the midpoint is the average.
 
-MAYA: Right. Set up one plus k over two equals three and solve. Another favourite: they give you a distance and an unknown coordinate. Say point C is p, six, one, and the distance from A to C is seven.
+SOFIA: Right. Set up one plus k over two equals three and solve. Another favourite: they give you a distance and an unknown coordinate. Say point C is p, six, one, and the distance from A to C is seven.
 
-JONAH: Then I'd write p minus something, squared, plus the other differences squared, and set it equal to forty-nine.
+LUCAS: Then I'd write p minus something, squared, plus the other differences squared, and set it equal to forty-nine.
 
-MAYA: Equal to seven squared, yes. And here's the trap. When you end up with something like p minus one, squared, equals thirty-six, there are two answers.
+SOFIA: Equal to seven squared, yes. And here's the trap. When you end up with something like p minus one, squared, equals thirty-six, there are two answers.
 
-JONAH: Plus or minus six. So p is seven or negative five.
+LUCAS: Plus or minus six. So p is seven or negative five.
 
-MAYA: Exactly. Geometrically that makes sense. There are two points on that line that are both seven units from A, one on each side.
+SOFIA: Exactly. Geometrically that makes sense. There are two points on that line that are both seven units from A, one on each side.
 
-MAYA: Now, a few common mistakes. One, sign errors when subtracting negatives. Write the differences out. Two, forgetting that the square of a negative is positive. Three, in midpoint questions, people sometimes subtract instead of adding. The midpoint is a sum divided by two.
+SOFIA: Now, a few common mistakes. One, sign errors when subtracting negatives. Write the differences out. Two, forgetting that the square of a negative is positive. Three, in midpoint questions, people sometimes subtract instead of adding. The midpoint is a sum divided by two.
 
-JONAH: And four, dropping the second solution in an unknown coordinate question.
+LUCAS: And four, dropping the second solution in an unknown coordinate question.
 
-MAYA: Good. Exam tip: on Paper 1, distances are often designed to come out as nice whole numbers or simple surds like four root six. If you get the square root of ninety-six, simplify it. Ninety-six is sixteen times six, so it's four root six.
+SOFIA: Good. Exam tip: on Paper 1, distances are often designed to come out as nice whole numbers or simple surds like four root six. If you get the square root of ninety-six, simplify it. Ninety-six is sixteen times six, so it's four root six.
 
-JONAH: And on Paper 2, I just keep the full calculator value and round to three significant figures at the very end.
+LUCAS: And on Paper 2, I just keep the full calculator value and round to three significant figures at the very end.
 
-MAYA: Perfect. Quick recap. Distance in 3D is Pythagoras twice: square root of the sum of the squared differences. Midpoint is the average of each coordinate. Write the differences out to avoid sign errors, and remember the plus or minus when you solve for an unknown coordinate.
+SOFIA: Perfect. Quick recap. Distance in 3D is Pythagoras twice: square root of the sum of the squared differences. Midpoint is the average of each coordinate. Write the differences out to avoid sign errors, and remember the plus or minus when you solve for an unknown coordinate.
 
-JONAH: Next episode, we fill these shapes up: volumes, and why a pyramid holds exactly one third of its prism.
+LUCAS: Next episode, we fill these shapes up: volumes, and why a pyramid holds exactly one third of its prism.
 
-MAYA: See you there.
+SOFIA: See you there.

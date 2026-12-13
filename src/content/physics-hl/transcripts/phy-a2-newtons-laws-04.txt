@@ -1,0 +1,35 @@
+SOFIA: Welcome back to Newton's Laws! Today we tackle the problems that look intimidating at first glance: two blocks joined by a string, a car towing a trailer uphill, and two masses dangling over a pulley.
+
+LUCAS: Here is the golden two-step method that solves EVERY connected-body problem cleanly:
+- Step one: treat the whole system as ONE single combined body to find the acceleration a! Notice internal tensions cancel inside the system!
+- Step two: zoom in on just ONE individual body with its own free-body diagram to find the tension T!
+
+SOFIA: Let's try a horizontal pair first—like Q4 in our bank! Block P of mass three point zero kilograms and block Q of mass five point zero kilograms are joined by a light inextensible string on a floor. A force of twenty four newtons pulls Q forward so P trails behind.
+
+LUCAS: Part a, frictionless floor. Whole system mass is three point zero plus five point zero equals eight point zero kilograms. Net force on the system is twenty four newtons (tension pulls Q back and P forward equally, so it cancels!). Acceleration a equals twenty four divided by eight point zero, which is three point zero metres per second squared!
+
+SOFIA: Now zoom in on block P alone! What is the only horizontal force touching P? Just tension T from the string! Never put the twenty four newtons on P! T equals m P times a: three point zero times three point zero gives nine point zero newtons!
+
+LUCAS: Part b—the sneaky twist! Now the floor is rough, with coefficient of dynamic friction zero point two zero under both blocks. Find the new acceleration, and check the tension T!
+
+SOFIA: Total friction on the eight-kilogram system is zero point two zero times eight point zero times nine point eight one, which is fifteen point seven newtons. So new acceleration a equals bracket twenty four minus fifteen point seven divided by eight point zero, giving one point zero four metres per second squared!
+
+LUCAS: Now check tension T on block P alone! Friction on P is zero point two zero times three point zero times nine point eight one, which equals five point eight nine newtons. Newton's second law on P: T minus five point eight nine equals three point zero times one point zero four, which is three point one one! Add them: T equals nine point zero newtons—COMPLETELY UNCHANGED!
+
+SOFIA: Why? Because friction scales with mass in the exact same ratio as m a does! Algebraically, T equals m P over bracket m P plus m Q times F either way!
+
+LUCAS: Now let's hang masses vertically over a light frictionless pulley—an Atwood machine! Take two point zero kilograms and three point zero kilograms on opposite sides. Whole system mass is five point zero kilograms. Driving force is the difference in weights: three point zero g minus two point zero g equals one point zero g!
+
+SOFIA: Divide by total mass five point zero: a equals g over five, about two point zero metres per second squared! Common Paper 1 trap: dividing by only one mass instead of BOTH masses!
+
+LUCAS: Now try a mixed table-and-hanging-mass problem—like Q6! A four point zero kilogram block sits on a rough horizontal table (dynamic friction coefficient zero point two five), tied over a pulley to a one point five kilogram hanging mass.
+
+SOFIA: Driving weight: one point five times nine point eight one equals fourteen point seven two newtons. Friction holding the table block back: zero point two five times four point zero times nine point eight one equals nine point eight one newtons. Whole system mass: four point zero plus one point five equals five point five kilograms!
+
+LUCAS: Net force divided by total mass: bracket fourteen point seven two minus nine point eight one divided by five point five equals zero point eight nine two metres per second squared!
+
+SOFIA: Now zoom in on the hanging mass alone (down positive) to find tension T: m g minus T equals m a, so T equals one point five times bracket nine point eight one minus zero point eight nine two, giving thirteen point four newtons! Notice T is SMALLER than the hanging weight fourteen point seven newtons—if T equalled the weight, it couldn't accelerate down!
+
+LUCAS: And if the hanging mass hits the floor after falling zero point six zero metres so the string goes slack: find the speed when it lands using v squared equals two a s (giving v squared equals one point zero seven), then afterwards ONLY friction decelerates the four-kilogram block at minus mu g (two point four five metres per second squared), so it slides an extra s equals v squared over two times two point four five, which is zero point two two metres!
+
+SOFIA: Recap: whole system for a, single body for T, check that tension is always less than a downward-accelerating hanging weight, and split into stages the instant a string goes slack! Next episode: our Newton's Laws Exam Lab!

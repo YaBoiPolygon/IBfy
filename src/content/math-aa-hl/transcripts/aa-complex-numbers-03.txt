@@ -1,57 +1,57 @@
-MAYA: Welcome back to IBfy. I'm Maya.
+SOFIA: Welcome back to IBfy. I'm Sofia.
 
-JONAH: And I'm Jonah. So far, complex numbers have been pure algebra. Today, we draw them.
+LUCAS: And I'm Lucas. So far, complex numbers have been pure algebra. Today, we draw them.
 
-MAYA: Here's the idea. Real numbers live on a number line. Left is negative, right is positive. But where would i live? It's not to the left or to the right of zero.
+SOFIA: Here's the idea. Real numbers live on a number line. Left is negative, right is positive. But where would i live? It's not to the left or to the right of zero.
 
-JONAH: So we add a second direction. Going up. The horizontal axis is the real axis, and the vertical axis is the imaginary axis. That's the Argand diagram, also called the complex plane.
+LUCAS: So we add a second direction. Going up. The horizontal axis is the real axis, and the vertical axis is the imaginary axis. That's the Argand diagram, also called the complex plane.
 
-MAYA: And the complex number a plus b i is plotted at the point a, b. So three plus four i is three across and four up. Negative two plus i is two to the left and one up.
+SOFIA: And the complex number a plus b i is plotted at the point a, b. So three plus four i is three across and four up. Negative two plus i is two to the left and one up.
 
-JONAH: Pure real numbers sit on the horizontal axis. Pure imaginary numbers, like two i, sit on the vertical axis. And i itself is one unit straight up from zero.
+LUCAS: Pure real numbers sit on the horizontal axis. Pure imaginary numbers, like two i, sit on the vertical axis. And i itself is one unit straight up from zero.
 
-MAYA: Now, the first big measurement: the modulus. It's the distance from the origin to the point, written with straight bars, like absolute value.
+SOFIA: Now, the first big measurement: the modulus. It's the distance from the origin to the point, written with straight bars, like absolute value.
 
-JONAH: And it is literally an extension of absolute value. The absolute value of negative five is five, its distance from zero. The modulus of three plus four i is its distance from zero in the plane.
+LUCAS: And it is literally an extension of absolute value. The absolute value of negative five is five, its distance from zero. The modulus of three plus four i is its distance from zero in the plane.
 
-MAYA: Pythagoras. Three across, four up, so the distance is the square root of three squared plus four squared, which is the square root of twenty five, which is five.
+SOFIA: Pythagoras. Three across, four up, so the distance is the square root of three squared plus four squared, which is the square root of twenty five, which is five.
 
-JONAH: In general, the modulus of a plus b i is the square root of a squared plus b squared. And notice, that's the square root of z times z star from last episode. Everything connects.
+LUCAS: In general, the modulus of a plus b i is the square root of a squared plus b squared. And notice, that's the square root of z times z star from last episode. Everything connects.
 
-MAYA: The second measurement: the argument. That's the angle between the positive real axis and the line from the origin to the point, measured anticlockwise.
+SOFIA: The second measurement: the argument. That's the angle between the positive real axis and the line from the origin to the point, measured anticlockwise.
 
-JONAH: In the IB, we usually measure it in radians, and we use the principal argument, which lies between negative pi and pi, including pi itself. So points above the real axis have positive arguments, and points below have negative arguments.
+LUCAS: In the IB, we usually measure it in radians, and we use the principal argument, which lies between negative pi and pi, including pi itself. So points above the real axis have positive arguments, and points below have negative arguments.
 
-MAYA: Let's do a worked example, and this is where the traps are. Find the modulus and argument of negative two minus two i.
+SOFIA: Let's do a worked example, and this is where the traps are. Find the modulus and argument of negative two minus two i.
 
-JONAH: Step one: sketch it. Always sketch it. Negative two across, negative two down. That's in the third quadrant, bottom left.
+LUCAS: Step one: sketch it. Always sketch it. Negative two across, negative two down. That's in the third quadrant, bottom left.
 
-MAYA: Modulus: the square root of four plus four, which is the square root of eight, which is two root two.
+SOFIA: Modulus: the square root of four plus four, which is the square root of eight, which is two root two.
 
-JONAH: Argument. If you type the inverse tan of negative two over negative two into your calculator, that's the inverse tan of one, which is pi over four.
+LUCAS: Argument. If you type the inverse tan of negative two over negative two into your calculator, that's the inverse tan of one, which is pi over four.
 
-MAYA: But pi over four points into the first quadrant, top right! The calculator can't tell the difference between negative over negative and positive over positive.
+SOFIA: But pi over four points into the first quadrant, top right! The calculator can't tell the difference between negative over negative and positive over positive.
 
-JONAH: So use the sketch. The reference angle, the acute angle with the real axis, is pi over four. The point is below the axis and to the left. So you rotate clockwise from the positive real axis by pi minus pi over four, which is three pi over four.
+LUCAS: So use the sketch. The reference angle, the acute angle with the real axis, is pi over four. The point is below the axis and to the left. So you rotate clockwise from the positive real axis by pi minus pi over four, which is three pi over four.
 
-MAYA: So the argument is negative three pi over four.
+SOFIA: So the argument is negative three pi over four.
 
-JONAH: That's the single most common mistake in this whole topic: trusting inverse tan blindly. It only gives the right answer directly in the first and fourth quadrants.
+LUCAS: That's the single most common mistake in this whole topic: trusting inverse tan blindly. It only gives the right answer directly in the first and fourth quadrants.
 
-MAYA: My routine: find the reference angle using the inverse tan of the absolute value of b over a. Then adjust by quadrant. First quadrant, it's just the reference angle. Second quadrant, pi minus it. Third quadrant, negative pi plus it, which is the same as negative of pi minus it. Fourth quadrant, negative of it.
+SOFIA: My routine: find the reference angle using the inverse tan of the absolute value of b over a. Then adjust by quadrant. First quadrant, it's just the reference angle. Second quadrant, pi minus it. Third quadrant, negative pi plus it, which is the same as negative of pi minus it. Fourth quadrant, negative of it.
 
-JONAH: And for points on the axes, just look. The argument of i is pi over two. The argument of negative three is pi. The argument of negative two i is negative pi over two.
+LUCAS: And for points on the axes, just look. The argument of i is pi over two. The argument of negative three is pi. The argument of negative two i is negative pi over two.
 
-MAYA: Now some geometry, which makes the algebra visual. Adding complex numbers is just adding vectors. Place one arrow after another, tip to tail, or complete a parallelogram. Two plus i plus one plus three i lands at three plus four i.
+SOFIA: Now some geometry, which makes the algebra visual. Adding complex numbers is just adding vectors. Place one arrow after another, tip to tail, or complete a parallelogram. Two plus i plus one plus three i lands at three plus four i.
 
-JONAH: The conjugate is a reflection in the real axis. Three plus four i reflects to three minus four i. Same modulus, opposite argument.
+LUCAS: The conjugate is a reflection in the real axis. Three plus four i reflects to three minus four i. Same modulus, opposite argument.
 
-MAYA: And here's the teaser for the next playlist. Multiplying by i rotates a point by a quarter turn anticlockwise. Take three plus four i, multiply by i: three i plus four i squared, which is negative four plus three i. Plot it and you'll see it's exactly a ninety degree rotation.
+SOFIA: And here's the teaser for the next playlist. Multiplying by i rotates a point by a quarter turn anticlockwise. Take three plus four i, multiply by i: three i plus four i squared, which is negative four plus three i. Plot it and you'll see it's exactly a ninety degree rotation.
 
-JONAH: Exam tip. Whenever a question involves an argument, draw a quick Argand diagram in the margin, even a rough one. It takes five seconds and protects you from the inverse tan trap.
+LUCAS: Exam tip. Whenever a question involves an argument, draw a quick Argand diagram in the margin, even a rough one. It takes five seconds and protects you from the inverse tan trap.
 
-MAYA: Recap. The Argand diagram plots a plus b i at the point a, b, with the real axis horizontal and the imaginary axis vertical. The modulus is the distance from the origin, the square root of a squared plus b squared. The argument is the angle from the positive real axis, between negative pi and pi. Always sketch to find the right quadrant. Addition is vector addition, and the conjugate is a reflection in the real axis.
+SOFIA: Recap. The Argand diagram plots a plus b i at the point a, b, with the real axis horizontal and the imaginary axis vertical. The modulus is the distance from the origin, the square root of a squared plus b squared. The argument is the angle from the positive real axis, between negative pi and pi. Always sketch to find the right quadrant. Addition is vector addition, and the conjugate is a reflection in the real axis.
 
-JONAH: Next episode, we use a powerful idea: two complex numbers are equal only if their real parts and their imaginary parts are both equal.
+LUCAS: Next episode, we use a powerful idea: two complex numbers are equal only if their real parts and their imaginary parts are both equal.
 
-MAYA: See you there.
+SOFIA: See you there.

@@ -1,85 +1,85 @@
-JONAH: Welcome to IBfy. I'm Jonah.
+LUCAS: Welcome to IBfy. I'm Lucas.
 
-MAYA: And I'm Maya. Today, the binomial distribution, which is probably the single most tested distribution in the whole course.
+SOFIA: And I'm Sofia. Today, the binomial distribution, which is probably the single most tested distribution in the whole course.
 
-JONAH: And the good news is that it's built from something really simple. Repeating the same yes or no experiment over and over.
+LUCAS: And the good news is that it's built from something really simple. Repeating the same yes or no experiment over and over.
 
-MAYA: Let's start with a scene. You're at a fairground, and there's one of those basketball hoop games. You get ten throws. Every throw either goes in or it doesn't. And let's say you're decent, so each throw has a forty percent chance of going in.
+SOFIA: Let's start with a scene. You're at a fairground, and there's one of those basketball hoop games. You get ten throws. Every throw either goes in or it doesn't. And let's say you're decent, so each throw has a forty percent chance of going in.
 
-JONAH: And the question the binomial distribution answers is: out of those ten throws, how many will go in? Could be zero, could be ten, probably somewhere around four.
+LUCAS: And the question the binomial distribution answers is: out of those ten throws, how many will go in? Could be zero, could be ten, probably somewhere around four.
 
-MAYA: Exactly. The number of successes is our random variable X. And we say X follows a binomial distribution with n equals ten and p equals zero point four. On paper we write it as X is distributed B of ten comma zero point four.
+SOFIA: Exactly. The number of successes is our random variable X. And we say X follows a binomial distribution with n equals ten and p equals zero point four. On paper we write it as X is distributed B of ten comma zero point four.
 
-JONAH: So n is the number of trials and p is the probability of success on each trial.
+LUCAS: So n is the number of trials and p is the probability of success on each trial.
 
-MAYA: Right. Now here's the bit that examiners love, and that a lot of students skip. When is it actually fair to use a binomial model? There are four conditions.
+SOFIA: Right. Now here's the bit that examiners love, and that a lot of students skip. When is it actually fair to use a binomial model? There are four conditions.
 
-JONAH: Let me try. One: a fixed number of trials. You know n in advance. Ten throws, not "keep throwing until you score".
+LUCAS: Let me try. One: a fixed number of trials. You know n in advance. Ten throws, not "keep throwing until you score".
 
-MAYA: Good. Two?
+SOFIA: Good. Two?
 
-JONAH: Each trial has exactly two outcomes. Success or failure. In or out.
+LUCAS: Each trial has exactly two outcomes. Success or failure. In or out.
 
-MAYA: Three?
+SOFIA: Three?
 
-JONAH: The probability of success is the same every time. p doesn't change from throw to throw.
+LUCAS: The probability of success is the same every time. p doesn't change from throw to throw.
 
-MAYA: And four?
+SOFIA: And four?
 
-JONAH: The trials are independent. One throw doesn't affect the next.
+LUCAS: The trials are independent. One throw doesn't affect the next.
 
-MAYA: Perfect. I remember them as a little checklist: fixed n, two outcomes, constant p, independent trials.
+SOFIA: Perfect. I remember them as a little checklist: fixed n, two outcomes, constant p, independent trials.
 
-JONAH: Okay, but honestly, in real life, is basketball truly independent? If I miss three in a row, I get frustrated and my arm gets wobbly.
+LUCAS: Okay, but honestly, in real life, is basketball truly independent? If I miss three in a row, I get frustrated and my arm gets wobbly.
 
-MAYA: That's a brilliant point, and it's exactly the kind of thing an exam might ask you to comment on. "State an assumption" or "explain why the model might not be appropriate". Your answer would be: the throws might not be independent, or the probability of success might change as the player gets tired. The model is an approximation.
+SOFIA: That's a brilliant point, and it's exactly the kind of thing an exam might ask you to comment on. "State an assumption" or "explain why the model might not be appropriate". Your answer would be: the throws might not be independent, or the probability of success might change as the player gets tired. The model is an approximation.
 
-JONAH: Let's test the checklist on a few situations. Rolling a die twelve times and counting the sixes.
+LUCAS: Let's test the checklist on a few situations. Rolling a die twelve times and counting the sixes.
 
-MAYA: Binomial. Twelve trials, six or not six, probability one sixth every time, rolls are independent. B of twelve, one sixth.
+SOFIA: Binomial. Twelve trials, six or not six, probability one sixth every time, rolls are independent. B of twelve, one sixth.
 
-JONAH: Drawing five cards from a deck without putting them back and counting hearts.
+LUCAS: Drawing five cards from a deck without putting them back and counting hearts.
 
-MAYA: Not binomial! Without replacement, the probability changes after each card. If the first card is a heart, there are fewer hearts left. So p isn't constant and the draws aren't independent.
+SOFIA: Not binomial! Without replacement, the probability changes after each card. If the first card is a heart, there are fewer hearts left. So p isn't constant and the draws aren't independent.
 
-JONAH: One more. Flipping a coin until you get heads, and counting the flips.
+LUCAS: One more. Flipping a coin until you get heads, and counting the flips.
 
-MAYA: Not binomial, because the number of trials isn't fixed. You're counting trials, not successes in a fixed number of trials.
+SOFIA: Not binomial, because the number of trials isn't fixed. You're counting trials, not successes in a fixed number of trials.
 
-JONAH: Nice. So, worked example time. Let's say a quiz has twenty questions, each with four options, and Sam guesses every single one.
+LUCAS: Nice. So, worked example time. Let's say a quiz has twenty questions, each with four options, and Sam guesses every single one.
 
-MAYA: So X, the number correct, is B of twenty, zero point two five. First question: how many does Sam expect to get right?
+SOFIA: So X, the number correct, is B of twenty, zero point two five. First question: how many does Sam expect to get right?
 
-JONAH: Gut feeling says a quarter of twenty, which is five.
+LUCAS: Gut feeling says a quarter of twenty, which is five.
 
-MAYA: And your gut is exactly the formula. The mean of a binomial is n times p. Twenty times zero point two five is five.
+SOFIA: And your gut is exactly the formula. The mean of a binomial is n times p. Twenty times zero point two five is five.
 
-JONAH: What's the probability Sam gets exactly five?
+LUCAS: What's the probability Sam gets exactly five?
 
-MAYA: This is a paper two question, so we use the calculator. Exactly one value means the binomial pdf: put in n equals twenty, p equals zero point two five, x equals five. You get about zero point two zero two.
+SOFIA: This is a paper two question, so we use the calculator. Exactly one value means the binomial pdf: put in n equals twenty, p equals zero point two five, x equals five. You get about zero point two zero two.
 
-JONAH: So the expected number only happens about twenty percent of the time.
+LUCAS: So the expected number only happens about twenty percent of the time.
 
-MAYA: Right, because the probability is spread over lots of values.
+SOFIA: Right, because the probability is spread over lots of values.
 
-JONAH: Now the pass mark is eight. What's the chance Sam passes by pure guessing?
+LUCAS: Now the pass mark is eight. What's the chance Sam passes by pure guessing?
 
-MAYA: Pass means at least eight. So we want the probability that X is greater than or equal to eight. The cleanest way is one minus the probability that X is at most seven.
+SOFIA: Pass means at least eight. So we want the probability that X is greater than or equal to eight. The cleanest way is one minus the probability that X is at most seven.
 
-JONAH: And why seven, not eight?
+LUCAS: And why seven, not eight?
 
-MAYA: Because at least eight includes eight. The complement, the failing scores, are zero up to seven. So one minus the cumulative probability up to seven. The binomial cdf gives about zero point eight nine eight, so the answer is about zero point one zero two.
+SOFIA: Because at least eight includes eight. The complement, the failing scores, are zero up to seven. So one minus the cumulative probability up to seven. The binomial cdf gives about zero point eight nine eight, so the answer is about zero point one zero two.
 
-JONAH: About ten percent. Not great odds, Sam.
+LUCAS: About ten percent. Not great odds, Sam.
 
-MAYA: And the boundary is the classic trap. Lots of students write one minus P of X at most eight, which accidentally throws away exactly eight, the very score that passes.
+SOFIA: And the boundary is the classic trap. Lots of students write one minus P of X at most eight, which accidentally throws away exactly eight, the very score that passes.
 
-JONAH: Exam tip?
+LUCAS: Exam tip?
 
-MAYA: Before touching the calculator, write the inequality in words and then list the integers it includes. At least eight: eight, nine, up to twenty. Fewer than eight: zero to seven. Once you've listed them, the bounds are obvious.
+SOFIA: Before touching the calculator, write the inequality in words and then list the integers it includes. At least eight: eight, nine, up to twenty. Fewer than eight: zero to seven. Once you've listed them, the bounds are obvious.
 
-JONAH: Quick recap then. A binomial distribution counts successes in a fixed number of independent trials, each with two outcomes and the same probability of success. We write X is B of n comma p. The mean is n p. Use the pdf for exactly one value, the cdf for a running total, and be really careful with the boundary.
+LUCAS: Quick recap then. A binomial distribution counts successes in a fixed number of independent trials, each with two outcomes and the same probability of success. We write X is B of n comma p. The mean is n p. Use the pdf for exactly one value, the cdf for a running total, and be really careful with the boundary.
 
-MAYA: Next time, we open up the formula and see where n choose r comes from.
+SOFIA: Next time, we open up the formula and see where n choose r comes from.
 
-JONAH: See you then.
+LUCAS: See you then.

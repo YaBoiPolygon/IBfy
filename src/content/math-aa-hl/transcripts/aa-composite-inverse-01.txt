@@ -1,65 +1,65 @@
-MAYA: Welcome to IBfy. I'm Maya.
+SOFIA: Welcome to IBfy. I'm Sofia.
 
-JONAH: And I'm Jonah. Today we're chaining functions together. Composite functions.
+LUCAS: And I'm Lucas. Today we're chaining functions together. Composite functions.
 
-MAYA: Picture a factory production line. Raw material goes into machine one, gets processed, and whatever comes out goes straight into machine two. The final product is the result of both machines, one after the other.
+SOFIA: Picture a factory production line. Raw material goes into machine one, gets processed, and whatever comes out goes straight into machine two. The final product is the result of both machines, one after the other.
 
-JONAH: That's a composite function. The output of one function becomes the input of the next.
+LUCAS: That's a composite function. The output of one function becomes the input of the next.
 
-MAYA: Let's make it concrete. Suppose f of x is two x plus three, and g of x is x squared.
+SOFIA: Let's make it concrete. Suppose f of x is two x plus three, and g of x is x squared.
 
-JONAH: The composite f of g of x means: start with x, put it into g first, then put the result into f.
+LUCAS: The composite f of g of x means: start with x, put it into g first, then put the result into f.
 
-MAYA: So g of x is x squared. Then f of x squared means take f's rule, two times something plus three, and put x squared in as the something. That's two x squared plus three.
+SOFIA: So g of x is x squared. Then f of x squared means take f's rule, two times something plus three, and put x squared in as the something. That's two x squared plus three.
 
-JONAH: And there's special notation for this: f, a small circle, g, of x. You read it as "f composed with g" or "f of g of x". And the important bit is that it's g that acts first, even though f is written first.
+LUCAS: And there's special notation for this: f, a small circle, g, of x. You read it as "f composed with g" or "f of g of x". And the important bit is that it's g that acts first, even though f is written first.
 
-MAYA: That catches out so many people. It's because we read the brackets from the inside out. In f of g of x, x is closest to g, so g touches it first.
+SOFIA: That catches out so many people. It's because we read the brackets from the inside out. In f of g of x, x is closest to g, so g touches it first.
 
-JONAH: Like putting on socks and shoes. If I say "shoes of socks of foot", the socks go on first, closest to the foot.
+LUCAS: Like putting on socks and shoes. If I say "shoes of socks of foot", the socks go on first, closest to the foot.
 
-MAYA: Love that. Okay, now let's do it the other way round. g of f of x.
+SOFIA: Love that. Okay, now let's do it the other way round. g of f of x.
 
-JONAH: This time f acts first. f of x is two x plus three. Then g squares whatever it's given. So g of f of x is two x plus three, all squared.
+LUCAS: This time f acts first. f of x is two x plus three. Then g squares whatever it's given. So g of f of x is two x plus three, all squared.
 
-MAYA: Which expands to four x squared plus twelve x plus nine.
+SOFIA: Which expands to four x squared plus twelve x plus nine.
 
-JONAH: Compare that to f of g of x, which was two x squared plus three. Totally different!
+LUCAS: Compare that to f of g of x, which was two x squared plus three. Totally different!
 
-MAYA: So order matters. In general, f of g of x is not the same as g of f of x. That's different from multiplying numbers, where order doesn't matter.
+SOFIA: So order matters. In general, f of g of x is not the same as g of f of x. That's different from multiplying numbers, where order doesn't matter.
 
-JONAH: Let's do it with numbers to really feel it. f of g of two. g of two is four. Then f of four is eleven.
+LUCAS: Let's do it with numbers to really feel it. f of g of two. g of two is four. Then f of four is eleven.
 
-MAYA: And g of f of two. f of two is seven. Then g of seven is forty nine. Eleven versus forty nine.
+SOFIA: And g of f of two. f of two is seven. Then g of seven is forty nine. Eleven versus forty nine.
 
-JONAH: Now, a really useful exam skill is working backwards. Suppose you're told that f of g of x equals something, and asked to solve for x.
+LUCAS: Now, a really useful exam skill is working backwards. Suppose you're told that f of g of x equals something, and asked to solve for x.
 
-MAYA: For example, solve f of g of x equals twenty one. Using our functions, two x squared plus three equals twenty one. So two x squared equals eighteen, x squared equals nine, x equals plus or minus three.
+SOFIA: For example, solve f of g of x equals twenty one. Using our functions, two x squared plus three equals twenty one. So two x squared equals eighteen, x squared equals nine, x equals plus or minus three.
 
-JONAH: Let's talk about domains, because that's where the HL and tricky SL questions live.
+LUCAS: Let's talk about domains, because that's where the HL and tricky SL questions live.
 
-MAYA: Here's the principle. For f of g of x to make sense, x has to be a valid input for g. And then the output of g has to be a valid input for f.
+SOFIA: Here's the principle. For f of g of x to make sense, x has to be a valid input for g. And then the output of g has to be a valid input for f.
 
-JONAH: Think of the factory again. If machine one spits out a piece that's too big for machine two's input slot, the line jams.
+LUCAS: Think of the factory again. If machine one spits out a piece that's too big for machine two's input slot, the line jams.
 
-MAYA: Example. Let g of x be x minus five, and f of x be the square root of x. Then f of g of x is the square root of x minus five.
+SOFIA: Example. Let g of x be x minus five, and f of x be the square root of x. Then f of g of x is the square root of x minus five.
 
-JONAH: g accepts any x. But f only accepts non negative inputs. So we need g of x, which is x minus five, to be greater than or equal to zero. That means x is greater than or equal to five.
+LUCAS: g accepts any x. But f only accepts non negative inputs. So we need g of x, which is x minus five, to be greater than or equal to zero. That means x is greater than or equal to five.
 
-MAYA: So the domain of the composite is x greater than or equal to five, even though g on its own would accept anything.
+SOFIA: So the domain of the composite is x greater than or equal to five, even though g on its own would accept anything.
 
-JONAH: And now one more character: the identity function. It's the function that does nothing. I of x equals x.
+LUCAS: And now one more character: the identity function. It's the function that does nothing. I of x equals x.
 
-MAYA: If you compose any function with the identity, nothing changes. f of I of x is just f of x. It's like a machine that just passes things along untouched.
+SOFIA: If you compose any function with the identity, nothing changes. f of I of x is just f of x. It's like a machine that just passes things along untouched.
 
-JONAH: And the identity becomes important in the next episode, because inverse functions are defined by it. A function composed with its inverse gives you the identity. Doing then undoing gets you back where you started.
+LUCAS: And the identity becomes important in the next episode, because inverse functions are defined by it. A function composed with its inverse gives you the identity. Doing then undoing gets you back where you started.
 
-MAYA: Common mistakes. First, doing the outer function first. Always start from the inside. Second, forgetting brackets: g of f of x with f of x equals two x plus three is two x plus three, all squared, not two x plus three squared. Third, ignoring domains.
+SOFIA: Common mistakes. First, doing the outer function first. Always start from the inside. Second, forgetting brackets: g of f of x with f of x equals two x plus three is two x plus three, all squared, not two x plus three squared. Third, ignoring domains.
 
-JONAH: Exam tip. Write the middle step every time. For f of g of x, write "f of x squared" before you write the final answer. That one line shows the examiner your method and stops you mixing up the order.
+LUCAS: Exam tip. Write the middle step every time. For f of g of x, write "f of x squared" before you write the final answer. That one line shows the examiner your method and stops you mixing up the order.
 
-MAYA: Recap. A composite function chains two functions: the output of the inner one feeds the outer one. f of g of x means g first, then f. Order usually matters. The domain of a composite needs x to be valid for the inner function, and the inner output to be valid for the outer function. And the identity function, I of x equals x, does nothing.
+SOFIA: Recap. A composite function chains two functions: the output of the inner one feeds the outer one. f of g of x means g first, then f. Order usually matters. The domain of a composite needs x to be valid for the inner function, and the inner output to be valid for the outer function. And the identity function, I of x equals x, does nothing.
 
-JONAH: Next time, the undo button: inverse functions.
+LUCAS: Next time, the undo button: inverse functions.
 
-MAYA: See you there.
+SOFIA: See you there.

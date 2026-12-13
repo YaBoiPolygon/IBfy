@@ -1,63 +1,63 @@
-JONAH: Welcome back to IBfy. I'm Jonah.
+LUCAS: Welcome back to IBfy. I'm Lucas.
 
-MAYA: And I'm Maya. Today's topic is partial fractions, which I like to describe as un-adding fractions.
+SOFIA: And I'm Sofia. Today's topic is partial fractions, which I like to describe as un-adding fractions.
 
-JONAH: Let's start with something everyone can do. What's one over x minus one, plus one over x plus one?
+LUCAS: Let's start with something everyone can do. What's one over x minus one, plus one over x plus one?
 
-MAYA: Common denominator. Multiply the denominators to get x minus one times x plus one. The first fraction becomes x plus one over that, the second becomes x minus one over that. Add the tops: x plus one plus x minus one is two x.
+SOFIA: Common denominator. Multiply the denominators to get x minus one times x plus one. The first fraction becomes x plus one over that, the second becomes x minus one over that. Add the tops: x plus one plus x minus one is two x.
 
-JONAH: Partial fractions is the reverse journey. Someone hands you two x over x squared minus one, and asks you to break it back into one over x minus one plus one over x plus one.
+LUCAS: Partial fractions is the reverse journey. Someone hands you two x over x squared minus one, and asks you to break it back into one over x minus one plus one over x plus one.
 
-MAYA: And the obvious question is: why would you want to? The combined version looks tidier.
+SOFIA: And the obvious question is: why would you want to? The combined version looks tidier.
 
-JONAH: Think of it like Lego. A finished model looks great on a shelf, but if you want to build something new with it, you need the individual bricks. Simple fractions like one over x minus one are bricks. You can integrate them easily, you can sum them in series, you can expand them with the binomial theorem.
+LUCAS: Think of it like Lego. A finished model looks great on a shelf, but if you want to build something new with it, you need the individual bricks. Simple fractions like one over x minus one are bricks. You can integrate them easily, you can sum them in series, you can expand them with the binomial theorem.
 
-MAYA: Okay, so how do we do it? In the IB course, the denominator will have at most two different linear factors, and the top will have a lower degree than the bottom. That keeps things nice.
+SOFIA: Okay, so how do we do it? In the IB course, the denominator will have at most two different linear factors, and the top will have a lower degree than the bottom. That keeps things nice.
 
-JONAH: Step one: factorise the denominator completely into linear factors.
+LUCAS: Step one: factorise the denominator completely into linear factors.
 
-MAYA: Step two: write the fraction as A over the first factor plus B over the second factor, where A and B are unknown constants. We use the identity symbol, three lines, because this has to be true for every value of x, not just some.
+SOFIA: Step two: write the fraction as A over the first factor plus B over the second factor, where A and B are unknown constants. We use the identity symbol, three lines, because this has to be true for every value of x, not just some.
 
-JONAH: Step three: multiply both sides by the full denominator, so there are no fractions left.
+LUCAS: Step three: multiply both sides by the full denominator, so there are no fractions left.
 
-MAYA: Step four: find A and B.
+SOFIA: Step four: find A and B.
 
-JONAH: Let's do a worked example. Express five x plus one over x minus one times x plus two in partial fractions.
+LUCAS: Let's do a worked example. Express five x plus one over x minus one times x plus two in partial fractions.
 
-MAYA: Denominator is already factorised. So we write: five x plus one over x minus one times x plus two is identically equal to A over x minus one plus B over x plus two.
+SOFIA: Denominator is already factorised. So we write: five x plus one over x minus one times x plus two is identically equal to A over x minus one plus B over x plus two.
 
-JONAH: Now multiply everything by x minus one times x plus two. On the left, the denominator disappears, leaving five x plus one. On the right, the first fraction loses its x minus one, leaving A times x plus two. The second loses its x plus two, leaving B times x minus one.
+LUCAS: Now multiply everything by x minus one times x plus two. On the left, the denominator disappears, leaving five x plus one. On the right, the first fraction loses its x minus one, leaving A times x plus two. The second loses its x plus two, leaving B times x minus one.
 
-MAYA: So: five x plus one is identically equal to A times x plus two, plus B times x minus one.
+SOFIA: So: five x plus one is identically equal to A times x plus two, plus B times x minus one.
 
-JONAH: And here's the clever bit. Because this is true for every x, we can choose any x we like. So choose values that make things disappear.
+LUCAS: And here's the clever bit. Because this is true for every x, we can choose any x we like. So choose values that make things disappear.
 
-MAYA: If x equals one, then x minus one is zero, so the B term vanishes. The left side is five plus one, six. The right side is A times three. So three A equals six, and A equals two.
+SOFIA: If x equals one, then x minus one is zero, so the B term vanishes. The left side is five plus one, six. The right side is A times three. So three A equals six, and A equals two.
 
-JONAH: If x equals negative two, then x plus two is zero, so the A term vanishes. The left side is negative ten plus one, negative nine. The right side is B times negative three. So B equals three.
+LUCAS: If x equals negative two, then x plus two is zero, so the A term vanishes. The left side is negative ten plus one, negative nine. The right side is B times negative three. So B equals three.
 
-MAYA: So the answer is two over x minus one, plus three over x plus two.
+SOFIA: So the answer is two over x minus one, plus three over x plus two.
 
-JONAH: And now check it. It takes ten seconds. Two times x plus two is two x plus four. Three times x minus one is three x minus three. Add them: five x plus one. Matches the top. Done.
+LUCAS: And now check it. It takes ten seconds. Two times x plus two is two x plus four. Three times x minus one is three x minus three. Add them: five x plus one. Matches the top. Done.
 
-MAYA: Let's do one where the denominator isn't factorised. Express four over x squared minus four in partial fractions.
+SOFIA: Let's do one where the denominator isn't factorised. Express four over x squared minus four in partial fractions.
 
-JONAH: Step one: factorise. x squared minus four is a difference of two squares, x minus two times x plus two.
+LUCAS: Step one: factorise. x squared minus four is a difference of two squares, x minus two times x plus two.
 
-MAYA: Then four is identically equal to A times x plus two plus B times x minus two.
+SOFIA: Then four is identically equal to A times x plus two plus B times x minus two.
 
-JONAH: x equals two: four equals four A, so A is one. x equals negative two: four equals negative four B, so B is negative one.
+LUCAS: x equals two: four equals four A, so A is one. x equals negative two: four equals negative four B, so B is negative one.
 
-MAYA: Common mistakes. First, forgetting to factorise the denominator. You can't write A over x squared plus B over minus four. That's not how it works. The pieces must be the linear factors.
+SOFIA: Common mistakes. First, forgetting to factorise the denominator. You can't write A over x squared plus B over minus four. That's not how it works. The pieces must be the linear factors.
 
-JONAH: Third, a subtle one. If one factor is something like two x plus one, then the value that makes it zero is negative a half, not negative one. People get lazy and plug in the wrong number.
+LUCAS: Third, a subtle one. If one factor is something like two x plus one, then the value that makes it zero is negative a half, not negative one. People get lazy and plug in the wrong number.
 
-MAYA: And fourth, if the top has the same degree as the bottom or higher, like x squared over x squared minus one, it's called improper, and you need to divide first to pull out a whole number or polynomial part. We cover that later in the playlist.
+SOFIA: And fourth, if the top has the same degree as the bottom or higher, like x squared over x squared minus one, it's called improper, and you need to divide first to pull out a whole number or polynomial part. We cover that later in the playlist.
 
-JONAH: Exam tip. Partial fractions questions are almost always the first part of something bigger: an integral, a sum, or a binomial expansion. So getting A and B right is essential. Always do the expand and check step before moving on.
+LUCAS: Exam tip. Partial fractions questions are almost always the first part of something bigger: an integral, a sum, or a binomial expansion. So getting A and B right is essential. Always do the expand and check step before moving on.
 
-MAYA: Recap. Partial fractions split a rational expression into simple pieces with linear denominators. Factorise the denominator, write A over one factor plus B over the other, multiply through, and substitute values of x that make each factor zero to find A and B. Then check by recombining.
+SOFIA: Recap. Partial fractions split a rational expression into simple pieces with linear denominators. Factorise the denominator, write A over one factor plus B over the other, multiply through, and substitute values of x that make each factor zero to find A and B. Then check by recombining.
 
-JONAH: Next time, the cover up method, which lets you do all of this almost in your head.
+LUCAS: Next time, the cover up method, which lets you do all of this almost in your head.
 
-MAYA: See you there.
+SOFIA: See you there.

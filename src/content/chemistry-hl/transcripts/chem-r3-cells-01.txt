@@ -1,49 +1,49 @@
-JONAH: Drop a strip of zinc into copper sulfate solution and you get a redox reaction. Zinc atoms give electrons straight to copper ions. The beaker gets slightly warm. And that's it. The energy just leaks away as heat.
+LUCAS: Drop a strip of zinc into copper sulfate solution and you get a redox reaction. Zinc atoms give electrons straight to copper ions. The beaker gets slightly warm. And that's it. The energy just leaks away as heat.
 
-MAYA: But what if we could make those electrons take a detour? Through a wire, through a light bulb, through your phone? Then that same reaction would do useful work. That's a galvanic cell, also called a voltaic cell. It's what's inside every battery.
+SOFIA: But what if we could make those electrons take a detour? Through a wire, through a light bulb, through your phone? Then that same reaction would do useful work. That's a galvanic cell, also called a voltaic cell. It's what's inside every battery.
 
-JONAH: The trick is beautifully simple. Separate the two halves of the reaction so they can't touch. Put the zinc in one beaker, the copper ions in another. Now the only way the electrons can get from the zinc to the copper ions is through an external wire.
+LUCAS: The trick is beautifully simple. Separate the two halves of the reaction so they can't touch. Put the zinc in one beaker, the copper ions in another. Now the only way the electrons can get from the zinc to the copper ions is through an external wire.
 
-MAYA: Let's build one. Beaker one: a strip of zinc metal dipping into zinc sulfate solution. That's the zinc half-cell. Beaker two: a strip of copper dipping into copper sulfate solution. That's the copper half-cell.
+SOFIA: Let's build one. Beaker one: a strip of zinc metal dipping into zinc sulfate solution. That's the zinc half-cell. Beaker two: a strip of copper dipping into copper sulfate solution. That's the copper half-cell.
 
-JONAH: Connect the two metal strips with a wire, and put a voltmeter in the circuit. Then connect the two solutions with a salt bridge, which is usually a strip of filter paper soaked in potassium nitrate solution.
+LUCAS: Connect the two metal strips with a wire, and put a voltmeter in the circuit. Then connect the two solutions with a salt bridge, which is usually a strip of filter paper soaked in potassium nitrate solution.
 
-MAYA: Now, which way do the electrons go? Zinc is more reactive than copper. It's a better reducing agent. So zinc atoms give up electrons. Zinc goes to zinc two plus plus two electrons. That's oxidation.
+SOFIA: Now, which way do the electrons go? Zinc is more reactive than copper. It's a better reducing agent. So zinc atoms give up electrons. Zinc goes to zinc two plus plus two electrons. That's oxidation.
 
-JONAH: Those electrons flow out of the zinc strip, through the wire, and into the copper strip. There, copper two plus ions from the solution pick them up and become copper atoms, plating onto the strip. Copper two plus plus two electrons goes to copper. That's reduction.
+LUCAS: Those electrons flow out of the zinc strip, through the wire, and into the copper strip. There, copper two plus ions from the solution pick them up and become copper atoms, plating onto the strip. Copper two plus plus two electrons goes to copper. That's reduction.
 
-MAYA: So electrons flow from zinc to copper through the external circuit. And the voltmeter reads about one point one volts.
+SOFIA: So electrons flow from zinc to copper through the external circuit. And the voltmeter reads about one point one volts.
 
-JONAH: Now the names. The electrode where oxidation happens is always called the anode. The electrode where reduction happens is always called the cathode. A memory aid: "an ox and a red cat". Anode oxidation, reduction cathode.
+LUCAS: Now the names. The electrode where oxidation happens is always called the anode. The electrode where reduction happens is always called the cathode. A memory aid: "an ox and a red cat". Anode oxidation, reduction cathode.
 
-MAYA: In a galvanic cell, the anode is the negative electrode, because that's where electrons are released into the wire. The cathode is positive.
+SOFIA: In a galvanic cell, the anode is the negative electrode, because that's where electrons are released into the wire. The cathode is positive.
 
-JONAH: And why do we need the salt bridge? Think about what's happening in each beaker. In the zinc beaker, zinc two plus ions are being made, so the solution is building up positive charge. In the copper beaker, copper two plus ions are being removed, leaving excess sulfate, so it's building up negative charge.
+LUCAS: And why do we need the salt bridge? Think about what's happening in each beaker. In the zinc beaker, zinc two plus ions are being made, so the solution is building up positive charge. In the copper beaker, copper two plus ions are being removed, leaving excess sulfate, so it's building up negative charge.
 
-MAYA: If nothing balanced that, the charge build-up would stop the reaction almost instantly. The salt bridge lets ions flow to balance the charges. Negative nitrate ions drift towards the zinc beaker. Positive potassium ions drift towards the copper beaker. The circuit is complete.
+SOFIA: If nothing balanced that, the charge build-up would stop the reaction almost instantly. The salt bridge lets ions flow to balance the charges. Negative nitrate ions drift towards the zinc beaker. Positive potassium ions drift towards the copper beaker. The circuit is complete.
 
-JONAH: So, two kinds of flow. Electrons through the wire. Ions through the salt bridge and the solutions. Never electrons through the salt bridge.
+LUCAS: So, two kinds of flow. Electrons through the wire. Ions through the salt bridge and the solutions. Never electrons through the salt bridge.
 
-MAYA: Let's do a worked example of predicting a cell. A magnesium half-cell is connected to a silver half-cell. Which electrode is the anode, and what's the overall equation?
+SOFIA: Let's do a worked example of predicting a cell. A magnesium half-cell is connected to a silver half-cell. Which electrode is the anode, and what's the overall equation?
 
-JONAH: Magnesium is much more reactive than silver, so magnesium gets oxidised. Magnesium is the anode, the negative electrode. Half-equation: magnesium goes to magnesium two plus plus two electrons.
+LUCAS: Magnesium is much more reactive than silver, so magnesium gets oxidised. Magnesium is the anode, the negative electrode. Half-equation: magnesium goes to magnesium two plus plus two electrons.
 
-MAYA: Silver ions are reduced at the cathode. Silver plus plus one electron goes to silver. We need two of those to match the two electrons from magnesium.
+SOFIA: Silver ions are reduced at the cathode. Silver plus plus one electron goes to silver. We need two of those to match the two electrons from magnesium.
 
-JONAH: Overall: magnesium plus two silver plus ions goes to magnesium two plus ions plus two silver atoms.
+LUCAS: Overall: magnesium plus two silver plus ions goes to magnesium two plus ions plus two silver atoms.
 
-MAYA: And a nice practical detail: for this cell, you shouldn't use a potassium chloride salt bridge. Chloride ions would react with silver ions to form a white precipitate of silver chloride. That's why potassium nitrate is the usual choice. Nitrates are soluble with everything.
+SOFIA: And a nice practical detail: for this cell, you shouldn't use a potassium chloride salt bridge. Chloride ions would react with silver ions to form a white precipitate of silver chloride. That's why potassium nitrate is the usual choice. Nitrates are soluble with everything.
 
-JONAH: Misconceptions. One: "electrons flow through the solution". They don't. Electrons flow through metal wires. In solutions, charge is carried by ions.
+LUCAS: Misconceptions. One: "electrons flow through the solution". They don't. Electrons flow through metal wires. In solutions, charge is carried by ions.
 
-MAYA: Two: "the anode is always positive". In galvanic cells, it's negative. In electrolytic cells, which we'll meet later, it's positive. What never changes is that oxidation happens at the anode.
+SOFIA: Two: "the anode is always positive". In galvanic cells, it's negative. In electrolytic cells, which we'll meet later, it's positive. What never changes is that oxidation happens at the anode.
 
-JONAH: Three: "the more reactive metal is the cathode". No, the more reactive metal loses electrons. It's oxidised, so it's the anode.
+LUCAS: Three: "the more reactive metal is the cathode". No, the more reactive metal loses electrons. It's oxidised, so it's the anode.
 
-MAYA: Four: thinking the cell runs forever. As the reaction proceeds, the zinc dissolves and the copper ions get used up. Eventually it goes flat. That's a battery dying.
+SOFIA: Four: thinking the cell runs forever. As the reaction proceeds, the zinc dissolves and the copper ions get used up. Eventually it goes flat. That's a battery dying.
 
-JONAH: Exam tip. In a cell diagram question, label the anode and cathode, the polarity, the direction of electron flow in the wire with an arrow, and the direction of ion movement in the salt bridge. That's typically four separate marks, and they're easy if you're systematic.
+LUCAS: Exam tip. In a cell diagram question, label the anode and cathode, the polarity, the direction of electron flow in the wire with an arrow, and the direction of ion movement in the salt bridge. That's typically four separate marks, and they're easy if you're systematic.
 
-MAYA: Recap. A galvanic cell separates a spontaneous redox reaction into two half-cells, so the electrons travel through an external circuit. The more reactive metal is oxidised at the anode, which is negative. Reduction happens at the cathode, which is positive. Electrons flow through the wire, ions flow through the salt bridge.
+SOFIA: Recap. A galvanic cell separates a spontaneous redox reaction into two half-cells, so the electrons travel through an external circuit. The more reactive metal is oxidised at the anode, which is negative. Reduction happens at the cathode, which is positive. Electrons flow through the wire, ions flow through the salt bridge.
 
-JONAH: Next time, we pin down those naming rules and look at the salt bridge in more detail. See you there.
+LUCAS: Next time, we pin down those naming rules and look at the salt bridge in more detail. See you there.

@@ -1,51 +1,51 @@
-JONAH: Here's a question that sounds easy but catches people out. When you burn a fuel, where does the energy actually come from? Is it stored "in" the bonds?
+LUCAS: Here's a question that sounds easy but catches people out. When you burn a fuel, where does the energy actually come from? Is it stored "in" the bonds?
 
-MAYA: And the honest answer is: not in the way people imagine. Breaking a bond never releases energy. Breaking a bond always costs energy.
+SOFIA: And the honest answer is: not in the way people imagine. Breaking a bond never releases energy. Breaking a bond always costs energy.
 
-JONAH: Think of two magnets stuck together. To pull them apart, you have to put in effort. That's bond breaking. Endothermic, every single time.
+LUCAS: Think of two magnets stuck together. To pull them apart, you have to put in effort. That's bond breaking. Endothermic, every single time.
 
-MAYA: And when two magnets snap together, they release energy. You feel the click. That's bond making, and it's always exothermic.
+SOFIA: And when two magnets snap together, they release energy. You feel the click. That's bond making, and it's always exothermic.
 
-JONAH: So the energy you get from burning methane isn't stored in methane's bonds like coins in a jar. It comes from the difference between what you pay to break the old bonds and what you get back from forming new, stronger ones.
+LUCAS: So the energy you get from burning methane isn't stored in methane's bonds like coins in a jar. It comes from the difference between what you pay to break the old bonds and what you get back from forming new, stronger ones.
 
-MAYA: That's the whole game. Breaking costs, making pays. If the new bonds pay back more than you spent, the reaction is exothermic overall. If you spent more than you got back, it's endothermic.
+SOFIA: That's the whole game. Breaking costs, making pays. If the new bonds pay back more than you spent, the reaction is exothermic overall. If you spent more than you got back, it's endothermic.
 
-JONAH: Now, how do we put numbers on that? We use bond enthalpy. The bond enthalpy is the energy needed to break one mole of a particular bond, with everything in the gas phase.
+LUCAS: Now, how do we put numbers on that? We use bond enthalpy. The bond enthalpy is the energy needed to break one mole of a particular bond, with everything in the gas phase.
 
-MAYA: The gas phase part matters. In a gas, the molecules are far apart, so the only thing you're breaking is the bond itself. No intermolecular forces muddying things.
+SOFIA: The gas phase part matters. In a gas, the molecules are far apart, so the only thing you're breaking is the bond itself. No intermolecular forces muddying things.
 
-JONAH: And the values in the data booklet are averages. A C–H bond in methane is a slightly different strength from a C–H bond in ethanol, because the neighbouring atoms pull on the electrons a little differently. So the booklet takes a typical value, four hundred and fourteen kilojoules per mole for C–H, averaged across lots of compounds.
+LUCAS: And the values in the data booklet are averages. A C–H bond in methane is a slightly different strength from a C–H bond in ethanol, because the neighbouring atoms pull on the electrons a little differently. So the booklet takes a typical value, four hundred and fourteen kilojoules per mole for C–H, averaged across lots of compounds.
 
-MAYA: Okay, let's do a full example. The combustion of methane, all as gases. C H four plus two O two gives C O two plus two H two O.
+SOFIA: Okay, let's do a full example. The combustion of methane, all as gases. C H four plus two O two gives C O two plus two H two O.
 
-JONAH: Step one: draw out or picture the structures, so you can count bonds. Methane has four C–H bonds. Each oxygen molecule has one O double bond O, and we have two of them.
+LUCAS: Step one: draw out or picture the structures, so you can count bonds. Methane has four C–H bonds. Each oxygen molecule has one O double bond O, and we have two of them.
 
-MAYA: On the product side, carbon dioxide has two C double bond O bonds. And each water molecule has two O–H bonds, so two waters means four O–H bonds.
+SOFIA: On the product side, carbon dioxide has two C double bond O bonds. And each water molecule has two O–H bonds, so two waters means four O–H bonds.
 
-JONAH: Step two: add up the cost of breaking. Four C–H at four hundred and fourteen is one thousand six hundred and fifty-six. Two O double bond O at four hundred and ninety-eight is nine hundred and ninety-six. Total cost: two thousand six hundred and fifty-two kilojoules.
+LUCAS: Step two: add up the cost of breaking. Four C–H at four hundred and fourteen is one thousand six hundred and fifty-six. Two O double bond O at four hundred and ninety-eight is nine hundred and ninety-six. Total cost: two thousand six hundred and fifty-two kilojoules.
 
-MAYA: Step three: add up the payback from forming. Two C double bond O at eight hundred and four is one thousand six hundred and eight. Four O–H at four hundred and sixty-three is one thousand eight hundred and fifty-two. Total payback: three thousand four hundred and sixty.
+SOFIA: Step three: add up the payback from forming. Two C double bond O at eight hundred and four is one thousand six hundred and eight. Four O–H at four hundred and sixty-three is one thousand eight hundred and fifty-two. Total payback: three thousand four hundred and sixty.
 
-JONAH: Step four: delta H equals bonds broken minus bonds formed. Two thousand six hundred and fifty-two minus three thousand four hundred and sixty. That's minus eight hundred and eight kilojoules per mole.
+LUCAS: Step four: delta H equals bonds broken minus bonds formed. Two thousand six hundred and fifty-two minus three thousand four hundred and sixty. That's minus eight hundred and eight kilojoules per mole.
 
-MAYA: Negative, so exothermic, which is exactly what you'd expect for burning a fuel. Payback beat the cost by about eight hundred kilojoules.
+SOFIA: Negative, so exothermic, which is exactly what you'd expect for burning a fuel. Payback beat the cost by about eight hundred kilojoules.
 
-JONAH: And here's a nice way to remember the order of subtraction. Broken minus formed. Or think "B before F", like in the alphabet.
+LUCAS: And here's a nice way to remember the order of subtraction. Broken minus formed. Or think "B before F", like in the alphabet.
 
-MAYA: Now, if you look up the measured enthalpy of combustion of methane, it's around minus eight hundred and ninety. So our estimate is off by eighty or so. Why?
+SOFIA: Now, if you look up the measured enthalpy of combustion of methane, it's around minus eight hundred and ninety. So our estimate is off by eighty or so. Why?
 
-JONAH: Two reasons. One: average bond enthalpies aren't exact for these specific molecules. Two: the real standard combustion forms liquid water, not steam, and condensing steam releases extra energy that our gas-phase calculation ignored.
+LUCAS: Two reasons. One: average bond enthalpies aren't exact for these specific molecules. Two: the real standard combustion forms liquid water, not steam, and condensing steam releases extra energy that our gas-phase calculation ignored.
 
-MAYA: That's a very common exam question, by the way. "Explain why the value calculated from bond enthalpies differs from the data booklet value." Average values, and states that aren't gaseous. Two clean points.
+SOFIA: That's a very common exam question, by the way. "Explain why the value calculated from bond enthalpies differs from the data booklet value." Average values, and states that aren't gaseous. Two clean points.
 
-JONAH: Let's hit the misconceptions. First: "breaking bonds releases energy." No. That one is so common that examiners specifically look for it. Breaking always absorbs.
+LUCAS: Let's hit the misconceptions. First: "breaking bonds releases energy." No. That one is so common that examiners specifically look for it. Breaking always absorbs.
 
-MAYA: Second: forgetting to count bonds that appear multiple times. If there are four C–H bonds, you need four times the value. Draw the structures if you're unsure.
+SOFIA: Second: forgetting to count bonds that appear multiple times. If there are four C–H bonds, you need four times the value. Draw the structures if you're unsure.
 
-JONAH: Third: getting the subtraction backwards and ending up with plus eight hundred and eight for a combustion. If your fuel comes out endothermic, that's a red flag. Sanity check your sign against your chemical intuition.
+LUCAS: Third: getting the subtraction backwards and ending up with plus eight hundred and eight for a combustion. If your fuel comes out endothermic, that's a red flag. Sanity check your sign against your chemical intuition.
 
-MAYA: Fourth, double bonds are not just twice a single bond. A C double bond C is six hundred and fourteen, not two times three hundred and forty-six. Always look up the actual value.
+SOFIA: Fourth, double bonds are not just twice a single bond. A C double bond C is six hundred and fourteen, not two times three hundred and forty-six. Always look up the actual value.
 
-JONAH: Exam tip: write your working in two clearly labelled lines, bonds broken and bonds formed, with the multiplier shown for each bond. Even if you make an arithmetic slip, the method marks are still there for the taking. Recap. Breaking bonds is endothermic, forming bonds is exothermic. Delta H equals the sum of bonds broken minus the sum of bonds formed. Bond enthalpies are averages and only apply to gases, which is why the answers are estimates.
+LUCAS: Exam tip: write your working in two clearly labelled lines, bonds broken and bonds formed, with the multiplier shown for each bond. Even if you make an arithmetic slip, the method marks are still there for the taking. Recap. Breaking bonds is endothermic, forming bonds is exothermic. Delta H equals the sum of bonds broken minus the sum of bonds formed. Bond enthalpies are averages and only apply to gases, which is why the answers are estimates.
 
-MAYA: Next episode, we dig into exactly why those estimates drift from experiment, and then we'll meet Hess's law, the idea that lets you go around any obstacle. See you there.
+SOFIA: Next episode, we dig into exactly why those estimates drift from experiment, and then we'll meet Hess's law, the idea that lets you go around any obstacle. See you there.

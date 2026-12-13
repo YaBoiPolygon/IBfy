@@ -1,59 +1,59 @@
-MAYA: Acid–base chemistry was all about passing protons. Today we switch to passing something even smaller. Electrons. That's redox chemistry.
+SOFIA: Acid–base chemistry was all about passing protons. Today we switch to passing something even smaller. Electrons. That's redox chemistry.
 
-JONAH: Redox is short for reduction and oxidation, and they always happen together. One substance loses electrons, another gains them. You can't have one without the other, just like you can't have a throw without a catch.
+LUCAS: Redox is short for reduction and oxidation, and they always happen together. One substance loses electrons, another gains them. You can't have one without the other, just like you can't have a throw without a catch.
 
-MAYA: The definitions you need. Oxidation is loss of electrons. Reduction is gain of electrons.
+SOFIA: The definitions you need. Oxidation is loss of electrons. Reduction is gain of electrons.
 
-JONAH: And the famous memory aid: OIL RIG. Oxidation Is Loss, Reduction Is Gain. Of electrons.
+LUCAS: And the famous memory aid: OIL RIG. Oxidation Is Loss, Reduction Is Gain. Of electrons.
 
-MAYA: Historically, oxidation meant gaining oxygen, like iron rusting, and reduction meant losing oxygen, like extracting a metal from its ore. Those still work for many reactions. But the electron definition is more general. It works even when there's no oxygen involved at all.
+SOFIA: Historically, oxidation meant gaining oxygen, like iron rusting, and reduction meant losing oxygen, like extracting a metal from its ore. Those still work for many reactions. But the electron definition is more general. It works even when there's no oxygen involved at all.
 
-JONAH: Let's look at a classic. Put a strip of zinc into blue copper sulfate solution. After a while, the zinc gets coated in pinkish-brown copper, and the blue colour fades.
+LUCAS: Let's look at a classic. Put a strip of zinc into blue copper sulfate solution. After a while, the zinc gets coated in pinkish-brown copper, and the blue colour fades.
 
-MAYA: The ionic equation is zinc solid plus copper two plus ions goes to zinc two plus ions plus copper solid. The sulfate ions are just spectators.
+SOFIA: The ionic equation is zinc solid plus copper two plus ions goes to zinc two plus ions plus copper solid. The sulfate ions are just spectators.
 
-JONAH: Who lost electrons? Zinc atoms became zinc two plus. Each lost two electrons. Zinc was oxidised.
+LUCAS: Who lost electrons? Zinc atoms became zinc two plus. Each lost two electrons. Zinc was oxidised.
 
-MAYA: Who gained them? Copper two plus became copper atoms, gaining two electrons each. Copper ions were reduced.
+SOFIA: Who gained them? Copper two plus became copper atoms, gaining two electrons each. Copper ions were reduced.
 
-JONAH: And we can split that into two half-equations, which show the electrons explicitly. Oxidation: zinc goes to zinc two plus plus two electrons. Reduction: copper two plus plus two electrons goes to copper.
+LUCAS: And we can split that into two half-equations, which show the electrons explicitly. Oxidation: zinc goes to zinc two plus plus two electrons. Reduction: copper two plus plus two electrons goes to copper.
 
-MAYA: Now, two more terms that cause endless confusion. Oxidising agent and reducing agent.
+SOFIA: Now, two more terms that cause endless confusion. Oxidising agent and reducing agent.
 
-JONAH: An oxidising agent is the substance that causes something else to be oxidised. To do that, it takes electrons. So the oxidising agent is itself reduced.
+LUCAS: An oxidising agent is the substance that causes something else to be oxidised. To do that, it takes electrons. So the oxidising agent is itself reduced.
 
-MAYA: And a reducing agent causes something else to be reduced, by giving it electrons. So the reducing agent is itself oxidised.
+SOFIA: And a reducing agent causes something else to be reduced, by giving it electrons. So the reducing agent is itself oxidised.
 
-JONAH: In our example, copper two plus took electrons from zinc. So copper two plus is the oxidising agent. Zinc gave electrons to copper ions, so zinc is the reducing agent.
+LUCAS: In our example, copper two plus took electrons from zinc. So copper two plus is the oxidising agent. Zinc gave electrons to copper ions, so zinc is the reducing agent.
 
-MAYA: It feels backwards at first. Here's an analogy: a travel agent doesn't travel, they make you travel. An oxidising agent doesn't get oxidised, it makes something else get oxidised.
+SOFIA: It feels backwards at first. Here's an analogy: a travel agent doesn't travel, they make you travel. An oxidising agent doesn't get oxidised, it makes something else get oxidised.
 
-JONAH: Now, for reactions involving molecules, where you can't easily see electrons moving, we use oxidation states. An oxidation state is the charge an atom would have if all its bonds were fully ionic. A bookkeeping tool.
+LUCAS: Now, for reactions involving molecules, where you can't easily see electrons moving, we use oxidation states. An oxidation state is the charge an atom would have if all its bonds were fully ionic. A bookkeeping tool.
 
-MAYA: The basic rules. Elements on their own, like zinc metal or O two, have an oxidation state of zero. Simple ions have their charge, so zinc two plus is plus two. Oxygen in compounds is usually minus two. Hydrogen is usually plus one. And all the oxidation states in a compound add up to zero, or to the charge, for an ion.
+SOFIA: The basic rules. Elements on their own, like zinc metal or O two, have an oxidation state of zero. Simple ions have their charge, so zinc two plus is plus two. Oxygen in compounds is usually minus two. Hydrogen is usually plus one. And all the oxidation states in a compound add up to zero, or to the charge, for an ion.
 
-JONAH: And with oxidation states, the definitions become: oxidation is an increase in oxidation state. Reduction is a decrease.
+LUCAS: And with oxidation states, the definitions become: oxidation is an increase in oxidation state. Reduction is a decrease.
 
-MAYA: Worked example. In the reaction between manganese dioxide and hydrochloric acid that makes chlorine gas, M n O two plus four H C l goes to M n C l two plus C l two plus two H two O. What's oxidised, what's reduced?
+SOFIA: Worked example. In the reaction between manganese dioxide and hydrochloric acid that makes chlorine gas, M n O two plus four H C l goes to M n C l two plus C l two plus two H two O. What's oxidised, what's reduced?
 
-JONAH: Manganese first. In M n O two, oxygen is minus two each, minus four total, so manganese is plus four. In M n C l two, chlorine is minus one each, so manganese is plus two. Plus four to plus two. Decreased. Manganese is reduced.
+LUCAS: Manganese first. In M n O two, oxygen is minus two each, minus four total, so manganese is plus four. In M n C l two, chlorine is minus one each, so manganese is plus two. Plus four to plus two. Decreased. Manganese is reduced.
 
-MAYA: Chlorine. In H C l, chlorine is minus one. In C l two, it's an element, so zero. Minus one to zero. Increased. Chlorine is oxidised.
+SOFIA: Chlorine. In H C l, chlorine is minus one. In C l two, it's an element, so zero. Minus one to zero. Increased. Chlorine is oxidised.
 
-JONAH: But notice, only two of the four chlorine atoms became C l two. The other two stayed as chloride in M n C l two, at minus one. They weren't oxidised. Always check each atom carefully.
+LUCAS: But notice, only two of the four chlorine atoms became C l two. The other two stayed as chloride in M n C l two, at minus one. They weren't oxidised. Always check each atom carefully.
 
-MAYA: So the oxidising agent is manganese dioxide, and the reducing agent is hydrochloric acid, or chloride ions.
+SOFIA: So the oxidising agent is manganese dioxide, and the reducing agent is hydrochloric acid, or chloride ions.
 
-JONAH: Misconceptions. One: "oxidation must involve oxygen." No. Zinc with copper ions has no oxygen involved at all, and it's still redox.
+LUCAS: Misconceptions. One: "oxidation must involve oxygen." No. Zinc with copper ions has no oxygen involved at all, and it's still redox.
 
-MAYA: Two: "the oxidising agent is oxidised." It's the opposite. Oxidising agents are reduced.
+SOFIA: Two: "the oxidising agent is oxidised." It's the opposite. Oxidising agents are reduced.
 
-JONAH: Three: forgetting that redox reactions always happen in pairs. If you identify something as oxidised, something else must be reduced.
+LUCAS: Three: forgetting that redox reactions always happen in pairs. If you identify something as oxidised, something else must be reduced.
 
-MAYA: Four: confusing oxidation states with actual charges in covalent molecules. Carbon in methane has an oxidation state of minus four, but it's not a minus four ion. It's just bookkeeping.
+SOFIA: Four: confusing oxidation states with actual charges in covalent molecules. Carbon in methane has an oxidation state of minus four, but it's not a minus four ion. It's just bookkeeping.
 
-JONAH: Exam tip. When asked to "deduce" which species is oxidised, write the oxidation states above each relevant atom in the equation, before and after. Then state "increases from minus one to zero, so oxidised". The numbers are the evidence, and examiners want to see them.
+LUCAS: Exam tip. When asked to "deduce" which species is oxidised, write the oxidation states above each relevant atom in the equation, before and after. Then state "increases from minus one to zero, so oxidised". The numbers are the evidence, and examiners want to see them.
 
-MAYA: Recap. Oxidation is loss of electrons or an increase in oxidation state. Reduction is gain of electrons or a decrease in oxidation state. OIL RIG. Oxidising agents are reduced, reducing agents are oxidised. And redox always comes in pairs.
+SOFIA: Recap. Oxidation is loss of electrons or an increase in oxidation state. Reduction is gain of electrons or a decrease in oxidation state. OIL RIG. Oxidising agents are reduced, reducing agents are oxidised. And redox always comes in pairs.
 
-JONAH: Next time, we master oxidation states properly, including the tricky exceptions. See you there.
+LUCAS: Next time, we master oxidation states properly, including the tricky exceptions. See you there.

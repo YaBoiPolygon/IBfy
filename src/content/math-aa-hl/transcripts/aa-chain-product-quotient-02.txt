@@ -1,67 +1,67 @@
-MAYA: Welcome back to IBfy. I'm Maya.
+SOFIA: Welcome back to IBfy. I'm Sofia.
 
-JONAH: I'm Jonah. Today, the chain rule. If calculus had a Swiss army knife, this would be it.
+LUCAS: I'm Lucas. Today, the chain rule. If calculus had a Swiss army knife, this would be it.
 
-MAYA: So here's the problem it solves. We know how to differentiate x to the fifth. But what about three x squared minus one, all to the power five? Or sine of x squared? Or e to the minus four x?
+SOFIA: So here's the problem it solves. We know how to differentiate x to the fifth. But what about three x squared minus one, all to the power five? Or sine of x squared? Or e to the minus four x?
 
-JONAH: These are composite functions. A function inside another function. There's an outer layer and an inner layer.
+LUCAS: These are composite functions. A function inside another function. There's an outer layer and an inner layer.
 
-MAYA: Take sine of x squared. The inner function is x squared. The outer function is sine of whatever's inside.
+SOFIA: Take sine of x squared. The inner function is x squared. The outer function is sine of whatever's inside.
 
-JONAH: And the chain rule says: differentiate the outside, leaving the inside alone, then multiply by the derivative of the inside.
+LUCAS: And the chain rule says: differentiate the outside, leaving the inside alone, then multiply by the derivative of the inside.
 
-MAYA: In symbols, if y is a function of u, and u is a function of x, then d y by d x equals d y by d u times d u by d x.
+SOFIA: In symbols, if y is a function of u, and u is a function of x, then d y by d x equals d y by d u times d u by d x.
 
-JONAH: I love the gear analogy for this. Imagine three gears. Gear x turns gear u, and gear u turns gear y. If u turns three times as fast as x, and y turns twice as fast as u, how fast does y turn compared to x?
+LUCAS: I love the gear analogy for this. Imagine three gears. Gear x turns gear u, and gear u turns gear y. If u turns three times as fast as x, and y turns twice as fast as u, how fast does y turn compared to x?
 
-MAYA: Six times as fast. Two times three. You multiply the rates. That's the chain rule. Rates of change multiply through a chain.
+SOFIA: Six times as fast. Two times three. You multiply the rates. That's the chain rule. Rates of change multiply through a chain.
 
-JONAH: Let's do sine of x squared properly. Outer function: sine. Its derivative is cos. So we write cos of x squared, keeping the inside exactly as it is.
+LUCAS: Let's do sine of x squared properly. Outer function: sine. Its derivative is cos. So we write cos of x squared, keeping the inside exactly as it is.
 
-MAYA: Then multiply by the derivative of the inside. The derivative of x squared is two x.
+SOFIA: Then multiply by the derivative of the inside. The derivative of x squared is two x.
 
-JONAH: So the answer is two x cos of x squared.
+LUCAS: So the answer is two x cos of x squared.
 
-MAYA: Now the full worked example. Differentiate y equals three x squared minus one, all to the power five.
+SOFIA: Now the full worked example. Differentiate y equals three x squared minus one, all to the power five.
 
-JONAH: Let u be the inside, three x squared minus one. So y equals u to the fifth.
+LUCAS: Let u be the inside, three x squared minus one. So y equals u to the fifth.
 
-MAYA: d y by d u is five u to the fourth. d u by d x is six x.
+SOFIA: d y by d u is five u to the fourth. d u by d x is six x.
 
-JONAH: Multiply: five u to the fourth times six x. Then put u back. Thirty x times three x squared minus one, all to the fourth.
+LUCAS: Multiply: five u to the fourth times six x. Then put u back. Thirty x times three x squared minus one, all to the fourth.
 
-MAYA: And with practice you skip the u entirely. You just say: bring down the five, keep the bracket, drop the power by one, then times the derivative of the bracket, which is six x.
+SOFIA: And with practice you skip the u entirely. You just say: bring down the five, keep the bracket, drop the power by one, then times the derivative of the bracket, which is six x.
 
-JONAH: Let's do a few quick ones out loud, because speed matters. e to the minus four x.
+LUCAS: Let's do a few quick ones out loud, because speed matters. e to the minus four x.
 
-MAYA: Outside: e to the something, which differentiates to itself. Inside: minus four x, derivative minus four. So minus four e to the minus four x.
+SOFIA: Outside: e to the something, which differentiates to itself. Inside: minus four x, derivative minus four. So minus four e to the minus four x.
 
-JONAH: ln of x squared plus one.
+LUCAS: ln of x squared plus one.
 
-MAYA: Outside: ln, derivative one over the inside. So one over x squared plus one. Times derivative of the inside, two x. Answer: two x over x squared plus one.
+SOFIA: Outside: ln, derivative one over the inside. So one over x squared plus one. Times derivative of the inside, two x. Answer: two x over x squared plus one.
 
-JONAH: That pattern is worth remembering: the derivative of ln of anything is the derivative of the anything, over the anything.
+LUCAS: That pattern is worth remembering: the derivative of ln of anything is the derivative of the anything, over the anything.
 
-MAYA: Square root of four minus x squared.
+SOFIA: Square root of four minus x squared.
 
-JONAH: Rewrite as four minus x squared, to the power one half. Bring down the half, drop the power to minus a half, times minus two x. The half and the minus two give minus one. So minus x over the square root of four minus x squared.
+LUCAS: Rewrite as four minus x squared, to the power one half. Bring down the half, drop the power to minus a half, times minus two x. The half and the minus two give minus one. So minus x over the square root of four minus x squared.
 
-MAYA: And now the layered ones. Cos cubed of two x. That's cos of two x, all cubed. Three layers: a cube, a cos, and a two x.
+SOFIA: And now the layered ones. Cos cubed of two x. That's cos of two x, all cubed. Three layers: a cube, a cos, and a two x.
 
-JONAH: Peel it like an onion, from the outside in. The cube first: three cos squared of two x. Then the cos: times minus sine of two x. Then the two x: times two.
+LUCAS: Peel it like an onion, from the outside in. The cube first: three cos squared of two x. Then the cos: times minus sine of two x. Then the two x: times two.
 
-MAYA: So minus six cos squared two x sine two x. Every layer contributes one factor.
+SOFIA: So minus six cos squared two x sine two x. Every layer contributes one factor.
 
-JONAH: Common mistakes. Number one, by far: forgetting to multiply by the inner derivative. People write five times three x squared minus one to the fourth, and stop.
+LUCAS: Common mistakes. Number one, by far: forgetting to multiply by the inner derivative. People write five times three x squared minus one to the fourth, and stop.
 
-MAYA: Number two: differentiating the inside too early. With sine of x squared, some people write cos of two x. No. The outer derivative keeps the inside untouched. Cos of x squared, then times two x.
+SOFIA: Number two: differentiating the inside too early. With sine of x squared, some people write cos of two x. No. The outer derivative keeps the inside untouched. Cos of x squared, then times two x.
 
-JONAH: Number three: with three layers, stopping after two. Count the layers before you start, and make sure you have that many factors.
+LUCAS: Number three: with three layers, stopping after two. Count the layers before you start, and make sure you have that many factors.
 
-MAYA: Exam tip. For linear insides, like e to the three x or sine of five x minus two, the inner derivative is just a number, so the chain rule just multiplies by that number. Learn to do those in your head instantly. It's free speed on Paper 1.
+SOFIA: Exam tip. For linear insides, like e to the three x or sine of five x minus two, the inner derivative is just a number, so the chain rule just multiplies by that number. Learn to do those in your head instantly. It's free speed on Paper 1.
 
-JONAH: And a second tip: sanity-check with the gear picture. Sine of three x oscillates three times as fast as sine of x, so of course its slopes are three times as steep. The inner derivative is that speed-up factor.
+LUCAS: And a second tip: sanity-check with the gear picture. Sine of three x oscillates three times as fast as sine of x, so of course its slopes are three times as steep. The inner derivative is that speed-up factor.
 
-MAYA: Recap. Composite functions have an outside and an inside. Derivative of the outside, with the inside left alone, times the derivative of the inside. Rates multiply like gears. Peel layers from the outside in, one factor per layer.
+SOFIA: Recap. Composite functions have an outside and an inside. Derivative of the outside, with the inside left alone, times the derivative of the inside. Rates multiply like gears. Peel layers from the outside in, one factor per layer.
 
-JONAH: Next episode, the product rule, for when two functions are multiplied together. See you there.
+LUCAS: Next episode, the product rule, for when two functions are multiplied together. See you there.

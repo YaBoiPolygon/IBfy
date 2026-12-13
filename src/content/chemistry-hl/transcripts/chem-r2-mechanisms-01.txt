@@ -1,45 +1,45 @@
-JONAH: When you write a balanced equation like two hydrogen plus two nitrogen monoxide goes to nitrogen plus two water, it's tempting to imagine four molecules flying together at exactly the same instant and rearranging in one go.
+LUCAS: When you write a balanced equation like two hydrogen plus two nitrogen monoxide goes to nitrogen plus two water, it's tempting to imagine four molecules flying together at exactly the same instant and rearranging in one go.
 
-MAYA: And that almost never happens. Think about it. Getting two particles to collide is easy, they do it billions of times a second. Getting three to hit at exactly the same moment, all with the right orientation and enough energy? Rare. Four? Essentially never.
+SOFIA: And that almost never happens. Think about it. Getting two particles to collide is easy, they do it billions of times a second. Getting three to hit at exactly the same moment, all with the right orientation and enough energy? Rare. Four? Essentially never.
 
-JONAH: So real reactions usually happen as a sequence of small, simple steps. Each one is called an elementary step. And the whole sequence is called the reaction mechanism.
+LUCAS: So real reactions usually happen as a sequence of small, simple steps. Each one is called an elementary step. And the whole sequence is called the reaction mechanism.
 
-MAYA: Here's the analogy I like. Building flat-pack furniture. The instruction manual's front page shows the finished wardrobe. That's your balanced equation. But you don't build it in one magical move. You follow step one, step two, step three. Each step is simple: attach this panel to that one.
+SOFIA: Here's the analogy I like. Building flat-pack furniture. The instruction manual's front page shows the finished wardrobe. That's your balanced equation. But you don't build it in one magical move. You follow step one, step two, step three. Each step is simple: attach this panel to that one.
 
-JONAH: An elementary step is a single collision or a single molecule falling apart. Nothing hidden inside it. And for elementary steps, and only for elementary steps, we can talk about molecularity.
+LUCAS: An elementary step is a single collision or a single molecule falling apart. Nothing hidden inside it. And for elementary steps, and only for elementary steps, we can talk about molecularity.
 
-MAYA: Molecularity is the number of particles taking part in that one step. If one molecule breaks apart on its own, that's unimolecular. If two particles collide, that's bimolecular. Three particles colliding at once would be termolecular, and as we said, that's rare.
+SOFIA: Molecularity is the number of particles taking part in that one step. If one molecule breaks apart on its own, that's unimolecular. If two particles collide, that's bimolecular. Three particles colliding at once would be termolecular, and as we said, that's rare.
 
-JONAH: So for example, the step N O two plus N O two goes to N O three plus N O. Two particles colliding. Bimolecular. Now there's a lovely link to rate equations. For an elementary step, because we know exactly which particles collide, the rate of that step is proportional to the concentrations of those particles. A bimolecular step between A and B has rate equals k times A times B.
+LUCAS: So for example, the step N O two plus N O two goes to N O three plus N O. Two particles colliding. Bimolecular. Now there's a lovely link to rate equations. For an elementary step, because we know exactly which particles collide, the rate of that step is proportional to the concentrations of those particles. A bimolecular step between A and B has rate equals k times A times B.
 
-MAYA: That's why you can read the order directly from an elementary step, but not from an overall equation. The overall equation is the front of the box. It doesn't tell you the steps.
+SOFIA: That's why you can read the order directly from an elementary step, but not from an overall equation. The overall equation is the front of the box. It doesn't tell you the steps.
 
-JONAH: Let's go through a worked example. The overall reaction: N O two plus C O gives N O plus C O two. Proposed mechanism. Step one: N O two plus N O two gives N O three plus N O. Slow. Step two: N O three plus C O gives N O two plus C O two. Fast.
+LUCAS: Let's go through a worked example. The overall reaction: N O two plus C O gives N O plus C O two. Proposed mechanism. Step one: N O two plus N O two gives N O three plus N O. Slow. Step two: N O three plus C O gives N O two plus C O two. Fast.
 
-MAYA: First check: do the steps add up to the overall equation? Add the left sides: two N O two plus N O three plus C O. Right sides: N O three plus N O plus N O two plus C O two.
+SOFIA: First check: do the steps add up to the overall equation? Add the left sides: two N O two plus N O three plus C O. Right sides: N O three plus N O plus N O two plus C O two.
 
-JONAH: Cancel what appears on both sides. One N O three on each side goes. One N O two on each side goes. Left with N O two plus C O goes to N O plus C O two. The overall equation. Tick.
+LUCAS: Cancel what appears on both sides. One N O three on each side goes. One N O two on each side goes. Left with N O two plus C O goes to N O plus C O two. The overall equation. Tick.
 
-MAYA: Second: identify the intermediate. N O three is made in step one and used up in step two. It never appears in the overall equation. That's the definition of an intermediate.
+SOFIA: Second: identify the intermediate. N O three is made in step one and used up in step two. It never appears in the overall equation. That's the definition of an intermediate.
 
-JONAH: Third: molecularity of each step. Step one, two particles, bimolecular. Step two, two particles, bimolecular.
+LUCAS: Third: molecularity of each step. Step one, two particles, bimolecular. Step two, two particles, bimolecular.
 
-MAYA: And the big one, which we'll develop in the next episode: which step controls the rate? The slow one. Step one. So the rate depends on how often two N O two molecules collide. Rate equals k times N O two squared.
+SOFIA: And the big one, which we'll develop in the next episode: which step controls the rate? The slow one. Step one. So the rate depends on how often two N O two molecules collide. Rate equals k times N O two squared.
 
-JONAH: Notice that carbon monoxide doesn't appear in the rate equation at all, even though it's a reactant. Zero order in C O. Because it only gets involved after the slow step, and adding more C O doesn't make step one any faster.
+LUCAS: Notice that carbon monoxide doesn't appear in the rate equation at all, even though it's a reactant. Zero order in C O. Because it only gets involved after the slow step, and adding more C O doesn't make step one any faster.
 
-MAYA: That's a result you could never guess from the overall equation. If you'd copied the coefficients, you'd have written rate equals k times N O two times C O, and you'd be wrong.
+SOFIA: That's a result you could never guess from the overall equation. If you'd copied the coefficients, you'd have written rate equals k times N O two times C O, and you'd be wrong.
 
-JONAH: Misconceptions. First: applying molecularity to an overall equation. Molecularity only makes sense for an elementary step. The overall equation might have six reactant particles, but nothing has a molecularity of six.
+LUCAS: Misconceptions. First: applying molecularity to an overall equation. Molecularity only makes sense for an elementary step. The overall equation might have six reactant particles, but nothing has a molecularity of six.
 
-MAYA: Second: confusing molecularity and order. Molecularity is a theoretical count of particles in one step. Order is an experimental quantity for the overall reaction. They match for elementary steps, but the order of an overall reaction comes from experiments.
+SOFIA: Second: confusing molecularity and order. Molecularity is a theoretical count of particles in one step. Order is an experimental quantity for the overall reaction. They match for elementary steps, but the order of an overall reaction comes from experiments.
 
-JONAH: Third: confusing intermediates with catalysts. An intermediate is made and then used up. A catalyst is used up and then regenerated. It's there at the start and at the end.
+LUCAS: Third: confusing intermediates with catalysts. An intermediate is made and then used up. A catalyst is used up and then regenerated. It's there at the start and at the end.
 
-MAYA: Fourth: thinking a mechanism can be proven. Experiments can show a mechanism is consistent with the data, or rule it out, but they can't prove it's definitely right. Another mechanism might fit just as well.
+SOFIA: Fourth: thinking a mechanism can be proven. Experiments can show a mechanism is consistent with the data, or rule it out, but they can't prove it's definitely right. Another mechanism might fit just as well.
 
-JONAH: Exam tip. When you're asked to evaluate a mechanism, check three things, and write them as three separate points. One: do the steps add up to the overall equation? Two: is the rate-determining step consistent with the experimental rate equation? Three: are any steps unreasonably high in molecularity, like termolecular or more?
+LUCAS: Exam tip. When you're asked to evaluate a mechanism, check three things, and write them as three separate points. One: do the steps add up to the overall equation? Two: is the rate-determining step consistent with the experimental rate equation? Three: are any steps unreasonably high in molecularity, like termolecular or more?
 
-MAYA: Recap. Most reactions happen through a series of elementary steps called a mechanism. Molecularity is the number of particles in an elementary step: uni, bi, or rarely ter. Intermediates are formed and then used up. And the steps must add up to the overall equation.
+SOFIA: Recap. Most reactions happen through a series of elementary steps called a mechanism. Molecularity is the number of particles in an elementary step: uni, bi, or rarely ter. Intermediates are formed and then used up. And the steps must add up to the overall equation.
 
-JONAH: Next time, the slowest car in the convoy. Why the rate-determining step decides everything. See you there.
+LUCAS: Next time, the slowest car in the convoy. Why the rate-determining step decides everything. See you there.

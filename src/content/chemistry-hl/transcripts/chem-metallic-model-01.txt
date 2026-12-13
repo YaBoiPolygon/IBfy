@@ -1,63 +1,63 @@
-MAYA: Welcome back to IBfy Chemistry. I'm Maya.
+SOFIA: Welcome back to IBfy Chemistry. I'm Sofia.
 
-JONAH: I'm Jonah. Today: metals. The stuff of wires, saucepans and bike frames. And the model that explains them is beautifully simple.
+LUCAS: I'm Lucas. Today: metals. The stuff of wires, saucepans and bike frames. And the model that explains them is beautifully simple.
 
-MAYA: Let's begin with a question. In ionic bonding, a metal gives its electrons to a non-metal. In covalent bonding, non-metals share. So what happens when a piece of pure metal is just... metal atoms, next to more metal atoms? Nobody wants to take the electrons.
+SOFIA: Let's begin with a question. In ionic bonding, a metal gives its electrons to a non-metal. In covalent bonding, non-metals share. So what happens when a piece of pure metal is just... metal atoms, next to more metal atoms? Nobody wants to take the electrons.
 
-JONAH: So everybody gives them up.
+LUCAS: So everybody gives them up.
 
-MAYA: Exactly. Metal atoms have low ionisation energies, so their outer electrons are only loosely held. In a solid metal, each atom releases its valence electrons into a shared pool. What's left behind is a regular lattice of positive ions, cations, and the released electrons are free to move throughout the whole structure.
+SOFIA: Exactly. Metal atoms have low ionisation energies, so their outer electrons are only loosely held. In a solid metal, each atom releases its valence electrons into a shared pool. What's left behind is a regular lattice of positive ions, cations, and the released electrons are free to move throughout the whole structure.
 
-JONAH: The classic description: a lattice of cations in a sea of delocalised electrons.
+LUCAS: The classic description: a lattice of cations in a sea of delocalised electrons.
 
-MAYA: Right. And the metallic bond, in the IB definition, is the electrostatic attraction between the lattice of cations and the delocalised electrons.
+SOFIA: Right. And the metallic bond, in the IB definition, is the electrostatic attraction between the lattice of cations and the delocalised electrons.
 
-JONAH: Let's do the analogy.
+LUCAS: Let's do the analogy.
 
-MAYA: Picture a ball pit. The plastic balls are the electrons, and scattered through it are a bunch of fixed posts, the cations. The balls can roll anywhere, but they fill all the space around the posts, holding the whole thing together. No ball belongs to any particular post.
+SOFIA: Picture a ball pit. The plastic balls are the electrons, and scattered through it are a bunch of fixed posts, the cations. The balls can roll anywhere, but they fill all the space around the posts, holding the whole thing together. No ball belongs to any particular post.
 
-JONAH: And that's what delocalised means: an electron not tied to one atom or one bond, but spread across many.
+LUCAS: And that's what delocalised means: an electron not tied to one atom or one bond, but spread across many.
 
-MAYA: Now here's what makes the model powerful. It explains almost every property of metals with that one picture. Let's go through them.
+SOFIA: Now here's what makes the model powerful. It explains almost every property of metals with that one picture. Let's go through them.
 
-JONAH: Electrical conductivity first.
+LUCAS: Electrical conductivity first.
 
-MAYA: Connect a battery across a metal wire. The delocalised electrons are already mobile, so they drift towards the positive terminal, and new electrons flow in from the negative end. That flow of charge is the current. And notice: metals conduct as solids and as liquids, because the electron sea exists in both states.
+SOFIA: Connect a battery across a metal wire. The delocalised electrons are already mobile, so they drift towards the positive terminal, and new electrons flow in from the negative end. That flow of charge is the current. And notice: metals conduct as solids and as liquids, because the electron sea exists in both states.
 
-JONAH: Unlike ionic compounds, which only conduct when molten or dissolved, because they need their ions to move.
+LUCAS: Unlike ionic compounds, which only conduct when molten or dissolved, because they need their ions to move.
 
-MAYA: Great contrast. In a metal, the cations stay put. It's the electrons that move.
+SOFIA: Great contrast. In a metal, the cations stay put. It's the electrons that move.
 
-JONAH: Thermal conductivity?
+LUCAS: Thermal conductivity?
 
-MAYA: Same story. Heat one end of a metal spoon, and the mobile electrons pick up kinetic energy and carry it quickly through the lattice, along with the vibrating cations passing energy along. That's why a metal spoon in hot soup gets hot fast, and a wooden one doesn't.
+SOFIA: Same story. Heat one end of a metal spoon, and the mobile electrons pick up kinetic energy and carry it quickly through the lattice, along with the vibrating cations passing energy along. That's why a metal spoon in hot soup gets hot fast, and a wooden one doesn't.
 
-JONAH: Malleability and ductility. Metals can be hammered into sheets and drawn into wires.
+LUCAS: Malleability and ductility. Metals can be hammered into sheets and drawn into wires.
 
-MAYA: The metallic bond is non-directional. The attraction is between each cation and the whole electron sea around it, not to one specific neighbour. So if you push one layer of cations past another, the electrons simply flow along with them, and the bonding is maintained in the new position. The metal changes shape instead of breaking.
+SOFIA: The metallic bond is non-directional. The attraction is between each cation and the whole electron sea around it, not to one specific neighbour. So if you push one layer of cations past another, the electrons simply flow along with them, and the bonding is maintained in the new position. The metal changes shape instead of breaking.
 
-JONAH: Compare that with an ionic solid, where shifting a layer brings like charges together and it shatters.
+LUCAS: Compare that with an ionic solid, where shifting a layer brings like charges together and it shatters.
 
-MAYA: Exactly. Then there's lustre, the shine. The delocalised electrons interact with light and re-emit it, which is why polished metals reflect. And high melting points, generally, because the electrostatic attraction is strong and extends through the whole lattice.
+SOFIA: Exactly. Then there's lustre, the shine. The delocalised electrons interact with light and re-emit it, which is why polished metals reflect. And high melting points, generally, because the electrostatic attraction is strong and extends through the whole lattice.
 
-JONAH: Let's do a worked example. Explain why sodium is a good electrical conductor and has a relatively low melting point for a metal.
+LUCAS: Let's do a worked example. Explain why sodium is a good electrical conductor and has a relatively low melting point for a metal.
 
-MAYA: Sodium's electron arrangement is two, eight, one. Each atom releases one electron into the sea, leaving N a plus ions in the lattice. Conduction: the delocalised electrons are mobile and can carry charge through the lattice. Low melting point: each sodium ion only has a charge of plus one, and only one electron per atom joins the sea. The sodium ion is also relatively large. So the attraction between cations and delocalised electrons is relatively weak, and not much energy is needed to disrupt the lattice. Sodium melts at about ninety-eight degrees Celsius, under the boiling point of water.
+SOFIA: Sodium's electron arrangement is two, eight, one. Each atom releases one electron into the sea, leaving N a plus ions in the lattice. Conduction: the delocalised electrons are mobile and can carry charge through the lattice. Low melting point: each sodium ion only has a charge of plus one, and only one electron per atom joins the sea. The sodium ion is also relatively large. So the attraction between cations and delocalised electrons is relatively weak, and not much energy is needed to disrupt the lattice. Sodium melts at about ninety-eight degrees Celsius, under the boiling point of water.
 
-JONAH: Whereas aluminium, with three electrons per atom and a smaller plus three ion, melts at about six hundred and sixty.
+LUCAS: Whereas aluminium, with three electrons per atom and a smaller plus three ion, melts at about six hundred and sixty.
 
-MAYA: Exactly the trend we'll explore next track. Now misconceptions.
+SOFIA: Exactly the trend we'll explore next track. Now misconceptions.
 
-JONAH: One: "Metals contain free electrons, so they are negatively charged." No. The number of delocalised electrons exactly balances the charge on the cations. A piece of metal is neutral.
+LUCAS: One: "Metals contain free electrons, so they are negatively charged." No. The number of delocalised electrons exactly balances the charge on the cations. A piece of metal is neutral.
 
-MAYA: Two: "Metal atoms in the lattice are neutral atoms." Not in this model. They're cations, which is why the attraction to the electron sea exists.
+SOFIA: Two: "Metal atoms in the lattice are neutral atoms." Not in this model. They're cations, which is why the attraction to the electron sea exists.
 
-JONAH: Three: "Metallic bonding is like covalent bonding but with more electrons shared." There's no fixed pair between two particular atoms. That's the whole difference.
+LUCAS: Three: "Metallic bonding is like covalent bonding but with more electrons shared." There's no fixed pair between two particular atoms. That's the whole difference.
 
-MAYA: Exam tip. Whenever you explain a metal's property, start with the structure: lattice of cations, sea of delocalised electrons, electrostatic attraction between them. Then link that structure to the property with one clear sentence. For conductivity: "delocalised electrons are mobile and carry charge". For malleability: "non-directional bonding, layers slide without breaking bonds". That structure-then-property pattern is what mark schemes reward.
+SOFIA: Exam tip. Whenever you explain a metal's property, start with the structure: lattice of cations, sea of delocalised electrons, electrostatic attraction between them. Then link that structure to the property with one clear sentence. For conductivity: "delocalised electrons are mobile and carry charge". For malleability: "non-directional bonding, layers slide without breaking bonds". That structure-then-property pattern is what mark schemes reward.
 
-JONAH: Recap.
+LUCAS: Recap.
 
-MAYA: A metallic bond is the electrostatic attraction between a lattice of cations and delocalised electrons. Mobile electrons explain electrical and thermal conductivity in both solid and liquid states. Non-directional bonding explains malleability and ductility. And the strength of that attraction explains why most metals have high melting points.
+SOFIA: A metallic bond is the electrostatic attraction between a lattice of cations and delocalised electrons. Mobile electrons explain electrical and thermal conductivity in both solid and liquid states. Non-directional bonding explains malleability and ductility. And the strength of that attraction explains why most metals have high melting points.
 
-JONAH: Next track: what makes one metal's bonding stronger than another's. See you there.
+LUCAS: Next track: what makes one metal's bonding stronger than another's. See you there.

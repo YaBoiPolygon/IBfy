@@ -1,63 +1,63 @@
-MAYA: Welcome back to IBfy. I'm Maya.
+SOFIA: Welcome back to IBfy. I'm Sofia.
 
-JONAH: And I'm Jonah. Today we're starting the projectile motion playlist, which is honestly one of my favourite topics in the whole course.
+LUCAS: And I'm Lucas. Today we're starting the projectile motion playlist, which is honestly one of my favourite topics in the whole course.
 
-MAYA: Same. And it all hangs on one idea. If you get this one idea, every projectile question becomes the same question wearing a different costume.
+SOFIA: Same. And it all hangs on one idea. If you get this one idea, every projectile question becomes the same question wearing a different costume.
 
-JONAH: Okay, let's hear it.
+LUCAS: Okay, let's hear it.
 
-MAYA: A projectile is anything moving through the air with only gravity acting on it. A thrown ball, a long jumper, water from a hose. And the big idea is this: the horizontal motion and the vertical motion are completely independent of each other.
+SOFIA: A projectile is anything moving through the air with only gravity acting on it. A thrown ball, a long jumper, water from a hose. And the big idea is this: the horizontal motion and the vertical motion are completely independent of each other.
 
-JONAH: Independent meaning they don't talk to each other.
+LUCAS: Independent meaning they don't talk to each other.
 
-MAYA: Exactly. Gravity pulls straight down. It has no sideways component at all. So gravity can change the vertical velocity, but it cannot touch the horizontal velocity.
+SOFIA: Exactly. Gravity pulls straight down. It has no sideways component at all. So gravity can change the vertical velocity, but it cannot touch the horizontal velocity.
 
-JONAH: So if we ignore air resistance, the horizontal velocity just stays the same for the whole flight.
+LUCAS: So if we ignore air resistance, the horizontal velocity just stays the same for the whole flight.
 
-MAYA: The whole flight. Zero horizontal acceleration, constant horizontal velocity. Meanwhile, vertically, the ball accelerates downward at g, nine point eight one metres per second squared, exactly like something that was simply dropped.
+SOFIA: The whole flight. Zero horizontal acceleration, constant horizontal velocity. Meanwhile, vertically, the ball accelerates downward at g, nine point eight one metres per second squared, exactly like something that was simply dropped.
 
-JONAH: Let me test this with the classic thought experiment. I stand on a flat field. In one hand I hold a ball, and I drop it. At the exact same instant, I fire an identical ball horizontally out of a launcher at the same height. Which one hits the ground first?
+LUCAS: Let me test this with the classic thought experiment. I stand on a flat field. In one hand I hold a ball, and I drop it. At the exact same instant, I fire an identical ball horizontally out of a launcher at the same height. Which one hits the ground first?
 
-MAYA: Most people's gut says the dropped one. The fired one is going somewhere, so surely it stays up longer?
+SOFIA: Most people's gut says the dropped one. The fired one is going somewhere, so surely it stays up longer?
 
-JONAH: But the answer is they land at the same time.
+LUCAS: But the answer is they land at the same time.
 
-MAYA: At the same time. Both start with zero vertical velocity. Both have the same vertical acceleration. Both have the same height to fall. So the vertical story is identical. The fired ball just happens to also be sliding sideways while it falls.
+SOFIA: At the same time. Both start with zero vertical velocity. Both have the same vertical acceleration. Both have the same height to fall. So the vertical story is identical. The fired ball just happens to also be sliding sideways while it falls.
 
-JONAH: I like to picture it with a strobe photo. Flashes every tenth of a second. The dropped ball and the fired ball are always at exactly the same height in every flash. The only difference is that the fired ball's images are spread out sideways, evenly spaced, because its horizontal velocity is constant.
+LUCAS: I like to picture it with a strobe photo. Flashes every tenth of a second. The dropped ball and the fired ball are always at exactly the same height in every flash. The only difference is that the fired ball's images are spread out sideways, evenly spaced, because its horizontal velocity is constant.
 
-MAYA: And that even spacing is the giveaway. Equal horizontal distances in equal times. Meanwhile the vertical gaps grow, one, three, five, seven, because the vertical speed keeps increasing.
+SOFIA: And that even spacing is the giveaway. Equal horizontal distances in equal times. Meanwhile the vertical gaps grow, one, three, five, seven, because the vertical speed keeps increasing.
 
-MAYA: So that's our recipe. Whenever you see a projectile, you split it into two separate problems. Horizontal: constant velocity, so distance equals speed times time. Vertical: constant acceleration g, so you use the equations of uniformly accelerated motion, the SUVAT equations.
+SOFIA: So that's our recipe. Whenever you see a projectile, you split it into two separate problems. Horizontal: constant velocity, so distance equals speed times time. Vertical: constant acceleration g, so you use the equations of uniformly accelerated motion, the SUVAT equations.
 
-JONAH: And what links the two problems?
+LUCAS: And what links the two problems?
 
-MAYA: Time. Time is the only thing they share. The ball spends exactly the same number of seconds moving sideways as it does moving up and down. So usually you find the time from one direction and use it in the other.
+SOFIA: Time. Time is the only thing they share. The ball spends exactly the same number of seconds moving sideways as it does moving up and down. So usually you find the time from one direction and use it in the other.
 
-JONAH: Let's do a quick worked example to make that feel real. A ball rolls off a horizontal table that's one point two five metres high. It leaves the edge at three metres per second. How far from the table does it land?
+LUCAS: Let's do a quick worked example to make that feel real. A ball rolls off a horizontal table that's one point two five metres high. It leaves the edge at three metres per second. How far from the table does it land?
 
-MAYA: Step one, which direction gives us the time? Horizontally we know the speed, but not the distance or the time. Vertically we know the height, one point two five metres, the initial vertical velocity, which is zero because it rolled off horizontally, and the acceleration g. So vertical gives us time.
+SOFIA: Step one, which direction gives us the time? Horizontally we know the speed, but not the distance or the time. Vertically we know the height, one point two five metres, the initial vertical velocity, which is zero because it rolled off horizontally, and the acceleration g. So vertical gives us time.
 
-JONAH: Using s equals u t plus a half a t squared. u is zero, so one point two five equals a half times nine point eight one times t squared.
+LUCAS: Using s equals u t plus a half a t squared. u is zero, so one point two five equals a half times nine point eight one times t squared.
 
-MAYA: That gives t squared equals two point five divided by nine point eight one, which is about zero point two five five, so t is about zero point five zero seconds.
+SOFIA: That gives t squared equals two point five divided by nine point eight one, which is about zero point two five five, so t is about zero point five zero seconds.
 
-JONAH: Then step two, the horizontal. Distance equals speed times time, three times zero point five zero five, which is about one point five metres.
+LUCAS: Then step two, the horizontal. Distance equals speed times time, three times zero point five zero five, which is about one point five metres.
 
-MAYA: One point five metres from the foot of the table. And notice where the three metres per second went. It went only into the horizontal equation. That's the most common mistake: people put the launch speed into the vertical equations for a horizontal launch.
+SOFIA: One point five metres from the foot of the table. And notice where the three metres per second went. It went only into the horizontal equation. That's the most common mistake: people put the launch speed into the vertical equations for a horizontal launch.
 
-JONAH: Let's do a few more misconceptions, because this topic is full of them.
+LUCAS: Let's do a few more misconceptions, because this topic is full of them.
 
-MAYA: Misconception one: at the top of its path, a thrown ball stops. No. At the top, only the vertical velocity is zero. The horizontal velocity is still there, so the ball is moving horizontally at the top.
+SOFIA: Misconception one: at the top of its path, a thrown ball stops. No. At the top, only the vertical velocity is zero. The horizontal velocity is still there, so the ball is moving horizontally at the top.
 
-JONAH: Misconception two: at the top, the acceleration is zero. Also no. Gravity never switches off. The acceleration is g downward at every single point, including the top.
+LUCAS: Misconception two: at the top, the acceleration is zero. Also no. Gravity never switches off. The acceleration is g downward at every single point, including the top.
 
-JONAH: Okay, exam tip time.
+LUCAS: Okay, exam tip time.
 
-MAYA: In any projectile question, before you touch a formula, draw two little columns. Label one horizontal and one vertical. Under each, list what you know: initial velocity, acceleration, displacement, time. Horizontal acceleration is always zero, vertical is always g. Then look for the column where you know three things. That's the column you solve first.
+SOFIA: In any projectile question, before you touch a formula, draw two little columns. Label one horizontal and one vertical. Under each, list what you know: initial velocity, acceleration, displacement, time. Horizontal acceleration is always zero, vertical is always g. Then look for the column where you know three things. That's the column you solve first.
 
-JONAH: And remember to state a positive direction for the vertical. If up is positive, g is minus nine point eight one.
+LUCAS: And remember to state a positive direction for the vertical. If up is positive, g is minus nine point eight one.
 
-MAYA: Quick recap. Projectiles move under gravity alone. Horizontal and vertical motions are independent. Horizontal velocity is constant, vertical acceleration is g. Time is the bridge between them.
+SOFIA: Quick recap. Projectiles move under gravity alone. Horizontal and vertical motions are independent. Horizontal velocity is constant, vertical acceleration is g. Time is the bridge between them.
 
-JONAH: Next episode, we'll handle launches at an angle, by breaking the velocity into components. See you there.
+LUCAS: Next episode, we'll handle launches at an angle, by breaking the velocity into components. See you there.

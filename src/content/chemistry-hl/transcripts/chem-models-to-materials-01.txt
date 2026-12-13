@@ -1,67 +1,67 @@
-MAYA: Hi, I'm Maya.
+SOFIA: Hi, I'm Sofia.
 
-JONAH: I'm Jonah. And today we admit something slightly uncomfortable. Ionic, covalent and metallic bonding, the three neat boxes we've spent this whole topic on? Real substances don't always fit in them.
+LUCAS: I'm Lucas. And today we admit something slightly uncomfortable. Ionic, covalent and metallic bonding, the three neat boxes we've spent this whole topic on? Real substances don't always fit in them.
 
-MAYA: Right. The three models are ideal extremes. Most real substances sit somewhere in between. So instead of boxes, think of a map, a triangle, with pure ionic, pure covalent and pure metallic at the three corners.
+SOFIA: Right. The three models are ideal extremes. Most real substances sit somewhere in between. So instead of boxes, think of a map, a triangle, with pure ionic, pure covalent and pure metallic at the three corners.
 
-JONAH: Like a colour triangle, red, blue and yellow at the corners, with every shade in between.
+LUCAS: Like a colour triangle, red, blue and yellow at the corners, with every shade in between.
 
-MAYA: Exactly. So let's build it. The key quantity is electronegativity, the ability of an atom to attract a shared pair of electrons. The data booklet gives Pauling values for every element.
+SOFIA: Exactly. So let's build it. The key quantity is electronegativity, the ability of an atom to attract a shared pair of electrons. The data booklet gives Pauling values for every element.
 
-JONAH: And we need two numbers from the electronegativities of the two elements in a compound.
+LUCAS: And we need two numbers from the electronegativities of the two elements in a compound.
 
-MAYA: Two numbers. First, the electronegativity difference, delta chi. That's the larger value minus the smaller. It tells you how unequally electrons are shared. A big difference means one atom effectively grabs the electrons: ionic character.
+SOFIA: Two numbers. First, the electronegativity difference, delta chi. That's the larger value minus the smaller. It tells you how unequally electrons are shared. A big difference means one atom effectively grabs the electrons: ionic character.
 
-JONAH: Second, the average electronegativity.
+LUCAS: Second, the average electronegativity.
 
-MAYA: Add the two values and divide by two. That tells you how strongly, overall, the atoms hold onto their electrons. A low average means both atoms let electrons go easily: metallic character. A high average with a small difference means both atoms hold their electrons tightly and share them: covalent character.
+SOFIA: Add the two values and divide by two. That tells you how strongly, overall, the atoms hold onto their electrons. A low average means both atoms let electrons go easily: metallic character. A high average with a small difference means both atoms hold their electrons tightly and share them: covalent character.
 
-JONAH: And on the triangle diagram in the data booklet, which axis is which?
+LUCAS: And on the triangle diagram in the data booklet, which axis is which?
 
-MAYA: The average electronegativity runs along the bottom, horizontal axis. The difference runs up the vertical axis. So the triangle's corners are: bottom left, low average and zero difference, metallic, think caesium. Bottom right, high average and zero difference, covalent, think fluorine gas. Top, a big difference, ionic, like caesium fluoride.
+SOFIA: The average electronegativity runs along the bottom, horizontal axis. The difference runs up the vertical axis. So the triangle's corners are: bottom left, low average and zero difference, metallic, think caesium. Bottom right, high average and zero difference, covalent, think fluorine gas. Top, a big difference, ionic, like caesium fluoride.
 
-JONAH: Let's do a full worked example. Sodium chloride.
+LUCAS: Let's do a full worked example. Sodium chloride.
 
-MAYA: Sodium is zero point nine, chlorine is three point two. Difference: three point two minus zero point nine, two point three. Average: zero point nine plus three point two is four point one, divided by two, two point zero five.
+SOFIA: Sodium is zero point nine, chlorine is three point two. Difference: three point two minus zero point nine, two point three. Average: zero point nine plus three point two is four point one, divided by two, two point zero five.
 
-JONAH: So a difference of two point three is big. That puts it high up, in the ionic region.
+LUCAS: So a difference of two point three is big. That puts it high up, in the ionic region.
 
-MAYA: Exactly, as you'd expect. Now try silicon tetrachloride, Si Cl four. Silicon is one point nine.
+SOFIA: Exactly, as you'd expect. Now try silicon tetrachloride, Si Cl four. Silicon is one point nine.
 
-JONAH: Difference: three point two minus one point nine, one point three. Average: one point nine plus three point two is five point one, over two, two point five five.
+LUCAS: Difference: three point two minus one point nine, one point three. Average: one point nine plus three point two is five point one, over two, two point five five.
 
-MAYA: So a moderate difference and a fairly high average. That lands in the polar covalent region. And that matches reality: silicon tetrachloride is a liquid made of simple molecules.
+SOFIA: So a moderate difference and a fairly high average. That lands in the polar covalent region. And that matches reality: silicon tetrachloride is a liquid made of simple molecules.
 
-JONAH: Both are a metal or metalloid with chlorine, but the bonding is quite different.
+LUCAS: Both are a metal or metalloid with chlorine, but the bonding is quite different.
 
-MAYA: And here's a lovely example of why the triangle matters. Aluminium chloride. Aluminium is a metal, chlorine a non-metal, so you'd guess ionic.
+SOFIA: And here's a lovely example of why the triangle matters. Aluminium chloride. Aluminium is a metal, chlorine a non-metal, so you'd guess ionic.
 
-JONAH: Let me compute. Aluminium one point six, chlorine three point two. Difference one point six. Average two point four.
+LUCAS: Let me compute. Aluminium one point six, chlorine three point two. Difference one point six. Average two point four.
 
-MAYA: That puts it in the polar covalent region, not ionic. And indeed aluminium chloride sublimes at around one hundred and eighty degrees Celsius, far too low for a true ionic lattice. Its vapour is made of Al two Cl six molecules.
+SOFIA: That puts it in the polar covalent region, not ionic. And indeed aluminium chloride sublimes at around one hundred and eighty degrees Celsius, far too low for a true ionic lattice. Its vapour is made of Al two Cl six molecules.
 
-JONAH: So "metal plus non-metal equals ionic" is a rule of thumb that breaks.
+LUCAS: So "metal plus non-metal equals ionic" is a rule of thumb that breaks.
 
-MAYA: Precisely. Small, highly charged cations like aluminium three plus distort the electron cloud of the anion, pulling electron density back towards themselves. That gives the bond covalent character.
+SOFIA: Precisely. Small, highly charged cations like aluminium three plus distort the electron cloud of the anion, pulling electron density back towards themselves. That gives the bond covalent character.
 
-JONAH: What about metals mixing with metals?
+LUCAS: What about metals mixing with metals?
 
-MAYA: Brass, copper and zinc. Copper is about one point nine, zinc roughly one point seven. Tiny difference, lowish average. Bottom left, metallic. Which is why alloys keep metallic properties.
+SOFIA: Brass, copper and zinc. Copper is about one point nine, zinc roughly one point seven. Tiny difference, lowish average. Bottom left, metallic. Which is why alloys keep metallic properties.
 
-JONAH: Misconception time.
+LUCAS: Misconception time.
 
-MAYA: One: thinking the triangle gives you a precise label. It shows where a substance sits on a continuum. Compounds near a boundary have mixed character, and the honest answer is "predominantly polar covalent" rather than a hard category.
+SOFIA: One: thinking the triangle gives you a precise label. It shows where a substance sits on a continuum. Compounds near a boundary have mixed character, and the honest answer is "predominantly polar covalent" rather than a hard category.
 
-JONAH: Two: mixing up the axes, putting difference along the bottom. The data booklet diagram is your friend: check the labels.
+LUCAS: Two: mixing up the axes, putting difference along the bottom. The data booklet diagram is your friend: check the labels.
 
-MAYA: Three: using electronegativity alone for elements. For a pure element, the difference is zero, so it sits on the bottom edge, and the average just equals its own electronegativity. That's how you place sodium, silicon or chlorine on the triangle.
+SOFIA: Three: using electronegativity alone for elements. For a pure element, the difference is zero, so it sits on the bottom edge, and the average just equals its own electronegativity. That's how you place sodium, silicon or chlorine on the triangle.
 
-JONAH: Exam tip.
+LUCAS: Exam tip.
 
-MAYA: Show both calculations explicitly, to one or two decimal places, then state the region, then link it to a property if asked. For example: "Aluminium chloride has a difference of one point six and an average of two point four, placing it in the polar covalent region; it therefore exists as molecules and has a low sublimation temperature." Calculation, location, consequence.
+SOFIA: Show both calculations explicitly, to one or two decimal places, then state the region, then link it to a property if asked. For example: "Aluminium chloride has a difference of one point six and an average of two point four, placing it in the polar covalent region; it therefore exists as molecules and has a low sublimation temperature." Calculation, location, consequence.
 
-JONAH: Recap.
+LUCAS: Recap.
 
-MAYA: Bonding is a continuum, shown by the van Arkel Ketelaar triangle. Use the electronegativity difference on the vertical axis and the average electronegativity on the horizontal axis. Big difference: ionic. Small difference, high average: covalent. Small difference, low average: metallic. And plenty of real compounds, like aluminium chloride, sit between the corners.
+SOFIA: Bonding is a continuum, shown by the van Arkel Ketelaar triangle. Use the electronegativity difference on the vertical axis and the average electronegativity on the horizontal axis. Big difference: ionic. Small difference, high average: covalent. Small difference, low average: metallic. And plenty of real compounds, like aluminium chloride, sit between the corners.
 
-JONAH: Next track: using the map to predict properties. See you there.
+LUCAS: Next track: using the map to predict properties. See you there.

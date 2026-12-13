@@ -1,57 +1,57 @@
-MAYA: Welcome to the molecular shapes playlist. I'm Maya.
+SOFIA: Welcome to the molecular shapes playlist. I'm Sofia.
 
-JONAH: I'm Jonah, and this is one of those topics where a single idea unlocks every question. That idea has a slightly scary name: valence shell electron pair repulsion theory. V S E P R. Most people say "vesper".
+LUCAS: I'm Lucas, and this is one of those topics where a single idea unlocks every question. That idea has a slightly scary name: valence shell electron pair repulsion theory. V S E P R. Most people say "vesper".
 
-MAYA: And the whole theory fits in one sentence. Groups of electrons around a central atom repel each other, so they arrange themselves as far apart as possible in three dimensions.
+SOFIA: And the whole theory fits in one sentence. Groups of electrons around a central atom repel each other, so they arrange themselves as far apart as possible in three dimensions.
 
-JONAH: That's it?
+LUCAS: That's it?
 
-MAYA: That's it. Everything else is bookkeeping. Here's my favourite way to picture it. Take some balloons and tie them together at their knots. Two balloons naturally point in opposite directions. Three balloons spread out flat, like a peace sign. Four balloons don't sit flat in a square, they pop into a three-dimensional shape like a tripod with one balloon sticking up. Nobody pushes them; they just get as far from each other as they can.
+SOFIA: That's it. Everything else is bookkeeping. Here's my favourite way to picture it. Take some balloons and tie them together at their knots. Two balloons naturally point in opposite directions. Three balloons spread out flat, like a peace sign. Four balloons don't sit flat in a square, they pop into a three-dimensional shape like a tripod with one balloon sticking up. Nobody pushes them; they just get as far from each other as they can.
 
-JONAH: The knot is the central atom, and each balloon is a region of electrons.
+LUCAS: The knot is the central atom, and each balloon is a region of electrons.
 
-MAYA: Exactly, and the proper name for a balloon is an electron domain. An electron domain is any region of electron density around the central atom. Here's the crucial counting rule. A lone pair counts as one domain. A single bond counts as one domain. A double bond also counts as one domain. And a triple bond counts as one domain.
+SOFIA: Exactly, and the proper name for a balloon is an electron domain. An electron domain is any region of electron density around the central atom. Here's the crucial counting rule. A lone pair counts as one domain. A single bond counts as one domain. A double bond also counts as one domain. And a triple bond counts as one domain.
 
-JONAH: Wait, a double bond is four electrons. Why is it only one domain?
+LUCAS: Wait, a double bond is four electrons. Why is it only one domain?
 
-MAYA: Because those four electrons are all in the same place, squeezed between the same two atoms. They point in one direction. One balloon, just a fatter one.
+SOFIA: Because those four electrons are all in the same place, squeezed between the same two atoms. They point in one direction. One balloon, just a fatter one.
 
-JONAH: Okay, so the routine is: draw the Lewis formula, then count domains around the central atom.
+LUCAS: Okay, so the routine is: draw the Lewis formula, then count domains around the central atom.
 
-MAYA: Always in that order. You cannot predict a shape without the Lewis formula. Let's do methane, C H four, fully. Carbon has four valence electrons, four hydrogens give four more. Eight electrons, four pairs. Carbon in the middle, four single bonds to hydrogen, all pairs used. No lone pairs on carbon.
+SOFIA: Always in that order. You cannot predict a shape without the Lewis formula. Let's do methane, C H four, fully. Carbon has four valence electrons, four hydrogens give four more. Eight electrons, four pairs. Carbon in the middle, four single bonds to hydrogen, all pairs used. No lone pairs on carbon.
 
-JONAH: So four bonds, zero lone pairs, four electron domains.
+LUCAS: So four bonds, zero lone pairs, four electron domains.
 
-MAYA: And four domains get as far apart as possible in 3D. That arrangement is tetrahedral. Imagine a triangular pyramid with carbon in the centre and a hydrogen at each of the four corners. The angle between any two bonds is one hundred and nine point five degrees.
+SOFIA: And four domains get as far apart as possible in 3D. That arrangement is tetrahedral. Imagine a triangular pyramid with carbon in the centre and a hydrogen at each of the four corners. The angle between any two bonds is one hundred and nine point five degrees.
 
-JONAH: And here's the misconception I had for an embarrassingly long time. On paper, we draw methane as a cross. Carbon in the middle, hydrogens up, down, left, right. That looks like ninety degrees.
+LUCAS: And here's the misconception I had for an embarrassingly long time. On paper, we draw methane as a cross. Carbon in the middle, hydrogens up, down, left, right. That looks like ninety degrees.
 
-MAYA: The page is flat, molecules aren't. If methane really were flat and square, the bonds would only be ninety degrees apart. By going three-dimensional they can get to one hundred and nine point five. The repulsion is lower, so that's the shape nature picks. Never read angles off a Lewis formula.
+SOFIA: The page is flat, molecules aren't. If methane really were flat and square, the bonds would only be ninety degrees apart. By going three-dimensional they can get to one hundred and nine point five. The repulsion is lower, so that's the shape nature picks. Never read angles off a Lewis formula.
 
-JONAH: So what are the shapes we need?
+LUCAS: So what are the shapes we need?
 
-MAYA: At standard level, two, three or four electron domains. Two domains: linear, one hundred and eighty degrees. Three domains: trigonal planar, one hundred and twenty degrees. Four domains: tetrahedral, one hundred and nine point five. At higher level, you add five domains, trigonal bipyramidal, and six domains, octahedral. We'll give those their own tracks later.
+SOFIA: At standard level, two, three or four electron domains. Two domains: linear, one hundred and eighty degrees. Three domains: trigonal planar, one hundred and twenty degrees. Four domains: tetrahedral, one hundred and nine point five. At higher level, you add five domains, trigonal bipyramidal, and six domains, octahedral. We'll give those their own tracks later.
 
-JONAH: Now there's a subtlety with the word "shape", isn't there?
+LUCAS: Now there's a subtlety with the word "shape", isn't there?
 
-MAYA: A big one. There are two geometries to keep apart. The electron domain geometry describes how all the domains are arranged, lone pairs included. The molecular geometry, which is what "shape" means in an exam, describes only where the atoms are.
+SOFIA: A big one. There are two geometries to keep apart. The electron domain geometry describes how all the domains are arranged, lone pairs included. The molecular geometry, which is what "shape" means in an exam, describes only where the atoms are.
 
-JONAH: So for methane they're the same, because every domain has a hydrogen on the end.
+LUCAS: So for methane they're the same, because every domain has a hydrogen on the end.
 
-MAYA: Right. But take water. Oxygen has two bonds and two lone pairs. Four domains, so the electron domain geometry is tetrahedral. But you only see the atoms, and the three atoms make a bent shape. Lone pairs are invisible in the name of the shape, but they absolutely shape it.
+SOFIA: Right. But take water. Oxygen has two bonds and two lone pairs. Four domains, so the electron domain geometry is tetrahedral. But you only see the atoms, and the three atoms make a bent shape. Lone pairs are invisible in the name of the shape, but they absolutely shape it.
 
-JONAH: Let's try a quick one together. Beryllium chloride, Be Cl two, in the gas phase.
+LUCAS: Let's try a quick one together. Beryllium chloride, Be Cl two, in the gas phase.
 
-MAYA: Beryllium has two valence electrons, each chlorine seven, total sixteen, eight pairs. Beryllium central, two single bonds to chlorine, and the remaining six pairs go as three lone pairs on each chlorine. Beryllium has no lone pairs and only four electrons: an incomplete octet.
+SOFIA: Beryllium has two valence electrons, each chlorine seven, total sixteen, eight pairs. Beryllium central, two single bonds to chlorine, and the remaining six pairs go as three lone pairs on each chlorine. Beryllium has no lone pairs and only four electrons: an incomplete octet.
 
-JONAH: So two domains around beryllium. Linear, one hundred and eighty degrees.
+LUCAS: So two domains around beryllium. Linear, one hundred and eighty degrees.
 
-MAYA: Perfect. And notice the lone pairs on chlorine don't matter for the shape. Only domains on the central atom count.
+SOFIA: Perfect. And notice the lone pairs on chlorine don't matter for the shape. Only domains on the central atom count.
 
-JONAH: Exam tip for this first episode?
+LUCAS: Exam tip for this first episode?
 
-MAYA: When asked to "deduce the shape", the examiner normally wants three things: the Lewis formula, the name of the shape, and the bond angle. Write the name using IB words: linear, trigonal planar, tetrahedral, bent, trigonal pyramidal. And when you say "explain the shape", you must mention that electron domains repel and adopt positions of minimum repulsion, as far apart as possible.
+SOFIA: When asked to "deduce the shape", the examiner normally wants three things: the Lewis formula, the name of the shape, and the bond angle. Write the name using IB words: linear, trigonal planar, tetrahedral, bent, trigonal pyramidal. And when you say "explain the shape", you must mention that electron domains repel and adopt positions of minimum repulsion, as far apart as possible.
 
-MAYA: Recap. VSEPR: electron domains around a central atom repel and spread out as far as possible. Each lone pair, single, double or triple bond counts as one domain. Always draw the Lewis formula first and count domains on the central atom only. Two domains, linear, one eighty. Three, trigonal planar, one twenty. Four, tetrahedral, one oh nine point five. And the shape name describes the atoms, while lone pairs still push them around.
+SOFIA: Recap. VSEPR: electron domains around a central atom repel and spread out as far as possible. Each lone pair, single, double or triple bond counts as one domain. Always draw the Lewis formula first and count domains on the central atom only. Two domains, linear, one eighty. Three, trigonal planar, one twenty. Four, tetrahedral, one oh nine point five. And the shape name describes the atoms, while lone pairs still push them around.
 
-JONAH: Next track, we take those three core geometries and build every standard level shape out of them. See you there.
+LUCAS: Next track, we take those three core geometries and build every standard level shape out of them. See you there.

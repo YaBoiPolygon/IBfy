@@ -1,0 +1,55 @@
+LUCAS: Welcome back. Today, springs. Stretch one, and it pulls back. Squash one, and it pushes back. That's the elastic restoring force, and it's described by Hooke's law.
+
+SOFIA: Hooke's law says that the force exerted by a spring is proportional to its extension, as long as you don't stretch it too far. In the data booklet it's written as F H equals minus k x.
+
+LUCAS: x is the extension, how much longer the spring is than its natural length. Or the compression, if you squash it. k is the spring constant, measured in newtons per metre. And the minus sign tells you the spring's force points opposite to the displacement. Stretch it to the right, it pulls to the left.
+
+SOFIA: In calculations, people usually just use the size: F equals k x. The minus sign is about direction.
+
+LUCAS: The spring constant tells you how stiff the spring is. A big k is a stiff spring, like a car's suspension. A small k is a floppy one, like a slinky.
+
+SOFIA: And here's the units trap that appears in Paper 1 almost every year. A spring has a spring constant of two hundred and fifty newtons per metre. What force extends it by four point zero centimetres?
+
+LUCAS: If you just multiply two hundred and fifty by four, you get one thousand newtons. That's wrong, and it's sitting there as option D.
+
+SOFIA: Because k is in newtons per metre, the extension must be in metres. Four centimetres is zero point zero four metres. Two hundred and fifty times zero point zero four is ten newtons.
+
+LUCAS: Always convert centimetres and millimetres to metres before using Hooke's law. Write it in big letters on your formula sheet.
+
+SOFIA: Now, where does Hooke's law stop working? If you plot force against extension for a spring, you get a straight line through the origin. The gradient of that line is k.
+
+LUCAS: Careful which way round the axes are. Force on the y axis, extension on the x axis, the gradient is k. If they swap them, with extension on the y axis, the gradient is one over k. Examiners do swap them.
+
+SOFIA: Keep stretching, and eventually the line starts to curve. The point where it stops being straight is called the limit of proportionality. Beyond it, force is no longer proportional to extension, and Hooke's law no longer applies.
+
+LUCAS: Close to that point is the elastic limit. Up to the elastic limit, if you let go, the spring returns to its original length. Go past it, and the spring is permanently deformed. It stays a bit stretched. You've ruined it.
+
+SOFIA: Let's do a worked example that mixes springs with equilibrium. A two hundred gram mass hangs at rest from a spring with spring constant forty newtons per metre. What's the extension?
+
+LUCAS: At rest, the spring force balances the weight. k x equals m g. Weight is zero point two times nine point eight one, about one point nine six newtons.
+
+SOFIA: So x equals one point nine six divided by forty. About zero point zero four nine metres. Just under five centimetres.
+
+LUCAS: Now double the mass to four hundred grams. The weight doubles, so the extension doubles too, as long as we stay within the limit of proportionality. About nine point eight centimetres.
+
+SOFIA: That's the "proportional" in Hooke's law. Double the force, double the extension.
+
+LUCAS: Here's a lovely connection with the next topic. The lamp question in our question bank. A lamp hangs from two cables, and the steeper cable has a tension of about fifty two newtons. If you swap that cable for a spring with spring constant two thousand newtons per metre, how much does it stretch?
+
+SOFIA: The spring has to supply the same force, fifty two newtons. x equals F over k, fifty two over two thousand. Zero point zero two six metres. Two point six centimetres.
+
+LUCAS: So once you've found a tension, the spring part is a one-liner. The hard part is the equilibrium, and we'll do that properly at the end of this playlist.
+
+SOFIA: One more idea that's useful later. Springs combined. Two identical springs hung one below the other, in series, give double the extension for the same load. So the combination is half as stiff. Two identical springs side by side, in parallel, share the load. Each stretches half as much, so the combination is twice as stiff.
+
+LUCAS: And springs come back in a big way later in the course, in simple harmonic motion. A mass on a spring oscillates because of exactly this restoring force, minus k x.
+
+SOFIA: Common mistakes. One: forgetting to convert centimetres to metres. Two: using the total length of the spring instead of the extension. Extension is new length minus original length. Three: applying Hooke's law beyond the limit of proportionality.
+
+LUCAS: Four: reading the gradient of the graph upside down. Check the axes before you take a gradient.
+
+SOFIA: Exam tip. When a question says "the spring obeys Hooke's law", it's telling you that F is proportional to x, so you can use ratios. If ten newtons gives two centimetres, then fifteen newtons gives three. No need for k at all.
+
+LUCAS: Recap. F equals minus k x. k is the spring constant in newtons per metre, the gradient of a force–extension graph. Extension in metres. Hooke's law holds up to the limit of proportionality. Beyond the elastic limit, the deformation is permanent.
+
+SOFIA: Next time, why huge steel ships can float.

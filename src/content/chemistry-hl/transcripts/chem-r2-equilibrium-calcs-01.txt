@@ -1,53 +1,53 @@
-MAYA: You're driving to a friend's house and you check your sat nav. It doesn't just tell you where the destination is. It tells you where you are right now, and which way you need to go to get there.
+SOFIA: You're driving to a friend's house and you check your sat nav. It doesn't just tell you where the destination is. It tells you where you are right now, and which way you need to go to get there.
 
-JONAH: That's the reaction quotient, Q. K tells you the destination, the equilibrium. Q tells you where the reaction mixture is right now. Compare the two, and you know which way the reaction has to go.
+LUCAS: That's the reaction quotient, Q. K tells you the destination, the equilibrium. Q tells you where the reaction mixture is right now. Compare the two, and you know which way the reaction has to go.
 
-MAYA: Here's the lovely thing. Q has exactly the same expression as K c. Products over reactants, each concentration raised to the power of its coefficient. The only difference is that you plug in the concentrations at any moment, not necessarily at equilibrium.
+SOFIA: Here's the lovely thing. Q has exactly the same expression as K c. Products over reactants, each concentration raised to the power of its coefficient. The only difference is that you plug in the concentrations at any moment, not necessarily at equilibrium.
 
-JONAH: So for the Haber process, Q equals ammonia squared over nitrogen times hydrogen cubed, using whatever concentrations happen to be in the vessel right now.
+LUCAS: So for the Haber process, Q equals ammonia squared over nitrogen times hydrogen cubed, using whatever concentrations happen to be in the vessel right now.
 
-MAYA: And there are three possibilities. If Q equals K, the mixture is already at equilibrium. No net change.
+SOFIA: And there are three possibilities. If Q equals K, the mixture is already at equilibrium. No net change.
 
-JONAH: If Q is less than K, the top of the fraction is too small. There are too few products compared with equilibrium. So the forward reaction goes faster than the reverse, making more products, until Q rises to K.
+LUCAS: If Q is less than K, the top of the fraction is too small. There are too few products compared with equilibrium. So the forward reaction goes faster than the reverse, making more products, until Q rises to K.
 
-MAYA: And if Q is greater than K, there are too many products. The reverse reaction wins until Q falls to K.
+SOFIA: And if Q is greater than K, there are too many products. The reverse reaction wins until Q falls to K.
 
-JONAH: Here's a memory trick: Q is always trying to become K. If Q is too small, the reaction moves right to make it bigger. If Q is too big, it moves left to make it smaller.
+LUCAS: Here's a memory trick: Q is always trying to become K. If Q is too small, the reaction moves right to make it bigger. If Q is too big, it moves left to make it smaller.
 
-MAYA: Let's do a worked example. Dinitrogen tetroxide, N two O four, is in equilibrium with two N O two. At two hundred and ninety-eight kelvin, K c is four point six times ten to the minus three.
+SOFIA: Let's do a worked example. Dinitrogen tetroxide, N two O four, is in equilibrium with two N O two. At two hundred and ninety-eight kelvin, K c is four point six times ten to the minus three.
 
-JONAH: Suppose we have a mixture with N two O four at zero point zero five zero moles per decimetre cubed, and N O two at zero point zero two zero. Is it at equilibrium? If not, which way will it go?
+LUCAS: Suppose we have a mixture with N two O four at zero point zero five zero moles per decimetre cubed, and N O two at zero point zero two zero. Is it at equilibrium? If not, which way will it go?
 
-MAYA: Write Q. N O two squared over N two O four. Zero point zero two zero squared is four times ten to the minus four. Divide by zero point zero five zero, and Q is eight point zero times ten to the minus three.
+SOFIA: Write Q. N O two squared over N two O four. Zero point zero two zero squared is four times ten to the minus four. Divide by zero point zero five zero, and Q is eight point zero times ten to the minus three.
 
-JONAH: Compare with K. Eight point zero times ten to the minus three is bigger than four point six times ten to the minus three. Q is greater than K.
+LUCAS: Compare with K. Eight point zero times ten to the minus three is bigger than four point six times ten to the minus three. Q is greater than K.
 
-MAYA: Too many products. So the net reaction goes in the reverse direction. N O two combines to form more N two O four until Q falls to four point six times ten to the minus three.
+SOFIA: Too many products. So the net reaction goes in the reverse direction. N O two combines to form more N two O four until Q falls to four point six times ten to the minus three.
 
-JONAH: And since N O two is brown and N two O four is colourless, you'd see the brown colour fade slightly. A prediction you could actually test in the lab.
+LUCAS: And since N O two is brown and N two O four is colourless, you'd see the brown colour fade slightly. A prediction you could actually test in the lab.
 
-MAYA: Now here's why Q is so powerful. It gives a mathematical explanation for Le Chatelier's principle. Let's revisit adding a reactant.
+SOFIA: Now here's why Q is so powerful. It gives a mathematical explanation for Le Chatelier's principle. Let's revisit adding a reactant.
 
-JONAH: Say a mixture is at equilibrium, so Q equals K. Now we add more nitrogen to the Haber mixture. The denominator, the bottom of the fraction, gets bigger. So Q immediately becomes smaller than K.
+LUCAS: Say a mixture is at equilibrium, so Q equals K. Now we add more nitrogen to the Haber mixture. The denominator, the bottom of the fraction, gets bigger. So Q immediately becomes smaller than K.
 
-MAYA: And Q less than K means the forward reaction is favoured. More ammonia forms. That's exactly what Le Chatelier predicted, but now we've shown it with a calculation instead of a rule.
+SOFIA: And Q less than K means the forward reaction is favoured. More ammonia forms. That's exactly what Le Chatelier predicted, but now we've shown it with a calculation instead of a rule.
 
-JONAH: Same for pressure. If you compress a gas mixture, all concentrations increase by the same factor. But because there are different numbers of concentration terms on top and bottom, Q changes. For the Haber process, compressing it to half the volume doubles every concentration. The top goes up by two squared, four. The bottom goes up by two times two cubed, sixteen. So Q drops to a quarter of K. Forward reaction favoured.
+LUCAS: Same for pressure. If you compress a gas mixture, all concentrations increase by the same factor. But because there are different numbers of concentration terms on top and bottom, Q changes. For the Haber process, compressing it to half the volume doubles every concentration. The top goes up by two squared, four. The bottom goes up by two times two cubed, sixteen. So Q drops to a quarter of K. Forward reaction favoured.
 
-MAYA: And for temperature, it's different, because temperature changes K itself, the destination, rather than Q.
+SOFIA: And for temperature, it's different, because temperature changes K itself, the destination, rather than Q.
 
-JONAH: Misconceptions. One: "Q and K are different expressions." No, identical expressions. Different concentrations, possibly.
+LUCAS: Misconceptions. One: "Q and K are different expressions." No, identical expressions. Different concentrations, possibly.
 
-MAYA: Two: getting the direction backwards. If you're unsure, remember: Q less than K, not enough products yet, make more, go forward.
+SOFIA: Two: getting the direction backwards. If you're unsure, remember: Q less than K, not enough products yet, make more, go forward.
 
-JONAH: Three: thinking K changes to meet Q. K is fixed at a given temperature. Q always moves towards K, never the other way round.
+LUCAS: Three: thinking K changes to meet Q. K is fixed at a given temperature. Q always moves towards K, never the other way round.
 
-MAYA: Four: using moles instead of concentrations. Just like K, Q uses concentrations. If you're given moles and a volume, divide first.
+SOFIA: Four: using moles instead of concentrations. Just like K, Q uses concentrations. If you're given moles and a volume, divide first.
 
-JONAH: Exam tip. When you're asked to "deduce the direction" of a reaction, always write three things: the value of Q with working, the comparison with K, written as an inequality, and the conclusion, "so the reaction proceeds in the forward direction". Three clear steps, each worth credit.
+LUCAS: Exam tip. When you're asked to "deduce the direction" of a reaction, always write three things: the value of Q with working, the comparison with K, written as an inequality, and the conclusion, "so the reaction proceeds in the forward direction". Three clear steps, each worth credit.
 
-MAYA: And you'll also see Q connected to Gibbs energy later in this playlist. When Q is less than K, the actual delta G for the forward reaction is negative. When Q equals K, delta G is zero. That's the equilibrium condition.
+SOFIA: And you'll also see Q connected to Gibbs energy later in this playlist. When Q is less than K, the actual delta G for the forward reaction is negative. When Q equals K, delta G is zero. That's the equilibrium condition.
 
-JONAH: Recap. Q has the same expression as K, but uses current concentrations. Q less than K, the reaction goes forward. Q greater than K, it goes in reverse. Q equal to K, it's at equilibrium. And Q gives a quantitative explanation of Le Chatelier's principle.
+LUCAS: Recap. Q has the same expression as K, but uses current concentrations. Q less than K, the reaction goes forward. Q greater than K, it goes in reverse. Q equal to K, it's at equilibrium. And Q gives a quantitative explanation of Le Chatelier's principle.
 
-MAYA: Next time, ICE tables, the method for working out equilibrium concentrations from starting amounts. See you there.
+SOFIA: Next time, ICE tables, the method for working out equilibrium concentrations from starting amounts. See you there.

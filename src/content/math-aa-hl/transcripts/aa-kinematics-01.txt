@@ -1,59 +1,59 @@
-MAYA: Welcome to IBfy. I'm Maya.
+SOFIA: Welcome to IBfy. I'm Sofia.
 
-JONAH: I'm Jonah. Today: kinematics. The maths of things moving in a straight line. And it's where calculus feels most physical.
+LUCAS: I'm Lucas. Today: kinematics. The maths of things moving in a straight line. And it's where calculus feels most physical.
 
-MAYA: There are three quantities. Displacement, usually called s. Velocity, called v. And acceleration, called a.
+SOFIA: There are three quantities. Displacement, usually called s. Velocity, called v. And acceleration, called a.
 
-JONAH: Displacement is your position relative to a fixed point. Not distance travelled, position. It can be negative if you're on the other side of the fixed point.
+LUCAS: Displacement is your position relative to a fixed point. Not distance travelled, position. It can be negative if you're on the other side of the fixed point.
 
-MAYA: Velocity is the rate of change of displacement. How fast your position is changing, and in which direction. So v equals d s by d t.
+SOFIA: Velocity is the rate of change of displacement. How fast your position is changing, and in which direction. So v equals d s by d t.
 
-JONAH: And acceleration is the rate of change of velocity. a equals d v by d t, which is also the second derivative of s.
+LUCAS: And acceleration is the rate of change of velocity. a equals d v by d t, which is also the second derivative of s.
 
-MAYA: So there's a chain. Displacement, differentiate, velocity, differentiate, acceleration. Going down the chain, you differentiate. Going back up, you integrate.
+SOFIA: So there's a chain. Displacement, differentiate, velocity, differentiate, acceleration. Going down the chain, you differentiate. Going back up, you integrate.
 
-JONAH: Let's make it concrete with a lift in a tall building. Ground floor is the fixed point. Displacement is how high the lift is. Velocity is how fast it's moving, positive going up, negative going down. Acceleration is that feeling in your stomach when it starts or stops.
+LUCAS: Let's make it concrete with a lift in a tall building. Ground floor is the fixed point. Displacement is how high the lift is. Velocity is how fast it's moving, positive going up, negative going down. Acceleration is that feeling in your stomach when it starts or stops.
 
-MAYA: I love that. Okay, full worked example. A particle moves so that its displacement after t seconds is s equals two t cubed minus fifteen t squared plus thirty six t metres.
+SOFIA: I love that. Okay, full worked example. A particle moves so that its displacement after t seconds is s equals two t cubed minus fifteen t squared plus thirty six t metres.
 
-JONAH: Find the velocity and acceleration, and the times when it's at rest.
+LUCAS: Find the velocity and acceleration, and the times when it's at rest.
 
-MAYA: Velocity: differentiate s. Six t squared minus thirty t plus thirty six.
+SOFIA: Velocity: differentiate s. Six t squared minus thirty t plus thirty six.
 
-JONAH: Acceleration: differentiate again. Twelve t minus thirty.
+LUCAS: Acceleration: differentiate again. Twelve t minus thirty.
 
-MAYA: At rest means velocity is zero. Six t squared minus thirty t plus thirty six equals zero. Divide by six: t squared minus five t plus six equals zero. Which factorises as t minus two, times t minus three.
+SOFIA: At rest means velocity is zero. Six t squared minus thirty t plus thirty six equals zero. Divide by six: t squared minus five t plus six equals zero. Which factorises as t minus two, times t minus three.
 
-JONAH: So the particle is at rest at t equals two seconds and t equals three seconds.
+LUCAS: So the particle is at rest at t equals two seconds and t equals three seconds.
 
-MAYA: What's happening at those moments? At rest, with the velocity changing sign, the particle is turning around. Like a ball thrown upwards stopping at the top before falling.
+SOFIA: What's happening at those moments? At rest, with the velocity changing sign, the particle is turning around. Like a ball thrown upwards stopping at the top before falling.
 
-JONAH: Let's check the direction. Between two and three seconds, pick t equals two point five. Six times six point two five is thirty seven point five, minus seventy five, plus thirty six, gives minus one point five. Negative. So between two and three seconds it's moving backwards.
+LUCAS: Let's check the direction. Between two and three seconds, pick t equals two point five. Six times six point two five is thirty seven point five, minus seventy five, plus thirty six, gives minus one point five. Negative. So between two and three seconds it's moving backwards.
 
-MAYA: And before two seconds and after three, it's moving forwards. So it goes forward, turns around, comes back a bit, turns again, and heads forward.
+SOFIA: And before two seconds and after three, it's moving forwards. So it goes forward, turns around, comes back a bit, turns again, and heads forward.
 
-JONAH: Now let's go up the chain instead. Say you're told the velocity is six t minus three t squared, and at time zero the particle is two metres from the origin. Find the displacement function.
+LUCAS: Now let's go up the chain instead. Say you're told the velocity is six t minus three t squared, and at time zero the particle is two metres from the origin. Find the displacement function.
 
-MAYA: Integrate: s equals three t squared minus t cubed plus c. Then use the starting position. At t equals zero, s equals two, so c equals two.
+SOFIA: Integrate: s equals three t squared minus t cubed plus c. Then use the starting position. At t equals zero, s equals two, so c equals two.
 
-JONAH: And that constant is where people lose marks constantly. Integrating gives a family of possible positions. The initial condition picks the right one.
+LUCAS: And that constant is where people lose marks constantly. Integrating gives a family of possible positions. The initial condition picks the right one.
 
-MAYA: Now, a really important distinction. Displacement versus distance travelled. If you walk five metres forward and three metres back, your displacement is two metres. But the distance you walked is eight metres.
+SOFIA: Now, a really important distinction. Displacement versus distance travelled. If you walk five metres forward and three metres back, your displacement is two metres. But the distance you walked is eight metres.
 
-JONAH: In calculus terms, the integral of velocity from time a to time b gives the displacement, the change in position. But the integral of the absolute value of velocity, which is speed, gives the total distance travelled.
+LUCAS: In calculus terms, the integral of velocity from time a to time b gives the displacement, the change in position. But the integral of the absolute value of velocity, which is speed, gives the total distance travelled.
 
-MAYA: On Paper 1 you split the integral at the times when the particle turns around. On Paper 2, you can just put the absolute value of v into your calculator's integration function.
+SOFIA: On Paper 1 you split the integral at the times when the particle turns around. On Paper 2, you can just put the absolute value of v into your calculator's integration function.
 
-JONAH: Common mistakes. Number one: mixing up displacement and distance. Read the question carefully.
+LUCAS: Common mistakes. Number one: mixing up displacement and distance. Read the question carefully.
 
-MAYA: Number two: forgetting the constant of integration when going from a to v or from v to s. Always use the initial conditions.
+SOFIA: Number two: forgetting the constant of integration when going from a to v or from v to s. Always use the initial conditions.
 
-JONAH: Number three: thinking negative acceleration means slowing down. It doesn't always. If the velocity is also negative, the particle is speeding up in the negative direction. We'll do a whole episode on that.
+LUCAS: Number three: thinking negative acceleration means slowing down. It doesn't always. If the velocity is also negative, the particle is speeding up in the negative direction. We'll do a whole episode on that.
 
-MAYA: Number four: units. Displacement in metres, velocity in metres per second, acceleration in metres per second squared.
+SOFIA: Number four: units. Displacement in metres, velocity in metres per second, acceleration in metres per second squared.
 
-JONAH: Exam tip. Learn what the phrases mean. "At rest" means v equals zero. "Initially" means t equals zero. "Returns to its starting point" means s equals its initial value. "Changes direction" means v changes sign, not just equals zero. Translating words into equations is half the question.
+LUCAS: Exam tip. Learn what the phrases mean. "At rest" means v equals zero. "Initially" means t equals zero. "Returns to its starting point" means s equals its initial value. "Changes direction" means v changes sign, not just equals zero. Translating words into equations is half the question.
 
-MAYA: Recap. s, v and a are linked by derivatives going down and integrals going up. At rest means v equals zero. Use initial conditions to find constants. Displacement is the integral of v; distance is the integral of the absolute value of v.
+SOFIA: Recap. s, v and a are linked by derivatives going down and integrals going up. At rest means v equals zero. Use initial conditions to find constants. Displacement is the integral of v; distance is the integral of the absolute value of v.
 
-JONAH: Next episode: speeding up or slowing down. It's trickier than it sounds. See you there.
+LUCAS: Next episode: speeding up or slowing down. It's trickier than it sounds. See you there.

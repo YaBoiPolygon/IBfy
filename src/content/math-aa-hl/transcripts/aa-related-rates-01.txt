@@ -1,55 +1,55 @@
-MAYA: Welcome to IBfy. I'm Maya.
+SOFIA: Welcome to IBfy. I'm Sofia.
 
-JONAH: I'm Jonah. Today: related rates. When two quantities are connected, their rates of change are connected too.
+LUCAS: I'm Lucas. Today: related rates. When two quantities are connected, their rates of change are connected too.
 
-MAYA: Picture a snowball rolling down a hill, or melting in the sun. As the radius changes, the volume changes. As the volume changes, the surface area changes. Everything is linked.
+SOFIA: Picture a snowball rolling down a hill, or melting in the sun. As the radius changes, the volume changes. As the volume changes, the surface area changes. Everything is linked.
 
-JONAH: And in real life, we often know one rate and want another. A balloon is being pumped with air at a known rate. How fast is the radius growing? Water flows into a tank. How fast is the water level rising?
+LUCAS: And in real life, we often know one rate and want another. A balloon is being pumped with air at a known rate. How fast is the radius growing? Water flows into a tank. How fast is the water level rising?
 
-MAYA: The tool that connects them is the chain rule. Let me put it as a currency converter. Suppose you know how many euros per hour you're spending, and you know the exchange rate, dollars per euro. Then dollars per hour is dollars per euro times euros per hour.
+SOFIA: The tool that connects them is the chain rule. Let me put it as a currency converter. Suppose you know how many euros per hour you're spending, and you know the exchange rate, dollars per euro. Then dollars per hour is dollars per euro times euros per hour.
 
-JONAH: And in calculus: d V by d t equals d V by d r times d r by d t. Volume per second equals volume per unit radius, times radius per second. The d r's cancel like units.
+LUCAS: And in calculus: d V by d t equals d V by d r times d r by d t. Volume per second equals volume per unit radius, times radius per second. The d r's cancel like units.
 
-MAYA: Full worked example. A spherical snowball is melting. Its radius is decreasing at zero point two centimetres per minute. How fast is its volume decreasing when the radius is five centimetres?
+SOFIA: Full worked example. A spherical snowball is melting. Its radius is decreasing at zero point two centimetres per minute. How fast is its volume decreasing when the radius is five centimetres?
 
-JONAH: Step one: write down what you know and what you want, with the right symbols. We know d r by d t equals minus zero point two. Negative, because the radius is decreasing. We want d V by d t when r equals five.
+LUCAS: Step one: write down what you know and what you want, with the right symbols. We know d r by d t equals minus zero point two. Negative, because the radius is decreasing. We want d V by d t when r equals five.
 
-MAYA: Step two: find an equation linking the quantities. Volume of a sphere: V equals four thirds pi r cubed.
+SOFIA: Step two: find an equation linking the quantities. Volume of a sphere: V equals four thirds pi r cubed.
 
-JONAH: Step three: differentiate. d V by d r equals four pi r squared.
+LUCAS: Step three: differentiate. d V by d r equals four pi r squared.
 
-MAYA: Step four: chain rule. d V by d t equals d V by d r times d r by d t. That's four pi r squared times minus zero point two.
+SOFIA: Step four: chain rule. d V by d t equals d V by d r times d r by d t. That's four pi r squared times minus zero point two.
 
-JONAH: Step five: now substitute r equals five. Four pi times twenty five is a hundred pi. Times minus zero point two is minus twenty pi.
+LUCAS: Step five: now substitute r equals five. Four pi times twenty five is a hundred pi. Times minus zero point two is minus twenty pi.
 
-MAYA: So d V by d t is minus twenty pi cubic centimetres per minute. The volume is decreasing at twenty pi, about sixty three cubic centimetres per minute.
+SOFIA: So d V by d t is minus twenty pi cubic centimetres per minute. The volume is decreasing at twenty pi, about sixty three cubic centimetres per minute.
 
-JONAH: Something cool about that. Four pi r squared is the surface area of the sphere. So the rate of volume change equals surface area times the rate the radius changes. That makes sense: when the snowball shrinks a tiny bit, it loses a thin shell, and the volume of a thin shell is surface area times thickness.
+LUCAS: Something cool about that. Four pi r squared is the surface area of the sphere. So the rate of volume change equals surface area times the rate the radius changes. That makes sense: when the snowball shrinks a tiny bit, it loses a thin shell, and the volume of a thin shell is surface area times thickness.
 
-MAYA: I love it when the formula has a physical meaning. Now, let's highlight the most important step in that routine. We substituted r equals five at the very end, after differentiating.
+SOFIA: I love it when the formula has a physical meaning. Now, let's highlight the most important step in that routine. We substituted r equals five at the very end, after differentiating.
 
-JONAH: This is the biggest mistake in related rates. If you substitute r equals five into the volume formula first, you get V equals five hundred over three pi, which is a constant. Differentiate a constant and you get zero. Nonsense.
+LUCAS: This is the biggest mistake in related rates. If you substitute r equals five into the volume formula first, you get V equals five hundred over three pi, which is a constant. Differentiate a constant and you get zero. Nonsense.
 
-MAYA: The radius is only five at one instant. It's changing. So it must stay a variable until after you differentiate.
+SOFIA: The radius is only five at one instant. It's changing. So it must stay a variable until after you differentiate.
 
-JONAH: Let's do a quicker one to practise the routine. A square's side is increasing at three centimetres per second. How fast is the area increasing when the side is five?
+LUCAS: Let's do a quicker one to practise the routine. A square's side is increasing at three centimetres per second. How fast is the area increasing when the side is five?
 
-MAYA: Area A equals x squared. d A by d x equals two x. d A by d t equals two x times three. At x equals five: thirty square centimetres per second.
+SOFIA: Area A equals x squared. d A by d x equals two x. d A by d t equals two x times three. At x equals five: thirty square centimetres per second.
 
-JONAH: And notice that the rate depends on the size. When the square is bigger, the same increase in side length adds more area. That's why the answer changes depending on when you ask.
+LUCAS: And notice that the rate depends on the size. When the square is bigger, the same increase in side length adds more area. That's why the answer changes depending on when you ask.
 
-MAYA: Sometimes you have to go the other way: you know d V by d t and you want d r by d t. Then you divide. d r by d t equals d V by d t divided by d V by d r.
+SOFIA: Sometimes you have to go the other way: you know d V by d t and you want d r by d t. Then you divide. d r by d t equals d V by d t divided by d V by d r.
 
-JONAH: Common mistakes. Number one: substituting the instant's values before differentiating. We said it already. It's that important.
+LUCAS: Common mistakes. Number one: substituting the instant's values before differentiating. We said it already. It's that important.
 
-MAYA: Number two: sign errors. If something is decreasing, its rate is negative. Decide the sign from the story, and state the direction in your final answer in words.
+SOFIA: Number two: sign errors. If something is decreasing, its rate is negative. Decide the sign from the story, and state the direction in your final answer in words.
 
-JONAH: Number three: having too many variables. In a cone, the volume depends on both radius and height. You'll usually need similar triangles to write one in terms of the other before differentiating. That's in a later episode.
+LUCAS: Number three: having too many variables. In a cone, the volume depends on both radius and height. You'll usually need similar triangles to write one in terms of the other before differentiating. That's in a later episode.
 
-MAYA: Number four: missing units. A rate needs units of something per time: cubic centimetres per second, metres per minute, radians per hour.
+SOFIA: Number four: missing units. A rate needs units of something per time: cubic centimetres per second, metres per minute, radians per hour.
 
-JONAH: Exam tip. Write the chain rule out with words or symbols before you substitute anything. Like: d V by d t equals d V by d r times d r by d t. Examiners award a method mark for that line, and it guides your working.
+LUCAS: Exam tip. Write the chain rule out with words or symbols before you substitute anything. Like: d V by d t equals d V by d r times d r by d t. Examiners award a method mark for that line, and it guides your working.
 
-MAYA: Recap. Related rates use the chain rule to connect rates of change. The routine: identify the known and wanted rates, write an equation linking the quantities, differentiate, use the chain rule, and only then substitute the values at the instant. Watch your signs and your units.
+SOFIA: Recap. Related rates use the chain rule to connect rates of change. The routine: identify the known and wanted rates, write an equation linking the quantities, differentiate, use the chain rule, and only then substitute the values at the instant. Watch your signs and your units.
 
-JONAH: Next time, we'll turn this into a four-step recipe and apply it to ladders and shadows. See you there.
+LUCAS: Next time, we'll turn this into a four-step recipe and apply it to ladders and shadows. See you there.

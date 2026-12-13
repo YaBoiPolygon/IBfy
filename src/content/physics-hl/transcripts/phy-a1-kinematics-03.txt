@@ -1,0 +1,63 @@
+LUCAS: Welcome back. Today we take everything from the graphs and squeeze it into four equations. The equations of uniform acceleration, usually called SUVAT.
+
+SOFIA: SUVAT is just the five letters. s is displacement. u is initial velocity. v is final velocity. a is acceleration. And t is time.
+
+LUCAS: And here's the key condition, the one that people forget. These equations only work when the acceleration is constant. Uniform acceleration. If the acceleration changes, SUVAT is the wrong tool.
+
+SOFIA: Let's see where they come from, because if you understand them, you'll never mix them up. Start with the definition of acceleration. Change in velocity over time. a equals v minus u, over t.
+
+LUCAS: Rearrange it, and you get the first equation. v equals u plus a t. The final velocity is the starting velocity, plus however much the acceleration added over that time.
+
+SOFIA: Now picture the velocity–time graph for uniform acceleration. A straight line from u up to v. The displacement is the area under it, which is a trapezium. Average of the parallel sides times the width. So s equals u plus v, over two, times t.
+
+LUCAS: That's the second equation. And it has a nice meaning. For constant acceleration only, the average velocity is just halfway between the start and finish velocities.
+
+SOFIA: Now split that same trapezium a different way. A rectangle of height u and width t, which is u t. Plus a triangle on top, with width t and height a t. That triangle has area one half a t squared.
+
+LUCAS: So s equals u t plus one half a t squared. The third equation.
+
+SOFIA: And the fourth one comes from combining the first two to get rid of time. v squared equals u squared plus two a s.
+
+LUCAS: Four equations, and each one is missing exactly one of the five letters. That's the secret to choosing the right one.
+
+SOFIA: v equals u plus a t has no s. s equals u plus v over two times t has no a. s equals u t plus one half a t squared has no v. And v squared equals u squared plus two a s has no t.
+
+LUCAS: So the method is always the same. Write down the five letters. Fill in the three you know. Mark the one you want. Then the one that's left over, the one you don't know and don't care about, tells you which equation to use.
+
+SOFIA: Let's do a classic Paper 2 question. A train travelling at twenty four metres per second brakes with uniform deceleration and comes to rest in a distance of one hundred and eighty metres. Find the acceleration.
+
+LUCAS: Choose the direction of motion as positive. u is twenty four. v is zero, because it stops. s is one hundred and eighty. We want a. And t? We don't know it and we don't need it.
+
+SOFIA: No t, so we use v squared equals u squared plus two a s. Zero equals twenty four squared, plus two times a times one hundred and eighty.
+
+LUCAS: Twenty four squared is five hundred and seventy six. So zero equals five hundred and seventy six plus three hundred and sixty a. That gives a equals minus five hundred and seventy six over three hundred and sixty, which is minus one point six metres per second squared.
+
+SOFIA: Negative, because it's slowing down while moving in the positive direction. A deceleration of one point six.
+
+LUCAS: Next part: how long does it take to stop? Now use v equals u plus a t. Zero equals twenty four minus one point six t. So t is twenty four divided by one point six, which is fifteen seconds.
+
+SOFIA: And here's a lovely final part examiners like. How far does the train travel in the last five seconds before it stops?
+
+LUCAS: There's a beautiful trick. Run the film backwards. The last five seconds of braking looks exactly like the train starting from rest and accelerating at one point six metres per second squared for five seconds.
+
+SOFIA: So s equals one half a t squared, with u equal to zero. One half times one point six times twenty five. Twenty metres.
+
+LUCAS: And you can check it the long way. In the first ten seconds, the train covers twenty four times ten, minus one half times one point six times one hundred. Two hundred and forty minus eighty, one hundred and sixty metres. One hundred and eighty minus one hundred and sixty is twenty. It matches.
+
+SOFIA: Let's do a vertical one too, because free fall is just SUVAT with a equal to g. A stone is released from rest and falls freely for three seconds. How far does it fall?
+
+LUCAS: u is zero, t is three, a is nine point eight one. Use s equals u t plus one half a t squared. One half times nine point eight one times nine. About forty four metres.
+
+SOFIA: And notice the distractors. Forgetting the one half gives about eighty eight. And twenty nine point four is the final speed in metres per second, not a distance. Examiners put all of those in the options.
+
+LUCAS: Now the big warning. SUVAT only applies while the acceleration stays constant. If a car accelerates and then cruises at a top speed, you must split the journey into stages. The SUVAT for the accelerating stage stops being true the moment it hits top speed.
+
+SOFIA: Misconceptions. One: using SUVAT when acceleration changes, like with air resistance. Two: mixing signs. If up is positive, g is minus nine point eight one, every time. Three: forgetting that u and v are velocities, so they can be negative too.
+
+LUCAS: Four: plugging in kilometres per hour. Convert to metres per second first, by dividing by three point six.
+
+SOFIA: Exam tip. Always write your five letters in a column at the start, with your chosen positive direction written next to them. It takes ten seconds, it stops sign errors, and examiners can follow your method even if the arithmetic slips.
+
+LUCAS: Recap. Four equations, valid only for constant acceleration. Each one is missing one letter. Write down what you know, find the missing one, choose the equation. And split multi-stage motion into stages.
+
+SOFIA: Next time, free fall and what happens when air resistance joins the party.

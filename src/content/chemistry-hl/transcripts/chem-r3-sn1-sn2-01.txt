@@ -1,55 +1,55 @@
-JONAH: At standard level, we said a nucleophile like hydroxide can replace the halogen in a halogenoalkane. Bromoethane plus hydroxide gives ethanol plus bromide. Nucleophilic substitution. But we skipped over a big question. How, exactly, does the swap happen?
+LUCAS: At standard level, we said a nucleophile like hydroxide can replace the halogen in a halogenoalkane. Bromoethane plus hydroxide gives ethanol plus bromide. Nucleophilic substitution. But we skipped over a big question. How, exactly, does the swap happen?
 
-MAYA: And it turns out there are two completely different ways. They're called S N 1 and S N 2. Today we'll get the big picture of both, and in the next episodes we'll zoom into each one.
+SOFIA: And it turns out there are two completely different ways. They're called S N 1 and S N 2. Today we'll get the big picture of both, and in the next episodes we'll zoom into each one.
 
-JONAH: Let's decode the names first. S stands for substitution. N stands for nucleophilic. And the number tells you the molecularity of the rate-determining step.
+LUCAS: Let's decode the names first. S stands for substitution. N stands for nucleophilic. And the number tells you the molecularity of the rate-determining step.
 
-MAYA: So S N 2 means the rate-determining step is bimolecular. Two species collide in it: the halogenoalkane and the nucleophile.
+SOFIA: So S N 2 means the rate-determining step is bimolecular. Two species collide in it: the halogenoalkane and the nucleophile.
 
-JONAH: And S N 1 means the rate-determining step is unimolecular. Only one species is involved: the halogenoalkane, on its own.
+LUCAS: And S N 1 means the rate-determining step is unimolecular. Only one species is involved: the halogenoalkane, on its own.
 
-MAYA: Let's picture them. S N 2 first. Imagine a crowded dance floor. Someone taps your partner on the shoulder from behind, and at the same moment your partner lets go of you and takes their hand. One smooth move. That's S N 2.
+SOFIA: Let's picture them. S N 2 first. Imagine a crowded dance floor. Someone taps your partner on the shoulder from behind, and at the same moment your partner lets go of you and takes their hand. One smooth move. That's S N 2.
 
-JONAH: The nucleophile attacks the carbon from the side opposite the halogen. As the new bond forms, the old carbon–halogen bond breaks. It all happens in one step. We call that concerted.
+LUCAS: The nucleophile attacks the carbon from the side opposite the halogen. As the new bond forms, the old carbon–halogen bond breaks. It all happens in one step. We call that concerted.
 
-MAYA: Now S N 1. This time your partner gets tired and walks off the dance floor first. You stand alone for a moment. Then someone new comes up and takes your hand. Two separate steps.
+SOFIA: Now S N 1. This time your partner gets tired and walks off the dance floor first. You stand alone for a moment. Then someone new comes up and takes your hand. Two separate steps.
 
-JONAH: In S N 1, the carbon–halogen bond breaks first, all by itself. The halogen leaves as a halide ion, taking both electrons. That leaves behind a carbocation, a carbon with a positive charge. Then, in a second, fast step, the nucleophile attacks the carbocation.
+LUCAS: In S N 1, the carbon–halogen bond breaks first, all by itself. The halogen leaves as a halide ion, taking both electrons. That leaves behind a carbocation, a carbon with a positive charge. Then, in a second, fast step, the nucleophile attacks the carbocation.
 
-MAYA: And the first step, the bond breaking, is slow. That's the rate-determining step. Only the halogenoalkane is involved, so it's unimolecular.
+SOFIA: And the first step, the bond breaking, is slow. That's the rate-determining step. Only the halogenoalkane is involved, so it's unimolecular.
 
-JONAH: So how can we tell which mechanism is happening? Through the rate equation.
+LUCAS: So how can we tell which mechanism is happening? Through the rate equation.
 
-MAYA: For S N 2, both species are in the slow step. So rate equals k times the halogenoalkane, times the nucleophile. First order in each, second order overall.
+SOFIA: For S N 2, both species are in the slow step. So rate equals k times the halogenoalkane, times the nucleophile. First order in each, second order overall.
 
-JONAH: For S N 1, only the halogenoalkane is in the slow step. So rate equals k times the halogenoalkane. The nucleophile doesn't appear at all. Zero order in hydroxide.
+LUCAS: For S N 1, only the halogenoalkane is in the slow step. So rate equals k times the halogenoalkane. The nucleophile doesn't appear at all. Zero order in hydroxide.
 
-MAYA: Let's do a worked example with data. Two bromoalkanes, P and Q, react with hydroxide. For P, doubling the hydroxide concentration doubles the rate. For Q, doubling the hydroxide has no effect on the rate. Which mechanism does each follow?
+SOFIA: Let's do a worked example with data. Two bromoalkanes, P and Q, react with hydroxide. For P, doubling the hydroxide concentration doubles the rate. For Q, doubling the hydroxide has no effect on the rate. Which mechanism does each follow?
 
-JONAH: P: doubling hydroxide doubles the rate, so first order in hydroxide. Hydroxide is in the rate-determining step. That's S N 2.
+LUCAS: P: doubling hydroxide doubles the rate, so first order in hydroxide. Hydroxide is in the rate-determining step. That's S N 2.
 
-MAYA: Q: hydroxide doesn't affect the rate. Zero order. Hydroxide only reacts after the slow step. That's S N 1.
+SOFIA: Q: hydroxide doesn't affect the rate. Zero order. Hydroxide only reacts after the slow step. That's S N 1.
 
-JONAH: And then the follow-up: one is a primary halogenoalkane and one is tertiary. Which is which?
+LUCAS: And then the follow-up: one is a primary halogenoalkane and one is tertiary. Which is which?
 
-MAYA: Primary halogenoalkanes, where the carbon with the halogen has only one alkyl group attached, tend to go S N 2. Tertiary ones, with three alkyl groups, tend to go S N 1. So P is primary, Q is tertiary.
+SOFIA: Primary halogenoalkanes, where the carbon with the halogen has only one alkyl group attached, tend to go S N 2. Tertiary ones, with three alkyl groups, tend to go S N 1. So P is primary, Q is tertiary.
 
-JONAH: Why? Two reasons, and we'll do them properly in episode four. Briefly: in a tertiary halogenoalkane, the carbon is so crowded by three alkyl groups that the nucleophile can't easily get in from the back. That blocks S N 2. And the tertiary carbocation is relatively stable, because the alkyl groups push electron density towards the positive charge. That helps S N 1.
+LUCAS: Why? Two reasons, and we'll do them properly in episode four. Briefly: in a tertiary halogenoalkane, the carbon is so crowded by three alkyl groups that the nucleophile can't easily get in from the back. That blocks S N 2. And the tertiary carbocation is relatively stable, because the alkyl groups push electron density towards the positive charge. That helps S N 1.
 
-MAYA: Primary is the opposite. Easy to reach from the back, and the primary carbocation would be very unstable. So S N 2.
+SOFIA: Primary is the opposite. Easy to reach from the back, and the primary carbocation would be very unstable. So S N 2.
 
-JONAH: And secondary? Somewhere in the middle. Often a mixture of both.
+LUCAS: And secondary? Somewhere in the middle. Often a mixture of both.
 
-MAYA: Misconceptions. One: "the 1 and 2 mean the number of steps." Tempting, because S N 1 happens to have two steps and S N 2 has one! It's the molecularity of the rate-determining step. Don't mix them up.
+SOFIA: Misconceptions. One: "the 1 and 2 mean the number of steps." Tempting, because S N 1 happens to have two steps and S N 2 has one! It's the molecularity of the rate-determining step. Don't mix them up.
 
-JONAH: Two: "tertiary halogenoalkanes react slowly because they're crowded." They're crowded for S N 2, yes, but they react quickly by S N 1. Tertiary halogenoalkanes actually hydrolyse fastest of all in water.
+LUCAS: Two: "tertiary halogenoalkanes react slowly because they're crowded." They're crowded for S N 2, yes, but they react quickly by S N 1. Tertiary halogenoalkanes actually hydrolyse fastest of all in water.
 
-MAYA: Three: putting the nucleophile in the S N 1 rate equation. It's not there. It's zero order.
+SOFIA: Three: putting the nucleophile in the S N 1 rate equation. It's not there. It's zero order.
 
-JONAH: Four: forgetting that S N 1 makes an intermediate, the carbocation, while S N 2 only passes through a transition state. That distinction shows up on energy profiles. S N 2 has one hump. S N 1 has two humps with a valley between them where the carbocation sits.
+LUCAS: Four: forgetting that S N 1 makes an intermediate, the carbocation, while S N 2 only passes through a transition state. That distinction shows up on energy profiles. S N 2 has one hump. S N 1 has two humps with a valley between them where the carbocation sits.
 
-MAYA: Exam tip. When you're asked to "explain" which mechanism a halogenoalkane follows, always give two reasons: the steric effect, meaning how crowded the carbon is, and the stability of the carbocation, meaning the inductive effect of alkyl groups. Examiners often award one mark for each.
+SOFIA: Exam tip. When you're asked to "explain" which mechanism a halogenoalkane follows, always give two reasons: the steric effect, meaning how crowded the carbon is, and the stability of the carbocation, meaning the inductive effect of alkyl groups. Examiners often award one mark for each.
 
-JONAH: Recap. S N 2: one step, concerted, bimolecular rate-determining step, rate equals k times halogenoalkane times nucleophile, typical of primary halogenoalkanes. S N 1: two steps via a carbocation, unimolecular rate-determining step, rate equals k times halogenoalkane, typical of tertiary halogenoalkanes.
+LUCAS: Recap. S N 2: one step, concerted, bimolecular rate-determining step, rate equals k times halogenoalkane times nucleophile, typical of primary halogenoalkanes. S N 1: two steps via a carbocation, unimolecular rate-determining step, rate equals k times halogenoalkane, typical of tertiary halogenoalkanes.
 
-MAYA: Next time, we go deep on S N 2: the backside attack and the umbrella flip. See you there.
+SOFIA: Next time, we go deep on S N 2: the backside attack and the umbrella flip. See you there.

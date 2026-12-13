@@ -1,57 +1,57 @@
-JONAH: Organic chemistry can feel like an endless list of reactions to memorise. Ethene does this, bromoethane does that. But underneath, almost all of it comes down to one simple idea. Opposites attract.
+LUCAS: Organic chemistry can feel like an endless list of reactions to memorise. Ethene does this, bromoethane does that. But underneath, almost all of it comes down to one simple idea. Opposites attract.
 
-MAYA: Specifically, electron-rich things are attracted to electron-poor things. And chemists have two names for them. Nucleophiles and electrophiles.
+SOFIA: Specifically, electron-rich things are attracted to electron-poor things. And chemists have two names for them. Nucleophiles and electrophiles.
 
-JONAH: Let's break the words down. "Phile" means "lover of". A nucleophile is a "nucleus lover". It's attracted to positive charge, because nuclei are positive. So a nucleophile is electron-rich, and it goes looking for somewhere positive.
+LUCAS: Let's break the words down. "Phile" means "lover of". A nucleophile is a "nucleus lover". It's attracted to positive charge, because nuclei are positive. So a nucleophile is electron-rich, and it goes looking for somewhere positive.
 
-MAYA: An electrophile is an "electron lover". It's electron-poor, positive or partially positive, and it goes looking for electrons.
+SOFIA: An electrophile is an "electron lover". It's electron-poor, positive or partially positive, and it goes looking for electrons.
 
-JONAH: Here's the more precise definition. A nucleophile is an electron-rich species that can donate a pair of electrons to form a new covalent bond. An electrophile is an electron-deficient species that can accept a pair of electrons to form a new covalent bond.
+LUCAS: Here's the more precise definition. A nucleophile is an electron-rich species that can donate a pair of electrons to form a new covalent bond. An electrophile is an electron-deficient species that can accept a pair of electrons to form a new covalent bond.
 
-MAYA: Notice the phrase "pair of electrons". That's the currency. Nucleophiles donate a pair, electrophiles accept a pair.
+SOFIA: Notice the phrase "pair of electrons". That's the currency. Nucleophiles donate a pair, electrophiles accept a pair.
 
-JONAH: So what do nucleophiles look like? They have a lone pair, and often a negative charge. Hydroxide, O H minus. Cyanide, C N minus. Halide ions. And neutral molecules with lone pairs, like water and ammonia.
+LUCAS: So what do nucleophiles look like? They have a lone pair, and often a negative charge. Hydroxide, O H minus. Cyanide, C N minus. Halide ions. And neutral molecules with lone pairs, like water and ammonia.
 
-MAYA: And electrophiles? They're positive, or have a partially positive atom. H plus. The nitronium ion, N O two plus, which you'll meet at higher level. And molecules with a polarised bond, where one atom is delta plus, like the hydrogen in H Br.
+SOFIA: And electrophiles? They're positive, or have a partially positive atom. H plus. The nitronium ion, N O two plus, which you'll meet at higher level. And molecules with a polarised bond, where one atom is delta plus, like the hydrogen in H Br.
 
-JONAH: Here's an analogy I like. Nucleophiles are like people at a party with a spare ticket to a concert, looking for someone to give it to. Electrophiles are people desperate for a ticket. When they meet, a bond forms.
+LUCAS: Here's an analogy I like. Nucleophiles are like people at a party with a spare ticket to a concert, looking for someone to give it to. Electrophiles are people desperate for a ticket. When they meet, a bond forms.
 
-MAYA: Now, in organic molecules, where are the electron-rich and electron-poor spots? That's the key skill. Let's look at two families.
+SOFIA: Now, in organic molecules, where are the electron-rich and electron-poor spots? That's the key skill. Let's look at two families.
 
-JONAH: Family one: halogenoalkanes, like bromoethane. Bromine is more electronegative than carbon, so it pulls the bonding electrons towards itself. The carbon becomes delta plus, and the bromine delta minus.
+LUCAS: Family one: halogenoalkanes, like bromoethane. Bromine is more electronegative than carbon, so it pulls the bonding electrons towards itself. The carbon becomes delta plus, and the bromine delta minus.
 
-MAYA: That delta plus carbon is an electron-poor target. So halogenoalkanes are attacked by nucleophiles. The nucleophile donates its lone pair to the carbon, and the bromine leaves as a bromide ion, taking the bonding pair with it. That's called nucleophilic substitution.
+SOFIA: That delta plus carbon is an electron-poor target. So halogenoalkanes are attacked by nucleophiles. The nucleophile donates its lone pair to the carbon, and the bromine leaves as a bromide ion, taking the bonding pair with it. That's called nucleophilic substitution.
 
-JONAH: Family two: alkenes, like ethene. The carbon–carbon double bond has four electrons packed between two atoms. That's a region of high electron density. Electron-rich.
+LUCAS: Family two: alkenes, like ethene. The carbon–carbon double bond has four electrons packed between two atoms. That's a region of high electron density. Electron-rich.
 
-MAYA: So alkenes are attacked by electrophiles. The electrophile is drawn to the double bond, and something adds across it. That's called electrophilic addition.
+SOFIA: So alkenes are attacked by electrophiles. The electrophile is drawn to the double bond, and something adds across it. That's called electrophilic addition.
 
-JONAH: Notice the beautiful symmetry. The halogenoalkane has an electron-poor carbon, so it reacts with a nucleophile. The alkene has an electron-rich double bond, so it reacts with an electrophile. The reaction type is named after the attacking species.
+LUCAS: Notice the beautiful symmetry. The halogenoalkane has an electron-poor carbon, so it reacts with a nucleophile. The alkene has an electron-rich double bond, so it reacts with an electrophile. The reaction type is named after the attacking species.
 
-MAYA: Let's do a worked example. Classify the reagent and the reaction type. One: bromoethane with aqueous sodium hydroxide.
+SOFIA: Let's do a worked example. Classify the reagent and the reaction type. One: bromoethane with aqueous sodium hydroxide.
 
-JONAH: Hydroxide has lone pairs and a negative charge. Nucleophile. Bromoethane has a delta plus carbon. Hydroxide replaces bromine. Nucleophilic substitution. The product is ethanol.
+LUCAS: Hydroxide has lone pairs and a negative charge. Nucleophile. Bromoethane has a delta plus carbon. Hydroxide replaces bromine. Nucleophilic substitution. The product is ethanol.
 
-MAYA: Two: ethene with hydrogen bromide.
+SOFIA: Two: ethene with hydrogen bromide.
 
-JONAH: The H in H Br is delta plus, because bromine is more electronegative. It's attracted to the electron-rich double bond. Electrophile. H and Br both end up attached to the carbons, and nothing leaves. Electrophilic addition. Product: bromoethane.
+LUCAS: The H in H Br is delta plus, because bromine is more electronegative. It's attracted to the electron-rich double bond. Electrophile. H and Br both end up attached to the carbons, and nothing leaves. Electrophilic addition. Product: bromoethane.
 
-MAYA: Three: ethene with bromine. Br two is non-polar. Can it be an electrophile?
+SOFIA: Three: ethene with bromine. Br two is non-polar. Can it be an electrophile?
 
-JONAH: Yes, and this is a classic exam question. As the bromine molecule approaches the double bond, the high electron density repels the electrons in the Br–Br bond. That induces a temporary dipole. The nearer bromine becomes delta plus, and acts as the electrophile. The product is 1,2-dibromoethane.
+LUCAS: Yes, and this is a classic exam question. As the bromine molecule approaches the double bond, the high electron density repels the electrons in the Br–Br bond. That induces a temporary dipole. The nearer bromine becomes delta plus, and acts as the electrophile. The product is 1,2-dibromoethane.
 
-MAYA: And that's the famous test for alkenes. Orange bromine water goes colourless.
+SOFIA: And that's the famous test for alkenes. Orange bromine water goes colourless.
 
-JONAH: Misconceptions. One: "nucleophiles are attracted to the nucleus of an atom." Loosely, yes, but in practice they're attracted to a delta plus atom or positive centre. Don't overthink the name.
+LUCAS: Misconceptions. One: "nucleophiles are attracted to the nucleus of an atom." Loosely, yes, but in practice they're attracted to a delta plus atom or positive centre. Don't overthink the name.
 
-MAYA: Two: "only negative ions can be nucleophiles." No. Neutral molecules with lone pairs, like water and ammonia, are nucleophiles too, just weaker ones.
+SOFIA: Two: "only negative ions can be nucleophiles." No. Neutral molecules with lone pairs, like water and ammonia, are nucleophiles too, just weaker ones.
 
-JONAH: Three: "substitution and addition are interchangeable." Substitution means something is swapped out. Addition means two species become one, with nothing leaving.
+LUCAS: Three: "substitution and addition are interchangeable." Substitution means something is swapped out. Addition means two species become one, with nothing leaving.
 
-MAYA: Four: thinking bromine can't be an electrophile because it's non-polar. Induced dipoles make it possible.
+SOFIA: Four: thinking bromine can't be an electrophile because it's non-polar. Induced dipoles make it possible.
 
-JONAH: Exam tip. When you're asked to "state the type of reaction", always use two words: the attacking species and what happens. "Nucleophilic substitution", "electrophilic addition". Just "substitution" will usually lose the mark.
+LUCAS: Exam tip. When you're asked to "state the type of reaction", always use two words: the attacking species and what happens. "Nucleophilic substitution", "electrophilic addition". Just "substitution" will usually lose the mark.
 
-MAYA: Recap. Nucleophiles are electron-rich and donate an electron pair. Electrophiles are electron-poor and accept an electron pair. Halogenoalkanes have a delta plus carbon, so they undergo nucleophilic substitution. Alkenes have an electron-rich double bond, so they undergo electrophilic addition.
+SOFIA: Recap. Nucleophiles are electron-rich and donate an electron pair. Electrophiles are electron-poor and accept an electron pair. Halogenoalkanes have a delta plus carbon, so they undergo nucleophilic substitution. Alkenes have an electron-rich double bond, so they undergo electrophilic addition.
 
-JONAH: Next time, curly arrows, so you can show exactly where those electron pairs move. See you there.
+LUCAS: Next time, curly arrows, so you can show exactly where those electron pairs move. See you there.

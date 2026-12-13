@@ -1,47 +1,47 @@
-MAYA: Imagine you wanted to know the price of every possible meal in a city. You could visit every restaurant and order every dish. Or you could know the price of every raw ingredient and work it out.
+SOFIA: Imagine you wanted to know the price of every possible meal in a city. You could visit every restaurant and order every dish. Or you could know the price of every raw ingredient and work it out.
 
-JONAH: And that second approach is exactly what the standard enthalpy of formation does for chemistry. Instead of measuring delta H for millions of reactions, we tabulate one number per compound and calculate everything else.
+LUCAS: And that second approach is exactly what the standard enthalpy of formation does for chemistry. Instead of measuring delta H for millions of reactions, we tabulate one number per compound and calculate everything else.
 
-MAYA: So let's define it carefully, because the definition itself is worth marks. The standard enthalpy change of formation, delta H f, is the enthalpy change when one mole of a substance is formed from its elements in their standard states, under standard conditions.
+SOFIA: So let's define it carefully, because the definition itself is worth marks. The standard enthalpy change of formation, delta H f, is the enthalpy change when one mole of a substance is formed from its elements in their standard states, under standard conditions.
 
-JONAH: Three key phrases there. One mole of the substance. From its elements. In their standard states.
+LUCAS: Three key phrases there. One mole of the substance. From its elements. In their standard states.
 
-MAYA: Standard state means the most stable form of that element at one hundred kilopascals and the stated temperature, usually two hundred and ninety-eight kelvin. So carbon means graphite, a solid. Oxygen means O two gas, not single O atoms and not ozone. Bromine means liquid Br two. Hydrogen means H two gas.
+SOFIA: Standard state means the most stable form of that element at one hundred kilopascals and the stated temperature, usually two hundred and ninety-eight kelvin. So carbon means graphite, a solid. Oxygen means O two gas, not single O atoms and not ozone. Bromine means liquid Br two. Hydrogen means H two gas.
 
-JONAH: So the formation equation for water is H two gas plus a half O two gas goes to H two O liquid. And yes, that half is allowed. The rule is one mole of product, so the reactants get whatever fractions they need.
+LUCAS: So the formation equation for water is H two gas plus a half O two gas goes to H two O liquid. And yes, that half is allowed. The rule is one mole of product, so the reactants get whatever fractions they need.
 
-MAYA: Now here's the elegant bit. What's the enthalpy of formation of an element in its standard state? Say, O two gas?
+SOFIA: Now here's the elegant bit. What's the enthalpy of formation of an element in its standard state? Say, O two gas?
 
-JONAH: Forming O two gas from O two gas. Nothing happens. So the enthalpy change is zero. Every element in its standard state has a delta H f of zero. That's our sea level, the reference point we measure everything from.
+LUCAS: Forming O two gas from O two gas. Nothing happens. So the enthalpy change is zero. Every element in its standard state has a delta H f of zero. That's our sea level, the reference point we measure everything from.
 
-MAYA: Careful though. Br two gas is not zero, because bromine's standard state is liquid. Converting the liquid to a gas costs energy. Same with ozone, or carbon as diamond. Not the standard state, so not zero.
+SOFIA: Careful though. Br two gas is not zero, because bromine's standard state is liquid. Converting the liquid to a gas costs energy. Same with ozone, or carbon as diamond. Not the standard state, so not zero.
 
-JONAH: So how do we actually use these numbers? Think of the elements as ground level. Every compound sits at some height above or below ground. Water is about two hundred and eighty-six kilojoules below ground. Carbon dioxide is about three hundred and ninety-four below.
+LUCAS: So how do we actually use these numbers? Think of the elements as ground level. Every compound sits at some height above or below ground. Water is about two hundred and eighty-six kilojoules below ground. Carbon dioxide is about three hundred and ninety-four below.
 
-MAYA: Any reaction is just a journey from the reactants' height to the products' height. So delta H for the reaction equals the sum of the formation enthalpies of the products, minus the sum of the formation enthalpies of the reactants. Products minus reactants. Final position minus starting position.
+SOFIA: Any reaction is just a journey from the reactants' height to the products' height. So delta H for the reaction equals the sum of the formation enthalpies of the products, minus the sum of the formation enthalpies of the reactants. Products minus reactants. Final position minus starting position.
 
-JONAH: Let's do one properly. Thermal decomposition of calcium carbonate. C a C O three solid goes to C a O solid plus C O two gas. The data: calcium carbonate is minus one thousand two hundred and seven. Calcium oxide is minus six hundred and thirty-five. Carbon dioxide is minus three hundred and ninety-three point five, all in kilojoules per mole.
+LUCAS: Let's do one properly. Thermal decomposition of calcium carbonate. C a C O three solid goes to C a O solid plus C O two gas. The data: calcium carbonate is minus one thousand two hundred and seven. Calcium oxide is minus six hundred and thirty-five. Carbon dioxide is minus three hundred and ninety-three point five, all in kilojoules per mole.
 
-MAYA: Products first. Minus six hundred and thirty-five plus minus three hundred and ninety-three point five gives minus one thousand and twenty-eight point five.
+SOFIA: Products first. Minus six hundred and thirty-five plus minus three hundred and ninety-three point five gives minus one thousand and twenty-eight point five.
 
-JONAH: Reactants: just minus one thousand two hundred and seven.
+LUCAS: Reactants: just minus one thousand two hundred and seven.
 
-MAYA: Products minus reactants: minus one thousand and twenty-eight point five, minus minus one thousand two hundred and seven. Two minuses make a plus, so it's plus one hundred and seventy-eight point five kilojoules per mole. And notice why the shortcut works. It's really Hess's law in disguise. You can imagine breaking the reactants back down into their elements, which reverses their formation, and then building the products up from those same elements. Same start, same finish, so the same total.
+SOFIA: Products minus reactants: minus one thousand and twenty-eight point five, minus minus one thousand two hundred and seven. Two minuses make a plus, so it's plus one hundred and seventy-eight point five kilojoules per mole. And notice why the shortcut works. It's really Hess's law in disguise. You can imagine breaking the reactants back down into their elements, which reverses their formation, and then building the products up from those same elements. Same start, same finish, so the same total.
 
-JONAH: What about bigger equations, where there are multiple moles? Say two moles of something. Then you multiply its formation enthalpy by two before adding. The coefficients in the balanced equation are your multipliers.
+LUCAS: What about bigger equations, where there are multiple moles? Say two moles of something. Then you multiply its formation enthalpy by two before adding. The coefficients in the balanced equation are your multipliers.
 
-MAYA: Let's do the classic misconceptions. Number one: forgetting the multipliers. If the equation has four H two O, you need four times minus two hundred and eighty-five point eight.
+SOFIA: Let's do the classic misconceptions. Number one: forgetting the multipliers. If the equation has four H two O, you need four times minus two hundred and eighty-five point eight.
 
-JONAH: Number two: the double negative. Minus minus is plus. Write the brackets out in full every time. It's slower, but it's where most arithmetic marks are lost.
+LUCAS: Number two: the double negative. Minus minus is plus. Write the brackets out in full every time. It's slower, but it's where most arithmetic marks are lost.
 
-MAYA: Number three: using the wrong state. Water as a liquid is minus two hundred and eighty-five point eight, but water as a gas is only about minus two hundred and forty-two. If the equation says gas, use the gas value.
+SOFIA: Number three: using the wrong state. Water as a liquid is minus two hundred and eighty-five point eight, but water as a gas is only about minus two hundred and forty-two. If the equation says gas, use the gas value.
 
-JONAH: And number four, which is sneaky: including oxygen with a non-zero value. O two gas is an element in its standard state. It's zero. It disappears from your sums.
+LUCAS: And number four, which is sneaky: including oxygen with a non-zero value. O two gas is an element in its standard state. It's zero. It disappears from your sums.
 
-MAYA: Exam tip. If you're asked to "define" standard enthalpy of formation, the markscheme typically wants: one mole, formed from its elements, in their standard states, under standard conditions. Sometimes they'll also accept the conditions written out, one hundred kilopascals. Learn it word for word.
+SOFIA: Exam tip. If you're asked to "define" standard enthalpy of formation, the markscheme typically wants: one mole, formed from its elements, in their standard states, under standard conditions. Sometimes they'll also accept the conditions written out, one hundred kilopascals. Learn it word for word.
 
-JONAH: And if you're asked to write the equation for a formation, check three things: exactly one mole of product, elements only on the left, and correct state symbols. State symbols are not optional here.
+LUCAS: And if you're asked to write the equation for a formation, check three things: exactly one mole of product, elements only on the left, and correct state symbols. State symbols are not optional here.
 
-MAYA: Quick recap. Delta H f is for one mole of compound made from elements in their standard states. Elements in their standard states are zero. Delta H for any reaction equals products minus reactants, multiplied by the coefficients.
+SOFIA: Quick recap. Delta H f is for one mole of compound made from elements in their standard states. Elements in their standard states are zero. Delta H for any reaction equals products minus reactants, multiplied by the coefficients.
 
-JONAH: Next time we flip it around with combustion data, and you'll see why the subtraction goes the other way. See you then.
+LUCAS: Next time we flip it around with combustion data, and you'll see why the subtraction goes the other way. See you then.

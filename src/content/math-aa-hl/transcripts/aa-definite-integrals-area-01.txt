@@ -1,59 +1,59 @@
-MAYA: Welcome to IBfy. I'm Maya.
+SOFIA: Welcome to IBfy. I'm Sofia.
 
-JONAH: I'm Jonah. Last playlist was antiderivatives. Today: what integration is actually for. Finding areas.
+LUCAS: I'm Lucas. Last playlist was antiderivatives. Today: what integration is actually for. Finding areas.
 
-MAYA: Let's start with a problem the ancient Greeks struggled with. What's the area under the curve y equals x squared, between x equals zero and x equals three?
+SOFIA: Let's start with a problem the ancient Greeks struggled with. What's the area under the curve y equals x squared, between x equals zero and x equals three?
 
-JONAH: It's not a rectangle or a triangle. The top edge is curved. So no simple formula works.
+LUCAS: It's not a rectangle or a triangle. The top edge is curved. So no simple formula works.
 
-MAYA: Here's the idea. Slice the region into thin vertical strips. Each strip is almost a rectangle. Its width is tiny, call it delta x. Its height is the value of the function, y.
+SOFIA: Here's the idea. Slice the region into thin vertical strips. Each strip is almost a rectangle. Its width is tiny, call it delta x. Its height is the value of the function, y.
 
-JONAH: So the area of one strip is roughly y times delta x. Add up all the strips and you get roughly the total area.
+LUCAS: So the area of one strip is roughly y times delta x. Add up all the strips and you get roughly the total area.
 
-MAYA: Picture a loaf of sliced bread. Each slice is thin. Add up the slices and you get the whole loaf.
+SOFIA: Picture a loaf of sliced bread. Each slice is thin. Add up the slices and you get the whole loaf.
 
-JONAH: But the strips aren't perfect rectangles. Each one has a little curved bit at the top that's either too much or too little. So there's a small error.
+LUCAS: But the strips aren't perfect rectangles. Each one has a little curved bit at the top that's either too much or too little. So there's a small error.
 
-MAYA: And here's the calculus magic: as the strips get thinner and thinner, the error shrinks to nothing. In the limit, as delta x tends to zero, the sum becomes exactly the area.
+SOFIA: And here's the calculus magic: as the strips get thinner and thinner, the error shrinks to nothing. In the limit, as delta x tends to zero, the sum becomes exactly the area.
 
-JONAH: And that limit is what we call the definite integral. We write the integral sign with numbers at the bottom and top, called the limits. For our example: the integral from zero to three of x squared d x.
+LUCAS: And that limit is what we call the definite integral. We write the integral sign with numbers at the bottom and top, called the limits. For our example: the integral from zero to three of x squared d x.
 
-MAYA: In fact, the integral sign is a stretched letter S. S for sum. And d x is the tiny width. So the notation literally says: sum up y times tiny widths.
+SOFIA: In fact, the integral sign is a stretched letter S. S for sum. And d x is the tiny width. So the notation literally says: sum up y times tiny widths.
 
-JONAH: Now, how do we compute it? This is where the most important theorem in calculus comes in. The fundamental theorem of calculus says: to find the definite integral from a to b of f of x, find an antiderivative F, and calculate F of b minus F of a.
+LUCAS: Now, how do we compute it? This is where the most important theorem in calculus comes in. The fundamental theorem of calculus says: to find the definite integral from a to b of f of x, find an antiderivative F, and calculate F of b minus F of a.
 
-MAYA: Why on earth should areas be connected to antiderivatives? We'll unpack it fully in the next episode, but here's the short version. If you nudge the right edge of the area forward a tiny bit, the extra area is a thin strip of height f of x. So the rate at which the area grows is f of x. Which means the area function is an antiderivative of f.
+SOFIA: Why on earth should areas be connected to antiderivatives? We'll unpack it fully in the next episode, but here's the short version. If you nudge the right edge of the area forward a tiny bit, the extra area is a thin strip of height f of x. So the rate at which the area grows is f of x. Which means the area function is an antiderivative of f.
 
-JONAH: Let's do the worked example. Integral from zero to three of x squared d x.
+LUCAS: Let's do the worked example. Integral from zero to three of x squared d x.
 
-MAYA: Antiderivative: x cubed over three. We write it in square brackets, with the limits on the bracket.
+SOFIA: Antiderivative: x cubed over three. We write it in square brackets, with the limits on the bracket.
 
-JONAH: Then: top limit minus bottom limit. At three: twenty seven over three, which is nine. At zero: zero. Nine minus zero is nine.
+LUCAS: Then: top limit minus bottom limit. At three: twenty seven over three, which is nine. At zero: zero. Nine minus zero is nine.
 
-MAYA: So the area under y equals x squared from zero to three is exactly nine square units.
+SOFIA: So the area under y equals x squared from zero to three is exactly nine square units.
 
-JONAH: Sanity check: the region fits inside a rectangle three wide and nine tall, area twenty seven. The curve is low for most of the way, so the area should be quite a bit less than twenty seven. Nine is a third of the rectangle. Plausible.
+LUCAS: Sanity check: the region fits inside a rectangle three wide and nine tall, area twenty seven. The curve is low for most of the way, so the area should be quite a bit less than twenty seven. Nine is a third of the rectangle. Plausible.
 
-MAYA: And notice: no plus c. In a definite integral, the c would appear in both F of b and F of a, and cancel when you subtract. So we just leave it out.
+SOFIA: And notice: no plus c. In a definite integral, the c would appear in both F of b and F of a, and cancel when you subtract. So we just leave it out.
 
-JONAH: Another example. Integral from one to three of three x squared minus two x, d x.
+LUCAS: Another example. Integral from one to three of three x squared minus two x, d x.
 
-MAYA: Antiderivative: x cubed minus x squared. At three: twenty seven minus nine, eighteen. At one: one minus one, zero. Answer: eighteen.
+SOFIA: Antiderivative: x cubed minus x squared. At three: twenty seven minus nine, eighteen. At one: one minus one, zero. Answer: eighteen.
 
-JONAH: Now, a crucial warning. A definite integral isn't always an area. If the curve goes below the x axis, then y is negative, the strips have negative height, and the integral counts that area as negative.
+LUCAS: Now, a crucial warning. A definite integral isn't always an area. If the curve goes below the x axis, then y is negative, the strips have negative height, and the integral counts that area as negative.
 
-MAYA: So the definite integral gives a signed area: above the axis counts positive, below counts negative. If you want actual area, you have to split the integral where the curve crosses the axis, and add up the absolute values.
+SOFIA: So the definite integral gives a signed area: above the axis counts positive, below counts negative. If you want actual area, you have to split the integral where the curve crosses the axis, and add up the absolute values.
 
-JONAH: We'll do a whole episode on that. But keep it in mind every time you're asked for an "area".
+LUCAS: We'll do a whole episode on that. But keep it in mind every time you're asked for an "area".
 
-MAYA: Common mistakes. Number one: subtracting the wrong way round. It's always top limit minus bottom limit. F of b minus F of a.
+SOFIA: Common mistakes. Number one: subtracting the wrong way round. It's always top limit minus bottom limit. F of b minus F of a.
 
-JONAH: Number two: sloppy negative signs when substituting. Put each substitution in its own brackets. For example, with minus cos x, at zero you get minus one, and subtracting minus one gives plus one.
+LUCAS: Number two: sloppy negative signs when substituting. Put each substitution in its own brackets. For example, with minus cos x, at zero you get minus one, and subtracting minus one gives plus one.
 
-MAYA: Number three: assuming the integral equals the area without checking if the curve dips below the axis.
+SOFIA: Number three: assuming the integral equals the area without checking if the curve dips below the axis.
 
-JONAH: Exam tip. On Paper 2 you can evaluate definite integrals with the calculator. But on Paper 1, you need exact values, so show the antiderivative in square brackets and the substitution clearly. The square bracket line usually earns its own mark.
+LUCAS: Exam tip. On Paper 2 you can evaluate definite integrals with the calculator. But on Paper 1, you need exact values, so show the antiderivative in square brackets and the substitution clearly. The square bracket line usually earns its own mark.
 
-MAYA: Recap. Areas under curves are sums of infinitely many thin strips. That limit is the definite integral. To evaluate it, find an antiderivative and do F of b minus F of a. No plus c. And watch out for regions below the axis.
+SOFIA: Recap. Areas under curves are sums of infinitely many thin strips. That limit is the definite integral. To evaluate it, find an antiderivative and do F of b minus F of a. No plus c. And watch out for regions below the axis.
 
-JONAH: Next episode: the fundamental theorem, and why antiderivatives really do give areas. See you there.
+LUCAS: Next episode: the fundamental theorem, and why antiderivatives really do give areas. See you there.

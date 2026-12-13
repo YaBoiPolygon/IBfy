@@ -1,51 +1,51 @@
-JONAH: Last time, we passed a proton from an acid to a base. Today, we look at what's left behind. Because when an acid loses its proton, the leftover particle can usually catch a proton back. It's become a base.
+LUCAS: Last time, we passed a proton from an acid to a base. Today, we look at what's left behind. Because when an acid loses its proton, the leftover particle can usually catch a proton back. It's become a base.
 
-MAYA: That leftover is called the conjugate base. And the base that caught the proton? It's now able to give it away again. So it's become an acid, called the conjugate acid.
+SOFIA: That leftover is called the conjugate base. And the base that caught the proton? It's now able to give it away again. So it's become an acid, called the conjugate acid.
 
-JONAH: Think of it like a hot potato game. Whoever is holding the potato could throw it. Whoever isn't holding it could catch it. Every player can switch between the two roles, depending on whether they have the potato.
+LUCAS: Think of it like a hot potato game. Whoever is holding the potato could throw it. Whoever isn't holding it could catch it. Every player can switch between the two roles, depending on whether they have the potato.
 
-MAYA: A conjugate acid–base pair is two species that differ by exactly one proton. That's the definition, and it's worth learning word for word. Differ by one H plus.
+SOFIA: A conjugate acid–base pair is two species that differ by exactly one proton. That's the definition, and it's worth learning word for word. Differ by one H plus.
 
-JONAH: Let's work through the ammonia example. N H three plus H two O in equilibrium with N H four plus plus O H minus.
+LUCAS: Let's work through the ammonia example. N H three plus H two O in equilibrium with N H four plus plus O H minus.
 
-MAYA: Forward direction: water donates a proton, ammonia accepts it. So water is the acid, ammonia is the base.
+SOFIA: Forward direction: water donates a proton, ammonia accepts it. So water is the acid, ammonia is the base.
 
-JONAH: Now look at the products, and imagine the reverse reaction. N H four plus can give a proton back to O H minus. So N H four plus is an acid, and it's the conjugate acid of ammonia.
+LUCAS: Now look at the products, and imagine the reverse reaction. N H four plus can give a proton back to O H minus. So N H four plus is an acid, and it's the conjugate acid of ammonia.
 
-MAYA: And O H minus can accept a proton to become water again. So hydroxide is a base, the conjugate base of water.
+SOFIA: And O H minus can accept a proton to become water again. So hydroxide is a base, the conjugate base of water.
 
-JONAH: So we have two pairs. Pair one: ammonia and ammonium. N H three and N H four plus, which differ by one H plus. Pair two: water and hydroxide, H two O and O H minus, also differing by one H plus.
+LUCAS: So we have two pairs. Pair one: ammonia and ammonium. N H three and N H four plus, which differ by one H plus. Pair two: water and hydroxide, H two O and O H minus, also differing by one H plus.
 
-MAYA: And here's a neat pattern. In every acid–base equation, there are always two conjugate pairs. One acid on the left pairs with a base on the right. One base on the left pairs with an acid on the right.
+SOFIA: And here's a neat pattern. In every acid–base equation, there are always two conjugate pairs. One acid on the left pairs with a base on the right. One base on the left pairs with an acid on the right.
 
-JONAH: Let's do a worked example. Ethanoic acid in water. C H three C O O H plus H two O, in equilibrium with C H three C O O minus plus H three O plus.
+LUCAS: Let's do a worked example. Ethanoic acid in water. C H three C O O H plus H two O, in equilibrium with C H three C O O minus plus H three O plus.
 
-MAYA: First pair: ethanoic acid and ethanoate ion. The acid loses an H plus to become ethanoate, its conjugate base.
+SOFIA: First pair: ethanoic acid and ethanoate ion. The acid loses an H plus to become ethanoate, its conjugate base.
 
-JONAH: Second pair: water and hydronium. Water gains an H plus to become H three O plus, its conjugate acid.
+LUCAS: Second pair: water and hydronium. Water gains an H plus to become H three O plus, its conjugate acid.
 
-MAYA: Now, a really useful trick for writing conjugates. To find the conjugate base of something, remove one H and subtract one from the charge. To find the conjugate acid, add one H and add one to the charge.
+SOFIA: Now, a really useful trick for writing conjugates. To find the conjugate base of something, remove one H and subtract one from the charge. To find the conjugate acid, add one H and add one to the charge.
 
-JONAH: Let's test it. Conjugate base of H two S O four, sulfuric acid? Remove an H, subtract one charge: H S O four minus.
+LUCAS: Let's test it. Conjugate base of H two S O four, sulfuric acid? Remove an H, subtract one charge: H S O four minus.
 
-MAYA: Conjugate base of H S O four minus? Remove another H: S O four two minus.
+SOFIA: Conjugate base of H S O four minus? Remove another H: S O four two minus.
 
-JONAH: Conjugate acid of O H minus? Add an H, add one charge: H two O. Neutral. Now, amphiprotic species. That's the shape-shifter idea. An amphiprotic species can act as both a Brønsted–Lowry acid and a Brønsted–Lowry base. It can donate a proton and accept a proton.
+LUCAS: Conjugate acid of O H minus? Add an H, add one charge: H two O. Neutral. Now, amphiprotic species. That's the shape-shifter idea. An amphiprotic species can act as both a Brønsted–Lowry acid and a Brønsted–Lowry base. It can donate a proton and accept a proton.
 
-MAYA: Water is the classic. We saw it donate a proton to ammonia and accept a proton from hydrogen chloride.
+SOFIA: Water is the classic. We saw it donate a proton to ammonia and accept a proton from hydrogen chloride.
 
-JONAH: To be amphiprotic, a species needs both a hydrogen it can lose and a lone pair to accept a proton. Ions like hydrogencarbonate, H C O three minus, and dihydrogen phosphate, H two P O four minus, are also amphiprotic.
+LUCAS: To be amphiprotic, a species needs both a hydrogen it can lose and a lone pair to accept a proton. Ions like hydrogencarbonate, H C O three minus, and dihydrogen phosphate, H two P O four minus, are also amphiprotic.
 
-MAYA: Let's show hydrogencarbonate in both roles, because that's a typical exam ask. As an acid: H C O three minus plus O H minus goes to C O three two minus plus H two O. It lost a proton.
+SOFIA: Let's show hydrogencarbonate in both roles, because that's a typical exam ask. As an acid: H C O three minus plus O H minus goes to C O three two minus plus H two O. It lost a proton.
 
-JONAH: As a base: H C O three minus plus H three O plus goes to H two C O three plus H two O. It gained a proton. You might also hear the word amphoteric. Amphoteric is the broader term: a substance that can react as an acid and as a base. Amphiprotic is more specific, it's about donating and accepting protons. Aluminium oxide is amphoteric, it reacts with both acids and alkalis, but it doesn't have protons to donate, so it's not amphiprotic.
+LUCAS: As a base: H C O three minus plus H three O plus goes to H two C O three plus H two O. It gained a proton. You might also hear the word amphoteric. Amphoteric is the broader term: a substance that can react as an acid and as a base. Amphiprotic is more specific, it's about donating and accepting protons. Aluminium oxide is amphoteric, it reacts with both acids and alkalis, but it doesn't have protons to donate, so it's not amphiprotic.
 
-MAYA: Misconceptions. One: pairing the wrong species. A conjugate pair is always one species on the left and one on the right, differing by one proton. Never two species on the same side.
+SOFIA: Misconceptions. One: pairing the wrong species. A conjugate pair is always one species on the left and one on the right, differing by one proton. Never two species on the same side.
 
-JONAH: Two: writing a conjugate that differs by two protons. Conjugate base of H two S O four is H S O four minus, not S O four two minus. One proton only. And three: mixing up amphiprotic and amphoteric. All amphiprotic species are amphoteric, but not all amphoteric species are amphiprotic.
+LUCAS: Two: writing a conjugate that differs by two protons. Conjugate base of H two S O four is H S O four minus, not S O four two minus. One proton only. And three: mixing up amphiprotic and amphoteric. All amphiprotic species are amphoteric, but not all amphoteric species are amphiprotic.
 
-MAYA: Exam tip. When asked to "identify the conjugate acid–base pairs", write each pair in the order acid slash base, like N H four plus slash N H three. Two pairs, clearly labelled. That's usually two marks.
+SOFIA: Exam tip. When asked to "identify the conjugate acid–base pairs", write each pair in the order acid slash base, like N H four plus slash N H three. Two pairs, clearly labelled. That's usually two marks.
 
-JONAH: Recap. A conjugate acid–base pair differs by one proton. Every acid–base equation contains two conjugate pairs. Remove H and lower the charge for the conjugate base, add H and raise the charge for the conjugate acid. Amphiprotic species, like water and hydrogencarbonate, can both donate and accept protons.
+LUCAS: Recap. A conjugate acid–base pair differs by one proton. Every acid–base equation contains two conjugate pairs. Remove H and lower the charge for the conjugate base, add H and raise the charge for the conjugate acid. Amphiprotic species, like water and hydrogencarbonate, can both donate and accept protons.
 
-MAYA: Next time, the pH scale, and why it counts in powers of ten. See you there.
+SOFIA: Next time, the pH scale, and why it counts in powers of ten. See you there.

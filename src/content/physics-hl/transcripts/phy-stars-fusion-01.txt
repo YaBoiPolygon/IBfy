@@ -1,57 +1,57 @@
-JONAH: Welcome to IBfy. Today we're going inside the stars. Why they shine, and why they don't just collapse.
+LUCAS: Welcome to IBfy. Today we're going inside the stars. Why they shine, and why they don't just collapse.
 
-MAYA: Let's start with the Sun. It's been shining steadily for about four and a half billion years, pouring out nearly four times ten to the twenty six watts. What could possibly power that?
+SOFIA: Let's start with the Sun. It's been shining steadily for about four and a half billion years, pouring out nearly four times ten to the twenty six watts. What could possibly power that?
 
-JONAH: People used to guess. Burning coal? A Sun made of coal would burn out in a few thousand years. Gravitational contraction? Maybe tens of millions of years. Neither comes close to billions.
+LUCAS: People used to guess. Burning coal? A Sun made of coal would burn out in a few thousand years. Gravitational contraction? Maybe tens of millions of years. Neither comes close to billions.
 
-MAYA: The answer is nuclear fusion. In the core of the Sun, hydrogen nuclei, which are just protons, are being fused together to make helium.
+SOFIA: The answer is nuclear fusion. In the core of the Sun, hydrogen nuclei, which are just protons, are being fused together to make helium.
 
-JONAH: Fusion is the opposite of fission. Instead of splitting a heavy nucleus, you join light nuclei together. And for light nuclei, that releases energy, because the product is more tightly bound. It's further up the binding energy per nucleon curve.
+LUCAS: Fusion is the opposite of fission. Instead of splitting a heavy nucleus, you join light nuclei together. And for light nuclei, that releases energy, because the product is more tightly bound. It's further up the binding energy per nucleon curve.
 
-MAYA: The overall result in the Sun: four hydrogen nuclei become one helium-4 nucleus. Along the way, two positrons and two neutrinos are emitted. And about twenty six point seven MeV of energy is released per helium nucleus made.
+SOFIA: The overall result in the Sun: four hydrogen nuclei become one helium-4 nucleus. Along the way, two positrons and two neutrinos are emitted. And about twenty six point seven MeV of energy is released per helium nucleus made.
 
-JONAH: Where does that energy come from? Mass. Four protons have more mass than one helium nucleus. About zero point seven percent of the mass disappears, converted into energy by E equals m c squared.
+LUCAS: Where does that energy come from? Mass. Four protons have more mass than one helium nucleus. About zero point seven percent of the mass disappears, converted into energy by E equals m c squared.
 
-MAYA: And the Sun does this on an unimaginable scale. Every second, it converts about six hundred billion kilograms of hydrogen into helium, and around four billion kilograms of mass is turned into energy.
+SOFIA: And the Sun does this on an unimaginable scale. Every second, it converts about six hundred billion kilograms of hydrogen into helium, and around four billion kilograms of mass is turned into energy.
 
-JONAH: Four billion kilograms of mass vanishing every second. And the Sun barely notices, because it's so enormous.
+LUCAS: Four billion kilograms of mass vanishing every second. And the Sun barely notices, because it's so enormous.
 
-MAYA: Now, here's the catch with fusion. Protons are positively charged. They repel each other. To fuse, they need to get within about ten to the minus fifteen metres of each other, where the strong nuclear force takes over. But the electric repulsion at that distance is huge. It's called the Coulomb barrier.
+SOFIA: Now, here's the catch with fusion. Protons are positively charged. They repel each other. To fuse, they need to get within about ten to the minus fifteen metres of each other, where the strong nuclear force takes over. But the electric repulsion at that distance is huge. It's called the Coulomb barrier.
 
-JONAH: To overcome it, the protons need enormous kinetic energies. Which means enormous temperatures. The core of the Sun is about fifteen million kelvin.
+LUCAS: To overcome it, the protons need enormous kinetic energies. Which means enormous temperatures. The core of the Sun is about fifteen million kelvin.
 
-MAYA: And very high density, so collisions happen often enough. That's why fusion only happens in the cores of stars, where gravity crushes matter into an incredibly hot, dense state.
+SOFIA: And very high density, so collisions happen often enough. That's why fusion only happens in the cores of stars, where gravity crushes matter into an incredibly hot, dense state.
 
-JONAH: Which brings us to the second big question. Why doesn't the Sun collapse? It's a gigantic ball of gas, and gravity is pulling every bit of it towards the centre.
+LUCAS: Which brings us to the second big question. Why doesn't the Sun collapse? It's a gigantic ball of gas, and gravity is pulling every bit of it towards the centre.
 
-MAYA: Because there's an outward push that balances it. The fusion in the core releases energy that heats the gas, and hot gas exerts pressure. There's also radiation pressure, from the photons streaming outwards.
+SOFIA: Because there's an outward push that balances it. The fusion in the core releases energy that heats the gas, and hot gas exerts pressure. There's also radiation pressure, from the photons streaming outwards.
 
-JONAH: So it's a tug of war. Gravity pulls inwards. Gas pressure and radiation pressure push outwards. When they balance, the star is stable. That's called hydrostatic equilibrium.
+LUCAS: So it's a tug of war. Gravity pulls inwards. Gas pressure and radiation pressure push outwards. When they balance, the star is stable. That's called hydrostatic equilibrium.
 
-MAYA: And it's a self-regulating balance. Suppose the core got a bit too hot and fusion sped up. The extra pressure would make the star expand a little. Expanding cools the core, so fusion slows down, so it settles back.
+SOFIA: And it's a self-regulating balance. Suppose the core got a bit too hot and fusion sped up. The extra pressure would make the star expand a little. Expanding cools the core, so fusion slows down, so it settles back.
 
-JONAH: And if fusion slowed down, the pressure would drop, gravity would squeeze the core, which heats it up, which speeds fusion back up. A natural thermostat.
+LUCAS: And if fusion slowed down, the pressure would drop, gravity would squeeze the core, which heats it up, which speeds fusion back up. A natural thermostat.
 
-MAYA: That's why stars like the Sun can shine steadily for billions of years. It's the main sequence phase, which we'll meet on the HR diagram.
+SOFIA: That's why stars like the Sun can shine steadily for billions of years. It's the main sequence phase, which we'll meet on the HR diagram.
 
-JONAH: Let's do a quick worked example on the energy side. The Sun's luminosity is three point eight three times ten to the twenty six watts. How much mass does it lose per second?
+LUCAS: Let's do a quick worked example on the energy side. The Sun's luminosity is three point eight three times ten to the twenty six watts. How much mass does it lose per second?
 
-MAYA: E equals m c squared, so the rate of mass loss is the power divided by c squared. Three point eight three times ten to the twenty six over nine times ten to the sixteen.
+SOFIA: E equals m c squared, so the rate of mass loss is the power divided by c squared. Three point eight three times ten to the twenty six over nine times ten to the sixteen.
 
-JONAH: That's about four point three times ten to the nine kilograms per second. Four point three billion kilograms every second.
+LUCAS: That's about four point three times ten to the nine kilograms per second. Four point three billion kilograms every second.
 
-MAYA: And how many helium nuclei per second? Each reaction releases twenty six point seven MeV, which is twenty six point seven times one point six times ten to the minus thirteen joules, about four point three times ten to the minus twelve joules.
+SOFIA: And how many helium nuclei per second? Each reaction releases twenty six point seven MeV, which is twenty six point seven times one point six times ten to the minus thirteen joules, about four point three times ten to the minus twelve joules.
 
-JONAH: Divide the luminosity by that. Three point eight three times ten to the twenty six, divided by four point two seven times ten to the minus twelve. About nine times ten to the thirty seven helium nuclei made every second.
+LUCAS: Divide the luminosity by that. Three point eight three times ten to the twenty six, divided by four point two seven times ten to the minus twelve. About nine times ten to the thirty seven helium nuclei made every second.
 
-MAYA: Misconceptions. One: saying the Sun is "burning". It's not combustion, there's no oxygen involved. It's nuclear fusion. Two: saying fusion happens throughout the star. Only in the core, where it's hot and dense enough.
+SOFIA: Misconceptions. One: saying the Sun is "burning". It's not combustion, there's no oxygen involved. It's nuclear fusion. Two: saying fusion happens throughout the star. Only in the core, where it's hot and dense enough.
 
-JONAH: Three: saying the outward force is just "the energy". Be specific: thermal gas pressure and radiation pressure, balancing gravitational force.
+LUCAS: Three: saying the outward force is just "the energy". Be specific: thermal gas pressure and radiation pressure, balancing gravitational force.
 
-MAYA: Four: confusing fusion with fission. Fusion joins light nuclei, fission splits heavy ones. Both release energy by moving towards iron on the binding energy curve.
+SOFIA: Four: confusing fusion with fission. Fusion joins light nuclei, fission splits heavy ones. Both release energy by moving towards iron on the binding energy curve.
 
-JONAH: Exam tip. For "explain why a star is stable" questions, name both forces and their directions, and use the phrase hydrostatic equilibrium. For "why high temperature", mention the electric repulsion, the need to get close enough for the strong force, and high kinetic energy.
+LUCAS: Exam tip. For "explain why a star is stable" questions, name both forces and their directions, and use the phrase hydrostatic equilibrium. For "why high temperature", mention the electric repulsion, the need to get close enough for the strong force, and high kinetic energy.
 
-MAYA: Recap. Stars shine by fusing hydrogen into helium in their cores, releasing energy from a small loss of mass. Fusion needs very high temperature and density to overcome the Coulomb barrier. And a star is stable when gravity is balanced by gas and radiation pressure. Hydrostatic equilibrium.
+SOFIA: Recap. Stars shine by fusing hydrogen into helium in their cores, releasing energy from a small loss of mass. Fusion needs very high temperature and density to overcome the Coulomb barrier. And a star is stable when gravity is balanced by gas and radiation pressure. Hydrostatic equilibrium.
 
-JONAH: Next episode, measuring how far away the stars are, with parallax.
+LUCAS: Next episode, measuring how far away the stars are, with parallax.

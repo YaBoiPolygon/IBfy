@@ -1,0 +1,28 @@
+LUCAS: "For every action there is an equal and opposite reaction." Everybody knows that sentence—and almost everybody loses a mark on Paper 1 because of the book-on-a-table trap! Today we fix Newton's third law forever.
+
+SOFIA: Let's state the law the way IB markschemes actually grade it: if body A exerts a force on body B, then body B exerts an equal-magnitude, opposite-direction force of the SAME TYPE on body A.
+
+LUCAS: Spot the three strict rules hiding inside that sentence! Every genuine Newton's third law pair MUST pass all three tests:
+- Test one: equal in magnitude and opposite in direction.
+- Test two: the exact SAME type of force—both gravitational, or both normal contact, or both electrostatic, or both friction.
+- Test three: acting on TWO DIFFERENT bodies! Never on the same object!
+
+SOFIA: That gives us a foolproof trick to find ANY third-law partner in one second: just swap the two nouns A and B! If force one is "Earth pulls book downwards gravitationally," swap Earth and book: "Book pulls Earth upwards gravitationally!"
+
+LUCAS: Now test the classic Paper 1 trap! A book sits at rest on a horizontal table. Its weight is the gravitational pull of the Earth on the book. What is the Newton's third law partner of this weight?
+
+SOFIA: Tempting wrong answer A: the normal force of the table pushing UP on the book! Why is A WRONG even though those two forces are equal and opposite?
+
+LUCAS: Two reasons—it fails BOTH test two and test three! First, weight is gravitational while normal force is a contact force—different types! Second, BOTH forces act on the BOOK! Equal and opposite forces on the same object simply cancel out because the book is in equilibrium—that's Newton's FIRST law, not the third law!
+
+SOFIA: What IS the genuine third-law partner of the book's weight? The gravitational pull of the book pulling UP on the Earth! Same type (gravitational), opposite direction, and acting on two different bodies (book and Earth)!
+
+LUCAS: Wait—if the book pulls up on the Earth with the exact same force, say ten newtons, why doesn't the Earth leap up to meet a falling book? Because by F equals m a, ten newtons on a one-kilogram book gives nine point eight one metres per second squared—while ten newtons on the Earth's mass of six times ten to the twenty four kilograms gives an acceleration too tiny to ever measure!
+
+SOFIA: What about the normal force of the table pushing up on the book? Its third-law partner is the normal contact force of the BOOK pushing down on the table! Swap nouns: table on book ↔ book on table!
+
+LUCAS: And notice why third-law pairs NEVER cancel each other out! Two forces can only cancel in F equals m a if they act on the SAME free-body diagram. Since action and reaction act on two DIFFERENT bodies, they live on two separate free-body diagrams—so a rocket pushes exhaust gas backwards, the exhaust gas pushes the rocket forwards, and the rocket accelerates cleanly even in the vacuum of space!
+
+SOFIA: Quick Paper 1 check: when you walk forward, your foot pushes backward on the ground with friction. Third-law partner? Static friction of the ground pushing your foot forward! Same type (friction), opposite direction, ground ↔ foot!
+
+LUCAS: Recap: every Newton's third law pair has equal magnitude, opposite direction, the same force type, and acts on two different bodies—just swap the nouns! Next episode: connected bodies—trains, tow bars, pulleys, and two-block strings!

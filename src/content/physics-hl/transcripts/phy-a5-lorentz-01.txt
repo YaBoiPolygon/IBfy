@@ -1,54 +1,54 @@
-JONAH: Maya, if special relativity had a mascot, what would it be?
+LUCAS: Sofia, if special relativity had a mascot, what would it be?
 
-MAYA: Easy. A little Greek letter gamma. It shows up in time dilation, in length contraction, in the Lorentz transformations. Learn gamma properly and half of relativity becomes plug and play.
+SOFIA: Easy. A little Greek letter gamma. It shows up in time dilation, in length contraction, in the Lorentz transformations. Learn gamma properly and half of relativity becomes plug and play.
 
-JONAH: So let's meet it. What is gamma?
+LUCAS: So let's meet it. What is gamma?
 
-MAYA: Gamma is called the Lorentz factor. It's defined as one divided by the square root of one minus v squared over c squared. Here v is the relative speed between two inertial frames, and c is the speed of light, three point zero zero times ten to the eight metres per second. In words: take your speed as a fraction of light speed, square it, subtract from one, square root, then flip.
+SOFIA: Gamma is called the Lorentz factor. It's defined as one divided by the square root of one minus v squared over c squared. Here v is the relative speed between two inertial frames, and c is the speed of light, three point zero zero times ten to the eight metres per second. In words: take your speed as a fraction of light speed, square it, subtract from one, square root, then flip.
 
-JONAH: Okay. And what does it actually measure?
+LUCAS: Okay. And what does it actually measure?
 
-MAYA: It's a stretch factor. It tells you how much the measurements of time and space in one frame differ from those in another. When gamma is one, there's no difference at all, and Galileo is perfectly fine. When gamma is two, moving clocks tick at half the rate, moving rulers are half as long, as measured from the other frame. The bigger gamma, the stranger things get.
+SOFIA: It's a stretch factor. It tells you how much the measurements of time and space in one frame differ from those in another. When gamma is one, there's no difference at all, and Galileo is perfectly fine. When gamma is two, moving clocks tick at half the rate, moving rulers are half as long, as measured from the other frame. The bigger gamma, the stranger things get.
 
-JONAH: So let's build some intuition. What's gamma at everyday speeds?
+LUCAS: So let's build some intuition. What's gamma at everyday speeds?
 
-MAYA: Take a passenger jet at three hundred metres per second. v over c is one times ten to the minus six. Square it and you get one times ten to the minus twelve. So gamma is one plus about half of that, one plus five times ten to the minus thirteen.
+SOFIA: Take a passenger jet at three hundred metres per second. v over c is one times ten to the minus six. Square it and you get one times ten to the minus twelve. So gamma is one plus about half of that, one plus five times ten to the minus thirteen.
 
-JONAH: So, basically one.
+LUCAS: So, basically one.
 
-MAYA: Basically one. Your calculator will just say one. That's why nobody noticed relativity for centuries. Our everyday speeds are absurdly small compared with light.
+SOFIA: Basically one. Your calculator will just say one. That's why nobody noticed relativity for centuries. Our everyday speeds are absurdly small compared with light.
 
-JONAH: Okay, let's crank it up. Worked example time. A spaceship moves at zero point six c. What's gamma?
+LUCAS: Okay, let's crank it up. Worked example time. A spaceship moves at zero point six c. What's gamma?
 
-MAYA: Talk me through it.
+SOFIA: Talk me through it.
 
-JONAH: v over c is zero point six. Square it: zero point three six. One minus zero point three six is zero point six four. Square root of zero point six four is zero point eight. One over zero point eight is one point two five.
+LUCAS: v over c is zero point six. Square it: zero point three six. One minus zero point three six is zero point six four. Square root of zero point six four is zero point eight. One over zero point eight is one point two five.
 
-MAYA: Perfect. Gamma equals one point two five. Notice how clean that is. Zero point six c and zero point eight c are the exam favourites, because they give exact numbers. At zero point eight c, you get one minus zero point six four, which is zero point three six, root is zero point six, and gamma is one over zero point six, which is five thirds, about one point six seven.
-JONAH: What about really fast? Like particle accelerator fast?
+SOFIA: Perfect. Gamma equals one point two five. Notice how clean that is. Zero point six c and zero point eight c are the exam favourites, because they give exact numbers. At zero point eight c, you get one minus zero point six four, which is zero point three six, root is zero point six, and gamma is one over zero point six, which is five thirds, about one point six seven.
+LUCAS: What about really fast? Like particle accelerator fast?
 
-MAYA: At zero point nine c, gamma is about two point three. At zero point nine nine c, it's about seven point one. At zero point nine nine nine c, about twenty-two. So the curve stays flat near one for a long time, then shoots up dramatically as you get close to c.
+SOFIA: At zero point nine c, gamma is about two point three. At zero point nine nine c, it's about seven point one. At zero point nine nine nine c, about twenty-two. So the curve stays flat near one for a long time, then shoots up dramatically as you get close to c.
 
-JONAH: And at exactly c?
+LUCAS: And at exactly c?
 
-MAYA: You'd be dividing by the square root of zero. Gamma goes to infinity. That's one way to see that nothing with mass can reach the speed of light. And above c, you'd be square-rooting a negative number. The formula itself is telling you that's not allowed.
+SOFIA: You'd be dividing by the square root of zero. Gamma goes to infinity. That's one way to see that nothing with mass can reach the speed of light. And above c, you'd be square-rooting a negative number. The formula itself is telling you that's not allowed.
 
-JONAH: Let's talk mistakes. What do students get wrong?
+LUCAS: Let's talk mistakes. What do students get wrong?
 
-MAYA: Number one: forgetting to square v over c. They do one minus zero point six, get zero point four, and end up with a gamma of about one point six. Wrong. Number two: forgetting to flip at the end. They give zero point eight as their gamma. But gamma can never be less than one. If your gamma is less than one, you've stopped too early.
+SOFIA: Number one: forgetting to square v over c. They do one minus zero point six, get zero point four, and end up with a gamma of about one point six. Wrong. Number two: forgetting to flip at the end. They give zero point eight as their gamma. But gamma can never be less than one. If your gamma is less than one, you've stopped too early.
 
-JONAH: That's a great sanity check. Gamma is always greater than or equal to one.
+LUCAS: That's a great sanity check. Gamma is always greater than or equal to one.
 
-MAYA: Number three: if v is given in metres per second, divide by three times ten to the eight before squaring.
+SOFIA: Number three: if v is given in metres per second, divide by three times ten to the eight before squaring.
 
-JONAH: Any shortcuts going backwards? Like, if I'm told gamma and need v?
+LUCAS: Any shortcuts going backwards? Like, if I'm told gamma and need v?
 
-MAYA: Rearrange. One over gamma squared equals one minus v squared over c squared. So v over c equals the square root of one minus one over gamma squared. If gamma is two, one over four is zero point two five, one minus that is zero point seven five, square root is about zero point eight six six. So v is zero point eight six six c.
+SOFIA: Rearrange. One over gamma squared equals one minus v squared over c squared. So v over c equals the square root of one minus one over gamma squared. If gamma is two, one over four is zero point two five, one minus that is zero point seven five, square root is about zero point eight six six. So v is zero point eight six six c.
 
-JONAH: Exam tip?
+LUCAS: Exam tip?
 
-MAYA: Calculate gamma once, write it down to at least three or four significant figures, and reuse it. Rounding gamma too early is a classic way to lose the final answer mark, especially when you multiply it by something large. And find the data booklet page that lists gamma, so you're not trying to remember the formula under pressure.
+SOFIA: Calculate gamma once, write it down to at least three or four significant figures, and reuse it. Rounding gamma too early is a classic way to lose the final answer mark, especially when you multiply it by something large. And find the data booklet page that lists gamma, so you're not trying to remember the formula under pressure.
 
-JONAH: Recap. Gamma, the Lorentz factor, equals one over the square root of one minus v squared over c squared. It's always at least one. It's essentially one at everyday speeds, one point two five at zero point six c, five thirds at zero point eight c, and it shoots towards infinity as v approaches c.
+LUCAS: Recap. Gamma, the Lorentz factor, equals one over the square root of one minus v squared over c squared. It's always at least one. It's essentially one at everyday speeds, one point two five at zero point six c, five thirds at zero point eight c, and it shoots towards infinity as v approaches c.
 
-MAYA: And it's the number that decides how dramatic every relativistic effect will be. Next up: the Lorentz transformations themselves, where gamma does its real work.
+SOFIA: And it's the number that decides how dramatic every relativistic effect will be. Next up: the Lorentz transformations themselves, where gamma does its real work.

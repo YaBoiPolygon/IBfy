@@ -1,63 +1,63 @@
-JONAH: Welcome to IBfy. Higher level fields today. Electric potential.
+LUCAS: Welcome to IBfy. Higher level fields today. Electric potential.
 
-MAYA: And if you've done the gravitational potential episode, you're going to feel right at home, because the logic is almost identical. Almost. There's one twist, and it's a big one.
+SOFIA: And if you've done the gravitational potential episode, you're going to feel right at home, because the logic is almost identical. Almost. There's one twist, and it's a big one.
 
-JONAH: Let's start with something familiar. Voltage. You've been using it since circuits. A one point five volt battery, a two hundred and thirty volt socket. But what is a volt really?
+LUCAS: Let's start with something familiar. Voltage. You've been using it since circuits. A one point five volt battery, a two hundred and thirty volt socket. But what is a volt really?
 
-MAYA: A volt is a joule per coulomb. Energy per unit charge. A one point five volt battery gives each coulomb of charge one point five joules of energy as it goes round the circuit.
+SOFIA: A volt is a joule per coulomb. Energy per unit charge. A one point five volt battery gives each coulomb of charge one point five joules of energy as it goes round the circuit.
 
-JONAH: Electric potential takes that idea and attaches it to points in space. The electric potential at a point is the work done per unit charge in bringing a small positive test charge from infinity to that point.
+LUCAS: Electric potential takes that idea and attaches it to points in space. The electric potential at a point is the work done per unit charge in bringing a small positive test charge from infinity to that point.
 
-MAYA: Same reference point as gravity. Zero potential at infinity, where the influence of the charge has faded away completely.
+SOFIA: Same reference point as gravity. Zero potential at infinity, where the influence of the charge has faded away completely.
 
-JONAH: Now here comes the twist. Gravity only ever attracts. So bringing a mass in from infinity, gravity does the work for you. The potential is always negative.
+LUCAS: Now here comes the twist. Gravity only ever attracts. So bringing a mass in from infinity, gravity does the work for you. The potential is always negative.
 
-MAYA: But electric charges can attract or repel. So imagine a big positive charge sitting there, and you bring a small positive test charge in towards it from infinity. They repel! You have to push. You do positive work.
+SOFIA: But electric charges can attract or repel. So imagine a big positive charge sitting there, and you bring a small positive test charge in towards it from infinity. They repel! You have to push. You do positive work.
 
-JONAH: So the potential around a positive charge is positive. And it gets bigger the closer you get, because you have to push harder and harder.
+LUCAS: So the potential around a positive charge is positive. And it gets bigger the closer you get, because you have to push harder and harder.
 
-MAYA: And near a negative charge, your positive test charge is attracted. It gets pulled in, the field does the work, and the potential is negative. Just like gravity.
+SOFIA: And near a negative charge, your positive test charge is attracted. It gets pulled in, the field does the work, and the potential is negative. Just like gravity.
 
-JONAH: So my picture is a landscape. A positive charge is a hill. The closer you get, the higher you climb. A negative charge is a pit, like a gravity well.
+LUCAS: So my picture is a landscape. A positive charge is a hill. The closer you get, the higher you climb. A negative charge is a pit, like a gravity well.
 
-MAYA: And a positive test charge always wants to roll downhill. From high potential to low potential. Away from positive charges, towards negative ones.
+SOFIA: And a positive test charge always wants to roll downhill. From high potential to low potential. Away from positive charges, towards negative ones.
 
-JONAH: And here's a subtle one. A negative test charge, like an electron, does the opposite. It rolls "uphill" in potential. Electrons move towards higher potential. That's why, in a circuit, electrons flow from the negative terminal to the positive terminal.
+LUCAS: And here's a subtle one. A negative test charge, like an electron, does the opposite. It rolls "uphill" in potential. Electrons move towards higher potential. That's why, in a circuit, electrons flow from the negative terminal to the positive terminal.
 
-MAYA: The formula for the potential near a point charge Q is V equals k Q over r. Notice it's one over r, not one over r squared. And Q carries its sign. Positive charge, positive potential. Negative charge, negative potential.
+SOFIA: The formula for the potential near a point charge Q is V equals k Q over r. Notice it's one over r, not one over r squared. And Q carries its sign. Positive charge, positive potential. Negative charge, negative potential.
 
-JONAH: And the unit is volts. Or joules per coulomb, same thing.
+LUCAS: And the unit is volts. Or joules per coulomb, same thing.
 
-MAYA: A very important property. Potential is a scalar. It has no direction. So if there are several charges around, you just add up their potentials, including signs. No vector diagrams, no components.
+SOFIA: A very important property. Potential is a scalar. It has no direction. So if there are several charges around, you just add up their potentials, including signs. No vector diagrams, no components.
 
-JONAH: Which makes it way easier than adding electric fields. Fields are vectors, potentials are just numbers.
+LUCAS: Which makes it way easier than adding electric fields. Fields are vectors, potentials are just numbers.
 
-MAYA: Let's link potential to energy. If you move a charge q through a potential difference delta V, the work done is q times delta V. And the electric potential energy of a charge q at a point with potential V is q times V.
+SOFIA: Let's link potential to energy. If you move a charge q through a potential difference delta V, the work done is q times delta V. And the electric potential energy of a charge q at a point with potential V is q times V.
 
-JONAH: So for two point charges, the potential energy of the pair is k q one q two over r. Positive if they're the same sign, because you had to push them together. Negative if opposite signs, because they're bound together, like a planet and its moon.
+LUCAS: So for two point charges, the potential energy of the pair is k q one q two over r. Positive if they're the same sign, because you had to push them together. Negative if opposite signs, because they're bound together, like a planet and its moon.
 
-MAYA: Worked example. An electron is accelerated from rest through a potential difference of one hundred volts. What's its speed?
+SOFIA: Worked example. An electron is accelerated from rest through a potential difference of one hundred volts. What's its speed?
 
-JONAH: Energy gained is charge times potential difference. One point six times ten to the minus nineteen, times one hundred, which is one point six times ten to the minus seventeen joules.
+LUCAS: Energy gained is charge times potential difference. One point six times ten to the minus nineteen, times one hundred, which is one point six times ten to the minus seventeen joules.
 
-MAYA: That's all kinetic. One half m v squared equals one point six times ten to the minus seventeen. The electron's mass is nine point one one times ten to the minus thirty one kilograms.
+SOFIA: That's all kinetic. One half m v squared equals one point six times ten to the minus seventeen. The electron's mass is nine point one one times ten to the minus thirty one kilograms.
 
-JONAH: So v squared is two times one point six times ten to the minus seventeen, divided by nine point one one times ten to the minus thirty one. That's about three point five times ten to the thirteen. Square root, about five point nine times ten to the six metres per second.
+LUCAS: So v squared is two times one point six times ten to the minus seventeen, divided by nine point one one times ten to the minus thirty one. That's about three point five times ten to the thirteen. Square root, about five point nine times ten to the six metres per second.
 
-MAYA: Six million metres per second, from just a hundred volts. Electrons are light, so they get going fast. That's the principle behind old cathode ray TVs and electron microscopes.
+SOFIA: Six million metres per second, from just a hundred volts. Electrons are light, so they get going fast. That's the principle behind old cathode ray TVs and electron microscopes.
 
-JONAH: There's also a handy unit here. The electronvolt. One electronvolt is the energy gained by an electron accelerated through one volt. One point six times ten to the minus nineteen joules. So our electron gained one hundred electronvolts.
+LUCAS: There's also a handy unit here. The electronvolt. One electronvolt is the energy gained by an electron accelerated through one volt. One point six times ten to the minus nineteen joules. So our electron gained one hundred electronvolts.
 
-MAYA: Misconceptions. One: thinking potential and potential energy are the same thing. Potential is per coulomb, energy per charge. Potential energy is the total, q times V.
+SOFIA: Misconceptions. One: thinking potential and potential energy are the same thing. Potential is per coulomb, energy per charge. Potential energy is the total, q times V.
 
-JONAH: Two: using one over r squared for potential. It's one over r. One over r squared is field strength.
+LUCAS: Two: using one over r squared for potential. It's one over r. One over r squared is field strength.
 
-MAYA: Three: treating potential as a vector. It's a scalar. Just add with signs.
+SOFIA: Three: treating potential as a vector. It's a scalar. Just add with signs.
 
-JONAH: Four: assuming zero potential means zero field. Halfway between a positive and a negative charge of equal size, the potential is zero, but the field is definitely not zero. It points strongly from the positive to the negative.
+LUCAS: Four: assuming zero potential means zero field. Halfway between a positive and a negative charge of equal size, the potential is zero, but the field is definitely not zero. It points strongly from the positive to the negative.
 
-MAYA: Exam tip. Always keep the sign of the charge in V equals k Q over r. And when finding the work done moving a charge, write W equals q times V final minus V initial, with all the signs in. That single line handles every case.
+SOFIA: Exam tip. Always keep the sign of the charge in V equals k Q over r. And when finding the work done moving a charge, write W equals q times V final minus V initial, with all the signs in. That single line handles every case.
 
-JONAH: Recap. Electric potential is work done per unit positive charge, bringing it from infinity. Positive near positive charges, negative near negative ones. V equals k Q over r, a scalar. Work equals q delta V. Electric potential energy of a pair is k q one q two over r.
+LUCAS: Recap. Electric potential is work done per unit positive charge, bringing it from infinity. Positive near positive charges, negative near negative ones. V equals k Q over r, a scalar. Work equals q delta V. Electric potential energy of a pair is k q one q two over r.
 
-MAYA: Next time, more on potentials around point charges, and adding them up.
+SOFIA: Next time, more on potentials around point charges, and adding them up.

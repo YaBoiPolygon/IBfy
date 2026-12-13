@@ -1,71 +1,71 @@
-JONAH: Maya, I'm going to tell you a story that sounds impossible. High in the atmosphere, about ten kilometres up, cosmic rays smash into air molecules. The collisions produce particles called muons. Muons are unstable. In their own rest frame, half of any sample decays in about one point five microseconds.
+LUCAS: Sofia, I'm going to tell you a story that sounds impossible. High in the atmosphere, about ten kilometres up, cosmic rays smash into air molecules. The collisions produce particles called muons. Muons are unstable. In their own rest frame, half of any sample decays in about one point five microseconds.
 
-MAYA: That's incredibly short.
+SOFIA: That's incredibly short.
 
-JONAH: It is. And yet, right now, a steady stream of muons is passing through your body at ground level. Roughly one per square centimetre per minute. How do they make it down?
+LUCAS: It is. And yet, right now, a steady stream of muons is passing through your body at ground level. Roughly one per square centimetre per minute. How do they make it down?
 
-MAYA: First, the way Newton would. Say the muons travel at zero point nine nine five c. In one half-life of one point five microseconds, how far does a muon get?
+SOFIA: First, the way Newton would. Say the muons travel at zero point nine nine five c. In one half-life of one point five microseconds, how far does a muon get?
 
-JONAH: Distance equals speed times time. Zero point nine nine five times three times ten to the eight, times one point five times ten to the minus six. That's about four hundred and fifty metres.
+LUCAS: Distance equals speed times time. Zero point nine nine five times three times ten to the eight, times one point five times ten to the minus six. That's about four hundred and fifty metres.
 
-MAYA: So every four hundred and fifty metres, half of the remaining muons should vanish. Ten kilometres is about twenty-two of those half-life distances.
+SOFIA: So every four hundred and fifty metres, half of the remaining muons should vanish. Ten kilometres is about twenty-two of those half-life distances.
 
-JONAH: And a half to the power of twenty-two is roughly two times ten to the minus seven. So out of every ten million muons made at the top, only about two would reach the ground.
+LUCAS: And a half to the power of twenty-two is roughly two times ten to the minus seven. So out of every ten million muons made at the top, only about two would reach the ground.
 
-MAYA: In reality, far more arrive. Experiments comparing muon counts on a mountain top and at sea level found the classical calculation wrong by an enormous factor.
+SOFIA: In reality, far more arrive. Experiments comparing muon counts on a mountain top and at sea level found the classical calculation wrong by an enormous factor.
 
-JONAH: Enter time dilation.
+LUCAS: Enter time dilation.
 
-MAYA: Exactly. The key is that the half-life of one point five microseconds is a proper time. It's measured in the muon's own rest frame, where the creation and the decay happen at the same place, at the muon. From the ground, the muon is moving at zero point nine nine five c, so its internal clock runs slow.
+SOFIA: Exactly. The key is that the half-life of one point five microseconds is a proper time. It's measured in the muon's own rest frame, where the creation and the decay happen at the same place, at the muon. From the ground, the muon is moving at zero point nine nine five c, so its internal clock runs slow.
 
-JONAH: Let's do it properly then. Gamma first.
+LUCAS: Let's do it properly then. Gamma first.
 
-MAYA: Go ahead.
+SOFIA: Go ahead.
 
-JONAH: Zero point nine nine five squared is zero point nine nine zero zero two five. One minus that is zero point zero zero nine nine seven five. The square root is about zero point zero nine nine nine. One over that is about ten point zero. So gamma is about ten.
+LUCAS: Zero point nine nine five squared is zero point nine nine zero zero two five. One minus that is zero point zero zero nine nine seven five. The square root is about zero point zero nine nine nine. One over that is about ten point zero. So gamma is about ten.
 
-MAYA: Lovely round number. Now, from the ground frame, what's the muon's half-life?
+SOFIA: Lovely round number. Now, from the ground frame, what's the muon's half-life?
 
-JONAH: Gamma times the proper half-life, ten times one point five microseconds, fifteen microseconds.
+LUCAS: Gamma times the proper half-life, ten times one point five microseconds, fifteen microseconds.
 
-MAYA: And how long does the trip take in the ground frame?
+SOFIA: And how long does the trip take in the ground frame?
 
-JONAH: Ten thousand metres divided by zero point nine nine five times three times ten to the eight. That's about thirty-three point five microseconds.
+LUCAS: Ten thousand metres divided by zero point nine nine five times three times ten to the eight. That's about thirty-three point five microseconds.
 
-MAYA: So how many dilated half-lives is the trip?
+SOFIA: So how many dilated half-lives is the trip?
 
-JONAH: Thirty-three point five over fifteen. About two point two three half-lives.
+LUCAS: Thirty-three point five over fifteen. About two point two three half-lives.
 
-MAYA: And the surviving fraction?
+SOFIA: And the surviving fraction?
 
-JONAH: A half to the power of two point two three. That's about zero point two one. So around twenty-one percent survive, instead of two in ten million.
+LUCAS: A half to the power of two point two three. That's about zero point two one. So around twenty-one percent survive, instead of two in ten million.
 
-MAYA: That's the evidence. Real detectors see numbers consistent with the relativistic prediction, not the classical one.
+SOFIA: That's the evidence. Real detectors see numbers consistent with the relativistic prediction, not the classical one.
 
-JONAH: Can we look at it from the muon's point of view, too?
+LUCAS: Can we look at it from the muon's point of view, too?
 
-MAYA: Yes, and it's a great consistency check. In the muon's frame, the muon is at rest and its half-life is the normal one point five microseconds. The trip lasts the ground time divided by gamma, so thirty-three point five over ten, about three point three five microseconds. That's again two point two three half-lives. Same answer, twenty-one percent.
+SOFIA: Yes, and it's a great consistency check. In the muon's frame, the muon is at rest and its half-life is the normal one point five microseconds. The trip lasts the ground time divided by gamma, so thirty-three point five over ten, about three point three five microseconds. That's again two point two three half-lives. Same answer, twenty-one percent.
 
-JONAH: But wait. In the muon's frame, how does it cover ten kilometres in three point three five microseconds? That would need more than light speed.
+LUCAS: But wait. In the muon's frame, how does it cover ten kilometres in three point three five microseconds? That would need more than light speed.
 
-MAYA: It doesn't cover ten kilometres! In the muon's frame, the atmosphere rushes upward past it, and the atmosphere is length contracted by gamma. Ten kilometres becomes about one kilometre. The ground arrives in three point three five microseconds at zero point nine nine five c. That's the length contraction view.
+SOFIA: It doesn't cover ten kilometres! In the muon's frame, the atmosphere rushes upward past it, and the atmosphere is length contracted by gamma. Ten kilometres becomes about one kilometre. The ground arrives in three point three five microseconds at zero point nine nine five c. That's the length contraction view.
 
-JONAH: So the two frames tell different stories, time dilation on the ground, length contraction for the muon, but they agree on what matters: how many muons arrive.
+LUCAS: So the two frames tell different stories, time dilation on the ground, length contraction for the muon, but they agree on what matters: how many muons arrive.
 
-MAYA: Exactly. Observers can disagree about times and distances, but never about physical outcomes, like whether a detector clicks.
+SOFIA: Exactly. Observers can disagree about times and distances, but never about physical outcomes, like whether a detector clicks.
 
-JONAH: Common mistakes with muon questions?
+LUCAS: Common mistakes with muon questions?
 
-MAYA: The biggest: dividing the ground-frame travel time by the proper half-life. That mixes frames. You must compare times in the same frame. Either dilate the half-life to fifteen microseconds, or convert the trip to muon time, three point three five microseconds.
+SOFIA: The biggest: dividing the ground-frame travel time by the proper half-life. That mixes frames. You must compare times in the same frame. Either dilate the half-life to fifteen microseconds, or convert the trip to muon time, three point three five microseconds.
 
-JONAH: And mean lifetime versus half-life?
+LUCAS: And mean lifetime versus half-life?
 
-MAYA: Different things. A muon's mean lifetime is about two point two microseconds; its half-life is about one point five. Given a half-life, use halves. Given a mean lifetime, the surviving fraction is e to the minus t over tau.
+SOFIA: Different things. A muon's mean lifetime is about two point two microseconds; its half-life is about one point five. Given a half-life, use halves. Given a mean lifetime, the surviving fraction is e to the minus t over tau.
 
-JONAH: Exam tip?
+LUCAS: Exam tip?
 
-MAYA: Muon questions follow a script: gamma, ground-frame time, muon-frame time, compare with the half-life, then explain. In the explain part, say clearly that more muons reach the ground than classical physics predicts, and that the number agrees with time dilation.
+SOFIA: Muon questions follow a script: gamma, ground-frame time, muon-frame time, compare with the half-life, then explain. In the explain part, say clearly that more muons reach the ground than classical physics predicts, and that the number agrees with time dilation.
 
-JONAH: Recap. Muons are created high in the atmosphere with a proper half-life of about one point five microseconds. Classically almost none would reach the ground. With gamma about ten, their half-life in the ground frame is about fifteen microseconds, and a large fraction survive. The muon frame gives the same result through length contraction. And always compare times measured in the same frame.
+LUCAS: Recap. Muons are created high in the atmosphere with a proper half-life of about one point five microseconds. Classically almost none would reach the ground. With gamma about ten, their half-life in the ground frame is about fifteen microseconds, and a large fraction survive. The muon frame gives the same result through length contraction. And always compare times measured in the same frame.
 
-MAYA: Next up: the paradoxes. Who's really slow, and what about the twins?
+SOFIA: Next up: the paradoxes. Who's really slow, and what about the twins?

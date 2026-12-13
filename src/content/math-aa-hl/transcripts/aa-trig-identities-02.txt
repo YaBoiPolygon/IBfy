@@ -1,57 +1,57 @@
-JONAH: Welcome back. This is episode two of trig identities: double angle formulas.
+LUCAS: Welcome back. This is episode two of trig identities: double angle formulas.
 
-MAYA: And the first thing I want to kill is the most common wrong belief in all of trigonometry. Sine of two x is not two sine x.
+SOFIA: And the first thing I want to kill is the most common wrong belief in all of trigonometry. Sine of two x is not two sine x.
 
-JONAH: Let's check it with a real number. Take x equals ninety degrees. Sine of one hundred and eighty degrees is zero. But two times sine ninety is two. Not even close.
+LUCAS: Let's check it with a real number. Take x equals ninety degrees. Sine of one hundred and eighty degrees is zero. But two times sine ninety is two. Not even close.
 
-MAYA: Think of a swing. If you pull it back twice as far, it doesn't go twice as high. The relationship bends. Trig functions are not linear, so doubling the input doesn't double the output.
+SOFIA: Think of a swing. If you pull it back twice as far, it doesn't go twice as high. The relationship bends. Trig functions are not linear, so doubling the input doesn't double the output.
 
-JONAH: So what is sine two x? It's two sine x cosine x.
+LUCAS: So what is sine two x? It's two sine x cosine x.
 
-MAYA: Say it like a chant. Sine two x equals two sine x cosine x. Where does it come from? On HL it comes from the compound angle formula, sine of A plus B, with A and B both equal to x. On SL you're given it in the formula booklet and you just need to use it fluently.
+SOFIA: Say it like a chant. Sine two x equals two sine x cosine x. Where does it come from? On HL it comes from the compound angle formula, sine of A plus B, with A and B both equal to x. On SL you're given it in the formula booklet and you just need to use it fluently.
 
-JONAH: Now cosine two x is the interesting one, because it has three faces.
+LUCAS: Now cosine two x is the interesting one, because it has three faces.
 
-MAYA: Face one: cosine two x equals cosine squared x minus sine squared x.
+SOFIA: Face one: cosine two x equals cosine squared x minus sine squared x.
 
-JONAH: Face two: replace sine squared with one minus cosine squared. Cosine squared minus one plus cosine squared gives two cosine squared x minus one.
+LUCAS: Face two: replace sine squared with one minus cosine squared. Cosine squared minus one plus cosine squared gives two cosine squared x minus one.
 
-MAYA: Face three: replace cosine squared with one minus sine squared instead. One minus sine squared minus sine squared gives one minus two sine squared x.
+SOFIA: Face three: replace cosine squared with one minus sine squared instead. One minus sine squared minus sine squared gives one minus two sine squared x.
 
-JONAH: So three versions, all equal. The skill is choosing the right one. And the rule of thumb is: choose the version that matches what else is in the problem.
+LUCAS: So three versions, all equal. The skill is choosing the right one. And the rule of thumb is: choose the version that matches what else is in the problem.
 
-MAYA: If the question only involves cosine, use two cosine squared minus one. If it only involves sine, use one minus two sine squared. If you've got a one floating around that you want to cancel, choose the version that kills it.
+SOFIA: If the question only involves cosine, use two cosine squared minus one. If it only involves sine, use one minus two sine squared. If you've got a one floating around that you want to cancel, choose the version that kills it.
 
-JONAH: Let's do a worked example. Given that cosine x equals one third, find the exact value of cosine two x.
+LUCAS: Let's do a worked example. Given that cosine x equals one third, find the exact value of cosine two x.
 
-MAYA: We know cosine, so we pick the cosine-only face. Cosine two x equals two cosine squared x minus one. Cosine squared is one ninth. Two ninths minus one is minus seven ninths.
+SOFIA: We know cosine, so we pick the cosine-only face. Cosine two x equals two cosine squared x minus one. Cosine squared is one ninth. Two ninths minus one is minus seven ninths.
 
-JONAH: And notice we never needed to know the quadrant. Cosine squared is the same whether cosine is plus or minus a third. That's a nice feature of the double angle for cosine.
+LUCAS: And notice we never needed to know the quadrant. Cosine squared is the same whether cosine is plus or minus a third. That's a nice feature of the double angle for cosine.
 
-MAYA: Now a slightly bigger one. Given that tan alpha equals minus three quarters, and alpha is in the fourth quadrant, find sine two alpha.
+SOFIA: Now a slightly bigger one. Given that tan alpha equals minus three quarters, and alpha is in the fourth quadrant, find sine two alpha.
 
-JONAH: First get sine and cosine. A three four five triangle. In the fourth quadrant, cosine is positive and sine is negative. So sine alpha is minus three fifths and cosine alpha is four fifths.
+LUCAS: First get sine and cosine. A three four five triangle. In the fourth quadrant, cosine is positive and sine is negative. So sine alpha is minus three fifths and cosine alpha is four fifths.
 
-MAYA: Then sine two alpha equals two times minus three fifths times four fifths. That's minus twenty four over twenty five.
+SOFIA: Then sine two alpha equals two times minus three fifths times four fifths. That's minus twenty four over twenty five.
 
-JONAH: And you can sanity check. Cosine two alpha is cosine squared minus sine squared, sixteen over twenty five minus nine over twenty five, which is seven over twenty five. Then seven squared plus twenty four squared is forty nine plus five hundred and seventy six, which is six hundred and twenty five, which is twenty five squared. So sine squared plus cosine squared of two alpha equals one. It all hangs together.
+LUCAS: And you can sanity check. Cosine two alpha is cosine squared minus sine squared, sixteen over twenty five minus nine over twenty five, which is seven over twenty five. Then seven squared plus twenty four squared is forty nine plus five hundred and seventy six, which is six hundred and twenty five, which is twenty five squared. So sine squared plus cosine squared of two alpha equals one. It all hangs together.
 
-MAYA: There's one more superpower here, and it's going backwards. The double angle formulas let you reduce powers. Rearrange cosine two x equals one minus two sine squared x, and you get sine squared x equals one half of one minus cosine two x.
+SOFIA: There's one more superpower here, and it's going backwards. The double angle formulas let you reduce powers. Rearrange cosine two x equals one minus two sine squared x, and you get sine squared x equals one half of one minus cosine two x.
 
-JONAH: Why would you want that?
+LUCAS: Why would you want that?
 
-MAYA: Calculus. You can't directly integrate sine squared x, but you can integrate one half minus one half cosine two x. That trick shows up all the time on paper one.
+SOFIA: Calculus. You can't directly integrate sine squared x, but you can integrate one half minus one half cosine two x. That trick shows up all the time on paper one.
 
-JONAH: Also you'll spot hidden double angles. If you see two sine x cosine x anywhere, that's sine two x in disguise. If you see cosine squared minus sine squared, that's cosine two x.
+LUCAS: Also you'll spot hidden double angles. If you see two sine x cosine x anywhere, that's sine two x in disguise. If you see cosine squared minus sine squared, that's cosine two x.
 
-MAYA: Common mistakes. One: writing sine two x as two sine x. We've done that. Two: mixing up the signs in the three cosine versions. A quick check is to put x equals zero. Cosine of zero is one. Two cosine squared zero minus one is one. One minus two sine squared zero is one. If your version gives anything else, it's wrong.
+SOFIA: Common mistakes. One: writing sine two x as two sine x. We've done that. Two: mixing up the signs in the three cosine versions. A quick check is to put x equals zero. Cosine of zero is one. Two cosine squared zero minus one is one. One minus two sine squared zero is one. If your version gives anything else, it's wrong.
 
-JONAH: That x equals zero check is great in exams. It takes three seconds.
+LUCAS: That x equals zero check is great in exams. It takes three seconds.
 
-MAYA: Three: forgetting that sine squared x is sine x all squared. When you substitute, square the whole value, including the negative sign. Minus three fifths squared is plus nine over twenty five.
+SOFIA: Three: forgetting that sine squared x is sine x all squared. When you substitute, square the whole value, including the negative sign. Minus three fifths squared is plus nine over twenty five.
 
-JONAH: Exam strategy. Double angle questions often come in a "show that" followed by a "hence". Something like show that some expression equals sine two x over something, and then hence find an exact value or solve an equation. The "hence" means use what you just proved. Don't start from scratch.
+LUCAS: Exam strategy. Double angle questions often come in a "show that" followed by a "hence". Something like show that some expression equals sine two x over something, and then hence find an exact value or solve an equation. The "hence" means use what you just proved. Don't start from scratch.
 
-MAYA: Recap. Sine two x equals two sine x cosine x. Cosine two x has three forms: cosine squared minus sine squared, two cosine squared minus one, and one minus two sine squared. Pick the form that matches the rest of the problem, check with x equals zero, and remember you can run the formulas backwards to reduce powers.
+SOFIA: Recap. Sine two x equals two sine x cosine x. Cosine two x has three forms: cosine squared minus sine squared, two cosine squared minus one, and one minus two sine squared. Pick the form that matches the rest of the problem, check with x equals zero, and remember you can run the formulas backwards to reduce powers.
 
-JONAH: Next time, HL students, we meet some hidden cousins of the Pythagorean identity.
+LUCAS: Next time, HL students, we meet some hidden cousins of the Pythagorean identity.

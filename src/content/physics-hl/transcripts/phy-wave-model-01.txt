@@ -1,63 +1,63 @@
-JONAH: Welcome to IBfy. I'm Jonah.
+LUCAS: Welcome to IBfy. I'm Lucas.
 
-MAYA: And I'm Maya. Today we're starting the wave model, and we're opening with what sounds like a simple question. When a wave travels, what actually travels?
+SOFIA: And I'm Sofia. Today we're starting the wave model, and we're opening with what sounds like a simple question. When a wave travels, what actually travels?
 
-JONAH: Let's start at a football stadium. You've seen a Mexican wave, right? Fans stand up and sit down in sequence, and a big bump sweeps right round the stadium.
+LUCAS: Let's start at a football stadium. You've seen a Mexican wave, right? Fans stand up and sit down in sequence, and a big bump sweeps right round the stadium.
 
-MAYA: And the bump travels hundreds of metres in a few seconds. But does anyone in the crowd actually move round the stadium?
+SOFIA: And the bump travels hundreds of metres in a few seconds. But does anyone in the crowd actually move round the stadium?
 
-JONAH: Nope. Everyone stays in their seat. They just go up and down. The pattern moves, the people don't.
+LUCAS: Nope. Everyone stays in their seat. They just go up and down. The pattern moves, the people don't.
 
-MAYA: That's the whole idea of a wave. A wave transfers energy, and information, from one place to another, without transferring matter. The particles of the medium just oscillate about fixed positions.
+SOFIA: That's the whole idea of a wave. A wave transfers energy, and information, from one place to another, without transferring matter. The particles of the medium just oscillate about fixed positions.
 
-JONAH: Another example. A leaf floating on a pond. A ripple passes. The leaf bobs up and down, maybe drifts a tiny bit, but it doesn't get carried to the shore with the wave.
+LUCAS: Another example. A leaf floating on a pond. A ripple passes. The leaf bobs up and down, maybe drifts a tiny bit, but it doesn't get carried to the shore with the wave.
 
-MAYA: So in physics terms, a mechanical wave is a disturbance that travels through a medium, where each particle passes its oscillation on to its neighbour. Like a gossip chain. The message travels the length of the room, but each person stays put.
+SOFIA: So in physics terms, a mechanical wave is a disturbance that travels through a medium, where each particle passes its oscillation on to its neighbour. Like a gossip chain. The message travels the length of the room, but each person stays put.
 
-JONAH: Now, there are two ways those particles can oscillate, and that gives us the two types of wave.
+LUCAS: Now, there are two ways those particles can oscillate, and that gives us the two types of wave.
 
-MAYA: Transverse waves. The particles oscillate perpendicular to the direction the wave travels. Think of flicking a rope that's tied to a wall. Your hand goes up and down, the wave runs along the rope towards the wall.
+SOFIA: Transverse waves. The particles oscillate perpendicular to the direction the wave travels. Think of flicking a rope that's tied to a wall. Your hand goes up and down, the wave runs along the rope towards the wall.
 
-JONAH: And longitudinal waves, where the particles oscillate parallel to the direction of travel. Picture a long slinky spring lying on a table. Push and pull one end back and forth along its length. You get bunched-up regions and stretched-out regions travelling along it.
+LUCAS: And longitudinal waves, where the particles oscillate parallel to the direction of travel. Picture a long slinky spring lying on a table. Push and pull one end back and forth along its length. You get bunched-up regions and stretched-out regions travelling along it.
 
-MAYA: The bunched-up bits are called compressions, and the stretched-out bits are rarefactions. Sound is a longitudinal wave like this. Air molecules jostle back and forth along the direction the sound is travelling.
+SOFIA: The bunched-up bits are called compressions, and the stretched-out bits are rarefactions. Sound is a longitudinal wave like this. Air molecules jostle back and forth along the direction the sound is travelling.
 
-JONAH: And electromagnetic waves, light, radio, X-rays, are transverse. Although there are no particles moving there, it's electric and magnetic fields oscillating perpendicular to the direction of travel.
+LUCAS: And electromagnetic waves, light, radio, X-rays, are transverse. Although there are no particles moving there, it's electric and magnetic fields oscillating perpendicular to the direction of travel.
 
-MAYA: Let's get the vocabulary sorted, because exams love definitions. Displacement is how far a particle is from its equilibrium position, at a given moment. Amplitude is the maximum displacement.
+SOFIA: Let's get the vocabulary sorted, because exams love definitions. Displacement is how far a particle is from its equilibrium position, at a given moment. Amplitude is the maximum displacement.
 
-JONAH: Wavelength, lambda, is the distance between two adjacent points that are oscillating in phase. Easiest to picture as crest to crest, or compression to compression.
+LUCAS: Wavelength, lambda, is the distance between two adjacent points that are oscillating in phase. Easiest to picture as crest to crest, or compression to compression.
 
-MAYA: Period, T, is the time for one complete oscillation of a particle. Frequency, f, is the number of oscillations per second, measured in hertz. And f equals one over T.
+SOFIA: Period, T, is the time for one complete oscillation of a particle. Frequency, f, is the number of oscillations per second, measured in hertz. And f equals one over T.
 
-JONAH: And then the most important equation in this whole topic. The wave equation. v equals f lambda. Wave speed equals frequency times wavelength.
+LUCAS: And then the most important equation in this whole topic. The wave equation. v equals f lambda. Wave speed equals frequency times wavelength.
 
-MAYA: Where does it come from? In one period, the wave moves forward by exactly one wavelength. Speed is distance over time, so v equals lambda over T. And one over T is f. So v equals f lambda.
+SOFIA: Where does it come from? In one period, the wave moves forward by exactly one wavelength. Speed is distance over time, so v equals lambda over T. And one over T is f. So v equals f lambda.
 
-JONAH: It's like a marching band. If each step is a wavelength, and you take f steps per second, your speed is f times the step length.
+LUCAS: It's like a marching band. If each step is a wavelength, and you take f steps per second, your speed is f times the step length.
 
-MAYA: Let's do a worked example. A wave on a string has a frequency of twenty five hertz and a wavelength of forty centimetres. Speed?
+SOFIA: Let's do a worked example. A wave on a string has a frequency of twenty five hertz and a wavelength of forty centimetres. Speed?
 
-JONAH: Convert first. Forty centimetres is zero point four metres. v equals twenty five times zero point four, which is ten metres per second.
+LUCAS: Convert first. Forty centimetres is zero point four metres. v equals twenty five times zero point four, which is ten metres per second.
 
-MAYA: Now the wave goes onto a different, heavier string, where it slows to six metres per second. What happens to the frequency and wavelength?
+SOFIA: Now the wave goes onto a different, heavier string, where it slows to six metres per second. What happens to the frequency and wavelength?
 
-JONAH: Here's the key idea. The frequency is set by the source, whatever's shaking the string. It doesn't change when the wave enters a new medium. So the frequency stays twenty five hertz.
+LUCAS: Here's the key idea. The frequency is set by the source, whatever's shaking the string. It doesn't change when the wave enters a new medium. So the frequency stays twenty five hertz.
 
-MAYA: So the wavelength must change. Lambda equals v over f, six over twenty five, which is zero point two four metres, twenty four centimetres.
+SOFIA: So the wavelength must change. Lambda equals v over f, six over twenty five, which is zero point two four metres, twenty four centimetres.
 
-JONAH: Slower wave, shorter wavelength, same frequency. Remember that, it's the same thing that happens when light enters glass.
+LUCAS: Slower wave, shorter wavelength, same frequency. Remember that, it's the same thing that happens when light enters glass.
 
-MAYA: Common misconceptions. One: thinking that increasing the frequency increases the speed. For a given medium, the speed is fixed by the medium. Crank up the frequency and the wavelength shrinks to compensate.
+SOFIA: Common misconceptions. One: thinking that increasing the frequency increases the speed. For a given medium, the speed is fixed by the medium. Crank up the frequency and the wavelength shrinks to compensate.
 
-JONAH: Two: thinking the particles travel with the wave. They don't. They oscillate in place.
+LUCAS: Two: thinking the particles travel with the wave. They don't. They oscillate in place.
 
-MAYA: Three: confusing the speed of the wave with the speed of the particles. A wave on a rope might travel at six metres per second along the rope, while each bit of rope is moving up and down at a completely different, constantly changing speed.
+SOFIA: Three: confusing the speed of the wave with the speed of the particles. A wave on a rope might travel at six metres per second along the rope, while each bit of rope is moving up and down at a completely different, constantly changing speed.
 
-JONAH: Four: the definition of wavelength. It's not "the length of a wave". It's the distance between adjacent points in phase. If you write crest to crest that's fine too, but don't write crest to trough. That's half a wavelength.
+LUCAS: Four: the definition of wavelength. It's not "the length of a wave". It's the distance between adjacent points in phase. If you write crest to crest that's fine too, but don't write crest to trough. That's half a wavelength.
 
-MAYA: Exam tip. Watch your prefixes. Kilohertz is ten to the three, megahertz ten to the six, gigahertz ten to the nine. Nanometres are ten to the minus nine metres. A lot of wave marks are lost purely on powers of ten.
+SOFIA: Exam tip. Watch your prefixes. Kilohertz is ten to the three, megahertz ten to the six, gigahertz ten to the nine. Nanometres are ten to the minus nine metres. A lot of wave marks are lost purely on powers of ten.
 
-JONAH: Recap. Waves transfer energy, not matter. Transverse waves oscillate perpendicular to the direction of travel, longitudinal waves parallel. v equals f lambda. Frequency is set by the source, so when a wave changes medium, its speed and wavelength change together.
+LUCAS: Recap. Waves transfer energy, not matter. Transverse waves oscillate perpendicular to the direction of travel, longitudinal waves parallel. v equals f lambda. Frequency is set by the source, so when a wave changes medium, its speed and wavelength change together.
 
-MAYA: Next episode, the two graphs everyone mixes up. See you there.
+SOFIA: Next episode, the two graphs everyone mixes up. See you there.

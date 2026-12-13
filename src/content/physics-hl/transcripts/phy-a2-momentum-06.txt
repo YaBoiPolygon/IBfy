@@ -1,0 +1,30 @@
+SOFIA: Welcome to the Momentum Exam Lab! Today we solve the single most famous two-stage momentum-plus-energy problem in IB Physics: the ballistic pendulum!
+
+LUCAS: Picture a twelve-gram bullet (zero point zero one two kg—convert grams to kilograms immediately!) fired horizontally into a stationary two point zero kilogram wooden block hanging from long light strings. The bullet buries itself in the block, and together they swing upward until the centre of mass rises by nine point zero centimetres (zero point zero nine zero metres!).
+
+SOFIA: Examiners ask: find the speed of the bullet before impact! Stop right here—what is the DEADLY wrong shortcut almost half the class writes on Paper 2?
+
+LUCAS: Setting one half m u squared equal to bracket m plus M times g h! That assumes mechanical energy was conserved straight through the bullet embedding into wood—which is COMPLETELY FALSE! The collision is hugely inelastic, turning nearly ALL of the bullet's kinetic energy into heat, sound, and wood splinters!
+
+SOFIA: So we split the problem into TWO separate stages, and work backwards from the swing to the collision:
+- Stage TWO (the swing, AFTER impact): mechanical energy IS conserved (strings pull perpendicular to motion, doing zero work; only conservative gravity acts!). Momentum is NOT conserved here because gravity and string tension act as external forces!
+- Stage ONE (the tiny instant of impact): momentum IS conserved (isolated horizontally for milliseconds!). Mechanical energy is NOT conserved!
+
+LUCAS: Let's run Stage TWO first to get the combined speed v right after impact! One half times bracket m plus M times v squared equals bracket m plus M times g h! Total mass cancels! v equals square root of two g h: square root of two times nine point eight one times zero point zero nine zero, which equals one point three three metres per second!
+
+SOFIA: Now feed v equals one point three three straight into Stage ONE, conservation of momentum across the impact! Before: zero point zero one two times bullet speed u. After: combined mass two point zero one two kilograms times one point three three metres per second!
+
+LUCAS: Multiply two point zero one two by one point three two nine: about two point six seven newton seconds. Divide by zero point zero one two kg: bullet speed u equals two hundred and twenty three metres per second (around two point two times ten to the two m/s)! Contrast that with the wrong energy-only answer (~17 m/s) — more than ten times off!
+
+SOFIA: Part c: what fraction of the bullet's initial kinetic energy disappeared during the collision? Initial KE: one half times zero point zero one two times two hundred and twenty two point eight squared equals two hundred and ninety eight joules! KE right after embedding: one half times two point zero one two times one point three two nine squared equals only one point seven eight joules!
+
+LUCAS: Lost fraction: one minus bracket one point seven eight over two hundred and ninety eight equals zero point nine nine four—ninety nine point FOUR percent of the bullet's kinetic energy vanished into internal energy and sound! (Neat check: for a perfectly inelastic hit into a stationary target M, fraction lost always equals M divided by m plus M: two point zero over two point zero one two equals zero point nine nine four!)
+
+SOFIA: Final Momentum Exam Lab checklist before moving to Circular Motion:
+- One: rebounds reverse velocity sign (delta p adds speeds!).
+- Two: impulse is area under F–t graph (remember 1/2 for triangles, convert ms to s!).
+- Three: E k equals p squared over 2m for equal-p vs equal-KE ratio questions!
+- Four: 2D collisions conserve x and y separately; KE is a scalar sum of total speeds!
+- Five: ballistic pendulums = momentum for impact, mechanical energy for swing—never bridge straight across the crash!
+
+LUCAS: Momentum is locked down. You're ready for the A.2 Momentum question bank!

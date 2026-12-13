@@ -1,51 +1,51 @@
-MAYA: At standard level, we said a weak acid is only partly dissociated. Fine. But "partly" is vague. Is it ten percent? One percent? A millionth? Today we put a number on it.
+SOFIA: At standard level, we said a weak acid is only partly dissociated. Fine. But "partly" is vague. Is it ten percent? One percent? A millionth? Today we put a number on it.
 
-JONAH: And the number is just an equilibrium constant. You already know how to write K c. A weak acid dissociating is an equilibrium, so it gets its own K. We call it K a, the acid dissociation constant.
+LUCAS: And the number is just an equilibrium constant. You already know how to write K c. A weak acid dissociating is an equilibrium, so it gets its own K. We call it K a, the acid dissociation constant.
 
-MAYA: For a general weak acid, H A, in equilibrium with H plus and A minus. K a equals the concentration of H plus times the concentration of A minus, divided by the concentration of H A.
+SOFIA: For a general weak acid, H A, in equilibrium with H plus and A minus. K a equals the concentration of H plus times the concentration of A minus, divided by the concentration of H A.
 
-JONAH: Products over reactants, exactly like K c. Water isn't included, because it's the solvent and its concentration is effectively constant.
+LUCAS: Products over reactants, exactly like K c. Water isn't included, because it's the solvent and its concentration is effectively constant.
 
-MAYA: So for ethanoic acid: K a equals H plus times ethanoate, over ethanoic acid. At twenty-five degrees, it's about one point seven four times ten to the minus five.
+SOFIA: So for ethanoic acid: K a equals H plus times ethanoate, over ethanoic acid. At twenty-five degrees, it's about one point seven four times ten to the minus five.
 
-JONAH: That's small. Remember, a small K means the equilibrium lies to the left. Most of the ethanoic acid stays as molecules. Only a little dissociates.
+LUCAS: That's small. Remember, a small K means the equilibrium lies to the left. Most of the ethanoic acid stays as molecules. Only a little dissociates.
 
-MAYA: So here's the rule. The larger the K a, the stronger the acid. A K a of ten to the minus three is a stronger acid than one with ten to the minus five. Strong acids like hydrochloric acid have huge K a values, so large that we just say they fully dissociate.
+SOFIA: So here's the rule. The larger the K a, the stronger the acid. A K a of ten to the minus three is a stronger acid than one with ten to the minus five. Strong acids like hydrochloric acid have huge K a values, so large that we just say they fully dissociate.
 
-JONAH: The same idea works for weak bases. A weak base, B, reacts with water: B plus H two O, in equilibrium with B H plus plus O H minus.
+LUCAS: The same idea works for weak bases. A weak base, B, reacts with water: B plus H two O, in equilibrium with B H plus plus O H minus.
 
-MAYA: And its constant is K b, the base dissociation constant. K b equals B H plus times O H minus, over B. Again, water left out.
+SOFIA: And its constant is K b, the base dissociation constant. K b equals B H plus times O H minus, over B. Again, water left out.
 
-JONAH: For ammonia, N H three plus H two O in equilibrium with N H four plus plus O H minus, K b is about one point eight times ten to the minus five. Weak.
+LUCAS: For ammonia, N H three plus H two O in equilibrium with N H four plus plus O H minus, K b is about one point eight times ten to the minus five. Weak.
 
-MAYA: Larger K b, stronger base.
+SOFIA: Larger K b, stronger base.
 
-JONAH: Now, those numbers are fiddly, with all their powers of ten. So, just like with pH, chemists take the minus log. p K a equals minus log K a. And p K b equals minus log K b.
+LUCAS: Now, those numbers are fiddly, with all their powers of ten. So, just like with pH, chemists take the minus log. p K a equals minus log K a. And p K b equals minus log K b.
 
-MAYA: Ethanoic acid's K a of one point seven four times ten to the minus five becomes a p K a of four point seven six. Much friendlier.
+SOFIA: Ethanoic acid's K a of one point seven four times ten to the minus five becomes a p K a of four point seven six. Much friendlier.
 
-JONAH: But careful. Because of the minus sign, the relationship flips. Larger K a means smaller p K a. So the strongest acid has the smallest p K a. Same with bases: the strongest base has the smallest p K b.
+LUCAS: But careful. Because of the minus sign, the relationship flips. Larger K a means smaller p K a. So the strongest acid has the smallest p K a. Same with bases: the strongest base has the smallest p K b.
 
-MAYA: That's a classic multiple-choice trap. "Which acid is strongest?" with four p K a values. Pick the smallest. Let's do a worked example. Calculate K a for a weak acid from its pH. A zero point zero five zero zero moles per decimetre cubed solution of an acid, H A, has a pH of three point one zero.
+SOFIA: That's a classic multiple-choice trap. "Which acid is strongest?" with four p K a values. Pick the smallest. Let's do a worked example. Calculate K a for a weak acid from its pH. A zero point zero five zero zero moles per decimetre cubed solution of an acid, H A, has a pH of three point one zero.
 
-JONAH: Step one: find H plus. Ten to the minus three point one zero, which is seven point nine four times ten to the minus four.
+LUCAS: Step one: find H plus. Ten to the minus three point one zero, which is seven point nine four times ten to the minus four.
 
-MAYA: Step two: each H A that dissociates gives one H plus and one A minus. So A minus is also seven point nine four times ten to the minus four.
+SOFIA: Step two: each H A that dissociates gives one H plus and one A minus. So A minus is also seven point nine four times ten to the minus four.
 
-JONAH: Step three: how much H A is left? The starting zero point zero five zero zero, minus what dissociated. Zero point zero five zero zero minus zero point zero zero zero seven nine four is about zero point zero four nine two.
+LUCAS: Step three: how much H A is left? The starting zero point zero five zero zero, minus what dissociated. Zero point zero five zero zero minus zero point zero zero zero seven nine four is about zero point zero four nine two.
 
-MAYA: Step four: substitute. K a equals seven point nine four times ten to the minus four, squared, divided by zero point zero four nine two. That's six point three one times ten to the minus seven over zero point zero four nine two, which is about one point two eight times ten to the minus five.
+SOFIA: Step four: substitute. K a equals seven point nine four times ten to the minus four, squared, divided by zero point zero four nine two. That's six point three one times ten to the minus seven over zero point zero four nine two, which is about one point two eight times ten to the minus five.
 
-JONAH: And the p K a is minus log of that, about four point eight nine. Misconceptions. One: putting water into the K a expression. It's not included.
+LUCAS: And the p K a is minus log of that, about four point eight nine. Misconceptions. One: putting water into the K a expression. It's not included.
 
-MAYA: Two: "a larger p K a means a stronger acid." Backwards. Smaller p K a, stronger acid.
+SOFIA: Two: "a larger p K a means a stronger acid." Backwards. Smaller p K a, stronger acid.
 
-JONAH: Three: confusing K a with the percentage dissociation. K a is a constant at a given temperature. The percentage dissociated actually changes with concentration. A weak acid is more dissociated when it's more dilute. K a stays the same.
+LUCAS: Three: confusing K a with the percentage dissociation. K a is a constant at a given temperature. The percentage dissociated actually changes with concentration. A weak acid is more dissociated when it's more dilute. K a stays the same.
 
-MAYA: Four: thinking K a changes with concentration. Like every equilibrium constant, it only changes with temperature.
+SOFIA: Four: thinking K a changes with concentration. Like every equilibrium constant, it only changes with temperature.
 
-JONAH: Exam tip. When writing a K a or K b expression, use square brackets, include charges on the ions, and match the species exactly to the equation. If the question gives you a specific acid, write its actual formula, not H A.
+LUCAS: Exam tip. When writing a K a or K b expression, use square brackets, include charges on the ions, and match the species exactly to the equation. If the question gives you a specific acid, write its actual formula, not H A.
 
-MAYA: Recap. K a measures the extent of acid dissociation, K b measures how much a weak base reacts with water. Larger K, stronger acid or base. p K a and p K b are minus logs, so smaller values mean stronger. Water is left out of the expressions. And K a only depends on temperature.
+SOFIA: Recap. K a measures the extent of acid dissociation, K b measures how much a weak base reacts with water. Larger K, stronger acid or base. p K a and p K b are minus logs, so smaller values mean stronger. Water is left out of the expressions. And K a only depends on temperature.
 
-JONAH: Next time, we connect them. Why every weak acid has a conjugate base with a K b, and why p K a plus p K b equals fourteen. See you there.
+LUCAS: Next time, we connect them. Why every weak acid has a conjugate base with a K b, and why p K a plus p K b equals fourteen. See you there.

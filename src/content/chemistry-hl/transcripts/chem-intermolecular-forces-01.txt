@@ -1,71 +1,71 @@
-MAYA: Hi, I'm Maya.
+SOFIA: Hi, I'm Sofia.
 
-JONAH: I'm Jonah. Today: the forces that hold molecules to each other. Not the bonds inside a molecule, the attractions between molecules. Intermolecular forces.
+LUCAS: I'm Lucas. Today: the forces that hold molecules to each other. Not the bonds inside a molecule, the attractions between molecules. Intermolecular forces.
 
-MAYA: Let's start with a kitchen scenario. You boil a kettle. Water turns into steam. Question: when water boils, are you breaking O H bonds?
+SOFIA: Let's start with a kitchen scenario. You boil a kettle. Water turns into steam. Question: when water boils, are you breaking O H bonds?
 
-JONAH: No. Steam is still H two O. The molecules just move apart.
+LUCAS: No. Steam is still H two O. The molecules just move apart.
 
-MAYA: Exactly. Covalent bonds within the molecule stay intact. What you overcome are the much weaker attractions between neighbouring molecules. That's the whole topic in one image.
+SOFIA: Exactly. Covalent bonds within the molecule stay intact. What you overcome are the much weaker attractions between neighbouring molecules. That's the whole topic in one image.
 
-JONAH: And there are four types on the syllabus, right?
+LUCAS: And there are four types on the syllabus, right?
 
-MAYA: Four. London dispersion forces, dipole-induced dipole forces, dipole-dipole forces, and hydrogen bonding. Let's go through them from weakest to strongest, roughly.
+SOFIA: Four. London dispersion forces, dipole-induced dipole forces, dipole-dipole forces, and hydrogen bonding. Let's go through them from weakest to strongest, roughly.
 
-JONAH: London forces first.
+LUCAS: London forces first.
 
-MAYA: These exist between all molecules, polar or not. Electrons are constantly moving. At any instant, the electron cloud of a molecule might be a little lopsided, a bit more negative on one side. That's an instantaneous dipole. It then distorts the electron cloud of the molecule next door, creating an induced dipole. The two attract.
+SOFIA: These exist between all molecules, polar or not. Electrons are constantly moving. At any instant, the electron cloud of a molecule might be a little lopsided, a bit more negative on one side. That's an instantaneous dipole. It then distorts the electron cloud of the molecule next door, creating an induced dipole. The two attract.
 
-JONAH: Like a ripple passing through a crowd.
+LUCAS: Like a ripple passing through a crowd.
 
-MAYA: Nice. And here's the key factor: the more electrons a molecule has, and the bigger its electron cloud, the more easily it's distorted. We call that polarisability. More electrons, stronger London forces. That's why iodine is a solid at room temperature while fluorine is a gas. Same group, same type of force, but iodine has far more electrons.
+SOFIA: Nice. And here's the key factor: the more electrons a molecule has, and the bigger its electron cloud, the more easily it's distorted. We call that polarisability. More electrons, stronger London forces. That's why iodine is a solid at room temperature while fluorine is a gas. Same group, same type of force, but iodine has far more electrons.
 
-JONAH: Shape matters too, doesn't it?
+LUCAS: Shape matters too, doesn't it?
 
-MAYA: Yes. Long, straight molecules have more surface contact than compact, spherical ones. Pentane boils higher than its branched isomer dimethylpropane, even though they have identical formulas. More contact, more London forces.
+SOFIA: Yes. Long, straight molecules have more surface contact than compact, spherical ones. Pentane boils higher than its branched isomer dimethylpropane, even though they have identical formulas. More contact, more London forces.
 
-JONAH: Next, dipole-induced dipole.
+LUCAS: Next, dipole-induced dipole.
 
-MAYA: This happens between a polar molecule and a non-polar one. The permanent dipole of the polar molecule distorts the electron cloud of the non-polar neighbour, inducing a dipole. Think of a little oxygen gas dissolving in water. Weak, but real.
+SOFIA: This happens between a polar molecule and a non-polar one. The permanent dipole of the polar molecule distorts the electron cloud of the non-polar neighbour, inducing a dipole. Think of a little oxygen gas dissolving in water. Weak, but real.
 
-JONAH: Then dipole-dipole.
+LUCAS: Then dipole-dipole.
 
-MAYA: Between two polar molecules. The delta plus end of one molecule attracts the delta minus end of the next. Take hydrogen chloride: chlorine is delta minus, hydrogen is delta plus, and the molecules line up head to tail.
+SOFIA: Between two polar molecules. The delta plus end of one molecule attracts the delta minus end of the next. Take hydrogen chloride: chlorine is delta minus, hydrogen is delta plus, and the molecules line up head to tail.
 
-JONAH: And hydrogen bonding, the star.
+LUCAS: And hydrogen bonding, the star.
 
-MAYA: Hydrogen bonding is a special, strong type of dipole interaction. It needs a hydrogen atom bonded directly to nitrogen, oxygen or fluorine, and a lone pair on an N, O or F atom on a neighbouring molecule. Because N, O and F are so electronegative, the hydrogen is left very delta positive, almost a bare proton, and it's attracted strongly to the lone pair.
+SOFIA: Hydrogen bonding is a special, strong type of dipole interaction. It needs a hydrogen atom bonded directly to nitrogen, oxygen or fluorine, and a lone pair on an N, O or F atom on a neighbouring molecule. Because N, O and F are so electronegative, the hydrogen is left very delta positive, almost a bare proton, and it's attracted strongly to the lone pair.
 
-JONAH: So water, ammonia, hydrogen fluoride, alcohols, carboxylic acids, amines.
+LUCAS: So water, ammonia, hydrogen fluoride, alcohols, carboxylic acids, amines.
 
-MAYA: Yes. Now, a full worked example. Rank these by boiling point: methane, ammonia and neon.
+SOFIA: Yes. Now, a full worked example. Rank these by boiling point: methane, ammonia and neon.
 
-JONAH: Let me think. They all have ten electrons. Methane is six plus four, ammonia is seven plus three, neon has ten.
+LUCAS: Let me think. They all have ten electrons. Methane is six plus four, ammonia is seven plus three, neon has ten.
 
-MAYA: So London forces are roughly similar across the three. Now what else?
+SOFIA: So London forces are roughly similar across the three. Now what else?
 
-JONAH: Neon atoms are single atoms, non-polar, London only. Methane is non-polar, tetrahedral, symmetric, so also London only. Ammonia is polar and has N H bonds, so it has hydrogen bonding on top.
+LUCAS: Neon atoms are single atoms, non-polar, London only. Methane is non-polar, tetrahedral, symmetric, so also London only. Ammonia is polar and has N H bonds, so it has hydrogen bonding on top.
 
-MAYA: So ammonia has by far the highest boiling point. Between neon and methane?
+SOFIA: So ammonia has by far the highest boiling point. Between neon and methane?
 
-JONAH: Methane is bigger and has a more spread-out electron cloud, so more polarisable. So neon lowest, then methane, then ammonia.
+LUCAS: Methane is bigger and has a more spread-out electron cloud, so more polarisable. So neon lowest, then methane, then ammonia.
 
-MAYA: Spot on. Neon boils at about minus two hundred and forty-six, methane about minus one hundred and sixty-two, ammonia about minus thirty-three. Hydrogen bonding makes a huge difference.
+SOFIA: Spot on. Neon boils at about minus two hundred and forty-six, methane about minus one hundred and sixty-two, ammonia about minus thirty-three. Hydrogen bonding makes a huge difference.
 
-JONAH: Misconception time.
+LUCAS: Misconception time.
 
-MAYA: First one: "London forces are always the weakest." Per interaction they're often weak, but in big molecules they can be enormous. Iodine has no dipole and no hydrogen bonds, yet it's a solid, while hydrogen chloride, which is polar, is a gas. Number of electrons wins.
+SOFIA: First one: "London forces are always the weakest." Per interaction they're often weak, but in big molecules they can be enormous. Iodine has no dipole and no hydrogen bonds, yet it's a solid, while hydrogen chloride, which is polar, is a gas. Number of electrons wins.
 
-JONAH: Second: "A hydrogen bond is a bond to hydrogen." No, the hydrogen bond is the attraction between molecules, not the covalent O H bond inside the molecule.
+LUCAS: Second: "A hydrogen bond is a bond to hydrogen." No, the hydrogen bond is the attraction between molecules, not the covalent O H bond inside the molecule.
 
-MAYA: Third: "Methanal can hydrogen bond with itself because it contains O and H." Its hydrogens are attached to carbon, not oxygen. No N H, O H or F H bond, no hydrogen bonding between its own molecules.
+SOFIA: Third: "Methanal can hydrogen bond with itself because it contains O and H." Its hydrogens are attached to carbon, not oxygen. No N H, O H or F H bond, no hydrogen bonding between its own molecules.
 
-JONAH: Exam tip.
+LUCAS: Exam tip.
 
-MAYA: When comparing boiling points, structure your answer. First, identify all intermolecular forces in each substance. Second, compare their strengths, mentioning the number of electrons for London forces. Third, link: stronger forces mean more energy is needed to separate the molecules, so a higher boiling point. And always write "between molecules". If you say "bonds break" without specifying, examiners may assume you mean covalent bonds and withhold the mark.
+SOFIA: When comparing boiling points, structure your answer. First, identify all intermolecular forces in each substance. Second, compare their strengths, mentioning the number of electrons for London forces. Third, link: stronger forces mean more energy is needed to separate the molecules, so a higher boiling point. And always write "between molecules". If you say "bonds break" without specifying, examiners may assume you mean covalent bonds and withhold the mark.
 
-JONAH: Recap.
+LUCAS: Recap.
 
-MAYA: Intermolecular forces act between molecules, not within. London forces exist everywhere and grow with number of electrons and contact area. Dipole-induced dipole forces occur between polar and non-polar molecules. Dipole-dipole forces occur between polar molecules. Hydrogen bonding needs H attached to N, O or F, plus a lone pair on N, O or F nearby, and it's the strongest of the four. Boiling only overcomes these forces; the molecules stay intact.
+SOFIA: Intermolecular forces act between molecules, not within. London forces exist everywhere and grow with number of electrons and contact area. Dipole-induced dipole forces occur between polar and non-polar molecules. Dipole-dipole forces occur between polar molecules. Hydrogen bonding needs H attached to N, O or F, plus a lone pair on N, O or F nearby, and it's the strongest of the four. Boiling only overcomes these forces; the molecules stay intact.
 
-JONAH: Next track: hydrogen bonding up close, and why water is so weird. See you there.
+LUCAS: Next track: hydrogen bonding up close, and why water is so weird. See you there.

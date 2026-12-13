@@ -1,55 +1,55 @@
-JONAH: Last time we said that at equilibrium, concentrations stop changing. Today's surprise is that, for a given reaction at a given temperature, there's a particular combination of those concentrations that always comes out to the same number. No matter where you started.
+LUCAS: Last time we said that at equilibrium, concentrations stop changing. Today's surprise is that, for a given reaction at a given temperature, there's a particular combination of those concentrations that always comes out to the same number. No matter where you started.
 
-MAYA: That number is the equilibrium constant, K c. The c stands for concentration. And the formula for it is called the equilibrium law, or the equilibrium constant expression.
+SOFIA: That number is the equilibrium constant, K c. The c stands for concentration. And the formula for it is called the equilibrium law, or the equilibrium constant expression.
 
-JONAH: Here's the recipe. Take a general reaction: a moles of A plus b moles of B, in equilibrium with c moles of C plus d moles of D.
+LUCAS: Here's the recipe. Take a general reaction: a moles of A plus b moles of B, in equilibrium with c moles of C plus d moles of D.
 
-MAYA: K c equals the concentration of C raised to the power c, times the concentration of D raised to the power d, all divided by the concentration of A to the power a, times the concentration of B to the power b.
+SOFIA: K c equals the concentration of C raised to the power c, times the concentration of D raised to the power d, all divided by the concentration of A to the power a, times the concentration of B to the power b.
 
-JONAH: Products on top, reactants on the bottom. Each concentration raised to the power of its coefficient in the balanced equation. Square brackets mean concentration at equilibrium, in moles per decimetre cubed.
+LUCAS: Products on top, reactants on the bottom. Each concentration raised to the power of its coefficient in the balanced equation. Square brackets mean concentration at equilibrium, in moles per decimetre cubed.
 
-MAYA: Notice we're multiplying, not adding. If there are two products, their concentrations are multiplied together on the top line.
+SOFIA: Notice we're multiplying, not adding. If there are two products, their concentrations are multiplied together on the top line.
 
-JONAH: Let's write a few, out loud. First, the Haber process. Nitrogen plus three hydrogen in equilibrium with two ammonia.
+LUCAS: Let's write a few, out loud. First, the Haber process. Nitrogen plus three hydrogen in equilibrium with two ammonia.
 
-MAYA: Products on top: ammonia, and its coefficient is two, so concentration of ammonia squared. Reactants on the bottom: concentration of nitrogen, to the power one, times concentration of hydrogen, cubed, because the coefficient is three.
+SOFIA: Products on top: ammonia, and its coefficient is two, so concentration of ammonia squared. Reactants on the bottom: concentration of nitrogen, to the power one, times concentration of hydrogen, cubed, because the coefficient is three.
 
-JONAH: So K c equals ammonia squared, over nitrogen times hydrogen cubed.
+LUCAS: So K c equals ammonia squared, over nitrogen times hydrogen cubed.
 
-MAYA: Second: hydrogen plus iodine in equilibrium with two hydrogen iodide. K c equals H I squared, over H two times I two.
+SOFIA: Second: hydrogen plus iodine in equilibrium with two hydrogen iodide. K c equals H I squared, over H two times I two.
 
-JONAH: Third, let's do one in solution. Ethanoic acid plus ethanol, in equilibrium with ethyl ethanoate plus water. All in the same liquid mixture.
+LUCAS: Third, let's do one in solution. Ethanoic acid plus ethanol, in equilibrium with ethyl ethanoate plus water. All in the same liquid mixture.
 
-MAYA: K c equals ethyl ethanoate times water, over ethanoic acid times ethanol. Every coefficient is one, so no powers.
+SOFIA: K c equals ethyl ethanoate times water, over ethanoic acid times ethanol. Every coefficient is one, so no powers.
 
-JONAH: Now here's the remarkable part. Let me do a worked example with numbers. Hydrogen and iodine at some temperature. At equilibrium, hydrogen concentration is zero point zero zero four zero, iodine is zero point zero zero two five, and hydrogen iodide is zero point zero two two zero, all moles per decimetre cubed.
+LUCAS: Now here's the remarkable part. Let me do a worked example with numbers. Hydrogen and iodine at some temperature. At equilibrium, hydrogen concentration is zero point zero zero four zero, iodine is zero point zero zero two five, and hydrogen iodide is zero point zero two two zero, all moles per decimetre cubed.
 
-MAYA: So K c equals zero point zero two two zero squared, divided by zero point zero zero four zero times zero point zero zero two five.
+SOFIA: So K c equals zero point zero two two zero squared, divided by zero point zero zero four zero times zero point zero zero two five.
 
-JONAH: Zero point zero two two squared is four point eight four times ten to the minus four. The bottom is zero point zero zero four times zero point zero zero two five, which is one times ten to the minus five.
+LUCAS: Zero point zero two two squared is four point eight four times ten to the minus four. The bottom is zero point zero zero four times zero point zero zero two five, which is one times ten to the minus five.
 
-MAYA: Divide: four point eight four times ten to the minus four, over one times ten to the minus five. That's forty-eight point four.
+SOFIA: Divide: four point eight four times ten to the minus four, over one times ten to the minus five. That's forty-eight point four.
 
-JONAH: And if another student started with completely different amounts of hydrogen and iodine, at the same temperature, they'd measure different equilibrium concentrations. But when they put them into the expression, they'd also get about forty-eight. That's why it's called a constant.
+LUCAS: And if another student started with completely different amounts of hydrogen and iodine, at the same temperature, they'd measure different equilibrium concentrations. But when they put them into the expression, they'd also get about forty-eight. That's why it's called a constant.
 
-MAYA: Only temperature changes it. That's a fact you'll use constantly. Concentration, pressure, catalysts, none of them change K c. Only temperature.
+SOFIA: Only temperature changes it. That's a fact you'll use constantly. Concentration, pressure, catalysts, none of them change K c. Only temperature.
 
-JONAH: A quick note about units. In IB Chemistry, K c is usually treated as having no units. In the hydrogen iodide example they'd cancel anyway, two concentrations on top and two on the bottom.
+LUCAS: A quick note about units. In IB Chemistry, K c is usually treated as having no units. In the hydrogen iodide example they'd cancel anyway, two concentrations on top and two on the bottom.
 
-MAYA: Let's do the misconceptions. Number one: putting reactants on top. Always products over reactants. A good memory hook: "P over R", like "Products over Reactants", or think of it as "what you get, over what you started with".
+SOFIA: Let's do the misconceptions. Number one: putting reactants on top. Always products over reactants. A good memory hook: "P over R", like "Products over Reactants", or think of it as "what you get, over what you started with".
 
-JONAH: Number two: forgetting the powers. If the coefficient is two, you must square that concentration. Students often write two times the concentration instead. It's a power, not a multiplier.
+LUCAS: Number two: forgetting the powers. If the coefficient is two, you must square that concentration. Students often write two times the concentration instead. It's a power, not a multiplier.
 
-MAYA: Number three: adding concentrations instead of multiplying them.
+SOFIA: Number three: adding concentrations instead of multiplying them.
 
-JONAH: Number four: using initial concentrations or moles instead of equilibrium concentrations. K c only works with concentrations at equilibrium. If you're given moles and a volume, divide first.
+LUCAS: Number four: using initial concentrations or moles instead of equilibrium concentrations. K c only works with concentrations at equilibrium. If you're given moles and a volume, divide first.
 
-MAYA: That last one matters when the number of particles on each side differs. For hydrogen iodide, moles happen to work because the volumes cancel. But for something like phosphorus pentachloride splitting into two molecules, using moles instead of concentrations gives the wrong answer.
+SOFIA: That last one matters when the number of particles on each side differs. For hydrogen iodide, moles happen to work because the volumes cancel. But for something like phosphorus pentachloride splitting into two molecules, using moles instead of concentrations gives the wrong answer.
 
-JONAH: Exam tip. When writing a K c expression, use square brackets, every time. Round brackets or no brackets might cost you the mark, because square brackets specifically mean concentration. And write the formulas exactly as in the equation, including charges for ions.
+LUCAS: Exam tip. When writing a K c expression, use square brackets, every time. Round brackets or no brackets might cost you the mark, because square brackets specifically mean concentration. And write the formulas exactly as in the equation, including charges for ions.
 
-MAYA: Another tip: when you calculate K c, show the substitution line before the final answer. Examiners award a mark for correct substitution even if your calculator work goes wrong.
+SOFIA: Another tip: when you calculate K c, show the substitution line before the final answer. Examiners award a mark for correct substitution even if your calculator work goes wrong.
 
-JONAH: Recap. K c equals products over reactants, each concentration at equilibrium raised to the power of its coefficient. It's constant for a given reaction at a given temperature, whatever the starting amounts. Only temperature changes it. And always use concentrations, not moles.
+LUCAS: Recap. K c equals products over reactants, each concentration at equilibrium raised to the power of its coefficient. It's constant for a given reaction at a given temperature, whatever the starting amounts. Only temperature changes it. And always use concentrations, not moles.
 
-MAYA: Next time: what does the size of K c actually tell you? And what happens to K when you flip or double the equation? See you there.
+SOFIA: Next time: what does the size of K c actually tell you? And what happens to K when you flip or double the equation? See you there.

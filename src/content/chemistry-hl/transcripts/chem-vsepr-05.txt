@@ -1,55 +1,55 @@
-MAYA: Track five. I'm Maya.
+SOFIA: Track five. I'm Sofia.
 
-JONAH: I'm Jonah. Today we connect shapes to something you can actually observe: whether a molecule is polar. And polarity decides things like whether a substance dissolves in water and how high it boils.
+LUCAS: I'm Lucas. Today we connect shapes to something you can actually observe: whether a molecule is polar. And polarity decides things like whether a substance dissolves in water and how high it boils.
 
-MAYA: Let's separate two ideas that students constantly merge. Bond polarity and molecular polarity.
+SOFIA: Let's separate two ideas that students constantly merge. Bond polarity and molecular polarity.
 
-JONAH: Bond polarity first. If two atoms in a bond have different electronegativities, the shared pair is pulled towards the more electronegative atom. That atom gets a partial negative charge, delta minus, and the other gets delta plus. That's a polar bond, a bond dipole.
+LUCAS: Bond polarity first. If two atoms in a bond have different electronegativities, the shared pair is pulled towards the more electronegative atom. That atom gets a partial negative charge, delta minus, and the other gets delta plus. That's a polar bond, a bond dipole.
 
-MAYA: Molecular polarity is about the whole molecule. Does the molecule as a whole have a positive end and a negative end? That depends on two things: whether it has polar bonds, and whether its shape lets those bond dipoles cancel.
+SOFIA: Molecular polarity is about the whole molecule. Does the molecule as a whole have a positive end and a negative end? That depends on two things: whether it has polar bonds, and whether its shape lets those bond dipoles cancel.
 
-JONAH: The analogy I like is a tug of war with several teams pulling on a ring in the middle. Each bond dipole is a team pulling with some strength in some direction. If the teams are equally strong and spread symmetrically, the ring doesn't move. Net pull zero. Non-polar molecule. If they're lopsided, the ring moves. Polar molecule.
+LUCAS: The analogy I like is a tug of war with several teams pulling on a ring in the middle. Each bond dipole is a team pulling with some strength in some direction. If the teams are equally strong and spread symmetrically, the ring doesn't move. Net pull zero. Non-polar molecule. If they're lopsided, the ring moves. Polar molecule.
 
-MAYA: Perfect. Let's apply it. Carbon dioxide. Each C O bond is polar: oxygen is more electronegative than carbon. But the molecule is linear. Two equal pulls in exactly opposite directions. They cancel. Carbon dioxide is non-polar, despite having two polar bonds.
+SOFIA: Perfect. Let's apply it. Carbon dioxide. Each C O bond is polar: oxygen is more electronegative than carbon. But the molecule is linear. Two equal pulls in exactly opposite directions. They cancel. Carbon dioxide is non-polar, despite having two polar bonds.
 
-JONAH: And water. Each O H bond is polar, oxygen is delta minus, hydrogens delta plus. But water is bent. The two pulls both have a component pointing towards the oxygen side, and those components add up rather than cancel. So water has a net dipole. Polar.
+LUCAS: And water. Each O H bond is polar, oxygen is delta minus, hydrogens delta plus. But water is bent. The two pulls both have a component pointing towards the oxygen side, and those components add up rather than cancel. So water has a net dipole. Polar.
 
-MAYA: Same story for the three domain pair: boron trifluoride versus ammonia. B F three is trigonal planar: three identical B F dipoles at one hundred and twenty degrees, a perfect three-way tie. They cancel. Non-polar. Ammonia is trigonal pyramidal, all three N H dipoles point up towards the nitrogen on one side, plus there's the lone pair on that side. They don't cancel. Polar.
+SOFIA: Same story for the three domain pair: boron trifluoride versus ammonia. B F three is trigonal planar: three identical B F dipoles at one hundred and twenty degrees, a perfect three-way tie. They cancel. Non-polar. Ammonia is trigonal pyramidal, all three N H dipoles point up towards the nitrogen on one side, plus there's the lone pair on that side. They don't cancel. Polar.
 
-JONAH: So the rule of thumb is: symmetric shape with identical outer atoms and no lone pairs on the centre, non-polar. Lone pairs on the centre or different outer atoms, usually polar.
+LUCAS: So the rule of thumb is: symmetric shape with identical outer atoms and no lone pairs on the centre, non-polar. Lone pairs on the centre or different outer atoms, usually polar.
 
-MAYA: That's a good rule, with the higher level exceptions we'll see later, like xenon tetrafluoride, which has lone pairs but is still symmetric. Now a fully worked example, the one examiners love: tetrachloromethane, C Cl four, versus trichloromethane, C H Cl three.
+SOFIA: That's a good rule, with the higher level exceptions we'll see later, like xenon tetrafluoride, which has lone pairs but is still symmetric. Now a fully worked example, the one examiners love: tetrachloromethane, C Cl four, versus trichloromethane, C H Cl three.
 
-JONAH: Let me try. C Cl four: carbon has four single bonds to chlorine, no lone pairs. Four domains, tetrahedral. Each C Cl bond is polar, chlorine three point two, carbon two point six. But all four are identical and spread symmetrically in 3D, so they cancel. Non-polar.
+LUCAS: Let me try. C Cl four: carbon has four single bonds to chlorine, no lone pairs. Four domains, tetrahedral. Each C Cl bond is polar, chlorine three point two, carbon two point six. But all four are identical and spread symmetrically in 3D, so they cancel. Non-polar.
 
-MAYA: And C H Cl three?
+SOFIA: And C H Cl three?
 
-JONAH: Still four domains, tetrahedral shape, around one oh nine point five. But now one corner is a hydrogen instead of chlorine. The C H bond has a much smaller dipole, and its direction is different. The four pulls are no longer balanced. Net dipole. Polar.
+LUCAS: Still four domains, tetrahedral shape, around one oh nine point five. But now one corner is a hydrogen instead of chlorine. The C H bond has a much smaller dipole, and its direction is different. The four pulls are no longer balanced. Net dipole. Polar.
 
-MAYA: Exactly. Now a tricky one: dichloromethane, C H two Cl two. Some students draw it flat, with the two chlorines opposite each other like a cross, and say the dipoles cancel.
+SOFIA: Exactly. Now a tricky one: dichloromethane, C H two Cl two. Some students draw it flat, with the two chlorines opposite each other like a cross, and say the dipoles cancel.
 
-JONAH: But it isn't flat.
+LUCAS: But it isn't flat.
 
-MAYA: Right. In a real tetrahedron, any two corners are one hundred and nine point five apart. There's no way to put two chlorines "opposite" each other. So the C Cl dipoles always partly add. Dichloromethane is polar. This is a great example of why drawing in 3D matters.
+SOFIA: Right. In a real tetrahedron, any two corners are one hundred and nine point five apart. There's no way to put two chlorines "opposite" each other. So the C Cl dipoles always partly add. Dichloromethane is polar. This is a great example of why drawing in 3D matters.
 
-JONAH: Let me add a real-life scenario. Why does nail polish remover, propanone, mix with water, while cooking oil doesn't?
+LUCAS: Let me add a real-life scenario. Why does nail polish remover, propanone, mix with water, while cooking oil doesn't?
 
-MAYA: Propanone has a polar C double bond O group and an asymmetric shape around it, so it's polar and can interact with water. Oils are mostly long hydrocarbon chains, with C H bonds that are barely polar, so they're essentially non-polar. "Like dissolves like." We'll go deeper into those intermolecular forces in the next playlist.
+SOFIA: Propanone has a polar C double bond O group and an asymmetric shape around it, so it's polar and can interact with water. Oils are mostly long hydrocarbon chains, with C H bonds that are barely polar, so they're essentially non-polar. "Like dissolves like." We'll go deeper into those intermolecular forces in the next playlist.
 
-JONAH: Misconception corner.
+LUCAS: Misconception corner.
 
-MAYA: First: "A molecule with polar bonds is always polar." No, carbon dioxide, boron trifluoride and tetrachloromethane are all counterexamples.
+SOFIA: First: "A molecule with polar bonds is always polar." No, carbon dioxide, boron trifluoride and tetrachloromethane are all counterexamples.
 
-JONAH: Second: "Non-polar molecules have no polar bonds." Also wrong, same counterexamples.
+LUCAS: Second: "Non-polar molecules have no polar bonds." Also wrong, same counterexamples.
 
-MAYA: Third: thinking the lone pair itself is a "charge". In ammonia and water, the lone pairs do contribute to the overall dipole, but the cleaner exam argument is about bond dipoles and symmetry.
+SOFIA: Third: thinking the lone pair itself is a "charge". In ammonia and water, the lone pairs do contribute to the overall dipole, but the cleaner exam argument is about bond dipoles and symmetry.
 
-JONAH: Exam tip.
+LUCAS: Exam tip.
 
-MAYA: For "explain why X is polar but Y is not", examiners want: one, the bonds are polar due to an electronegativity difference, quote the values if they're in the data booklet; two, the shape of each molecule; three, in the symmetric one the bond dipoles cancel, in the asymmetric one they don't, so there's a net dipole. And in diagrams, draw the dipole arrows with partial charges, delta plus and delta minus.
+SOFIA: For "explain why X is polar but Y is not", examiners want: one, the bonds are polar due to an electronegativity difference, quote the values if they're in the data booklet; two, the shape of each molecule; three, in the symmetric one the bond dipoles cancel, in the asymmetric one they don't, so there's a net dipole. And in diagrams, draw the dipole arrows with partial charges, delta plus and delta minus.
 
-JONAH: And use the electronegativity table in the data booklet. It's free information.
+LUCAS: And use the electronegativity table in the data booklet. It's free information.
 
-MAYA: Recap. Bond polarity comes from an electronegativity difference. Molecular polarity needs polar bonds and an asymmetric shape so the dipoles don't cancel. Carbon dioxide, boron trifluoride and tetrachloromethane: polar bonds but non-polar molecules. Water, ammonia, trichloromethane and dichloromethane: polar. Always think in three dimensions.
+SOFIA: Recap. Bond polarity comes from an electronegativity difference. Molecular polarity needs polar bonds and an asymmetric shape so the dipoles don't cancel. Carbon dioxide, boron trifluoride and tetrachloromethane: polar bonds but non-polar molecules. Water, ammonia, trichloromethane and dichloromethane: polar. Always think in three dimensions.
 
-JONAH: Next track is higher level only: five electron domains and expanded octets. See you there.
+LUCAS: Next track is higher level only: five electron domains and expanded octets. See you there.

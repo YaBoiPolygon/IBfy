@@ -1,65 +1,65 @@
-MAYA: Welcome to IBfy, and welcome to our first higher level thermodynamics episode. Jonah, how do you feel about accounting?
+SOFIA: Welcome to IBfy, and welcome to our first higher level thermodynamics episode. Lucas, how do you feel about accounting?
 
-JONAH: Honestly? Not great. Is this a physics podcast?
+LUCAS: Honestly? Not great. Is this a physics podcast?
 
-MAYA: It is, I promise. Because the first law of thermodynamics is really just accounting for energy. Let me set the scene. We have a gas trapped in a cylinder with a piston on top. That gas is our system. Everything else, the cylinder walls, the room, the flame underneath, is the surroundings.
+SOFIA: It is, I promise. Because the first law of thermodynamics is really just accounting for energy. Let me set the scene. We have a gas trapped in a cylinder with a piston on top. That gas is our system. Everything else, the cylinder walls, the room, the flame underneath, is the surroundings.
 
-JONAH: Okay, system and surroundings. Got it.
+LUCAS: Okay, system and surroundings. Got it.
 
-MAYA: Now, there are two ways energy can cross the boundary between them. The first is thermal energy transfer, which we call Q. That happens because of a temperature difference, like the flame heating the gas. The second is work, W, which happens when a force moves something, like the gas pushing the piston up.
+SOFIA: Now, there are two ways energy can cross the boundary between them. The first is thermal energy transfer, which we call Q. That happens because of a temperature difference, like the flame heating the gas. The second is work, W, which happens when a force moves something, like the gas pushing the piston up.
 
-JONAH: So heating and pushing. Two doors into the system's bank account.
+LUCAS: So heating and pushing. Two doors into the system's bank account.
 
-MAYA: Exactly. And the balance in that account is the internal energy, U. For an ideal gas, that's just the total kinetic energy of all the molecules, because there are no intermolecular forces, so no potential energy.
+SOFIA: Exactly. And the balance in that account is the internal energy, U. For an ideal gas, that's just the total kinetic energy of all the molecules, because there are no intermolecular forces, so no potential energy.
 
-JONAH: So what's the first law, officially?
+LUCAS: So what's the first law, officially?
 
-MAYA: Q equals delta U plus W. The thermal energy supplied to the gas goes into two places: increasing its internal energy, and doing work on the surroundings.
+SOFIA: Q equals delta U plus W. The thermal energy supplied to the gas goes into two places: increasing its internal energy, and doing work on the surroundings.
 
-JONAH: That sounds like a paycheque. You earn Q, some of it you save as delta U, and some you spend as W.
+LUCAS: That sounds like a paycheque. You earn Q, some of it you save as delta U, and some you spend as W.
 
-MAYA: That's a great way to remember it. But we need to be really careful about signs, because this is where most marks are lost. In the IB convention, Q is positive when energy is transferred into the gas. Delta U is positive when the internal energy increases. And W is the work done by the gas, so W is positive when the gas expands and pushes the piston outwards.
+SOFIA: That's a great way to remember it. But we need to be really careful about signs, because this is where most marks are lost. In the IB convention, Q is positive when energy is transferred into the gas. Delta U is positive when the internal energy increases. And W is the work done by the gas, so W is positive when the gas expands and pushes the piston outwards.
 
-JONAH: And if the piston is pushed in, compressing the gas?
+LUCAS: And if the piston is pushed in, compressing the gas?
 
-MAYA: Then the gas is having work done on it, so W, the work done by the gas, is negative. Some textbooks write the first law differently, with W as work done on the gas, and then the sign flips. Always use the IB version: Q equals delta U plus W, with W done by the gas.
+SOFIA: Then the gas is having work done on it, so W, the work done by the gas, is negative. Some textbooks write the first law differently, with W as work done on the gas, and then the sign flips. Always use the IB version: Q equals delta U plus W, with W done by the gas.
 
-JONAH: Okay, let's try a number.
+LUCAS: Okay, let's try a number.
 
-MAYA: A gas absorbs five hundred joules of thermal energy and, at the same time, does two hundred joules of work pushing a piston outwards. What's the change in internal energy?
+SOFIA: A gas absorbs five hundred joules of thermal energy and, at the same time, does two hundred joules of work pushing a piston outwards. What's the change in internal energy?
 
-JONAH: Q is plus five hundred, W is plus two hundred because the gas did the work. So delta U equals Q minus W, five hundred minus two hundred, plus three hundred joules. The gas gets hotter.
+LUCAS: Q is plus five hundred, W is plus two hundred because the gas did the work. So delta U equals Q minus W, five hundred minus two hundred, plus three hundred joules. The gas gets hotter.
 
-MAYA: Perfect. Now let's flip it. A gas is compressed: the surroundings do three hundred joules of work on it, and at the same time it loses one hundred joules of thermal energy to the cold walls.
+SOFIA: Perfect. Now let's flip it. A gas is compressed: the surroundings do three hundred joules of work on it, and at the same time it loses one hundred joules of thermal energy to the cold walls.
 
-JONAH: Okay, careful. Work done on the gas is three hundred, so W, the work by the gas, is minus three hundred. It loses heat, so Q is minus one hundred.
+LUCAS: Okay, careful. Work done on the gas is three hundred, so W, the work by the gas, is minus three hundred. It loses heat, so Q is minus one hundred.
 
-MAYA: Good, now plug in.
+SOFIA: Good, now plug in.
 
-JONAH: Delta U equals Q minus W, which is minus one hundred minus minus three hundred. That's plus two hundred joules. So it still heats up overall.
+LUCAS: Delta U equals Q minus W, which is minus one hundred minus minus three hundred. That's plus two hundred joules. So it still heats up overall.
 
-MAYA: Exactly right. And that's your bike pump: you do work on the air, faster than heat can leak out, so its internal energy, and its temperature, go up.
+SOFIA: Exactly right. And that's your bike pump: you do work on the air, faster than heat can leak out, so its internal energy, and its temperature, go up.
 
-JONAH: How do we actually calculate W, though?
+LUCAS: How do we actually calculate W, though?
 
-MAYA: At constant pressure, W equals p delta V. More generally, it's the area under a graph of pressure against volume, which is next episode.
+SOFIA: At constant pressure, W equals p delta V. More generally, it's the area under a graph of pressure against volume, which is next episode.
 
-JONAH: And delta U? Is there a formula?
+LUCAS: And delta U? Is there a formula?
 
-MAYA: For a monatomic ideal gas, internal energy is three halves n R T. So delta U equals three halves n R delta T. Which tells you something really important: for an ideal gas, internal energy depends only on temperature. If the temperature doesn't change, delta U is zero.
+SOFIA: For a monatomic ideal gas, internal energy is three halves n R T. So delta U equals three halves n R delta T. Which tells you something really important: for an ideal gas, internal energy depends only on temperature. If the temperature doesn't change, delta U is zero.
 
-JONAH: Oh, so in an isothermal process, Q equals W.
+LUCAS: Oh, so in an isothermal process, Q equals W.
 
-MAYA: Yes! Whatever heat goes in comes straight back out as work. That's a classic multiple choice question.
+SOFIA: Yes! Whatever heat goes in comes straight back out as work. That's a classic multiple choice question.
 
-JONAH: Common misconceptions to avoid?
+LUCAS: Common misconceptions to avoid?
 
-MAYA: The biggest one is mixing up heat and internal energy. A gas doesn't contain heat. It contains internal energy. Heat, or Q, is a transfer, something that happens during a process. Same with work. So never say "the gas has a lot of heat"; say "the gas has a large internal energy".
+SOFIA: The biggest one is mixing up heat and internal energy. A gas doesn't contain heat. It contains internal energy. Heat, or Q, is a transfer, something that happens during a process. Same with work. So never say "the gas has a lot of heat"; say "the gas has a large internal energy".
 
-JONAH: And exam tip?
+LUCAS: And exam tip?
 
-MAYA: When a question involves several stages, draw a little table with three columns, Q, delta U and W, and fill in one row per process. Start with whatever is easiest, usually W from the area or delta U from the temperatures, then use the first law to get the third. Examiners love these tables, and they stop you mixing up signs.
+SOFIA: When a question involves several stages, draw a little table with three columns, Q, delta U and W, and fill in one row per process. Start with whatever is easiest, usually W from the area or delta U from the temperatures, then use the first law to get the third. Examiners love these tables, and they stop you mixing up signs.
 
-JONAH: Recap. The first law is energy conservation: Q equals delta U plus W. Q is positive into the gas, W is work done by the gas, positive for expansion. For a monatomic ideal gas, delta U equals three halves n R delta T, so it depends only on temperature. And use a table for multi-step problems.
+LUCAS: Recap. The first law is energy conservation: Q equals delta U plus W. Q is positive into the gas, W is work done by the gas, positive for expansion. For a monatomic ideal gas, delta U equals three halves n R delta T, so it depends only on temperature. And use a table for multi-step problems.
 
-MAYA: Lovely. Next time, we learn to read work straight off a p V graph. See you there.
+SOFIA: Lovely. Next time, we learn to read work straight off a p V graph. See you there.

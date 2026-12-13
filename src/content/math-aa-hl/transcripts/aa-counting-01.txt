@@ -1,61 +1,61 @@
-MAYA: Hi everyone, welcome to IBfy. I'm Maya.
+SOFIA: Hi everyone, welcome to IBfy. I'm Sofia.
 
-JONAH: And I'm Jonah. Today's episode is all about one deceptively simple question: how many ways?
+LUCAS: And I'm Lucas. Today's episode is all about one deceptively simple question: how many ways?
 
-MAYA: How many outfits can you make? How many passwords are possible? How many ways can a football team line up for a photo? Counting sounds like primary school, but this is where a lot of HL students lose marks, because it's less about formulas and more about thinking clearly.
+SOFIA: How many outfits can you make? How many passwords are possible? How many ways can a football team line up for a photo? Counting sounds like primary school, but this is where a lot of HL students lose marks, because it's less about formulas and more about thinking clearly.
 
-JONAH: So let's start with the single most important idea: the counting principle, sometimes called the multiplication principle.
+LUCAS: So let's start with the single most important idea: the counting principle, sometimes called the multiplication principle.
 
-MAYA: Picture getting dressed. You have three shirts and four pairs of trousers. How many outfits?
+SOFIA: Picture getting dressed. You have three shirts and four pairs of trousers. How many outfits?
 
-JONAH: For each shirt, you can pick any of the four trousers. So shirt one gives four outfits, shirt two gives four more, shirt three gives four more. Three times four, twelve outfits.
+LUCAS: For each shirt, you can pick any of the four trousers. So shirt one gives four outfits, shirt two gives four more, shirt three gives four more. Three times four, twelve outfits.
 
-MAYA: And if you add two pairs of shoes, each of those twelve outfits splits into two. Twenty four. The rule is: if you make a sequence of choices, one after another, and the number of options at each stage doesn't depend on what you picked before, you multiply.
+SOFIA: And if you add two pairs of shoes, each of those twelve outfits splits into two. Twenty four. The rule is: if you make a sequence of choices, one after another, and the number of options at each stage doesn't depend on what you picked before, you multiply.
 
-JONAH: I like to imagine a row of empty slots, like blanks on a gameshow board. You write the number of choices in each slot, then multiply.
+LUCAS: I like to imagine a row of empty slots, like blanks on a gameshow board. You write the number of choices in each slot, then multiply.
 
-MAYA: The slot method. Let's try it. A bike lock has four dials, each with digits zero to nine. How many codes?
+SOFIA: The slot method. Let's try it. A bike lock has four dials, each with digits zero to nine. How many codes?
 
-JONAH: Four slots, ten choices in each. Ten times ten times ten times ten, ten thousand codes.
+LUCAS: Four slots, ten choices in each. Ten times ten times ten times ten, ten thousand codes.
 
-MAYA: Now change it. What if the digits all have to be different?
+SOFIA: Now change it. What if the digits all have to be different?
 
-JONAH: First slot, ten choices. Second slot, one digit's already used, so nine. Then eight, then seven. Ten times nine times eight times seven, which is five thousand and forty.
+LUCAS: First slot, ten choices. Second slot, one digit's already used, so nine. Then eight, then seven. Ten times nine times eight times seven, which is five thousand and forty.
 
-MAYA: And that's our first glimpse of something important. When you're using up options as you go, the numbers count down.
+SOFIA: And that's our first glimpse of something important. When you're using up options as you go, the numbers count down.
 
-JONAH: Which brings us to factorials. If you have five different books and you want to line up all of them on a shelf, how many ways?
+LUCAS: Which brings us to factorials. If you have five different books and you want to line up all of them on a shelf, how many ways?
 
-MAYA: Five slots. Five choices for the first, four for the second, three, two, one. Five times four times three times two times one, which is one hundred and twenty. We write that as five factorial, with an exclamation mark.
+SOFIA: Five slots. Five choices for the first, four for the second, three, two, one. Five times four times three times two times one, which is one hundred and twenty. We write that as five factorial, with an exclamation mark.
 
-JONAH: n factorial means n times n minus one times n minus two, all the way down to one. It's the number of ways to arrange n different objects in a row.
+LUCAS: n factorial means n times n minus one times n minus two, all the way down to one. It's the number of ways to arrange n different objects in a row.
 
-MAYA: Okay, a worked example that pulls this together. A school has a relay team of four runners chosen from seven sprinters, and the order they run in matters. How many possible relay line ups?
+SOFIA: Okay, a worked example that pulls this together. A school has a relay team of four runners chosen from seven sprinters, and the order they run in matters. How many possible relay line ups?
 
-JONAH: Slot method. First leg, seven choices. Second leg, six. Third leg, five. Fourth leg, four. Seven times six times five times four is eight hundred and forty.
+LUCAS: Slot method. First leg, seven choices. Second leg, six. Third leg, five. Fourth leg, four. Seven times six times five times four is eight hundred and forty.
 
-MAYA: And notice that's the same as seven factorial divided by three factorial. Seven factorial is seven times six times five times four times three times two times one. Dividing by three factorial chops off the three times two times one at the end, because we stopped after four slots.
+SOFIA: And notice that's the same as seven factorial divided by three factorial. Seven factorial is seven times six times five times four times three times two times one. Dividing by three factorial chops off the three times two times one at the end, because we stopped after four slots.
 
-JONAH: That's the permutation formula, n P r, which is n factorial over n minus r factorial. The number of ordered selections of r things from n.
+LUCAS: That's the permutation formula, n P r, which is n factorial over n minus r factorial. The number of ordered selections of r things from n.
 
-MAYA: But I'd honestly rather students think in slots than memorise the formula. The slot picture tells you why.
+SOFIA: But I'd honestly rather students think in slots than memorise the formula. The slot picture tells you why.
 
-JONAH: Now the twist. What if order doesn't matter? Instead of a relay team with legs, you just pick four sprinters to go to a training camp.
+LUCAS: Now the twist. What if order doesn't matter? Instead of a relay team with legs, you just pick four sprinters to go to a training camp.
 
-MAYA: Then the line up Ana, Ben, Chen, Dara is the same group as Dara, Chen, Ben, Ana. In our count of eight hundred and forty, every group of four people got counted once for every possible order of those four people.
+SOFIA: Then the line up Ana, Ben, Chen, Dara is the same group as Dara, Chen, Ben, Ana. In our count of eight hundred and forty, every group of four people got counted once for every possible order of those four people.
 
-JONAH: And four people can be ordered in four factorial ways, which is twenty four. So the number of groups is eight hundred and forty divided by twenty four, which is thirty five.
+LUCAS: And four people can be ordered in four factorial ways, which is twenty four. So the number of groups is eight hundred and forty divided by twenty four, which is thirty five.
 
-MAYA: That's a combination, written n choose r, or n C r. It's n factorial over r factorial times n minus r factorial. And that question, does order matter, is the heart of this whole topic.
+SOFIA: That's a combination, written n choose r, or n C r. It's n factorial over r factorial times n minus r factorial. And that question, does order matter, is the heart of this whole topic.
 
-JONAH: Exam tip. Before calculating anything, ask yourself out loud: are the positions different? Is there a first, second, captain, president? Then order matters. Is it just a group, a team, a committee, a hand of cards? Then it doesn't.
+LUCAS: Exam tip. Before calculating anything, ask yourself out loud: are the positions different? Is there a first, second, captain, president? Then order matters. Is it just a group, a team, a committee, a hand of cards? Then it doesn't.
 
-MAYA: Another one. When a question has a restriction, like "the first digit can't be zero", fill the restricted slot first. If you fill slots left to right without thinking, you can end up with choices that depend on earlier choices, and the multiplication falls apart.
+SOFIA: Another one. When a question has a restriction, like "the first digit can't be zero", fill the restricted slot first. If you fill slots left to right without thinking, you can end up with choices that depend on earlier choices, and the multiplication falls apart.
 
-JONAH: And a common mistake: adding when you should multiply. Use "and then" for multiply, "or" for add. Choose a shirt and then trousers: multiply. Travel by bus or by train: add the options.
+LUCAS: And a common mistake: adding when you should multiply. Use "and then" for multiply, "or" for add. Choose a shirt and then trousers: multiply. Travel by bus or by train: add the options.
 
-MAYA: Recap. The counting principle: for a sequence of choices, multiply. Use slots. n factorial arranges n different objects. Permutations count ordered selections, n P r. Combinations count unordered groups, n choose r, which is the permutation count divided by r factorial.
+SOFIA: Recap. The counting principle: for a sequence of choices, multiply. Use slots. n factorial arranges n different objects. Permutations count ordered selections, n P r. Combinations count unordered groups, n choose r, which is the permutation count divided by r factorial.
 
-JONAH: Next time, arrangements with repeated letters, like why the word BANANA has far fewer arrangements than you'd think.
+LUCAS: Next time, arrangements with repeated letters, like why the word BANANA has far fewer arrangements than you'd think.
 
-MAYA: See you then.
+SOFIA: See you then.

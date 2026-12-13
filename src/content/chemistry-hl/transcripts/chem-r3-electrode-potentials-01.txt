@@ -1,51 +1,51 @@
-MAYA: At standard level, we predicted redox reactions using the reactivity series. Zinc is more reactive than copper, so zinc gives electrons to copper ions. But "more reactive" is a bit vague. Today we get a number for it.
+SOFIA: At standard level, we predicted redox reactions using the reactivity series. Zinc is more reactive than copper, so zinc gives electrons to copper ions. But "more reactive" is a bit vague. Today we get a number for it.
 
-JONAH: That number is the standard electrode potential, written E standard, or E with a little plimsoll symbol. It measures how strongly a half-cell wants to gain electrons, compared with a reference.
+LUCAS: That number is the standard electrode potential, written E standard, or E with a little plimsoll symbol. It measures how strongly a half-cell wants to gain electrons, compared with a reference.
 
-MAYA: Think of it like a league table for electrons. Every half-cell gets a score. The more positive the score, the more that half-cell wants to grab electrons, so the more easily it's reduced.
+SOFIA: Think of it like a league table for electrons. Every half-cell gets a score. The more positive the score, the more that half-cell wants to grab electrons, so the more easily it's reduced.
 
-JONAH: And the more negative the score, the less it wants electrons. In fact it would rather give them away. So it's more easily oxidised.
+LUCAS: And the more negative the score, the less it wants electrons. In fact it would rather give them away. So it's more easily oxidised.
 
-MAYA: Here's the catch. You can't measure the potential of a single half-cell on its own. A voltmeter always measures a difference between two points. So we need a reference half-cell that everyone agrees to call zero.
+SOFIA: Here's the catch. You can't measure the potential of a single half-cell on its own. A voltmeter always measures a difference between two points. So we need a reference half-cell that everyone agrees to call zero.
 
-JONAH: That's the standard hydrogen electrode. A platinum electrode, coated in fine platinum black, dipping into a solution of H plus ions at one mole per decimetre cubed, with hydrogen gas bubbling over it at one hundred kilopascals, at two hundred and ninety-eight kelvin. By definition, its E standard is zero point zero zero volts. So to measure a standard electrode potential, you connect your half-cell to the standard hydrogen electrode, under standard conditions, and read the voltage. Standard conditions here means one mole per decimetre cubed solutions, one hundred kilopascals for gases, and usually two hundred and ninety-eight kelvin.
+LUCAS: That's the standard hydrogen electrode. A platinum electrode, coated in fine platinum black, dipping into a solution of H plus ions at one mole per decimetre cubed, with hydrogen gas bubbling over it at one hundred kilopascals, at two hundred and ninety-eight kelvin. By definition, its E standard is zero point zero zero volts. So to measure a standard electrode potential, you connect your half-cell to the standard hydrogen electrode, under standard conditions, and read the voltage. Standard conditions here means one mole per decimetre cubed solutions, one hundred kilopascals for gases, and usually two hundred and ninety-eight kelvin.
 
-MAYA: Let's look at some values from the data booklet. They're always written as reductions, with the electrons on the left.
+SOFIA: Let's look at some values from the data booklet. They're always written as reductions, with the electrons on the left.
 
-JONAH: Lithium plus plus an electron to lithium: minus three point zero four volts. Very negative. Lithium ions really don't want electrons. Lithium metal is a fantastic reducing agent.
+LUCAS: Lithium plus plus an electron to lithium: minus three point zero four volts. Very negative. Lithium ions really don't want electrons. Lithium metal is a fantastic reducing agent.
 
-MAYA: Zinc two plus to zinc: minus zero point seven six. Negative, so zinc is more easily oxidised than hydrogen.
+SOFIA: Zinc two plus to zinc: minus zero point seven six. Negative, so zinc is more easily oxidised than hydrogen.
 
-JONAH: Copper two plus to copper: plus zero point three four. Positive, so copper ions are more easily reduced than H plus.
+LUCAS: Copper two plus to copper: plus zero point three four. Positive, so copper ions are more easily reduced than H plus.
 
-MAYA: Silver plus to silver: plus zero point eight zero. Chlorine to chloride: plus one point three six. Fluorine to fluoride: plus two point eight seven. Fluorine is the strongest oxidising agent in the table.
+SOFIA: Silver plus to silver: plus zero point eight zero. Chlorine to chloride: plus one point three six. Fluorine to fluoride: plus two point eight seven. Fluorine is the strongest oxidising agent in the table.
 
-JONAH: So here's how to read the table. The species on the left of the half-equations with the most positive E values are the strongest oxidising agents. The species on the right with the most negative E values are the strongest reducing agents.
+LUCAS: So here's how to read the table. The species on the left of the half-equations with the most positive E values are the strongest oxidising agents. The species on the right with the most negative E values are the strongest reducing agents.
 
-MAYA: Now let's do a worked example. A cell is made from a zinc half-cell and a copper half-cell. What's the cell potential, and which way do electrons flow?
+SOFIA: Now let's do a worked example. A cell is made from a zinc half-cell and a copper half-cell. What's the cell potential, and which way do electrons flow?
 
-JONAH: Step one: identify which half-cell is reduced. The one with the more positive E. Copper is plus zero point three four, zinc is minus zero point seven six. So copper two plus is reduced. Copper is the cathode, the positive electrode.
+LUCAS: Step one: identify which half-cell is reduced. The one with the more positive E. Copper is plus zero point three four, zinc is minus zero point seven six. So copper two plus is reduced. Copper is the cathode, the positive electrode.
 
-MAYA: Step two: zinc is oxidised, so zinc is the anode, the negative electrode.
+SOFIA: Step two: zinc is oxidised, so zinc is the anode, the negative electrode.
 
-JONAH: Step three: E cell equals E cathode minus E anode. Plus zero point three four minus minus zero point seven six. That's plus one point one zero volts.
+LUCAS: Step three: E cell equals E cathode minus E anode. Plus zero point three four minus minus zero point seven six. That's plus one point one zero volts.
 
-MAYA: And a positive E cell means the reaction is spontaneous in that direction. Zinc plus copper two plus goes to zinc two plus plus copper.
+SOFIA: And a positive E cell means the reaction is spontaneous in that direction. Zinc plus copper two plus goes to zinc two plus plus copper.
 
-JONAH: Electrons flow from the zinc anode to the copper cathode through the wire. Exactly what we predicted from reactivity, but now with a number.
+LUCAS: Electrons flow from the zinc anode to the copper cathode through the wire. Exactly what we predicted from reactivity, but now with a number.
 
-MAYA: Let's try a non-metal example, because that's where the table is really useful. Can chlorine oxidise bromide ions?
+SOFIA: Let's try a non-metal example, because that's where the table is really useful. Can chlorine oxidise bromide ions?
 
-JONAH: Chlorine to chloride is plus one point three six. Bromine to bromide is plus one point zero nine. For chlorine to oxidise bromide, chlorine must be reduced, so it's the cathode. Bromide is oxidised, so that's the anode.
+LUCAS: Chlorine to chloride is plus one point three six. Bromine to bromide is plus one point zero nine. For chlorine to oxidise bromide, chlorine must be reduced, so it's the cathode. Bromide is oxidised, so that's the anode.
 
-MAYA: E cell equals one point three six minus one point zero nine, plus zero point two seven volts. Positive. Yes, the reaction is spontaneous. Chlorine water added to potassium bromide turns orange as bromine forms.
+SOFIA: E cell equals one point three six minus one point zero nine, plus zero point two seven volts. Positive. Yes, the reaction is spontaneous. Chlorine water added to potassium bromide turns orange as bromine forms.
 
-JONAH: Misconceptions. One: multiplying E values when you multiply a half-equation. Never. If you double a half-equation to balance electrons, E stays the same. It's a property of the half-cell, not of the amount.
+LUCAS: Misconceptions. One: multiplying E values when you multiply a half-equation. Never. If you double a half-equation to balance electrons, E stays the same. It's a property of the half-cell, not of the amount.
 
-MAYA: Two: flipping the sign of E when you reverse a half-equation and then also using E cathode minus E anode. That double-counts. Choose one method. In the IB, the cleanest method is to keep all values as written in the booklet, as reductions, and use E cathode minus E anode.
+SOFIA: Two: flipping the sign of E when you reverse a half-equation and then also using E cathode minus E anode. That double-counts. Choose one method. In the IB, the cleanest method is to keep all values as written in the booklet, as reductions, and use E cathode minus E anode.
 
-JONAH: Three: thinking a positive E means a substance is a good reducing agent. Positive E means it's good at being reduced, so it's a good oxidising agent. Exam tip. When predicting whether a reaction happens, write three lines: which species is reduced and its E, which is oxidised and its E, and E cell with the sign. Then conclude "positive, so spontaneous". It's quick, clear, and hits every mark.
+LUCAS: Three: thinking a positive E means a substance is a good reducing agent. Positive E means it's good at being reduced, so it's a good oxidising agent. Exam tip. When predicting whether a reaction happens, write three lines: which species is reduced and its E, which is oxidised and its E, and E cell with the sign. Then conclude "positive, so spontaneous". It's quick, clear, and hits every mark.
 
-MAYA: Recap. Standard electrode potentials measure the tendency of a half-cell to be reduced, relative to the standard hydrogen electrode at zero volts. More positive means a stronger oxidising agent. E cell equals E cathode minus E anode, and a positive E cell means spontaneous.
+SOFIA: Recap. Standard electrode potentials measure the tendency of a half-cell to be reduced, relative to the standard hydrogen electrode at zero volts. More positive means a stronger oxidising agent. E cell equals E cathode minus E anode, and a positive E cell means spontaneous.
 
-JONAH: Next time, we use E cell to predict spontaneity across lots of reactions. See you there.
+LUCAS: Next time, we use E cell to predict spontaneity across lots of reactions. See you there.

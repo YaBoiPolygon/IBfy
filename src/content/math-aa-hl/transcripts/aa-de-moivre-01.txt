@@ -1,57 +1,57 @@
-JONAH: Welcome back to IBfy. I'm Jonah.
+LUCAS: Welcome back to IBfy. I'm Lucas.
 
-MAYA: And I'm Maya. Today, a theorem that turns hours of algebra into one line. De Moivre's theorem.
+SOFIA: And I'm Sofia. Today, a theorem that turns hours of algebra into one line. De Moivre's theorem.
 
-JONAH: Let's set up the problem. Suppose an exam asks you to compute one plus root three i, to the power eight.
+LUCAS: Let's set up the problem. Suppose an exam asks you to compute one plus root three i, to the power eight.
 
-MAYA: In Cartesian form, you'd have to multiply one plus root three i by itself eight times. Or use the binomial theorem with nine terms, full of root threes and powers of i. It's a nightmare.
+SOFIA: In Cartesian form, you'd have to multiply one plus root three i by itself eight times. Or use the binomial theorem with nine terms, full of root threes and powers of i. It's a nightmare.
 
-JONAH: But last playlist, we learned that in polar form, multiplying means multiply the moduli and add the arguments.
+LUCAS: But last playlist, we learned that in polar form, multiplying means multiply the moduli and add the arguments.
 
-MAYA: So if z is r cis theta, then z squared is r times r, cis theta plus theta. That's r squared cis two theta.
+SOFIA: So if z is r cis theta, then z squared is r times r, cis theta plus theta. That's r squared cis two theta.
 
-JONAH: And z cubed is z squared times z. r squared times r is r cubed, and two theta plus theta is three theta. So r cubed cis three theta.
+LUCAS: And z cubed is z squared times z. r squared times r is r cubed, and two theta plus theta is three theta. So r cubed cis three theta.
 
-MAYA: See the pattern? Each time you multiply by z, you multiply the distance by r and turn by another theta. So z to the n is r to the n cis n theta.
+SOFIA: See the pattern? Each time you multiply by z, you multiply the distance by r and turn by another theta. So z to the n is r to the n cis n theta.
 
-JONAH: That's De Moivre's theorem. In words: to raise a complex number to a power, raise the modulus to that power and multiply the argument by that power.
+LUCAS: That's De Moivre's theorem. In words: to raise a complex number to a power, raise the modulus to that power and multiply the argument by that power.
 
-MAYA: The core statement is usually written with r equals one: cos theta plus i sin theta, all to the power n, equals cos n theta plus i sin n theta.
+SOFIA: The core statement is usually written with r equals one: cos theta plus i sin theta, all to the power n, equals cos n theta plus i sin n theta.
 
-JONAH: Okay, let's do that nightmare. One plus root three i, to the eighth.
+LUCAS: Okay, let's do that nightmare. One plus root three i, to the eighth.
 
-MAYA: Step one: convert to polar form. Modulus: square root of one plus three, which is two. Argument: first quadrant, inverse tan of root three, which is pi over three. So it's two cis pi over three.
+SOFIA: Step one: convert to polar form. Modulus: square root of one plus three, which is two. Argument: first quadrant, inverse tan of root three, which is pi over three. So it's two cis pi over three.
 
-JONAH: Step two: apply De Moivre. Two to the eight is two hundred and fifty six. Eight times pi over three is eight pi over three.
+LUCAS: Step two: apply De Moivre. Two to the eight is two hundred and fifty six. Eight times pi over three is eight pi over three.
 
-MAYA: Step three: tidy the argument. Eight pi over three is bigger than pi, so subtract two pi, which is six pi over three. That leaves two pi over three. So the answer is two hundred and fifty six cis two pi over three.
+SOFIA: Step three: tidy the argument. Eight pi over three is bigger than pi, so subtract two pi, which is six pi over three. That leaves two pi over three. So the answer is two hundred and fifty six cis two pi over three.
 
-JONAH: Step four: convert back if they want Cartesian form. Cos two pi over three is negative a half. Sin two pi over three is root three over two.
+LUCAS: Step four: convert back if they want Cartesian form. Cos two pi over three is negative a half. Sin two pi over three is root three over two.
 
-MAYA: Two hundred and fifty six times negative a half is negative one hundred and twenty eight. Two hundred and fifty six times root three over two is one hundred and twenty eight root three.
+SOFIA: Two hundred and fifty six times negative a half is negative one hundred and twenty eight. Two hundred and fifty six times root three over two is one hundred and twenty eight root three.
 
-JONAH: So one plus root three i, to the eighth, is negative one hundred and twenty eight plus one hundred and twenty eight root three i. Four lines of working.
+LUCAS: So one plus root three i, to the eighth, is negative one hundred and twenty eight plus one hundred and twenty eight root three i. Four lines of working.
 
-MAYA: Let's do a quick one with Euler's form, since it's even cleaner. If z equals two e to the i pi over four, then z to the six is two to the six, e to the i six pi over four. That's sixty four e to the i three pi over two.
+SOFIA: Let's do a quick one with Euler's form, since it's even cleaner. If z equals two e to the i pi over four, then z to the six is two to the six, e to the i six pi over four. That's sixty four e to the i three pi over two.
 
-JONAH: And three pi over two is outside the principal range, so subtract two pi to get negative pi over two. Sixty four e to the negative i pi over two, which is negative sixty four i.
+LUCAS: And three pi over two is outside the principal range, so subtract two pi to get negative pi over two. Sixty four e to the negative i pi over two, which is negative sixty four i.
 
-MAYA: Now, does De Moivre work for negative powers? Yes. z to the negative one is one over z. One over r cis theta is one over r, cis negative theta. Divide the moduli, subtract the arguments. So it fits the pattern with n equals negative one.
+SOFIA: Now, does De Moivre work for negative powers? Yes. z to the negative one is one over z. One over r cis theta is one over r, cis negative theta. Divide the moduli, subtract the arguments. So it fits the pattern with n equals negative one.
 
-JONAH: That means you can find things like one over one plus i, to the power four, quickly. One plus i is root two cis pi over four. To the negative four: root two to the negative four is one quarter. Negative four times pi over four is negative pi. And cis negative pi is the same point as cis pi, which is negative one.
+LUCAS: That means you can find things like one over one plus i, to the power four, quickly. One plus i is root two cis pi over four. To the negative four: root two to the negative four is one quarter. Negative four times pi over four is negative pi. And cis negative pi is the same point as cis pi, which is negative one.
 
-MAYA: Common mistakes. Number one: forgetting to raise the modulus to the power. Writing two cis eight pi over three instead of two hundred and fifty six cis eight pi over three.
+SOFIA: Common mistakes. Number one: forgetting to raise the modulus to the power. Writing two cis eight pi over three instead of two hundred and fifty six cis eight pi over three.
 
-JONAH: Number two: applying De Moivre directly to Cartesian form. One plus root three i to the eighth is not one plus root three to the eighth i to the eighth. You must convert to polar first.
+LUCAS: Number two: applying De Moivre directly to Cartesian form. One plus root three i to the eighth is not one plus root three to the eighth i to the eighth. You must convert to polar first.
 
-MAYA: Number three: leaving the argument out of range. If the question says the principal argument, add or subtract multiples of two pi to land between negative pi and pi.
+SOFIA: Number three: leaving the argument out of range. If the question says the principal argument, add or subtract multiples of two pi to land between negative pi and pi.
 
-JONAH: Number four: applying De Moivre to something that's not in proper polar form, like cos theta minus i sin theta. Rewrite it first as cos of negative theta plus i sin of negative theta.
+LUCAS: Number four: applying De Moivre to something that's not in proper polar form, like cos theta minus i sin theta. Rewrite it first as cos of negative theta plus i sin of negative theta.
 
-MAYA: Exam tip. If you see a large power of a complex number on paper one, that's a huge hint: convert to polar and use De Moivre. And keep exact values: multiples of pi over six and pi over four are your friends.
+SOFIA: Exam tip. If you see a large power of a complex number on paper one, that's a huge hint: convert to polar and use De Moivre. And keep exact values: multiples of pi over six and pi over four are your friends.
 
-JONAH: Recap. De Moivre's theorem: r cis theta, to the n, equals r to the n cis n theta. Raise the modulus, multiply the argument. Convert to polar first, apply the theorem, bring the argument back into range, then convert back if needed. It works for negative integers too.
+LUCAS: Recap. De Moivre's theorem: r cis theta, to the n, equals r to the n cis n theta. Raise the modulus, multiply the argument. Convert to polar first, apply the theorem, bring the argument back into range, then convert back if needed. It works for negative integers too.
 
-MAYA: Next time, we prove it properly, by induction.
+SOFIA: Next time, we prove it properly, by induction.
 
-JONAH: See you there.
+LUCAS: See you there.

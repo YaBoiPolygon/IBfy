@@ -1,61 +1,61 @@
-MAYA: Welcome back to IBfy. Today we're starting Theme B, the particulate nature of matter, and I want to begin with a question that sounds almost too simple. Jonah, what is temperature?
+SOFIA: Welcome back to IBfy. Today we're starting Theme B, the particulate nature of matter, and I want to begin with a question that sounds almost too simple. Lucas, what is temperature?
 
-JONAH: Okay, my gut answer is "how hot something is". But I have a feeling that's not going to get me any marks.
+LUCAS: Okay, my gut answer is "how hot something is". But I have a feeling that's not going to get me any marks.
 
-MAYA: It's a start, but physics wants to know what "hot" actually means at the level of particles. So let's zoom in. Imagine you could shrink down until a cup of tea looks like a crowded dance floor.
+SOFIA: It's a start, but physics wants to know what "hot" actually means at the level of particles. So let's zoom in. Imagine you could shrink down until a cup of tea looks like a crowded dance floor.
 
-JONAH: A dance floor of water molecules. I like it.
+LUCAS: A dance floor of water molecules. I like it.
 
-MAYA: Everything is made of particles, atoms or molecules, and they are always moving. In a solid, the particles are locked into fixed positions, held by strong forces, and all they can do is vibrate about those positions. Think of people at a packed concert who can only bounce on the spot.
+SOFIA: Everything is made of particles, atoms or molecules, and they are always moving. In a solid, the particles are locked into fixed positions, held by strong forces, and all they can do is vibrate about those positions. Think of people at a packed concert who can only bounce on the spot.
 
-JONAH: And a liquid?
+LUCAS: And a liquid?
 
-MAYA: In a liquid the particles are still close together, roughly the same spacing as in the solid, but they're no longer fixed. They can slide past each other. That's why liquids flow and take the shape of their container. It's like the dance floor when the crowd starts shuffling around.
+SOFIA: In a liquid the particles are still close together, roughly the same spacing as in the solid, but they're no longer fixed. They can slide past each other. That's why liquids flow and take the shape of their container. It's like the dance floor when the crowd starts shuffling around.
 
-JONAH: And then a gas is everyone sprinting around a huge empty hall.
+LUCAS: And then a gas is everyone sprinting around a huge empty hall.
 
-MAYA: Exactly. In a gas the particles are far apart, the forces between them are tiny except during collisions, and they move fast in random directions. That's why a gas has such a low density, where density, rho, equals mass over volume. Steam is about seventeen hundred times less dense than liquid water.
+SOFIA: Exactly. In a gas the particles are far apart, the forces between them are tiny except during collisions, and they move fast in random directions. That's why a gas has such a low density, where density, rho, equals mass over volume. Steam is about seventeen hundred times less dense than liquid water.
 
-JONAH: Okay, so where does temperature come in?
+LUCAS: Okay, so where does temperature come in?
 
-MAYA: Temperature is a measure of the average kinetic energy of the particles. The more vigorously they jiggle or zoom around, the higher the temperature. For an ideal gas there's a beautiful equation for this: the average kinetic energy equals three halves times k B times T.
+SOFIA: Temperature is a measure of the average kinetic energy of the particles. The more vigorously they jiggle or zoom around, the higher the temperature. For an ideal gas there's a beautiful equation for this: the average kinetic energy equals three halves times k B times T.
 
-JONAH: And k B is the Boltzmann constant?
+LUCAS: And k B is the Boltzmann constant?
 
-MAYA: Yes, one point three eight times ten to the minus twenty-three joules per kelvin. It's in your data booklet. And notice the T in that equation must be in kelvin. That's not optional.
+SOFIA: Yes, one point three eight times ten to the minus twenty-three joules per kelvin. It's in your data booklet. And notice the T in that equation must be in kelvin. That's not optional.
 
-JONAH: Let's talk about kelvin then. Why do we need a different scale at all?
+LUCAS: Let's talk about kelvin then. Why do we need a different scale at all?
 
-MAYA: Because Celsius has an arbitrary zero, just where water freezes. The kelvin scale starts at absolute zero, the temperature where the particles would have the minimum possible kinetic energy. So zero kelvin really means zero, and that's why kinetic energy can be proportional to it.
+SOFIA: Because Celsius has an arbitrary zero, just where water freezes. The kelvin scale starts at absolute zero, the temperature where the particles would have the minimum possible kinetic energy. So zero kelvin really means zero, and that's why kinetic energy can be proportional to it.
 
-JONAH: And the conversion is just add two hundred and seventy-three.
+LUCAS: And the conversion is just add two hundred and seventy-three.
 
-MAYA: Right. T in kelvin equals T in Celsius plus two hundred and seventy-three, or two seventy-three point one five if you're being precise. And one useful point: a temperature change of one kelvin is the same size as a change of one degree Celsius. So for a temperature difference, it doesn't matter which you use.
+SOFIA: Right. T in kelvin equals T in Celsius plus two hundred and seventy-three, or two seventy-three point one five if you're being precise. And one useful point: a temperature change of one kelvin is the same size as a change of one degree Celsius. So for a temperature difference, it doesn't matter which you use.
 
-JONAH: Let's do a number. What's the average kinetic energy of air molecules in this room?
+LUCAS: Let's do a number. What's the average kinetic energy of air molecules in this room?
 
-MAYA: Let's say the room is at twenty-seven degrees Celsius. First, convert: twenty-seven plus two seventy-three gives three hundred kelvin. Then the average kinetic energy is one point five, times one point three eight times ten to the minus twenty-three, times three hundred.
+SOFIA: Let's say the room is at twenty-seven degrees Celsius. First, convert: twenty-seven plus two seventy-three gives three hundred kelvin. Then the average kinetic energy is one point five, times one point three eight times ten to the minus twenty-three, times three hundred.
 
-JONAH: One point five times three hundred is four hundred and fifty. Four fifty times one point three eight is about six hundred and twenty-one. So six point two times ten to the minus twenty-one joules.
+LUCAS: One point five times three hundred is four hundred and fifty. Four fifty times one point three eight is about six hundred and twenty-one. So six point two times ten to the minus twenty-one joules.
 
-MAYA: Perfect. And the classic trap: plug in twenty-seven instead of three hundred and you're out by a factor of more than ten.
+SOFIA: Perfect. And the classic trap: plug in twenty-seven instead of three hundred and you're out by a factor of more than ten.
 
-JONAH: Okay, so what's internal energy? Is that the same thing as temperature?
+LUCAS: Okay, so what's internal energy? Is that the same thing as temperature?
 
-MAYA: No, and this is the big misconception to kill today. Internal energy is the total energy of all the particles: the sum of their random kinetic energies plus the potential energies from the forces between them. Temperature only tells you about the average kinetic part.
+SOFIA: No, and this is the big misconception to kill today. Internal energy is the total energy of all the particles: the sum of their random kinetic energies plus the potential energies from the forces between them. Temperature only tells you about the average kinetic part.
 
-JONAH: So a bath at forty degrees has way more internal energy than a cup of coffee at eighty degrees.
+LUCAS: So a bath at forty degrees has way more internal energy than a cup of coffee at eighty degrees.
 
-MAYA: Absolutely, because the bath has vastly more particles. Higher temperature doesn't mean more internal energy.
+SOFIA: Absolutely, because the bath has vastly more particles. Higher temperature doesn't mean more internal energy.
 
-JONAH: And heat? People say "heat" all the time.
+LUCAS: And heat? People say "heat" all the time.
 
-MAYA: In physics, thermal energy transfer, or heating, is energy moving from a hotter body to a colder one because of the temperature difference. Objects don't "contain heat"; they contain internal energy. When two objects reach the same temperature, there's no net transfer, and we say they're in thermal equilibrium. That's actually how a thermometer works: it comes to thermal equilibrium with whatever it's measuring.
+SOFIA: In physics, thermal energy transfer, or heating, is energy moving from a hotter body to a colder one because of the temperature difference. Objects don't "contain heat"; they contain internal energy. When two objects reach the same temperature, there's no net transfer, and we say they're in thermal equilibrium. That's actually how a thermometer works: it comes to thermal equilibrium with whatever it's measuring.
 
-JONAH: Exam tip time?
+LUCAS: Exam tip time?
 
-MAYA: Two. First, whenever you see k B T or the gas equation, convert to kelvin immediately and write it down, so the examiner sees it. Second, when asked to distinguish temperature and internal energy, use the words "average kinetic energy" for temperature and "total kinetic plus potential energy" for internal energy. Those exact phrases earn marks.
+SOFIA: Two. First, whenever you see k B T or the gas equation, convert to kelvin immediately and write it down, so the examiner sees it. Second, when asked to distinguish temperature and internal energy, use the words "average kinetic energy" for temperature and "total kinetic plus potential energy" for internal energy. Those exact phrases earn marks.
 
-JONAH: Quick recap then. Solids vibrate in place, liquids slide past each other, gases are far apart and fast. Temperature measures average kinetic energy, with three halves k B T for an ideal gas. Kelvin starts at absolute zero. And internal energy is the total kinetic plus potential energy of all the particles.
+LUCAS: Quick recap then. Solids vibrate in place, liquids slide past each other, gases are far apart and fast. Temperature measures average kinetic energy, with three halves k B T for an ideal gas. Kelvin starts at absolute zero. And internal energy is the total kinetic plus potential energy of all the particles.
 
-MAYA: Nailed it. Next time, we find out why the sand at the beach burns your feet while the sea stays cool. See you there.
+SOFIA: Nailed it. Next time, we find out why the sand at the beach burns your feet while the sea stays cool. See you there.

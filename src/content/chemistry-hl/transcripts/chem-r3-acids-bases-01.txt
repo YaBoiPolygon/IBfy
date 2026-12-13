@@ -1,49 +1,49 @@
-MAYA: Welcome to our flagship series on acids and bases. Six episodes, from the very definition of an acid all the way to titration curves. And we're going to start with one tiny particle that does all the work.
+SOFIA: Welcome to our flagship series on acids and bases. Six episodes, from the very definition of an acid all the way to titration curves. And we're going to start with one tiny particle that does all the work.
 
-JONAH: The proton. A hydrogen atom that's lost its electron. H plus. Just a bare proton, nothing else. It's the smallest thing in chemistry that can be passed from one particle to another.
+LUCAS: The proton. A hydrogen atom that's lost its electron. H plus. Just a bare proton, nothing else. It's the smallest thing in chemistry that can be passed from one particle to another.
 
-MAYA: And the Brønsted–Lowry theory says that acid–base chemistry is all about passing that proton. An acid is a proton donor. A base is a proton acceptor. That's it.
+SOFIA: And the Brønsted–Lowry theory says that acid–base chemistry is all about passing that proton. An acid is a proton donor. A base is a proton acceptor. That's it.
 
-JONAH: I like to picture a game of catch. The acid is the player throwing the ball, the proton. The base is the player catching it. And you can't have a throw without a catch. An acid can only act as an acid if there's a base there to accept the proton.
+LUCAS: I like to picture a game of catch. The acid is the player throwing the ball, the proton. The base is the player catching it. And you can't have a throw without a catch. An acid can only act as an acid if there's a base there to accept the proton.
 
-MAYA: Let's look at a real example. Hydrogen chloride gas dissolving in water. H C l plus H two O goes to H three O plus plus C l minus.
+SOFIA: Let's look at a real example. Hydrogen chloride gas dissolving in water. H C l plus H two O goes to H three O plus plus C l minus.
 
-JONAH: Who threw the proton? H C l. It lost an H plus and became C l minus. So H C l is the acid.
+LUCAS: Who threw the proton? H C l. It lost an H plus and became C l minus. So H C l is the acid.
 
-MAYA: Who caught it? Water. H two O gained an H plus to become H three O plus, the hydronium ion. So in this reaction, water is acting as a base.
+SOFIA: Who caught it? Water. H two O gained an H plus to become H three O plus, the hydronium ion. So in this reaction, water is acting as a base.
 
-JONAH: That's a surprise for a lot of people. Water as a base? But in Brønsted–Lowry theory, roles depend on the reaction, not on the substance. Water caught the proton, so here it's the base. Let's do another example, this time with a base. Ammonia dissolving in water. N H three plus H two O, in equilibrium with N H four plus plus O H minus.
+LUCAS: That's a surprise for a lot of people. Water as a base? But in Brønsted–Lowry theory, roles depend on the reaction, not on the substance. Water caught the proton, so here it's the base. Let's do another example, this time with a base. Ammonia dissolving in water. N H three plus H two O, in equilibrium with N H four plus plus O H minus.
 
-MAYA: Who threw the proton? Water. It lost an H plus and became O H minus. So this time water is the acid.
+SOFIA: Who threw the proton? Water. It lost an H plus and became O H minus. So this time water is the acid.
 
-JONAH: And who caught it? Ammonia. It gained an H plus and became the ammonium ion, N H four plus. So ammonia is the base.
+LUCAS: And who caught it? Ammonia. It gained an H plus and became the ammonium ion, N H four plus. So ammonia is the base.
 
-MAYA: And there you go. In one reaction water was a base, in the other it was an acid. We'll come back to that idea next episode, because it has a name: amphiprotic.
+SOFIA: And there you go. In one reaction water was a base, in the other it was an acid. We'll come back to that idea next episode, because it has a name: amphiprotic.
 
-JONAH: So what makes something able to accept a proton? Here's the structural insight. A base needs a lone pair of electrons. The proton has no electrons at all, so it needs something to bond to. A lone pair forms a new bond to it.
+LUCAS: So what makes something able to accept a proton? Here's the structural insight. A base needs a lone pair of electrons. The proton has no electrons at all, so it needs something to bond to. A lone pair forms a new bond to it.
 
-MAYA: Ammonia has a lone pair on its nitrogen. The hydroxide ion has lone pairs on its oxygen. Water has two lone pairs on oxygen. That's why they can all act as bases.
+SOFIA: Ammonia has a lone pair on its nitrogen. The hydroxide ion has lone pairs on its oxygen. Water has two lone pairs on oxygen. That's why they can all act as bases.
 
-JONAH: And an acid needs a hydrogen that can be lost as H plus. Usually a hydrogen attached to something electronegative, like chlorine or oxygen, so the bond is polar and the hydrogen can leave without its electron.
+LUCAS: And an acid needs a hydrogen that can be lost as H plus. Usually a hydrogen attached to something electronegative, like chlorine or oxygen, so the bond is polar and the hydrogen can leave without its electron.
 
-MAYA: Let's do a worked example of identifying roles, the kind of thing you see in Paper 1. Hydrogen sulfate ion plus carbonate ion, H S O four minus plus C O three two minus, goes to S O four two minus plus H C O three minus. Which is the Brønsted–Lowry acid?
+SOFIA: Let's do a worked example of identifying roles, the kind of thing you see in Paper 1. Hydrogen sulfate ion plus carbonate ion, H S O four minus plus C O three two minus, goes to S O four two minus plus H C O three minus. Which is the Brønsted–Lowry acid?
 
-JONAH: Look at what loses a hydrogen. H S O four minus becomes S O four two minus. It lost an H plus. So hydrogen sulfate is the acid.
+LUCAS: Look at what loses a hydrogen. H S O four minus becomes S O four two minus. It lost an H plus. So hydrogen sulfate is the acid.
 
-MAYA: And carbonate, C O three two minus, became H C O three minus. It gained an H plus. So carbonate is the base.
+SOFIA: And carbonate, C O three two minus, became H C O three minus. It gained an H plus. So carbonate is the base.
 
-JONAH: Top tip for these: compare formulas across the arrow. The species that loses an H and gets one charge more negative is the acid. The one that gains an H and gets one charge more positive is the base.
+LUCAS: Top tip for these: compare formulas across the arrow. The species that loses an H and gets one charge more negative is the acid. The one that gains an H and gets one charge more positive is the base.
 
-MAYA: Misconceptions. One: "all acids contain hydrogen, so anything with hydrogen is an acid." No. Methane has four hydrogens and is not an acid in water at all. The hydrogen has to be able to leave as a proton.
+SOFIA: Misconceptions. One: "all acids contain hydrogen, so anything with hydrogen is an acid." No. Methane has four hydrogens and is not an acid in water at all. The hydrogen has to be able to leave as a proton.
 
-JONAH: Two: "bases are things that contain O H minus." Hydroxide is a base, but so is ammonia, carbonate, and plenty of other species with no O H at all. Brønsted–Lowry is about accepting protons, not about containing hydroxide.
+LUCAS: Two: "bases are things that contain O H minus." Hydroxide is a base, but so is ammonia, carbonate, and plenty of other species with no O H at all. Brønsted–Lowry is about accepting protons, not about containing hydroxide.
 
-MAYA: Three: "acids and bases are fixed labels." In this theory, they're roles. Water plays both, depending on what it reacts with.
+SOFIA: Three: "acids and bases are fixed labels." In this theory, they're roles. Water plays both, depending on what it reacts with.
 
-JONAH: Four: forgetting that H plus means a proton. When you write the definition, write "proton donor", not "hydrogen donor". A hydrogen atom has an electron, a proton doesn't. That one word can cost a mark.
+LUCAS: Four: forgetting that H plus means a proton. When you write the definition, write "proton donor", not "hydrogen donor". A hydrogen atom has an electron, a proton doesn't. That one word can cost a mark.
 
-MAYA: Exam tip. If asked to "define a Brønsted–Lowry acid", the answer is exactly: "a proton donor". For a base: "a proton acceptor". And if they ask you to "identify" acids and bases in an equation, look at which species gains or loses H plus across the arrow, and write the reason in a few words.
+SOFIA: Exam tip. If asked to "define a Brønsted–Lowry acid", the answer is exactly: "a proton donor". For a base: "a proton acceptor". And if they ask you to "identify" acids and bases in an equation, look at which species gains or loses H plus across the arrow, and write the reason in a few words.
 
-JONAH: Recap. Brønsted–Lowry acids donate protons, bases accept them. Proton transfer needs both. Bases need a lone pair to bond to the proton. And the same substance, like water, can act as an acid or a base depending on its partner.
+LUCAS: Recap. Brønsted–Lowry acids donate protons, bases accept them. Proton transfer needs both. Bases need a lone pair to bond to the proton. And the same substance, like water, can act as an acid or a base depending on its partner.
 
-MAYA: Next time, conjugate pairs. Every time an acid gives away a proton, it leaves behind a base. See you there.
+SOFIA: Next time, conjugate pairs. Every time an acid gives away a proton, it leaves behind a base. See you there.

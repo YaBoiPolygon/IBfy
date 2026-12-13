@@ -1,63 +1,63 @@
-MAYA: Welcome to IBfy. I'm Maya.
+SOFIA: Welcome to IBfy. I'm Sofia.
 
-JONAH: I'm Jonah, and today we're starting the normal distribution playlist. The bell curve.
+LUCAS: I'm Lucas, and today we're starting the normal distribution playlist. The bell curve.
 
-MAYA: Probably the most famous shape in all of statistics. And there's a reason it's everywhere. Let's start with a little thought experiment.
+SOFIA: Probably the most famous shape in all of statistics. And there's a reason it's everywhere. Let's start with a little thought experiment.
 
-JONAH: Go on.
+LUCAS: Go on.
 
-MAYA: Imagine you measure the battery life of a thousand phones of the same model, all fully charged and used the same way. Most of them will last close to some typical value, say twenty hours. A few will last a bit longer, a few a bit shorter. Very, very few will be way off, like twelve hours or twenty eight.
+SOFIA: Imagine you measure the battery life of a thousand phones of the same model, all fully charged and used the same way. Most of them will last close to some typical value, say twenty hours. A few will last a bit longer, a few a bit shorter. Very, very few will be way off, like twelve hours or twenty eight.
 
-JONAH: Because lots of tiny random factors push each phone up or down a little. A slightly better battery cell here, a bit more background activity there. Those little nudges mostly cancel out.
+LUCAS: Because lots of tiny random factors push each phone up or down a little. A slightly better battery cell here, a bit more background activity there. Those little nudges mostly cancel out.
 
-MAYA: Exactly. When a measurement is the result of lots of small independent effects added together, you tend to get a normal distribution. Heights, masses of apples, measurement errors, reaction times, the volume a coffee machine pours. That's why the bell curve keeps showing up.
+SOFIA: Exactly. When a measurement is the result of lots of small independent effects added together, you tend to get a normal distribution. Heights, masses of apples, measurement errors, reaction times, the volume a coffee machine pours. That's why the bell curve keeps showing up.
 
-JONAH: So what does it look like?
+LUCAS: So what does it look like?
 
-MAYA: A smooth, symmetric hump. The peak is at the mean. It's symmetric, so the mean, the median and the mode are all the same value, right in the middle. The curve gets closer and closer to the horizontal axis as you move away, but in theory it never quite touches.
+SOFIA: A smooth, symmetric hump. The peak is at the mean. It's symmetric, so the mean, the median and the mode are all the same value, right in the middle. The curve gets closer and closer to the horizontal axis as you move away, but in theory it never quite touches.
 
-JONAH: And the total area under the curve is one, because it represents all the probability.
+LUCAS: And the total area under the curve is one, because it represents all the probability.
 
-MAYA: That's the key idea for the whole playlist. For a continuous variable like this, probabilities are areas under the curve. Not heights. Areas.
+SOFIA: That's the key idea for the whole playlist. For a continuous variable like this, probabilities are areas under the curve. Not heights. Areas.
 
-JONAH: Now, notation. We write X is distributed normally with mean mu and variance sigma squared. In symbols it's X tilde N, open bracket, mu comma sigma squared, close bracket.
+LUCAS: Now, notation. We write X is distributed normally with mean mu and variance sigma squared. In symbols it's X tilde N, open bracket, mu comma sigma squared, close bracket.
 
-MAYA: And watch that second number. It's the variance, sigma squared, not the standard deviation. If you see N of twenty comma four, the standard deviation is two, not four.
+SOFIA: And watch that second number. It's the variance, sigma squared, not the standard deviation. If you see N of twenty comma four, the standard deviation is two, not four.
 
-JONAH: That one catches a lot of people on the calculator, which we'll get to in the next episode.
+LUCAS: That one catches a lot of people on the calculator, which we'll get to in the next episode.
 
-MAYA: So what do the two parameters actually do? The mean mu tells you where the centre is. Change the mean and the whole curve slides left or right without changing shape.
+SOFIA: So what do the two parameters actually do? The mean mu tells you where the centre is. Change the mean and the whole curve slides left or right without changing shape.
 
-JONAH: And the standard deviation sigma tells you how spread out it is. A small sigma gives a tall, narrow curve. A large sigma gives a short, wide one. It has to get shorter as it gets wider, because the area must stay one.
+LUCAS: And the standard deviation sigma tells you how spread out it is. A small sigma gives a tall, narrow curve. A large sigma gives a short, wide one. It has to get shorter as it gets wider, because the area must stay one.
 
-MAYA: Like the same amount of sand. Pile it in a narrow heap and it's tall. Spread it out and it's low.
+SOFIA: Like the same amount of sand. Pile it in a narrow heap and it's tall. Spread it out and it's low.
 
-JONAH: Now here's the rule of thumb that makes the normal distribution feel friendly. It's sometimes called the sixty eight, ninety five, ninety nine point seven rule.
+LUCAS: Now here's the rule of thumb that makes the normal distribution feel friendly. It's sometimes called the sixty eight, ninety five, ninety nine point seven rule.
 
-MAYA: About sixty eight percent of values lie within one standard deviation of the mean. About ninety five percent lie within two standard deviations. And about ninety nine point seven percent lie within three.
+SOFIA: About sixty eight percent of values lie within one standard deviation of the mean. About ninety five percent lie within two standard deviations. And about ninety nine point seven percent lie within three.
 
-JONAH: Let's make it concrete with the phones. Battery life is normal with mean twenty hours and standard deviation two hours.
+LUCAS: Let's make it concrete with the phones. Battery life is normal with mean twenty hours and standard deviation two hours.
 
-MAYA: So about sixty eight percent of phones last between eighteen and twenty two hours. About ninety five percent last between sixteen and twenty four hours. And almost all, ninety nine point seven percent, last between fourteen and twenty six hours.
+SOFIA: So about sixty eight percent of phones last between eighteen and twenty two hours. About ninety five percent last between sixteen and twenty four hours. And almost all, ninety nine point seven percent, last between fourteen and twenty six hours.
 
-JONAH: Now let's push that. What's the probability that a phone lasts more than twenty two hours?
+LUCAS: Now let's push that. What's the probability that a phone lasts more than twenty two hours?
 
-MAYA: Sketch it. The middle sixty eight percent is between eighteen and twenty two. That leaves thirty two percent in the two tails. The curve is symmetric, so each tail has sixteen percent. So the probability of more than twenty two hours is about zero point one six.
+SOFIA: Sketch it. The middle sixty eight percent is between eighteen and twenty two. That leaves thirty two percent in the two tails. The curve is symmetric, so each tail has sixteen percent. So the probability of more than twenty two hours is about zero point one six.
 
-JONAH: And the calculator gives zero point one five eight seven, so the rule is a great estimate. And what about less than fifteen hours?
+LUCAS: And the calculator gives zero point one five eight seven, so the rule is a great estimate. And what about less than fifteen hours?
 
-MAYA: Fifteen is two and a half standard deviations below the mean. That's beyond the ninety five percent zone, so it's less than two and a half percent, actually much less. The calculator says about zero point six percent. Rare, but not impossible.
+SOFIA: Fifteen is two and a half standard deviations below the mean. That's beyond the ninety five percent zone, so it's less than two and a half percent, actually much less. The calculator says about zero point six percent. Rare, but not impossible.
 
-JONAH: That's a really useful skill, by the way: estimating before calculating. If your calculator answer disagrees wildly with your sketch, something went wrong.
+LUCAS: That's a really useful skill, by the way: estimating before calculating. If your calculator answer disagrees wildly with your sketch, something went wrong.
 
-MAYA: Common mistakes for this first episode. One: thinking the height of the curve is a probability. It isn't. The probability of exactly twenty hours, to infinite precision, is zero. Only intervals have probability.
+SOFIA: Common mistakes for this first episode. One: thinking the height of the curve is a probability. It isn't. The probability of exactly twenty hours, to infinite precision, is zero. Only intervals have probability.
 
-JONAH: Which also means less than and less than or equal to give the same answer for a normal distribution. That's different from the binomial.
+LUCAS: Which also means less than and less than or equal to give the same answer for a normal distribution. That's different from the binomial.
 
-MAYA: Two: mixing up variance and standard deviation in the notation. Three: forgetting symmetry. Symmetry is your best friend in paper one questions where there's no calculator.
+SOFIA: Two: mixing up variance and standard deviation in the notation. Three: forgetting symmetry. Symmetry is your best friend in paper one questions where there's no calculator.
 
-JONAH: Exam tip. Always draw a quick sketch: a bell curve, the mean in the middle, the values you care about marked, and the region you want shaded. It takes ten seconds and it can earn a mark on its own, and it stops you shading the wrong tail.
+LUCAS: Exam tip. Always draw a quick sketch: a bell curve, the mean in the middle, the values you care about marked, and the region you want shaded. It takes ten seconds and it can earn a mark on its own, and it stops you shading the wrong tail.
 
-MAYA: Recap. The normal distribution is a symmetric bell curve centred at the mean, with spread set by the standard deviation. Probabilities are areas, the total area is one, and roughly sixty eight, ninety five and ninety nine point seven percent of values lie within one, two and three standard deviations.
+SOFIA: Recap. The normal distribution is a symmetric bell curve centred at the mean, with spread set by the standard deviation. Probabilities are areas, the total area is one, and roughly sixty eight, ninety five and ninety nine point seven percent of values lie within one, two and three standard deviations.
 
-JONAH: Next episode, we pick up the calculator and find exact areas.
+LUCAS: Next episode, we pick up the calculator and find exact areas.

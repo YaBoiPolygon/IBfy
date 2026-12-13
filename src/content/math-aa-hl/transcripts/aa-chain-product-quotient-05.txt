@@ -1,65 +1,65 @@
-MAYA: Welcome back to IBfy. I'm Maya.
+SOFIA: Welcome back to IBfy. I'm Sofia.
 
-JONAH: I'm Jonah. We now have three rules: chain, product and quotient. Today is about what happens when they all show up in the same function.
+LUCAS: I'm Lucas. We now have three rules: chain, product and quotient. Today is about what happens when they all show up in the same function.
 
-MAYA: The rule mashup. And the secret is not more formulas. It's one skill: identifying the outermost structure.
+SOFIA: The rule mashup. And the secret is not more formulas. It's one skill: identifying the outermost structure.
 
-JONAH: Here's the analogy I like. A function is like a set of Russian dolls, or a wrapped present with layers of paper. You don't try to open all the layers at once. You find the outer layer, deal with it, and then look at what's inside.
+LUCAS: Here's the analogy I like. A function is like a set of Russian dolls, or a wrapped present with layers of paper. You don't try to open all the layers at once. You find the outer layer, deal with it, and then look at what's inside.
 
-MAYA: So the question you ask first is: if I were evaluating this function on a calculator, what would be the very last operation I'd do?
+SOFIA: So the question you ask first is: if I were evaluating this function on a calculator, what would be the very last operation I'd do?
 
-JONAH: Let's try it. Take y equals x squared times sine of three x. If I plug in a number, I'd work out x squared, I'd work out sine of three x, and then the last thing I'd do is multiply them.
+LUCAS: Let's try it. Take y equals x squared times sine of three x. If I plug in a number, I'd work out x squared, I'd work out sine of three x, and then the last thing I'd do is multiply them.
 
-MAYA: So the outer structure is a product. Product rule first. And inside one of the factors, sine of three x, there's a chain rule waiting.
+SOFIA: So the outer structure is a product. Product rule first. And inside one of the factors, sine of three x, there's a chain rule waiting.
 
-JONAH: Now try y equals e to the x squared sine x. What's the last operation?
+LUCAS: Now try y equals e to the x squared sine x. What's the last operation?
 
-MAYA: I'd work out x squared sine x first, and then raise e to that power. So the outermost thing is e to the something. Chain rule first. And then the "something" is a product, so the inner derivative needs the product rule.
+SOFIA: I'd work out x squared sine x first, and then raise e to that power. So the outermost thing is e to the something. Chain rule first. And then the "something" is a product, so the inner derivative needs the product rule.
 
-JONAH: Same ingredients, totally different structure. That's why identifying the outermost layer matters so much.
+LUCAS: Same ingredients, totally different structure. That's why identifying the outermost layer matters so much.
 
-MAYA: Let's do a big worked example. Differentiate y equals x times the square root of one plus x squared. Then simplify.
+SOFIA: Let's do a big worked example. Differentiate y equals x times the square root of one plus x squared. Then simplify.
 
-JONAH: Last operation: multiply x by the square root. So product rule. u equals x, v equals one plus x squared to the power one half.
+LUCAS: Last operation: multiply x by the square root. So product rule. u equals x, v equals one plus x squared to the power one half.
 
-MAYA: u dash is one. v dash needs the chain rule: bring down the half, one plus x squared to the minus a half, times the inner derivative two x. The half and the two cancel, so v dash is x over the square root of one plus x squared.
+SOFIA: u dash is one. v dash needs the chain rule: bring down the half, one plus x squared to the minus a half, times the inner derivative two x. The half and the two cancel, so v dash is x over the square root of one plus x squared.
 
-JONAH: Product rule: u dash v plus u v dash. That's the square root of one plus x squared, plus x times x over the square root of one plus x squared.
+LUCAS: Product rule: u dash v plus u v dash. That's the square root of one plus x squared, plus x times x over the square root of one plus x squared.
 
-MAYA: Now simplify. Put everything over the common denominator, the square root of one plus x squared. The first term becomes one plus x squared over that root. Add x squared over that root.
+SOFIA: Now simplify. Put everything over the common denominator, the square root of one plus x squared. The first term becomes one plus x squared over that root. Add x squared over that root.
 
-JONAH: Total: one plus two x squared, over the square root of one plus x squared.
+LUCAS: Total: one plus two x squared, over the square root of one plus x squared.
 
-MAYA: Lovely. And notice the simplification trick: multiplying the first term top and bottom by the root, because root times root gives back what's inside.
+SOFIA: Lovely. And notice the simplification trick: multiplying the first term top and bottom by the root, because root times root gives back what's inside.
 
-JONAH: Now a quotient with a chain inside. y equals sine two x over e to the x.
+LUCAS: Now a quotient with a chain inside. y equals sine two x over e to the x.
 
-MAYA: Outer structure is a fraction. But here's a pro move: you can rewrite it as a product. Sine two x times e to the minus x. Then the product rule is often cleaner than the quotient rule.
+SOFIA: Outer structure is a fraction. But here's a pro move: you can rewrite it as a product. Sine two x times e to the minus x. Then the product rule is often cleaner than the quotient rule.
 
-JONAH: Let's do it that way. u is sine two x, u dash is two cos two x. v is e to the minus x, v dash is minus e to the minus x.
+LUCAS: Let's do it that way. u is sine two x, u dash is two cos two x. v is e to the minus x, v dash is minus e to the minus x.
 
-MAYA: u dash v plus u v dash: two cos two x e to the minus x, minus sine two x e to the minus x. Factor out e to the minus x: e to the minus x times two cos two x minus sine two x.
+SOFIA: u dash v plus u v dash: two cos two x e to the minus x, minus sine two x e to the minus x. Factor out e to the minus x: e to the minus x times two cos two x minus sine two x.
 
-JONAH: No messy squared denominator at all. That's why it's worth asking whether you even need the quotient rule.
+LUCAS: No messy squared denominator at all. That's why it's worth asking whether you even need the quotient rule.
 
-MAYA: One more, the nastiest kind. y equals ln of x over x plus one.
+SOFIA: One more, the nastiest kind. y equals ln of x over x plus one.
 
-JONAH: Outer layer: ln. So it's one over the inside times the derivative of the inside. But the inside is a fraction, which means a quotient rule inside a chain rule.
+LUCAS: Outer layer: ln. So it's one over the inside times the derivative of the inside. But the inside is a fraction, which means a quotient rule inside a chain rule.
 
-MAYA: Or, use log laws first. ln of a over b is ln a minus ln b. So y equals ln x minus ln of x plus one.
+SOFIA: Or, use log laws first. ln of a over b is ln a minus ln b. So y equals ln x minus ln of x plus one.
 
-JONAH: And now it's trivial. One over x minus one over x plus one. Combine: x plus one minus x, over x times x plus one. So one over x times x plus one.
+LUCAS: And now it's trivial. One over x minus one over x plus one. Combine: x plus one minus x, over x times x plus one. So one over x times x plus one.
 
-MAYA: Simplify before you differentiate, whenever you can. Logs especially. Log laws can turn a horrible chain-quotient mashup into two one-line derivatives.
+SOFIA: Simplify before you differentiate, whenever you can. Logs especially. Log laws can turn a horrible chain-quotient mashup into two one-line derivatives.
 
-JONAH: Common mistakes. Number one: misidentifying the outer layer. If you start with the wrong rule, everything after is wrong.
+LUCAS: Common mistakes. Number one: misidentifying the outer layer. If you start with the wrong rule, everything after is wrong.
 
-MAYA: Number two: losing track of brackets. With nested rules, write each piece in its own bracket, and only expand at the very end.
+SOFIA: Number two: losing track of brackets. With nested rules, write each piece in its own bracket, and only expand at the very end.
 
-JONAH: Number three: stopping before you simplify, when the question says "simplify" or a follow-up needs a clean form.
+LUCAS: Number three: stopping before you simplify, when the question says "simplify" or a follow-up needs a clean form.
 
-MAYA: Exam tip: before you write a single derivative, spend five seconds asking: what's the last operation? Then ask: can I simplify first, using index laws or log laws? Those two questions remove most of the pain from these mashups.
+SOFIA: Exam tip: before you write a single derivative, spend five seconds asking: what's the last operation? Then ask: can I simplify first, using index laws or log laws? Those two questions remove most of the pain from these mashups.
 
-JONAH: Recap. Find the last operation; that's your first rule. Work outwards in, one layer at a time. Rewrite quotients as products with negative powers when it helps. Use log laws to break up logs before differentiating. And keep everything in brackets until the end.
+LUCAS: Recap. Find the last operation; that's your first rule. Work outwards in, one layer at a time. Rewrite quotients as products with negative powers when it helps. Use log laws to break up logs before differentiating. And keep everything in brackets until the end.
 
-MAYA: Next and final episode in this playlist: exam strategy, including the famous table-of-values questions. See you there.
+SOFIA: Next and final episode in this playlist: exam strategy, including the famous table-of-values questions. See you there.

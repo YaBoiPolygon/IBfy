@@ -1,53 +1,53 @@
-MAYA: Here's a sentence that's wrong, and you've probably heard someone say it: "That acid is really strong, it's very concentrated." In chemistry, strong and concentrated mean completely different things.
+SOFIA: Here's a sentence that's wrong, and you've probably heard someone say it: "That acid is really strong, it's very concentrated." In chemistry, strong and concentrated mean completely different things.
 
-JONAH: Concentration is about how much acid is dissolved in a given volume. Strength is about how completely the acid dissociates, or splits up into ions, in water.
+LUCAS: Concentration is about how much acid is dissolved in a given volume. Strength is about how completely the acid dissociates, or splits up into ions, in water.
 
-MAYA: A strong acid dissociates completely. Every single molecule gives up its proton. Hydrochloric acid: H C l goes to H plus plus C l minus, with a one-way arrow. All of it.
+SOFIA: A strong acid dissociates completely. Every single molecule gives up its proton. Hydrochloric acid: H C l goes to H plus plus C l minus, with a one-way arrow. All of it.
 
-JONAH: A weak acid only dissociates partially. Ethanoic acid, the acid in vinegar: C H three C O O H, in equilibrium with C H three C O O minus plus H plus. Equilibrium arrow. At typical concentrations, only about one molecule in a hundred is dissociated at any moment.
+LUCAS: A weak acid only dissociates partially. Ethanoic acid, the acid in vinegar: C H three C O O H, in equilibrium with C H three C O O minus plus H plus. Equilibrium arrow. At typical concentrations, only about one molecule in a hundred is dissociated at any moment.
 
-MAYA: I like to think of it like a crowd at a concert. In a strong acid, everybody has thrown their hat into the air. In a weak acid, most people are holding on to their hats, and only a few at a time throw one up and catch it again.
+SOFIA: I like to think of it like a crowd at a concert. In a strong acid, everybody has thrown their hat into the air. In a weak acid, most people are holding on to their hats, and only a few at a time throw one up and catch it again.
 
-JONAH: So you could have a dilute strong acid, like zero point zero zero one moles per decimetre cubed hydrochloric acid, and a concentrated weak acid, like glacial ethanoic acid. Strength and concentration are independent.
+LUCAS: So you could have a dilute strong acid, like zero point zero zero one moles per decimetre cubed hydrochloric acid, and a concentrated weak acid, like glacial ethanoic acid. Strength and concentration are independent.
 
-MAYA: The strong acids you should know: hydrochloric, nitric and sulfuric. Weak acids you'll meet: ethanoic acid and other carboxylic acids, carbonic acid, which is dissolved carbon dioxide, and phosphoric acid.
+SOFIA: The strong acids you should know: hydrochloric, nitric and sulfuric. Weak acids you'll meet: ethanoic acid and other carboxylic acids, carbonic acid, which is dissolved carbon dioxide, and phosphoric acid.
 
-JONAH: Same for bases. Strong bases dissociate completely: group one hydroxides like sodium hydroxide and potassium hydroxide, and barium hydroxide. Weak bases react only partially with water: ammonia and amines are the classic examples.
+LUCAS: Same for bases. Strong bases dissociate completely: group one hydroxides like sodium hydroxide and potassium hydroxide, and barium hydroxide. Weak bases react only partially with water: ammonia and amines are the classic examples.
 
-MAYA: Now, how can you tell a strong acid from a weak acid in the lab, if both are at the same concentration? There are three standard tests, and they all depend on the concentration of ions.
+SOFIA: Now, how can you tell a strong acid from a weak acid in the lab, if both are at the same concentration? There are three standard tests, and they all depend on the concentration of ions.
 
-JONAH: Test one: pH. At the same concentration, the strong acid has much more H plus, so a lower pH. Zero point one moles per decimetre cubed hydrochloric acid has a pH of one. Ethanoic acid at the same concentration has a pH of about three.
+LUCAS: Test one: pH. At the same concentration, the strong acid has much more H plus, so a lower pH. Zero point one moles per decimetre cubed hydrochloric acid has a pH of one. Ethanoic acid at the same concentration has a pH of about three.
 
-MAYA: Two pH units, which, remember, is a factor of a hundred in H plus concentration.
+SOFIA: Two pH units, which, remember, is a factor of a hundred in H plus concentration.
 
-JONAH: Test two: electrical conductivity. More ions means better conduction. The strong acid conducts much better.
+LUCAS: Test two: electrical conductivity. More ions means better conduction. The strong acid conducts much better.
 
-MAYA: Test three: rate of reaction with a metal like magnesium, or with a carbonate. More H plus means more frequent collisions, so the strong acid fizzes faster.
+SOFIA: Test three: rate of reaction with a metal like magnesium, or with a carbonate. More H plus means more frequent collisions, so the strong acid fizzes faster.
 
-JONAH: Now here's the twist that every exam loves. Take twenty-five centimetres cubed of each acid, both at zero point one moles per decimetre cubed. Which one needs more sodium hydroxide to neutralise it?
+LUCAS: Now here's the twist that every exam loves. Take twenty-five centimetres cubed of each acid, both at zero point one moles per decimetre cubed. Which one needs more sodium hydroxide to neutralise it?
 
-MAYA: The answer is: they need exactly the same amount.
+SOFIA: The answer is: they need exactly the same amount.
 
-JONAH: Because the total amount of acid is the same. Zero point zero zero two five moles of each. As the sodium hydroxide removes H plus from the weak acid, the equilibrium shifts to the right, by Le Chatelier, releasing more H plus. Eventually every ethanoic acid molecule gets neutralised.
+LUCAS: Because the total amount of acid is the same. Zero point zero zero two five moles of each. As the sodium hydroxide removes H plus from the weak acid, the equilibrium shifts to the right, by Le Chatelier, releasing more H plus. Eventually every ethanoic acid molecule gets neutralised.
 
-MAYA: So strength affects the H plus concentration at any moment, but not the total amount of acid available to react. Same with the total volume of gas produced with excess magnesium. The weak acid produces the same total amount of hydrogen, just more slowly.
+SOFIA: So strength affects the H plus concentration at any moment, but not the total amount of acid available to react. Same with the total volume of gas produced with excess magnesium. The weak acid produces the same total amount of hydrogen, just more slowly.
 
-JONAH: Let's do a worked example on that. Equal volumes of zero point one zero moles per decimetre cubed hydrochloric acid and ethanoic acid each react with excess magnesium ribbon. Compare the observations.
+LUCAS: Let's do a worked example on that. Equal volumes of zero point one zero moles per decimetre cubed hydrochloric acid and ethanoic acid each react with excess magnesium ribbon. Compare the observations.
 
-MAYA: The hydrochloric acid fizzes more vigorously at the start, because the H plus concentration is higher, so the rate is higher. But both eventually give the same volume of hydrogen, because both contain the same amount of acid.
+SOFIA: The hydrochloric acid fizzes more vigorously at the start, because the H plus concentration is higher, so the rate is higher. But both eventually give the same volume of hydrogen, because both contain the same amount of acid.
 
-JONAH: On a graph of volume against time, the hydrochloric acid curve is steeper at the start, but both level off at the same final volume.
+LUCAS: On a graph of volume against time, the hydrochloric acid curve is steeper at the start, but both level off at the same final volume.
 
-MAYA: Misconceptions. One: "strong means concentrated." No, strong means fully dissociated.
+SOFIA: Misconceptions. One: "strong means concentrated." No, strong means fully dissociated.
 
-JONAH: Two: "weak acids need less base to neutralise." No, the same amount, if they're the same concentration and both monoprotic.
+LUCAS: Two: "weak acids need less base to neutralise." No, the same amount, if they're the same concentration and both monoprotic.
 
-MAYA: Three: "a weak acid has a high pH." Not necessarily. A concentrated weak acid can have a lower pH than a very dilute strong acid. Only compare strength using pH when concentrations are equal.
+SOFIA: Three: "a weak acid has a high pH." Not necessarily. A concentrated weak acid can have a lower pH than a very dilute strong acid. Only compare strength using pH when concentrations are equal.
 
-JONAH: Four: writing an equilibrium arrow for a strong acid, or a one-way arrow for a weak acid. The arrow type itself shows your understanding. Examiners do check it.
+LUCAS: Four: writing an equilibrium arrow for a strong acid, or a one-way arrow for a weak acid. The arrow type itself shows your understanding. Examiners do check it.
 
-MAYA: Exam tip. If asked to "distinguish" between a strong and a weak acid, always specify "at the same concentration", then name the test and give the expected result for each. For example: "Measure the pH of both at the same concentration. The strong acid has the lower pH."
+SOFIA: Exam tip. If asked to "distinguish" between a strong and a weak acid, always specify "at the same concentration", then name the test and give the expected result for each. For example: "Measure the pH of both at the same concentration. The strong acid has the lower pH."
 
-JONAH: Recap. Strength is the degree of dissociation. Strong acids and bases dissociate fully, weak ones only partially, and they're shown with an equilibrium arrow. At equal concentration, the strong acid has a lower pH, higher conductivity and reacts faster. But both need the same amount of base to neutralise.
+LUCAS: Recap. Strength is the degree of dissociation. Strong acids and bases dissociate fully, weak ones only partially, and they're shown with an equilibrium arrow. At equal concentration, the strong acid has a lower pH, higher conductivity and reacts faster. But both need the same amount of base to neutralise.
 
-MAYA: Next time, our final episode: neutralisation, titrations, and the dramatic shape of the pH curve. See you there.
+SOFIA: Next time, our final episode: neutralisation, titrations, and the dramatic shape of the pH curve. See you there.

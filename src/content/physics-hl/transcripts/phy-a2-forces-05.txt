@@ -1,0 +1,55 @@
+LUCAS: Welcome back. Drop a marble into a jar of honey. It doesn't plunge to the bottom. It sinks slowly, at a steady speed. Today we find out why, using Stokes' law.
+
+SOFIA: First, a new word. Viscosity. It's a measure of how thick and sticky a fluid is, how much it resists flowing. Honey and glycerol have high viscosity. Water has low viscosity. Air, very low.
+
+LUCAS: Viscosity has the symbol eta, and its unit is the pascal second.
+
+SOFIA: When an object moves through a viscous fluid, the fluid drags on it. For a small sphere moving slowly, that viscous drag force is given by Stokes' law. F d equals six pi eta r v.
+
+LUCAS: Eta is the viscosity. r is the radius of the sphere. And v is its speed relative to the fluid. So the drag is proportional to the speed. Twice as fast, twice the drag.
+
+SOFIA: That's different from the skydiver earlier in the course, where drag was proportional to v squared. Stokes' law is for small, slow, smooth situations.
+
+LUCAS: And that's the key condition. Stokes' law only applies when the flow around the sphere is laminar. Laminar means streamline flow, smooth layers of fluid sliding past each other, with no swirling or turbulence.
+
+SOFIA: In practice that means: a small, smooth sphere, moving slowly, in a fluid, far from the walls of the container. If a question asks for one condition for Stokes' law, any of those is a mark. "Laminar flow" is the safest.
+
+LUCAS: Now let's follow a steel ball dropped into glycerol. Three forces act on it. Weight, downwards. Buoyancy, upwards. And viscous drag, upwards, because the ball is moving down.
+
+SOFIA: At first the ball is slow, so drag is small. Weight is bigger than buoyancy plus drag, so it accelerates downwards. As it speeds up, drag grows. Eventually weight equals buoyancy plus drag. Resultant force zero. The ball falls at a constant terminal velocity.
+
+LUCAS: Same story as the skydiver, but in a liquid, and with buoyancy as a third force. On your free-body diagram at terminal velocity, the two upward arrows together should look the same length as the weight arrow.
+
+SOFIA: Let's do the classic calculation from our question bank. A steel ball, radius one point five millimetres, falls through glycerol. Steel's density is seven thousand eight hundred kilograms per cubic metre. Glycerol's density is one thousand two hundred and sixty. Glycerol's viscosity is one point four pascal seconds. Show that the terminal velocity is about two point three centimetres per second.
+
+LUCAS: Start with the balance at terminal velocity. Weight equals buoyancy plus drag.
+
+SOFIA: Weight is rho steel times V times g. Buoyancy is rho glycerol times V times g. And drag is six pi eta r v t. The volume of a sphere is four thirds pi r cubed.
+
+LUCAS: So rho steel V g, minus rho glycerol V g, equals six pi eta r v t. Rearrange for v t, and the pi's and some r's cancel. You get v t equals two r squared, times rho steel minus rho glycerol, times g, all over nine eta.
+
+SOFIA: That's a really useful formula to be able to derive. Now plug in. r is one point five times ten to the minus three metres. Squared, that's two point two five times ten to the minus six.
+
+LUCAS: The density difference is seven thousand eight hundred minus one thousand two hundred and sixty. Six thousand five hundred and forty.
+
+SOFIA: Top line: two times two point two five times ten to the minus six, times six thousand five hundred and forty, times nine point eight one. That's about zero point two eight nine.
+
+LUCAS: Bottom line: nine times one point four. Twelve point six.
+
+SOFIA: Zero point two eight nine divided by twelve point six. About zero point zero two three metres per second. Two point three centimetres per second. Done.
+
+LUCAS: And here's why buoyancy matters. Glycerol is fairly dense. Its buoyancy is about sixteen percent of the steel ball's weight. Leave it out, and your answer comes out noticeably too big.
+
+SOFIA: This is also how viscosity is measured in the lab. The falling ball method. Drop a ball into a tall tube of liquid, wait until it reaches terminal velocity, time it between two marks, and use the formula backwards to find eta.
+
+LUCAS: Practical details that come up in questions. Start timing well below the surface, so the ball has reached terminal velocity. Use a wide tube, so the walls don't affect the flow. And keep the temperature constant, because viscosity drops a lot when liquids warm up. Warm honey pours much more easily.
+
+SOFIA: Notice how the formula behaves. Terminal velocity is proportional to r squared. Double the radius, and the ball falls four times faster. Bigger balls really do sink faster in thick liquids.
+
+LUCAS: Common mistakes. One: forgetting buoyancy. Two: using the diameter instead of the radius. Halve it! Three: forgetting to convert millimetres to metres. Four: applying Stokes' law to large, fast objects, where the flow becomes turbulent.
+
+SOFIA: Exam tip. For a "show that" question, write the force balance in words first. "At terminal velocity, weight equals buoyancy plus viscous drag." Then substitute the formulas. Then the numbers. And give your final answer to one more significant figure than the value you're showing.
+
+LUCAS: Recap. Viscous drag on a small sphere: F d equals six pi eta r v, valid for laminar flow. Falling through a liquid: weight down, buoyancy and drag up. At terminal velocity they balance, giving v t equals two r squared delta rho g over nine eta.
+
+SOFIA: Next episode, equilibrium and resolving forces. The exam strategy episode.

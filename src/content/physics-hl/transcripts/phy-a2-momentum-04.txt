@@ -1,0 +1,26 @@
+SOFIA: Welcome back to Momentum! Momentum is conserved in EVERY isolated collision—whether things bounce cleanly, crumple together, or explode apart. What actually distinguishes elastic, inelastic, and explosive events? Kinetic energy!
+
+LUCAS: Let's keep the three categories razor-sharp:
+- Elastic collision: BOTH momentum AND total kinetic energy are conserved! Think hard billiard balls or ideal gas atoms bouncing off each other. Quick check for 1D elastic collisions: relative speed of approach equals relative speed of separation!
+- Inelastic collision: momentum IS conserved, total kinetic energy is NOT—some KE turns into internal thermal energy, sound, and permanent deformation! If the objects stick together, it's called a perfectly inelastic collision (maximum possible KE loss!).
+- Explosion (or recoil): starts at rest with zero momentum, springs/gunpowder blast two pieces apart, total momentum stays ZERO, and total kinetic energy INCREASES (converted from chemical or elastic potential energy)!
+
+SOFIA: Check our two trolleys from last episode! In Q3, the two-kilogram trolley at three point zero metres per second stuck to a stationary one-kilogram trolley, moving together at two point zero metres per second. Let's check kinetic energy!
+
+LUCAS: Before: one half times two point zero times three squared equals nine point zero joules. After: one half times three point zero times two squared equals six point zero joules! Three point zero joules were lost to thermal energy, sound, and deforming the latch! Total energy IS conserved—only kinetic energy dropped!
+
+SOFIA: Now check Cart A and Cart B from Q7! Before: one half times zero point four zero times five squared equals five point zero joules. After: A has one half times zero point four zero times one squared (zero point two joules), and B has one half times zero point six zero times four squared (four point eight joules). Sum: zero point two plus four point eight equals five point zero joules! Exact match—elastic!
+
+LUCAS: Now let's unlock one of the fastest IB algebra shortcuts in the data booklet: E k equals p squared over two m! (Comes straight from one half m v squared multiplied top and bottom by m!)
+
+SOFIA: Watch how brilliantly that explains rifle recoil—like Q4 in our bank! A four point zero kilogram rifle fires a ten-gram bullet (zero point zero one zero kg!) horizontally at four hundred metres per second! Find recoil speed AND compare both kinetic energies!
+
+LUCAS: Momentum before is zero. Bullet momentum is zero point zero one zero times four hundred equals plus four point zero newton seconds. So rifle momentum is minus four point zero newton seconds! Divide by rifle mass four point zero kg: recoil speed is one point zero metres per second backwards!
+
+SOFIA: Wait—both the bullet and the rifle have the EXACT same magnitude of momentum: four point zero newton seconds! Do they get the same kinetic energy?!
+
+LUCAS: Not even close! Bullet KE: one half times zero point zero one zero times four hundred squared equals EIGHT HUNDRED joules! Rifle KE: one half times four point zero times one squared equals only TWO joules! Why a four-hundred-to-one split?! Because E k equals p squared over two m—at EQUAL momentum, kinetic energy is inversely proportional to mass! The rifle is four hundred times heavier than the bullet, so the bullet steals four hundred times more kinetic energy!
+
+SOFIA: And flip that shortcut for equal KINETIC ENERGY—like Q5! Object X has mass m, object Y has mass four m, same kinetic energy. What is p Y divided by p X? From p equals root two m E k, momentum goes as SQUARE ROOT of mass! Root four equals TWO—not four!
+
+LUCAS: Recap: elastic conserves KE, inelastic loses KE, explosions gain KE, E k equals p squared over two m explains why light fragments carry most energy in recoil and alpha decay! Next episode: 2D collisions!

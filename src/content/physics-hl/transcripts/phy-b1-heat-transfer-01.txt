@@ -1,57 +1,57 @@
-MAYA: Welcome to IBfy. Jonah, picture this. You're camping, it's cold, and you're sitting by a fire with a metal mug of hot chocolate. How many ways is energy reaching you or leaving you right now?
+SOFIA: Welcome to IBfy. Lucas, picture this. You're camping, it's cold, and you're sitting by a fire with a metal mug of hot chocolate. How many ways is energy reaching you or leaving you right now?
 
-JONAH: Well, my face is warm from the fire, my hands are warm from the mug, and I guess the air above the fire is hot too. So, three?
+LUCAS: Well, my face is warm from the fire, my hands are warm from the mug, and I guess the air above the fire is hot too. So, three?
 
-MAYA: Three is exactly right, and you've just named the three mechanisms of thermal energy transfer: radiation, conduction and convection. Today's job is to understand each one at the level of particles and waves.
+SOFIA: Three is exactly right, and you've just named the three mechanisms of thermal energy transfer: radiation, conduction and convection. Today's job is to understand each one at the level of particles and waves.
 
-JONAH: Let's start with the mug. That's conduction, right?
+LUCAS: Let's start with the mug. That's conduction, right?
 
-MAYA: Yes. Conduction is the transfer of energy through a material without the material itself moving along. Picture a line of people passing buckets. The particles at the hot end vibrate more vigorously, they bump into their neighbours, and pass some of that kinetic energy along. Nobody leaves their spot, but energy travels down the line.
+SOFIA: Yes. Conduction is the transfer of energy through a material without the material itself moving along. Picture a line of people passing buckets. The particles at the hot end vibrate more vigorously, they bump into their neighbours, and pass some of that kinetic energy along. Nobody leaves their spot, but energy travels down the line.
 
-JONAH: So why does a metal mug feel so much hotter than a ceramic one at the same temperature?
+LUCAS: So why does a metal mug feel so much hotter than a ceramic one at the same temperature?
 
-MAYA: Metals have a secret weapon: free electrons. These delocalised electrons can wander through the whole lattice, carrying energy quickly from hot regions to cold ones. So metals have a high thermal conductivity. Non-metals rely only on lattice vibrations, which are slower. That's also why a metal bench feels colder than a wooden bench on a winter morning, even though they're at the same temperature.
+SOFIA: Metals have a secret weapon: free electrons. These delocalised electrons can wander through the whole lattice, carrying energy quickly from hot regions to cold ones. So metals have a high thermal conductivity. Non-metals rely only on lattice vibrations, which are slower. That's also why a metal bench feels colder than a wooden bench on a winter morning, even though they're at the same temperature.
 
-JONAH: Wait, same temperature but it feels colder?
+LUCAS: Wait, same temperature but it feels colder?
 
-MAYA: Your skin doesn't sense temperature directly; it senses the rate at which energy flows out of your hand. The metal conducts energy away from your skin much faster, so it feels colder. It's a classic misconception that the metal is actually colder.
+SOFIA: Your skin doesn't sense temperature directly; it senses the rate at which energy flows out of your hand. The metal conducts energy away from your skin much faster, so it feels colder. It's a classic misconception that the metal is actually colder.
 
-JONAH: That's a good one. Is there an equation for conduction?
+LUCAS: That's a good one. Is there an equation for conduction?
 
-MAYA: There is. The rate of energy transfer, delta Q over delta t, equals k times A times delta T over delta x. Here k is the thermal conductivity of the material, A is the cross-sectional area, delta T is the temperature difference across the material, and delta x is its thickness.
+SOFIA: There is. The rate of energy transfer, delta Q over delta t, equals k times A times delta T over delta x. Here k is the thermal conductivity of the material, A is the cross-sectional area, delta T is the temperature difference across the material, and delta x is its thickness.
 
-JONAH: So a thicker wall means less energy loss, a bigger window means more, and a bigger temperature difference means more. That all makes sense.
+LUCAS: So a thicker wall means less energy loss, a bigger window means more, and a bigger temperature difference means more. That all makes sense.
 
-MAYA: Let's do a quick number. A glass window, area one point two square metres, thickness four millimetres, so zero point zero zero four metres. Glass has k of about zero point eight watts per metre per kelvin. The inside surface is at eighteen degrees, outside surface at six.
+SOFIA: Let's do a quick number. A glass window, area one point two square metres, thickness four millimetres, so zero point zero zero four metres. Glass has k of about zero point eight watts per metre per kelvin. The inside surface is at eighteen degrees, outside surface at six.
 
-JONAH: So delta T is twelve. Then zero point eight times one point two is zero point nine six. Times twelve gives eleven point five two. Divide by zero point zero zero four...
+LUCAS: So delta T is twelve. Then zero point eight times one point two is zero point nine six. Times twelve gives eleven point five two. Divide by zero point zero zero four...
 
-MAYA: Which is the same as multiplying by two hundred and fifty.
+SOFIA: Which is the same as multiplying by two hundred and fifty.
 
-JONAH: About two thousand eight hundred and eighty watts. That's nearly three kilowatts through one window!
+LUCAS: About two thousand eight hundred and eighty watts. That's nearly three kilowatts through one window!
 
-MAYA: Which is why we double glaze. And notice the trap: if you'd left the thickness as four millimetres, you'd get an answer a thousand times too small.
+SOFIA: Which is why we double glaze. And notice the trap: if you'd left the thickness as four millimetres, you'd get an answer a thousand times too small.
 
-JONAH: Okay, now the air above the fire. Convection.
+LUCAS: Okay, now the air above the fire. Convection.
 
-MAYA: Convection happens in fluids, so liquids and gases. When a fluid is heated, it expands, its density decreases, and it rises. Cooler, denser fluid sinks to take its place. You get a circulating loop called a convection current. The key thing is that the fluid itself moves and carries the energy with it.
+SOFIA: Convection happens in fluids, so liquids and gases. When a fluid is heated, it expands, its density decreases, and it rises. Cooler, denser fluid sinks to take its place. You get a circulating loop called a convection current. The key thing is that the fluid itself moves and carries the energy with it.
 
-JONAH: So conduction is passing the bucket, and convection is people running with the bucket.
+LUCAS: So conduction is passing the bucket, and convection is people running with the bucket.
 
-MAYA: Lovely. And that's why convection can't happen in a solid: the particles can't flow. You'll see convection in a pan of soup, in sea breezes, and in the atmosphere driving weather. In IB it's treated qualitatively, so no equation, but you must explain it using density changes.
+SOFIA: Lovely. And that's why convection can't happen in a solid: the particles can't flow. You'll see convection in a pan of soup, in sea breezes, and in the atmosphere driving weather. In IB it's treated qualitatively, so no equation, but you must explain it using density changes.
 
-JONAH: And finally the fire warming my face. Radiation.
+LUCAS: And finally the fire warming my face. Radiation.
 
-MAYA: Thermal radiation is energy carried by electromagnetic waves, mostly infrared at everyday temperatures. Every object above absolute zero emits it, because the charged particles inside are constantly jiggling. It's the only one of the three that works through a vacuum, which is how sunlight crosses a hundred and fifty million kilometres of empty space to reach us.
+SOFIA: Thermal radiation is energy carried by electromagnetic waves, mostly infrared at everyday temperatures. Every object above absolute zero emits it, because the charged particles inside are constantly jiggling. It's the only one of the three that works through a vacuum, which is how sunlight crosses a hundred and fifty million kilometres of empty space to reach us.
 
-JONAH: So conduction and convection need particles, radiation doesn't.
+LUCAS: So conduction and convection need particles, radiation doesn't.
 
-MAYA: Exactly, a favourite multiple-choice question. A perfect absorber and emitter is called a black body, and its emitted power follows the Stefan Boltzmann law: luminosity L equals sigma times A times T to the fourth.
+SOFIA: Exactly, a favourite multiple-choice question. A perfect absorber and emitter is called a black body, and its emitted power follows the Stefan Boltzmann law: luminosity L equals sigma times A times T to the fourth.
 
-JONAH: Fourth power? So doubling the temperature gives sixteen times the power.
+LUCAS: Fourth power? So doubling the temperature gives sixteen times the power.
 
-MAYA: Yes. And hotter objects peak at shorter wavelengths, which is Wien's law. A dull red stove ring and a blue-white star are both telling you their temperature through their colour. We'll dig into both laws in later episodes. Exam tip for today: when you explain conduction, mention particle collisions and, for metals, free electrons. When you explain convection, mention expansion, lower density, and the fluid rising. Examiners want the mechanism, not just the name.
+SOFIA: Yes. And hotter objects peak at shorter wavelengths, which is Wien's law. A dull red stove ring and a blue-white star are both telling you their temperature through their colour. We'll dig into both laws in later episodes. Exam tip for today: when you explain conduction, mention particle collisions and, for metals, free electrons. When you explain convection, mention expansion, lower density, and the fluid rising. Examiners want the mechanism, not just the name.
 
-JONAH: Recap. Conduction: energy passed through a material by collisions and free electrons, rate equals k A delta T over delta x. Convection: fluid expands, becomes less dense, rises, carrying energy. Radiation: electromagnetic waves, works in a vacuum, grows with T to the fourth.
+LUCAS: Recap. Conduction: energy passed through a material by collisions and free electrons, rate equals k A delta T over delta x. Convection: fluid expands, becomes less dense, rises, carrying energy. Radiation: electromagnetic waves, works in a vacuum, grows with T to the fourth.
 
-MAYA: Perfect. Next time, we put conduction under the microscope with insulation and real buildings. See you then.
+SOFIA: Perfect. Next time, we put conduction under the microscope with insulation and real buildings. See you then.

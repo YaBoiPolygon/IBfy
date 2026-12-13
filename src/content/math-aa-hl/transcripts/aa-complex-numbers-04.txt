@@ -1,63 +1,63 @@
-JONAH: Hi everyone, welcome back to IBfy. I'm Jonah.
+LUCAS: Hi everyone, welcome back to IBfy. I'm Lucas.
 
-MAYA: And I'm Maya. Today's technique is one of the most powerful tools in the complex numbers toolbox. Equating real and imaginary parts.
+SOFIA: And I'm Sofia. Today's technique is one of the most powerful tools in the complex numbers toolbox. Equating real and imaginary parts.
 
-JONAH: Here's the principle. Two complex numbers are equal if and only if their real parts are equal and their imaginary parts are equal.
+LUCAS: Here's the principle. Two complex numbers are equal if and only if their real parts are equal and their imaginary parts are equal.
 
-MAYA: Think of a complex number as a point on a map, with an east coordinate and a north coordinate. Two points are the same place only if they agree on both. So if a plus b i equals three minus seven i, then a must be three and b must be negative seven.
+SOFIA: Think of a complex number as a point on a map, with an east coordinate and a north coordinate. Two points are the same place only if they agree on both. So if a plus b i equals three minus seven i, then a must be three and b must be negative seven.
 
-JONAH: Let's do a worked example. Solve two z minus i times z star equals three plus three i.
+LUCAS: Let's do a worked example. Solve two z minus i times z star equals three plus three i.
 
-MAYA: Whenever you see z and z star mixed together, the standard move is to write z as x plus i y, where x and y are real. Then z star is x minus i y.
+SOFIA: Whenever you see z and z star mixed together, the standard move is to write z as x plus i y, where x and y are real. Then z star is x minus i y.
 
-JONAH: Substitute. Two z is two x plus two i y. And i times z star is i times x minus i y, which is i x minus i squared y. And i squared is negative one, so that's i x plus y.
+LUCAS: Substitute. Two z is two x plus two i y. And i times z star is i times x minus i y, which is i x minus i squared y. And i squared is negative one, so that's i x plus y.
 
-MAYA: Now careful with the subtraction. Two z minus i z star is two x plus two i y, minus i x, minus y.
+SOFIA: Now careful with the subtraction. Two z minus i z star is two x plus two i y, minus i x, minus y.
 
-JONAH: Group real and imaginary parts. Real: two x minus y. Imaginary: two y minus x, all times i.
+LUCAS: Group real and imaginary parts. Real: two x minus y. Imaginary: two y minus x, all times i.
 
-MAYA: So two x minus y, plus i times two y minus x, equals three plus three i.
+SOFIA: So two x minus y, plus i times two y minus x, equals three plus three i.
 
-JONAH: Now equate. Real parts: two x minus y equals three. Imaginary parts: two y minus x equals three.
+LUCAS: Now equate. Real parts: two x minus y equals three. Imaginary parts: two y minus x equals three.
 
-MAYA: Two simultaneous equations. From the first, y equals two x minus three. Substitute into the second: two times two x minus three, minus x, equals three. That's four x minus six minus x, which is three x minus six, equals three. So x equals three.
+SOFIA: Two simultaneous equations. From the first, y equals two x minus three. Substitute into the second: two times two x minus three, minus x, equals three. That's four x minus six minus x, which is three x minus six, equals three. So x equals three.
 
-JONAH: And y equals two times three minus three, which is three. So z equals three plus three i.
+LUCAS: And y equals two times three minus three, which is three. So z equals three plus three i.
 
-MAYA: Check it. Two z is six plus six i. z star is three minus three i. i times z star is three i minus three i squared, which is three i plus three. Subtract: six plus six i minus three minus three i equals three plus three i. It works.
+SOFIA: Check it. Two z is six plus six i. z star is three minus three i. i times z star is three i minus three i squared, which is three i plus three. Subtract: six plus six i minus three minus three i equals three plus three i. It works.
 
-JONAH: Now the second big application: finding square roots of complex numbers in Cartesian form.
+LUCAS: Now the second big application: finding square roots of complex numbers in Cartesian form.
 
-MAYA: What's the square root of negative three plus four i? There's no obvious answer. But let's call the answer a plus b i, and square it.
+SOFIA: What's the square root of negative three plus four i? There's no obvious answer. But let's call the answer a plus b i, and square it.
 
-JONAH: a plus b i, squared, is a squared plus two a b i plus b squared i squared. That's a squared minus b squared, plus two a b i.
+LUCAS: a plus b i, squared, is a squared plus two a b i plus b squared i squared. That's a squared minus b squared, plus two a b i.
 
-MAYA: Set that equal to negative three plus four i. Real parts: a squared minus b squared equals negative three. Imaginary parts: two a b equals four, so a b equals two.
+SOFIA: Set that equal to negative three plus four i. Real parts: a squared minus b squared equals negative three. Imaginary parts: two a b equals four, so a b equals two.
 
-JONAH: Now from a b equals two, b equals two over a. Substitute: a squared minus four over a squared equals negative three.
+LUCAS: Now from a b equals two, b equals two over a. Substitute: a squared minus four over a squared equals negative three.
 
-MAYA: Multiply through by a squared: a to the four minus four equals negative three a squared. Rearrange: a to the four plus three a squared minus four equals zero.
+SOFIA: Multiply through by a squared: a to the four minus four equals negative three a squared. Rearrange: a to the four plus three a squared minus four equals zero.
 
-JONAH: It looks scary but it's a quadratic in a squared. It factorises as a squared plus four, times a squared minus one.
+LUCAS: It looks scary but it's a quadratic in a squared. It factorises as a squared plus four, times a squared minus one.
 
-MAYA: a squared equals negative four is impossible, because a is a real number. So a squared equals one, and a is plus or minus one.
+SOFIA: a squared equals negative four is impossible, because a is a real number. So a squared equals one, and a is plus or minus one.
 
-JONAH: If a is one, then b is two over one, which is two. If a is negative one, b is negative two. So the square roots are one plus two i and negative one minus two i.
+LUCAS: If a is one, then b is two over one, which is two. If a is negative one, b is negative two. So the square roots are one plus two i and negative one minus two i.
 
-MAYA: Or more neatly, plus or minus one plus two i. Check: one plus two i squared is one plus four i plus four i squared, which is one plus four i minus four, which is negative three plus four i. Spot on.
+SOFIA: Or more neatly, plus or minus one plus two i. Check: one plus two i squared is one plus four i plus four i squared, which is one plus four i minus four, which is negative three plus four i. Spot on.
 
-JONAH: Common mistakes. First, forgetting to apply i squared equals negative one when expanding, which messes up the real part.
+LUCAS: Common mistakes. First, forgetting to apply i squared equals negative one when expanding, which messes up the real part.
 
-MAYA: Second, in the square root problem, keeping the impossible solution a squared equals negative four. Remember a and b are real, so their squares can't be negative.
+SOFIA: Second, in the square root problem, keeping the impossible solution a squared equals negative four. Remember a and b are real, so their squares can't be negative.
 
-JONAH: Third, pairing the signs wrongly. If a b is negative, then a and b must have opposite signs. Always check with the original imaginary part.
+LUCAS: Third, pairing the signs wrongly. If a b is negative, then a and b must have opposite signs. Always check with the original imaginary part.
 
-MAYA: Fourth, mixing up z star. Write z equals x plus i y and z star equals x minus i y on the very first line, so you don't lose track.
+SOFIA: Fourth, mixing up z star. Write z equals x plus i y and z star equals x minus i y on the very first line, so you don't lose track.
 
-JONAH: Exam tip. Whenever a question says "find the complex number z such that", and z appears with its conjugate or its modulus, go straight to x plus i y. Then expand, group, equate. It's a reliable algorithm, and examiners award marks for each stage.
+LUCAS: Exam tip. Whenever a question says "find the complex number z such that", and z appears with its conjugate or its modulus, go straight to x plus i y. Then expand, group, equate. It's a reliable algorithm, and examiners award marks for each stage.
 
-MAYA: Recap. Two complex numbers are equal only when both their real and imaginary parts match. So one complex equation gives two real equations. To solve for z, write z as x plus i y, expand, group, and equate. To find a square root, set a plus b i squared equal to the target, equate parts, and solve, using the modulus shortcut if you like.
+SOFIA: Recap. Two complex numbers are equal only when both their real and imaginary parts match. So one complex equation gives two real equations. To solve for z, write z as x plus i y, expand, group, and equate. To find a square root, set a plus b i squared equal to the target, equate parts, and solve, using the modulus shortcut if you like.
 
-JONAH: Next time, quadratics whose graphs never touch the x axis, and the beautiful pattern in their roots.
+LUCAS: Next time, quadratics whose graphs never touch the x axis, and the beautiful pattern in their roots.
 
-MAYA: See you there.
+SOFIA: See you there.

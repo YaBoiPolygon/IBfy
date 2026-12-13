@@ -1,63 +1,63 @@
-MAYA: Welcome back to IBfy. I'm Maya.
+SOFIA: Welcome back to IBfy. I'm Sofia.
 
-JONAH: And I'm Jonah. Today we're starting Topic One with something that sounds dull but is secretly everywhere: arithmetic sequences.
+LUCAS: And I'm Lucas. Today we're starting Topic One with something that sounds dull but is secretly everywhere: arithmetic sequences.
 
-MAYA: Let's begin with a picture. Imagine climbing a staircase where every step is exactly the same height. You start on some step, and each time you go up, you rise by the same amount.
+SOFIA: Let's begin with a picture. Imagine climbing a staircase where every step is exactly the same height. You start on some step, and each time you go up, you rise by the same amount.
 
-JONAH: That's an arithmetic sequence. A list of numbers where you add the same fixed amount every time. Like five, eight, eleven, fourteen. Each time, plus three.
+LUCAS: That's an arithmetic sequence. A list of numbers where you add the same fixed amount every time. Like five, eight, eleven, fourteen. Each time, plus three.
 
-MAYA: And that fixed amount has a name. It's the common difference, which we call d. The first term is called u one. So in five, eight, eleven, fourteen, u one is five and d is three.
+SOFIA: And that fixed amount has a name. It's the common difference, which we call d. The first term is called u one. So in five, eight, eleven, fourteen, u one is five and d is three.
 
-JONAH: Okay, so here's the real question. If I want the hundredth term, I don't want to write out a hundred numbers.
+LUCAS: Okay, so here's the real question. If I want the hundredth term, I don't want to write out a hundred numbers.
 
-MAYA: Right, and this is where the formula comes from, and I want people to understand it rather than memorise it. To get from the first term to the second term, you add d once. To get to the third term, you add d twice. To the fourth term, three times.
+SOFIA: Right, and this is where the formula comes from, and I want people to understand it rather than memorise it. To get from the first term to the second term, you add d once. To get to the third term, you add d twice. To the fourth term, three times.
 
-JONAH: So to get to the nth term, you add d, n minus one times.
+LUCAS: So to get to the nth term, you add d, n minus one times.
 
-MAYA: Exactly. And that gives the formula: u n equals u one plus n minus one, times d. The n minus one is the number of jumps between the first term and the nth term.
+SOFIA: Exactly. And that gives the formula: u n equals u one plus n minus one, times d. The n minus one is the number of jumps between the first term and the nth term.
 
-JONAH: I like to think of fence posts. If you have ten fence posts in a row, there are only nine gaps between them. The terms are the posts, the common differences are the gaps.
+LUCAS: I like to think of fence posts. If you have ten fence posts in a row, there are only nine gaps between them. The terms are the posts, the common differences are the gaps.
 
-MAYA: That fence post picture saves so many marks. The most common mistake in this whole topic is writing u one plus n times d.
+SOFIA: That fence post picture saves so many marks. The most common mistake in this whole topic is writing u one plus n times d.
 
-JONAH: Let's do a worked example. An arithmetic sequence starts seven, eleven, fifteen. Find the fortieth term.
+LUCAS: Let's do a worked example. An arithmetic sequence starts seven, eleven, fifteen. Find the fortieth term.
 
-MAYA: First, identify u one and d. u one is seven. d is eleven minus seven, which is four. Always find d by subtracting a term from the next one, not the other way round.
+SOFIA: First, identify u one and d. u one is seven. d is eleven minus seven, which is four. Always find d by subtracting a term from the next one, not the other way round.
 
-JONAH: Then u forty equals seven plus thirty nine times four.
+LUCAS: Then u forty equals seven plus thirty nine times four.
 
-MAYA: Thirty nine times four is one hundred and fifty six. Add seven, and you get one hundred and sixty three.
+SOFIA: Thirty nine times four is one hundred and fifty six. Add seven, and you get one hundred and sixty three.
 
-JONAH: Now let's flip it. Is two hundred and three a term in this sequence? And if so, which one?
+LUCAS: Now let's flip it. Is two hundred and three a term in this sequence? And if so, which one?
 
-MAYA: Ooh, I love this type. Set u n equal to two hundred and three. So seven plus n minus one times four equals two hundred and three. Subtract seven: n minus one times four equals one hundred and ninety six. Divide by four: n minus one equals forty nine. So n equals fifty.
+SOFIA: Ooh, I love this type. Set u n equal to two hundred and three. So seven plus n minus one times four equals two hundred and three. Subtract seven: n minus one times four equals one hundred and ninety six. Divide by four: n minus one equals forty nine. So n equals fifty.
 
-JONAH: And the key thing is that n came out as a whole number. If you'd got n equals forty nine point five, the answer would be no, it's not in the sequence, because there's no forty nine and a halfth term.
+LUCAS: And the key thing is that n came out as a whole number. If you'd got n equals forty nine point five, the answer would be no, it's not in the sequence, because there's no forty nine and a halfth term.
 
-MAYA: That's a lovely exam move. Positions have to be positive integers.
+SOFIA: That's a lovely exam move. Positions have to be positive integers.
 
-JONAH: Now, what about the trickier version where they don't give you the first term at all?
+LUCAS: Now, what about the trickier version where they don't give you the first term at all?
 
-MAYA: That's the classic. Suppose the fifth term is twenty three and the twelfth term is fifty one. Find u one and d.
+SOFIA: That's the classic. Suppose the fifth term is twenty three and the twelfth term is fifty one. Find u one and d.
 
-JONAH: Write both as equations. u one plus four d equals twenty three. u one plus eleven d equals fifty one.
+LUCAS: Write both as equations. u one plus four d equals twenty three. u one plus eleven d equals fifty one.
 
-MAYA: Subtract the first from the second. The u ones cancel and you get seven d equals twenty eight, so d is four. Then put that back in: u one plus sixteen equals twenty three, so u one is seven.
+SOFIA: Subtract the first from the second. The u ones cancel and you get seven d equals twenty eight, so d is four. Then put that back in: u one plus sixteen equals twenty three, so u one is seven.
 
-JONAH: Where do these show up in real life? Anything with a constant rate. A gym membership with a joining fee and then the same fee each month. A taxi that charges a fixed amount plus the same amount per kilometre. Rows in a theatre where each row has two more seats than the one in front.
+LUCAS: Where do these show up in real life? Anything with a constant rate. A gym membership with a joining fee and then the same fee each month. A taxi that charges a fixed amount plus the same amount per kilometre. Rows in a theatre where each row has two more seats than the one in front.
 
-MAYA: And in the exam, the context questions often hide the off by one trap. If a plant is thirty centimetres tall at the start of week one, and grows four centimetres a week, how tall is it at the start of week ten?
+SOFIA: And in the exam, the context questions often hide the off by one trap. If a plant is thirty centimetres tall at the start of week one, and grows four centimetres a week, how tall is it at the start of week ten?
 
-JONAH: Nine weeks of growth, not ten. Thirty plus thirty six is sixty six centimetres.
+LUCAS: Nine weeks of growth, not ten. Thirty plus thirty six is sixty six centimetres.
 
-MAYA: Exam tip time.
+SOFIA: Exam tip time.
 
-JONAH: Two things. One, when a question says "show that a sequence is arithmetic", you need to show that u n plus one minus u n is a constant, the same for every n. Showing it for the first three terms is not a proof.
+LUCAS: Two things. One, when a question says "show that a sequence is arithmetic", you need to show that u n plus one minus u n is a constant, the same for every n. Showing it for the first three terms is not a proof.
 
-MAYA: Two, on calculator papers, use the sequence or table function on your GDC to check your answers. It takes ten seconds and catches arithmetic slips.
+SOFIA: Two, on calculator papers, use the sequence or table function on your GDC to check your answers. It takes ten seconds and catches arithmetic slips.
 
-JONAH: Let's recap. An arithmetic sequence adds the same common difference d each time. The nth term is u one plus n minus one times d, because there are n minus one jumps between the first and nth terms. To find unknowns, write two terms as equations and subtract. And a value is only a term if n comes out as a positive whole number.
+LUCAS: Let's recap. An arithmetic sequence adds the same common difference d each time. The nth term is u one plus n minus one times d, because there are n minus one jumps between the first and nth terms. To find unknowns, write two terms as equations and subtract. And a value is only a term if n comes out as a positive whole number.
 
-MAYA: Next episode, we stop listing terms and start adding them up, with a trick from a very impatient schoolboy named Gauss.
+SOFIA: Next episode, we stop listing terms and start adding them up, with a trick from a very impatient schoolboy named Gauss.
 
-JONAH: See you there.
+LUCAS: See you there.

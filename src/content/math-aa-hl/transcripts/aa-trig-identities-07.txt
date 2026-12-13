@@ -1,53 +1,53 @@
-MAYA: Final episode of trig identities. This one's all about exam strategy: how identity questions actually show up on paper one, and how to squeeze every mark out of them.
+SOFIA: Final episode of trig identities. This one's all about exam strategy: how identity questions actually show up on paper one, and how to squeeze every mark out of them.
 
-JONAH: Let's start with what they look like. In my experience there are four main types.
+LUCAS: Let's start with what they look like. In my experience there are four main types.
 
-MAYA: Type one: find an exact value from a given ratio. Given sine theta equals something, and an interval, find cosine theta, tan theta, or sine two theta.
+SOFIA: Type one: find an exact value from a given ratio. Given sine theta equals something, and an interval, find cosine theta, tan theta, or sine two theta.
 
-JONAH: Type two: exact values of awkward angles. Sine seventy five, cosine pi over twelve, tan one hundred and five degrees. That's HL compound angle territory.
+LUCAS: Type two: exact values of awkward angles. Sine seventy five, cosine pi over twelve, tan one hundred and five degrees. That's HL compound angle territory.
 
-MAYA: Type three: show that, then hence. Prove an identity, then use it to solve an equation or find a value.
+SOFIA: Type three: show that, then hence. Prove an identity, then use it to solve an equation or find a value.
 
-JONAH: And type four: identities used inside something else. Inside a trig equation, inside an integral, or inside a calculus question about the maximum of some function.
+LUCAS: And type four: identities used inside something else. Inside a trig equation, inside an integral, or inside a calculus question about the maximum of some function.
 
-MAYA: Let's walk through a full style question that chains several of these. Let f of x equal six sine x cosine x plus eight cosine squared x minus four. Part a: show that f of x equals three sine two x plus four cosine two x.
+SOFIA: Let's walk through a full style question that chains several of these. Let f of x equal six sine x cosine x plus eight cosine squared x minus four. Part a: show that f of x equals three sine two x plus four cosine two x.
 
-JONAH: Spot the hidden double angles. Six sine x cosine x is three lots of two sine x cosine x, so three sine two x. Eight cosine squared x minus four is four lots of two cosine squared x minus one, which is four cosine two x. Done.
+LUCAS: Spot the hidden double angles. Six sine x cosine x is three lots of two sine x cosine x, so three sine two x. Eight cosine squared x minus four is four lots of two cosine squared x minus one, which is four cosine two x. Done.
 
-MAYA: Part b, an HL extension. Write f of x as R times sine of two x plus alpha. Expand: R sine two x cosine alpha plus R cosine two x sine alpha. Match coefficients: R cosine alpha equals three, R sine alpha equals four.
+SOFIA: Part b, an HL extension. Write f of x as R times sine of two x plus alpha. Expand: R sine two x cosine alpha plus R cosine two x sine alpha. Match coefficients: R cosine alpha equals three, R sine alpha equals four.
 
-JONAH: Square and add: R squared equals nine plus sixteen, so R is five. Divide: tan alpha is four thirds, so alpha is arctan of four thirds, about zero point nine two seven radians.
+LUCAS: Square and add: R squared equals nine plus sixteen, so R is five. Divide: tan alpha is four thirds, so alpha is arctan of four thirds, about zero point nine two seven radians.
 
-MAYA: And now part c is easy: the maximum value of f is five, because sine can be at most one. That's the payoff of combining into a single sine. One wave with amplitude five.
+SOFIA: And now part c is easy: the maximum value of f is five, because sine can be at most one. That's the payoff of combining into a single sine. One wave with amplitude five.
 
-JONAH: That's a really useful mental image. Two waves of different heights, added together, make one bigger wave, shifted sideways. Like two speakers playing the same note slightly out of step.
+LUCAS: That's a really useful mental image. Two waves of different heights, added together, make one bigger wave, shifted sideways. Like two speakers playing the same note slightly out of step.
 
-MAYA: Now let's do the strategy checklist. First, always read the interval. The interval decides signs, and it decides how many solutions you need. If the angle in the question is two x, the interval for two x is twice as long.
+SOFIA: Now let's do the strategy checklist. First, always read the interval. The interval decides signs, and it decides how many solutions you need. If the angle in the question is two x, the interval for two x is twice as long.
 
-JONAH: Second, know your exact values cold. Sine, cosine and tan of zero, pi over six, pi over four, pi over three and pi over two. If you're hesitating over those, every identity question becomes slow and error-prone.
+LUCAS: Second, know your exact values cold. Sine, cosine and tan of zero, pi over six, pi over four, pi over three and pi over two. If you're hesitating over those, every identity question becomes slow and error-prone.
 
-MAYA: Third, use the booklet but don't depend on it. The double and compound angle formulas are in it. The Pythagorean identity is in it. But the booklet won't tell you which version of cosine two x to use. That judgement is yours.
+SOFIA: Third, use the booklet but don't depend on it. The double and compound angle formulas are in it. The Pythagorean identity is in it. But the booklet won't tell you which version of cosine two x to use. That judgement is yours.
 
-JONAH: Fourth, check with a number. If you've derived an identity and you're not sure, plug in x equals thirty degrees on both sides. On paper one you can't use a calculator, but thirty degrees gives friendly values. If both sides don't match, there's a slip somewhere.
+LUCAS: Fourth, check with a number. If you've derived an identity and you're not sure, plug in x equals thirty degrees on both sides. On paper one you can't use a calculator, but thirty degrees gives friendly values. If both sides don't match, there's a slip somewhere.
 
-MAYA: Fifth, give exact answers. If the question says exact, root three over two is right and zero point eight six six is wrong. Leave surds simplified and denominators rationalised unless told otherwise.
+SOFIA: Fifth, give exact answers. If the question says exact, root three over two is right and zero point eight six six is wrong. Leave surds simplified and denominators rationalised unless told otherwise.
 
-JONAH: Let's talk about the mistakes that cost the most marks, from examiner reports in general.
+LUCAS: Let's talk about the mistakes that cost the most marks, from examiner reports in general.
 
-MAYA: Number one: losing the sign. Students find cosine theta equals twelve thirteenths and forget theta was obtuse. One mark, gone, and it often carries forward into later parts.
+SOFIA: Number one: losing the sign. Students find cosine theta equals twelve thirteenths and forget theta was obtuse. One mark, gone, and it often carries forward into later parts.
 
-JONAH: Number two: treating trig like it's linear. Sine two x equals two sine x. Sine of A plus B equals sine A plus sine B. These cost the whole question, because the method is wrong.
+LUCAS: Number two: treating trig like it's linear. Sine two x equals two sine x. Sine of A plus B equals sine A plus sine B. These cost the whole question, because the method is wrong.
 
-MAYA: Number three: fake proofs. Working on both sides, or forcing the ending to match. Examiners give method marks for correct, clear steps, so a clean partial proof beats a messy "complete" one.
+SOFIA: Number three: fake proofs. Working on both sides, or forcing the ending to match. Examiners give method marks for correct, clear steps, so a clean partial proof beats a messy "complete" one.
 
-JONAH: Number four: ignoring "hence". If the question says hence, using another method usually gets zero marks, even if your answer is right. Hence means use the previous result.
+LUCAS: Number four: ignoring "hence". If the question says hence, using another method usually gets zero marks, even if your answer is right. Hence means use the previous result.
 
-MAYA: And a time management point. Paper one identity questions are usually four to eight marks. If you've spent ten minutes going round in circles on a proof, write down what you have, skip to the "hence" part, and come back later with fresh eyes.
+SOFIA: And a time management point. Paper one identity questions are usually four to eight marks. If you've spent ten minutes going round in circles on a proof, write down what you have, skip to the "hence" part, and come back later with fresh eyes.
 
-JONAH: Final tip: practise translating between forms. Recognise two sine x cosine x as sine two x, one minus two sine squared x as cosine two x, one plus tan squared x as secant squared x. Pattern spotting is the real skill here.
+LUCAS: Final tip: practise translating between forms. Recognise two sine x cosine x as sine two x, one minus two sine squared x as cosine two x, one plus tan squared x as secant squared x. Pattern spotting is the real skill here.
 
-MAYA: Big recap of the whole playlist. Sine squared plus cosine squared equals one, from Pythagoras on the unit circle. Its cousins, one plus tan squared equals secant squared and one plus cotangent squared equals cosecant squared. The double angle formulas, including three forms of cosine two x and the tan double angle. The compound angle formulas for sine, cosine and tan. And a lawyer's approach to proof.
+SOFIA: Big recap of the whole playlist. Sine squared plus cosine squared equals one, from Pythagoras on the unit circle. Its cousins, one plus tan squared equals secant squared and one plus cotangent squared equals cosecant squared. The double angle formulas, including three forms of cosine two x and the tan double angle. The compound angle formulas for sine, cosine and tan. And a lawyer's approach to proof.
 
-JONAH: Now go and try the question bank attached to this playlist. Start with the easy ones, and save the triple angle question for when you're feeling brave.
+LUCAS: Now go and try the question bank attached to this playlist. Start with the easy ones, and save the triple angle question for when you're feeling brave.
 
-MAYA: Thanks for listening to IBfy.
+SOFIA: Thanks for listening to IBfy.

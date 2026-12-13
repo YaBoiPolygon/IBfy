@@ -1,67 +1,67 @@
-MAYA: Welcome to the last episode of our mole series. Today is pure exam strategy. How to make sure you get every mark you deserve on mole questions.
+SOFIA: Welcome to the last episode of our mole series. Today is pure exam strategy. How to make sure you get every mark you deserve on mole questions.
 
-JONAH: Because honestly, students often understand the chemistry and still lose marks on significant figures, units, and reading the question.
+LUCAS: Because honestly, students often understand the chemistry and still lose marks on significant figures, units, and reading the question.
 
-MAYA: Let's start with significant figures, because it's the thing everyone asks about. The rule in IB chemistry is: give your final answer to the same number of significant figures as the least precise piece of data you used.
+SOFIA: Let's start with significant figures, because it's the thing everyone asks about. The rule in IB chemistry is: give your final answer to the same number of significant figures as the least precise piece of data you used.
 
-JONAH: So if a question gives you a mass of two point five grams, that's two significant figures, and your final answer should usually be two significant figures. If it gives you two point five oh oh grams, that's four.
+LUCAS: So if a question gives you a mass of two point five grams, that's two significant figures, and your final answer should usually be two significant figures. If it gives you two point five oh oh grams, that's four.
 
-MAYA: And the data booklet values, like twelve point oh one or six point oh two times ten to the twenty-three, are usually more precise than the question data, so they rarely limit your answer.
+SOFIA: And the data booklet values, like twelve point oh one or six point oh two times ten to the twenty-three, are usually more precise than the question data, so they rarely limit your answer.
 
-JONAH: Quick check. How many significant figures in zero point oh oh four five oh?
+LUCAS: Quick check. How many significant figures in zero point oh oh four five oh?
 
-MAYA: Leading zeros don't count, trailing zeros after the decimal do. So four, five, and the final zero. Three significant figures.
+SOFIA: Leading zeros don't count, trailing zeros after the decimal do. So four, five, and the final zero. Three significant figures.
 
-JONAH: Correct. Next. Students often round in the middle of a calculation and then wonder why their answer is slightly off the markscheme. Keep the full unrounded number in your calculator, or write intermediate values with at least one extra figure, and only round at the very end.
+LUCAS: Correct. Next. Students often round in the middle of a calculation and then wonder why their answer is slightly off the markscheme. Keep the full unrounded number in your calculator, or write intermediate values with at least one extra figure, and only round at the very end.
 
-MAYA: The examiners usually accept answers within a small range, but if you round aggressively at every step, you can drift outside that range.
+SOFIA: The examiners usually accept answers within a small range, but if you round aggressively at every step, you can drift outside that range.
 
-JONAH: Let's talk units. The amount of substance is in mol. Molar mass is in g mol to the minus one. The Avogadro constant is in mol to the minus one. A number of particles has no unit at all.
+LUCAS: Let's talk units. The amount of substance is in mol. Molar mass is in g mol to the minus one. The Avogadro constant is in mol to the minus one. A number of particles has no unit at all.
 
-MAYA: And relative atomic mass and relative formula mass have no units either. Writing "M r equals forty-four grams" is a classic lost mark.
+SOFIA: And relative atomic mass and relative formula mass have no units either. Writing "M r equals forty-four grams" is a classic lost mark.
 
-JONAH: Now, command terms. IB uses precise words and each one tells you what's expected.
+LUCAS: Now, command terms. IB uses precise words and each one tells you what's expected.
 
-MAYA: "State" means give a short answer, no working needed. "Calculate" means get a numerical answer and show your working. "Determine" means get the only possible answer, often involving more than one step. "Deduce" means reach a conclusion from the information given.
+SOFIA: "State" means give a short answer, no working needed. "Calculate" means get a numerical answer and show your working. "Determine" means get the only possible answer, often involving more than one step. "Deduce" means reach a conclusion from the information given.
 
-JONAH: And "show that" is interesting. It gives you the answer, so the marks are entirely for the working. You need to show every step clearly, and usually give your answer to one more significant figure than the value quoted, to prove you actually calculated it.
+LUCAS: And "show that" is interesting. It gives you the answer, so the marks are entirely for the working. You need to show every step clearly, and usually give your answer to one more significant figure than the value quoted, to prove you actually calculated it.
 
-MAYA: Let's walk through a typical trap question together. Here's one in the style of Paper 1. "Which sample contains the greatest number of oxygen atoms? A, one mole of O two. B, one mole of O three. C, zero point five moles of C O two. D, zero point five moles of H two S O four."
+SOFIA: Let's walk through a typical trap question together. Here's one in the style of Paper 1. "Which sample contains the greatest number of oxygen atoms? A, one mole of O two. B, one mole of O three. C, zero point five moles of C O two. D, zero point five moles of H two S O four."
 
-JONAH: Okay, moles of oxygen atoms in each. A, one times two is two. B, one times three is three. C, zero point five times two is one. D, zero point five times four is two.
+LUCAS: Okay, moles of oxygen atoms in each. A, one times two is two. B, one times three is three. C, zero point five times two is one. D, zero point five times four is two.
 
-MAYA: So B, ozone, with three moles of oxygen atoms. And see how the distractors work. A and D tie on two, which tempts people who rush. And D has the most atoms in total, three and a half moles, but not the most oxygen atoms.
+SOFIA: So B, ozone, with three moles of oxygen atoms. And see how the distractors work. A and D tie on two, which tempts people who rush. And D has the most atoms in total, three and a half moles, but not the most oxygen atoms.
 
-JONAH: The skill is to count the specific particle the question asks about. Always underline it.
+LUCAS: The skill is to count the specific particle the question asks about. Always underline it.
 
-MAYA: Another favourite trap: questions that mix up mass and amount. "Equal masses of which two gases contain the same number of molecules?" The answer is two gases with the same molar mass. Like nitrogen, N two, and carbon monoxide, C O. Both have a molar mass of about twenty-eight.
+SOFIA: Another favourite trap: questions that mix up mass and amount. "Equal masses of which two gases contain the same number of molecules?" The answer is two gases with the same molar mass. Like nitrogen, N two, and carbon monoxide, C O. Both have a molar mass of about twenty-eight.
 
-JONAH: That's a nice one, because it looks impossible until you realise that same molar mass plus same mass means same amount.
+LUCAS: That's a nice one, because it looks impossible until you realise that same molar mass plus same mass means same amount.
 
-MAYA: Let's talk about Paper 1 without a calculator. The numbers are chosen to be friendly. If you find yourself doing long division, you've probably missed a shortcut. Compare moles instead of numbers of particles, and look for simple ratios.
+SOFIA: Let's talk about Paper 1 without a calculator. The numbers are chosen to be friendly. If you find yourself doing long division, you've probably missed a shortcut. Compare moles instead of numbers of particles, and look for simple ratios.
 
-JONAH: And in Paper 2, the structure of a long question often goes: calculate a molar mass, calculate an amount, use a ratio, calculate a final mass or number. If you get stuck on part b, you can often still do part c using a sensible assumed value, and you'll get error carried forward marks.
+LUCAS: And in Paper 2, the structure of a long question often goes: calculate a molar mass, calculate an amount, use a ratio, calculate a final mass or number. If you get stuck on part b, you can often still do part c using a sensible assumed value, and you'll get error carried forward marks.
 
-MAYA: Let's do a rapid-fire misconceptions round to finish. Jonah, I'll say a statement, you say true or false.
+SOFIA: Let's do a rapid-fire misconceptions round to finish. Lucas, I'll say a statement, you say true or false.
 
-JONAH: Go.
+LUCAS: Go.
 
-MAYA: One mole of sodium chloride contains six point oh two times ten to the twenty-three molecules.
+SOFIA: One mole of sodium chloride contains six point oh two times ten to the twenty-three molecules.
 
-JONAH: False. Sodium chloride is ionic and doesn't contain molecules. It contains one mole of formula units, which is two moles of ions.
+LUCAS: False. Sodium chloride is ionic and doesn't contain molecules. It contains one mole of formula units, which is two moles of ions.
 
-MAYA: The molar mass of chlorine gas is thirty-five point four five grams per mole.
+SOFIA: The molar mass of chlorine gas is thirty-five point four five grams per mole.
 
-JONAH: False. Chlorine gas is C l two, so seventy point nine oh grams per mole.
+LUCAS: False. Chlorine gas is C l two, so seventy point nine oh grams per mole.
 
-MAYA: The mass of one mole of any substance is twelve grams.
+SOFIA: The mass of one mole of any substance is twelve grams.
 
-JONAH: False. Only for carbon twelve. Everything else equals its own relative formula mass in grams.
+LUCAS: False. Only for carbon twelve. Everything else equals its own relative formula mass in grams.
 
-MAYA: Twelve grams of carbon twelve contains the same number of atoms as one mole of helium atoms.
+SOFIA: Twelve grams of carbon twelve contains the same number of atoms as one mole of helium atoms.
 
-JONAH: True. Both are one mole.
+LUCAS: True. Both are one mole.
 
-MAYA: Perfect score. Final recap for the whole series. The mole is a count, six point oh two times ten to the twenty-three particles. Relative masses compare particles with one twelfth of a carbon twelve atom and have no units. Molar mass carries those same numbers in grams per mole. n equals m over M, and N equals n times L. Read formulas like nested boxes. And in the exam, show working, keep units, and round only at the end.
+SOFIA: Perfect score. Final recap for the whole series. The mole is a count, six point oh two times ten to the twenty-three particles. Relative masses compare particles with one twelfth of a carbon twelve atom and have no units. Molar mass carries those same numbers in grams per mole. n equals m over M, and N equals n times L. Read formulas like nested boxes. And in the exam, show working, keep units, and round only at the end.
 
-JONAH: That's the mole, done properly. Go and try the question bank attached to this playlist. Thanks for listening.
+LUCAS: That's the mole, done properly. Go and try the question bank attached to this playlist. Thanks for listening.

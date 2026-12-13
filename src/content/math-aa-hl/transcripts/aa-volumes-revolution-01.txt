@@ -1,65 +1,65 @@
-MAYA: Welcome to IBfy. I'm Maya.
+SOFIA: Welcome to IBfy. I'm Sofia.
 
-JONAH: I'm Jonah. Today we go from two dimensions to three. Volumes of revolution.
+LUCAS: I'm Lucas. Today we go from two dimensions to three. Volumes of revolution.
 
-MAYA: Picture a potter's wheel. A potter shapes clay as it spins, and the profile of their hands becomes the outline of a vase. Every point on the profile sweeps out a circle.
+SOFIA: Picture a potter's wheel. A potter shapes clay as it spins, and the profile of their hands becomes the outline of a vase. Every point on the profile sweeps out a circle.
 
-JONAH: That's exactly what a volume of revolution is. Take a region under a curve, spin it a full turn around an axis, and it sweeps out a solid.
+LUCAS: That's exactly what a volume of revolution is. Take a region under a curve, spin it a full turn around an axis, and it sweeps out a solid.
 
-MAYA: Spin a rectangle around one of its sides and you get a cylinder. Spin a right triangle around one of its legs, you get a cone. Spin a semicircle around its diameter, you get a sphere.
+SOFIA: Spin a rectangle around one of its sides and you get a cylinder. Spin a right triangle around one of its legs, you get a cone. Spin a semicircle around its diameter, you get a sphere.
 
-JONAH: And spin the region under y equals root x, you get something like a bullet or a satellite dish. Shapes that don't have a simple formula. That's where calculus comes in.
+LUCAS: And spin the region under y equals root x, you get something like a bullet or a satellite dish. Shapes that don't have a simple formula. That's where calculus comes in.
 
-MAYA: The idea is the same as finding areas, but with discs instead of strips. Remember how we found areas by slicing into thin rectangles? Now, slice the solid into thin discs, like slicing a salami or a cucumber.
+SOFIA: The idea is the same as finding areas, but with discs instead of strips. Remember how we found areas by slicing into thin rectangles? Now, slice the solid into thin discs, like slicing a salami or a cucumber.
 
-JONAH: Take one thin slice at position x. It's a very flat cylinder. Its radius is the height of the curve, y. Its thickness is a tiny delta x.
+LUCAS: Take one thin slice at position x. It's a very flat cylinder. Its radius is the height of the curve, y. Its thickness is a tiny delta x.
 
-MAYA: The volume of a cylinder is pi r squared times height. Here, the radius is y and the "height" is the thickness, delta x. So one slice has volume pi y squared delta x.
+SOFIA: The volume of a cylinder is pi r squared times height. Here, the radius is y and the "height" is the thickness, delta x. So one slice has volume pi y squared delta x.
 
-JONAH: Add up all the slices, let the thickness shrink to zero, and the sum becomes an integral. Volume equals pi times the integral from a to b of y squared d x.
+LUCAS: Add up all the slices, let the thickness shrink to zero, and the sum becomes an integral. Volume equals pi times the integral from a to b of y squared d x.
 
-MAYA: That's the formula for rotating around the x axis. And notice: pi is outside, and y is squared. Those are the two things people forget.
+SOFIA: That's the formula for rotating around the x axis. And notice: pi is outside, and y is squared. Those are the two things people forget.
 
-JONAH: Full worked example. The region under y equals root x, from x equals zero to x equals four, is rotated a full turn about the x axis. Find the volume.
+LUCAS: Full worked example. The region under y equals root x, from x equals zero to x equals four, is rotated a full turn about the x axis. Find the volume.
 
-MAYA: Step one: write the formula. V equals pi times the integral from zero to four of y squared d x.
+SOFIA: Step one: write the formula. V equals pi times the integral from zero to four of y squared d x.
 
-JONAH: Step two: square y. Root x, squared, is just x. That's why square roots are so friendly in volume questions.
+LUCAS: Step two: square y. Root x, squared, is just x. That's why square roots are so friendly in volume questions.
 
-MAYA: Step three: integrate. Pi times the integral from zero to four of x d x. That's pi times x squared over two, from zero to four.
+SOFIA: Step three: integrate. Pi times the integral from zero to four of x d x. That's pi times x squared over two, from zero to four.
 
-JONAH: Step four: evaluate. Sixteen over two is eight, minus zero. So the volume is eight pi cubic units.
+LUCAS: Step four: evaluate. Sixteen over two is eight, minus zero. So the volume is eight pi cubic units.
 
-MAYA: Sanity check: the solid fits inside a cylinder of radius two and length four, because root four is two. That cylinder has volume pi times four times four, which is sixteen pi. Our solid is exactly half of that. And it makes sense that it's less, because the shape is narrow near the start.
+SOFIA: Sanity check: the solid fits inside a cylinder of radius two and length four, because root four is two. That cylinder has volume pi times four times four, which is sixteen pi. Our solid is exactly half of that. And it makes sense that it's less, because the shape is narrow near the start.
 
-JONAH: Let's do the cone, because it's satisfying to prove a formula you've known since you were twelve. A cone of radius r and height h comes from rotating the line y equals r over h times x, from zero to h.
+LUCAS: Let's do the cone, because it's satisfying to prove a formula you've known since you were twelve. A cone of radius r and height h comes from rotating the line y equals r over h times x, from zero to h.
 
-MAYA: y squared is r squared over h squared times x squared. Pi times the integral from zero to h: pi r squared over h squared, times h cubed over three. That's one third pi r squared h.
+SOFIA: y squared is r squared over h squared times x squared. Pi times the integral from zero to h: pi r squared over h squared, times h cubed over three. That's one third pi r squared h.
 
-JONAH: The famous one third, derived from scratch. I love that.
+LUCAS: The famous one third, derived from scratch. I love that.
 
-MAYA: Now, rotating about the y axis. The idea is the same, but the slices are horizontal discs stacked up the y axis. The radius of each disc is now the x value, and the thickness is delta y.
+SOFIA: Now, rotating about the y axis. The idea is the same, but the slices are horizontal discs stacked up the y axis. The radius of each disc is now the x value, and the thickness is delta y.
 
-JONAH: So V equals pi times the integral of x squared d y, with y limits. You have to rewrite the curve as x in terms of y first.
+LUCAS: So V equals pi times the integral of x squared d y, with y limits. You have to rewrite the curve as x in terms of y first.
 
-MAYA: Quick example. The region between y equals x cubed, the y axis and the line y equals eight, rotated about the y axis.
+SOFIA: Quick example. The region between y equals x cubed, the y axis and the line y equals eight, rotated about the y axis.
 
-JONAH: x equals the cube root of y. x squared is y to the two thirds. Limits in y: zero to eight. Integrate: three fifths y to the five thirds. At eight, eight to the five thirds is thirty two. So three fifths of thirty two, times pi. Ninety six pi over five.
+LUCAS: x equals the cube root of y. x squared is y to the two thirds. Limits in y: zero to eight. Integrate: three fifths y to the five thirds. At eight, eight to the five thirds is thirty two. So three fifths of thirty two, times pi. Ninety six pi over five.
 
-MAYA: And the same "switch to y" idea gives areas between a curve and the y axis: just integrate x with respect to y.
+SOFIA: And the same "switch to y" idea gives areas between a curve and the y axis: just integrate x with respect to y.
 
-JONAH: Common mistakes. Number one: forgetting to square y. Pi times the integral of y d x is not a volume.
+LUCAS: Common mistakes. Number one: forgetting to square y. Pi times the integral of y d x is not a volume.
 
-MAYA: Number two: forgetting pi.
+SOFIA: Number two: forgetting pi.
 
-JONAH: Number three: when rotating about the y axis, using x limits instead of y limits. If you're integrating d y, the limits must be y values.
+LUCAS: Number three: when rotating about the y axis, using x limits instead of y limits. If you're integrating d y, the limits must be y values.
 
-MAYA: Number four: for regions between two curves, squaring the difference instead of subtracting the squares. That's the washer method, which we'll cover in the last episode of this playlist.
+SOFIA: Number four: for regions between two curves, squaring the difference instead of subtracting the squares. That's the washer method, which we'll cover in the last episode of this playlist.
 
-JONAH: Exam tip. Write the formula with the correct function substituted in before you simplify anything. "V equals pi times the integral from zero to four of root x squared d x" is usually a method mark on its own, even if you then make a slip.
+LUCAS: Exam tip. Write the formula with the correct function substituted in before you simplify anything. "V equals pi times the integral from zero to four of root x squared d x" is usually a method mark on its own, even if you then make a slip.
 
-MAYA: Second tip. On Paper 2, you can evaluate the integral on your calculator, but you still need to write the integral down correctly. The calculator can't fix a missing pi or a missing square.
+SOFIA: Second tip. On Paper 2, you can evaluate the integral on your calculator, but you still need to write the integral down correctly. The calculator can't fix a missing pi or a missing square.
 
-JONAH: Recap. Rotating a region creates a solid. Slice it into discs: each has volume pi y squared delta x. So the volume about the x axis is pi times the integral of y squared d x. About the y axis, it's pi times the integral of x squared d y, with y limits. Square the radius, keep the pi.
+LUCAS: Recap. Rotating a region creates a solid. Slice it into discs: each has volume pi y squared delta x. So the volume about the x axis is pi times the integral of y squared d x. About the y axis, it's pi times the integral of x squared d y, with y limits. Square the radius, keep the pi.
 
-MAYA: Next episode: areas with the y axis and integrating in y. See you there.
+SOFIA: Next episode: areas with the y axis and integrating in y. See you there.

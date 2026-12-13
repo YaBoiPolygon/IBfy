@@ -1,0 +1,21 @@
+LUCAS: Today we unlock one of the deepest laws in all of physics: conservation of momentum. In any isolated system, the total vector momentum before an interaction equals the total vector momentum after!
+
+SOFIA: Stop and underline the word "ISOLATED" (sometimes called a closed system)! What makes a system isolated? Zero net EXTERNAL force acting on it! Internal forces—like two trolleys bumping into each other or a spring pushing two carts apart—always come in equal and opposite Newton's third law pairs, so their impulses cancel out completely!
+
+LUCAS: Wait—does a collision between two real trolleys on a track count as isolated even though gravity pulls down and the track pushes up? Yes! Gravity and normal force cancel vertically, leaving zero net horizontal external force! Even during a messy car crash where friction acts slightly, the collision lasts milliseconds, so internal impact forces dwarf external friction and total momentum is conserved across the instant of collision!
+
+SOFIA: Let's practise the classic 1D before-and-after method! Always draw a quick "Before" box and "After" box, label every mass and velocity WITH an arrow, pick ONE positive direction (say right is positive), and write: total p before equals total p after!
+
+LUCAS: Example one, a perfectly inelastic sticking collision—like Q3 in our bank! A trolley of mass two point zero kilograms moves right at three point zero metres per second and hits a stationary trolley of mass one point zero kilogram. They latch and stick together! Find their shared final velocity!
+
+SOFIA: Before: two point zero times three point zero, plus one point zero times zero, equals six point zero kilogram metres per second. After: combined mass is two point zero plus one point zero equals three point zero kilograms, moving together at v! Set six point zero equal to three point zero v: v equals two point zero metres per second to the right!
+
+LUCAS: Example two: check conservation in a rebounding collision—like Q7! Cart A (zero point four zero kg) moves right at five point zero metres per second toward stationary Cart B (zero point six zero kg). Afterward, A bounces LEFT at one point zero metres per second, and B moves RIGHT at four point zero metres per second! Is momentum conserved?
+
+SOFIA: Take right as positive! Before: zero point four zero times five point zero, plus zero, equals plus two point zero newton seconds. After: A gives zero point four zero times MINUS one point zero (equals minus zero point four zero), plus B gives zero point six zero times plus four point zero (equals plus two point four zero)! Sum: minus zero point four zero plus two point four zero equals PLUS two point zero newton seconds! Exact match!
+
+LUCAS: And notice the bonus impulse question on that collision! If the carts touch for forty milliseconds—careful, convert forty ms to ZERO POINT ZERO FOUR ZERO seconds!—what average force does A push on B?
+
+SOFIA: Change in momentum of B is zero point six zero times four point zero equals two point four newton seconds. Divide by zero point zero four zero seconds: sixty newtons forward on B! And by Newton's third law, B pushes sixty newtons backward on A!
+
+SOFIA: Recap: isolated systems (zero net external force) conserve total vector momentum before and after any collision or explosion. Draw before/after diagrams, stick to one positive sign convention, and convert milliseconds to seconds! Next time: elastic, inelastic, explosions, and the killer p squared over 2m trick!
