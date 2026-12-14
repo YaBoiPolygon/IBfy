@@ -1,0 +1,21 @@
+LUCAS: Here is the best news in Topic A.4: you do NOT have to learn new algebra for constant angular acceleration! Simply take all four linear SUVAT equations and swap the letters: s becomes theta, u becomes omega initial, v becomes omega final, and a becomes alpha!
+
+SOFIA: Let's read all four rotational SUVAT equations right off the data booklet:
+- One: omega final equals omega initial plus alpha t (no theta).
+- Two: theta equals omega initial plus omega final, over two, times t (no alpha).
+- Three: theta equals omega initial t plus one half alpha t squared (no omega final).
+- Four: omega final squared equals omega initial squared plus two alpha theta (no t)!
+
+LUCAS: Let's test equation three on a quick Paper 1 check—like Q2! A wheel starts from rest with uniform angular acceleration two point zero radians per second squared. What is its angular displacement after three point zero seconds? Zero plus one half times two point zero times three squared equals NINE point zero radians! (Don't forget the one half!)
+
+SOFIA: Now let's solve a classic Paper 2 ceiling fan problem—like Q4! A ceiling fan spins at one thousand two hundred revolutions per minute, is switched off, and slows down uniformly to rest in eight point zero seconds. Find initial omega, angular acceleration alpha, and total revolutions made!
+
+LUCAS: Step one: convert one thousand two hundred rpm to radians per second! Multiply by two pi radians per rev, divide by sixty seconds per minute: twelve hundred divided by sixty is twenty, times two pi equals forty pi—one hundred and twenty five point seven (about one hundred and twenty six) radians per second!
+
+SOFIA: Step two: angular acceleration alpha equals zero minus one hundred and twenty five point seven divided by eight point zero, which is minus fifteen point seven radians per second squared! Minus sign means deceleration!
+
+LUCAS: Step three: total angle theta equals average omega times time: bracket one hundred and twenty five point seven plus zero over two, times eight point zero equals five hundred and three radians! DEADLY TRAP: the question asks for REVOLUTIONS, not radians! Divide five hundred and three radians by two pi: EXACTLY eighty revolutions!
+
+SOFIA: Finally, just like linear velocity–time graphs, remember how to read an OMEGA–TIME graph—like Q7! The GRADIENT of an omega–time graph equals angular acceleration alpha, and the AREA under an omega–time graph equals total angular displacement delta theta in radians! If a turntable speeds up from zero to three point five over two seconds, stays constant for five seconds, and slows down to zero over four seconds, sum the trapezium area (`0.5*2*3.5 + 5*3.5 + 0.5*4*3.5 = 28 radians`), then divide by two pi (`4.5 revolutions`)—never just multiply peak omega by total time!
+
+LUCAS: Recap: swap s, u, v, a for theta, omega i, omega f, alpha; gradient of omega–t is alpha and area is delta theta; always divide radians by two pi when asked for revolutions! Next episode: our Torque & Rotation Exam Lab with hinged wall beams!

@@ -1,0 +1,24 @@
+SOFIA: Welcome to HL rotational kinematics! Everything you learned in linear kinematics—displacement s, velocity v, acceleration a—has a crisp rotational twin: angle theta, angular velocity omega, and angular acceleration alpha!
+
+LUCAS: Let's line up all three rotational definitions cleanly in radians:
+- Angular displacement theta (in radians): angle rotated through, where one full revolution equals two pi radians! Notice arc length s travelled along a circle of radius r is simply s equals r times theta!
+- Angular velocity omega (in radians per second): rate of change of angle, delta theta over delta t! Take frequency in revolutions per second and multiply by two pi—or if given rpm (revolutions per minute), multiply by two pi and divide by sixty!
+- Angular acceleration alpha (in radians per second squared): rate of change of angular velocity, delta omega over delta t!
+
+SOFIA: Now watch the magic bridge connecting linear motion at radius r on a spinning wheel to rotational quantities—just multiply by radius r!
+- Arc distance: s equals r theta.
+- Tangential speed: v equals omega r.
+- Tangential acceleration: a t equals alpha r!
+
+LUCAS: Hold on! Careful with a coin or dot sitting on a spinning turntable when it's speeding up—like Q7 in our bank! That coin has TWO perpendicular components of linear acceleration at the same time!
+- Component one, TANGENTIAL acceleration a t equals alpha r, pointing along the rim, measuring how fast its speed is changing!
+- Component two, CENTRIPETAL acceleration a c equals omega squared r (or v squared over r), pointing strictly INWARD towards the centre, keeping it moving in a circle!
+
+SOFIA: Let's run real numbers! A turntable starts from rest and speeds up uniformly to three point five radians per second in two point zero seconds. A coin sits zero point one two metres from the axis. Just before two point zero seconds:
+- Angular acceleration alpha equals three point five over two point zero equals one point seven five radians per second squared!
+- Tangential acceleration a t equals alpha r equals one point seven five times zero point one two equals zero point two one metres per second squared!
+- Centripetal acceleration a c equals omega squared r equals three point five squared times zero point one two equals one point four seven metres per second squared!
+
+LUCAS: Since tangential and centripetal accelerations are at ninety degrees to each other, find the TOTAL acceleration magnitude using Pythagoras: square root of zero point two one squared plus one point four seven squared equals one point five metres per second squared! And once the turntable hits steady constant speed, alpha drops to zero, tangential acceleration disappears, and ONLY centripetal acceleration remains—held in place by static friction as long as a c stays below mu s times g!
+
+SOFIA: Recap: s equals r theta, v equals omega r, a t equals alpha r, and total linear acceleration combines tangential and centripetal at ninety degrees! Next time: Rotational SUVAT and omega–time graphs!

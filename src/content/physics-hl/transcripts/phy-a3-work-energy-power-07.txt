@@ -1,0 +1,20 @@
+SOFIA: Welcome to the Work, Energy & Power Exam Lab! Today we tackle the exact multi-part traps across A.3 so you never drop easy method or unit marks on Paper 1 and Paper 2.
+
+LUCAS: Trap number one: angles in W equals F s cos theta! Look at Q1: a sled is pulled twenty metres across flat snow by a rope angled thirty degrees above horizontal with fifty newtons of tension. Work done by tension is fifty times twenty times COSINE thirty degrees (eight hundred and sixty six joules—about eight hundred and seventy J), NOT sine thirty! Theta is ALWAYS the angle between the force vector and the displacement vector! And remember: any force strictly perpendicular to motion—like normal force on a track or magnetic force or centripetal force—does ZERO work!
+
+SOFIA: Trap number two: changing normal force between slopes and flat ground—like Q6d! Earlier we had a two-kilogram block sliding down a thirty-degree rough ramp onto a flat floor with the SAME coefficient of dynamic friction (`mu_d = 0.21`), reaching the bottom with twenty five joules of kinetic energy. How far does it slide along the flat floor before stopping?
+
+LUCAS: Deadly mistake: reusing the slope friction force of three point five six newtons! Why is that WRONG?! Because on the slope, normal force was m g cos thirty (`17.0 N`), whereas on the flat floor, normal force jumps up to full weight m g (`19.62 N`)! So flat friction force is `0.2095 * 19.62 = 4.11 N`! Divide twenty five joules by four point eleven newtons: it stops in six point one metres! Always recompute normal force whenever the surface angle changes!
+
+SOFIA: Trap number three: force–extension graphs for non-Hookean materials—like Q8! If a rubber band curves on an F–x table (`0, 2, 4, 6, 8 cm` vs `0, 3.0, 5.0, 6.5, 7.5 N`), remember:
+- Part a: explain why `1/2 k x^2` fails—because force isn't proportional to extension (graph is curved), so there's no single spring constant k!
+- Part b: estimate work done by summing trapezia! Convert `2.0 cm` strip width to `0.020 m` FIRST! `0.020 * [(0+3)/2 + (3+5)/2 + (5+6.5)/2 + (6.5+7.5)/2] = 0.020 * 18.25 = 0.365 J`!
+- Part c: if seventy percent becomes kinetic energy of a ten-gram pellet (`0.010 kg`), `E_k = 0.70 * 0.365 = 0.256 J`, so launch speed is `sqrt(2 * 0.256 / 0.010) = 7.1 m/s`!
+
+LUCAS: Quick checklist for all A.3 Energy problems:
+- Check cos theta between F and s; perpendicular forces do zero work.
+- Match energy-to-energy or power-to-power in efficiency—never mix joules and watts.
+- Recompute normal force on flat vs sloped surfaces before calculating friction work.
+- Convert centimetres to metres and grams to kilograms BEFORE finding areas or speeds.
+
+SOFIA: That wraps up Work, Energy & Power—you're ready for the A.3 question bank! Next playlist: Torque and Rotational Motion!

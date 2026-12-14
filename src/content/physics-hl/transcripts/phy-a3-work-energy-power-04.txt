@@ -1,0 +1,19 @@
+LUCAS: Lifting a box ten metres slowly transfers the exact same energy as launching it up ten metres in half a second—yet one needs a tiny motor and the other needs a rocket! The difference is POWER: the rate at which energy is transferred or work is done!
+
+SOFIA: Formula one: average power P equals work done W divided by time t (or delta E over delta t), measured in watts—where one watt equals one joule per second!
+
+LUCAS: Formula two—and this one is huge for vehicles, boats, and cyclists! Since work W equals force F times distance s, substitute F times s over t: distance divided by time IS velocity v! So instantaneous mechanical power P equals F times v! (When force and velocity point along the same line!)
+
+SOFIA: Let's test P equals F v on a classic Paper 2 car problem—like Q4 in our bank! A fifteen hundred kilogram car cruises along a flat road at a constant twenty five metres per second against a total resistive force of six hundred newtons. What useful power output must the engine deliver?
+
+LUCAS: Stop and check the number one misconception here! Constant velocity means ZERO acceleration—so net force is ZERO! Doesn't that mean driving force is zero?! NO! The engine's forward driving force MUST equal the six hundred newton resistive drag just to keep velocity steady! So P equals F v equals six hundred times twenty five equals fifteen thousand watts—fifteen kilowatts!
+
+SOFIA: Part b: now that exact same car climbs a hill inclined at four point zero degrees at the exact same twenty five metres per second, with the same six hundred newton air/rolling resistance! What useful power does the engine need now?
+
+LUCAS: Draw the slope forces! Pushing back down the hill we now have BOTH the six hundred newton resistance AND the car's weight component m g sine four degrees! Fifteen hundred times nine point eight one times sine four point zero degrees equals one thousand and twenty six newtons! Total driving force needed: six hundred plus one thousand and twenty six equals one thousand six hundred and twenty six newtons! Multiply by twenty five metres per second: forty one kilowatts—nearly triple the flat-road power!
+
+SOFIA: Now look at what happens when air resistance grows with speed squared—like Q7! Suppose total drag on a car is F equals zero point eight zero v squared! Plug F equals zero point eight zero v squared into P equals F v: power equals zero point eight zero v CUBED!
+
+LUCAS: Pause on that v CUBED scaling! At twenty metres per second: drag is zero point eight zero times four hundred equals three hundred and twenty newtons, and power is three hundred and twenty times twenty equals six point four kilowatts! Increase speed by only fifty percent to thirty metres per second: drag jumps to seven hundred and twenty newtons, and power jumps by one point five cubed (three point four times!) all the way to twenty one point six kilowatts! That's why driving fast burns dramatically more fuel per kilometre: work per kilometre equals F times one thousand metres, and F grows as v squared—even though the trip finishes sooner!
+
+SOFIA: Recap: P equals delta E over delta t and P equals F v; at constant velocity driving force balances total drag plus any slope component m g sine theta; and quadratic drag makes required power scale as v cubed! Next up: Efficiency and Sankey diagrams!

@@ -1,0 +1,17 @@
+SOFIA: Welcome back! Sometimes forces vary, tracks curve, and slopes get rough—making SUVAT useless. That's when the work–energy theorem becomes your best friend: NET work done on an object equals its CHANGE in kinetic energy!
+
+LUCAS: Let's check the clean logic: when gravity, springs, and friction all push on a sliding block, you don't need time t or acceleration a at all! Just add up the work done by positive forces, subtract work lost to friction, and track the energy from start to finish!
+
+SOFIA: Start with a frictionless drop—like Q2 in our bank! Drop a zero point five zero kilogram ball from rest from five point zero metres high. Find its speed just before hitting the ground! Set m g h equal to one half m v squared! Mass cancels! v equals square root of two g h: square root of two times nine point eight one times five point zero, which is square root of ninety eight—about nine point nine metres per second! (Classic Paper 1 distractor: forgetting the square root gives ninety eight!)
+
+LUCAS: Now add FRICTION on a slope—like Q6! A two point zero kilogram block starts from rest at the top of a rough four point zero metre long ramp tilted at thirty degrees, and reaches the bottom at five point zero metres per second! Find the potential energy lost, the average friction force, and the coefficient of dynamic friction!
+
+SOFIA: Step one: vertical height dropped! Ramp length is four point zero metres at thirty degrees, so h equals four point zero times sine thirty equals two point zero metres! Gravitational potential energy lost: delta E p equals m g h equals two point zero times nine point eight one times two point zero equals thirty nine point two joules!
+
+LUCAS: Step two: how much kinetic energy did it actually gain at the bottom? E k equals one half times two point zero times five point zero squared equals twenty five joules! Wait—where did the missing thirty nine point two minus twenty five equals FOURTEEN POINT TWO joules go?!
+
+SOFIA: Transferred to thermal energy by friction sliding down the four-metre ramp! Since work done against friction equals friction force F f times ramp distance s (four point zero metres!), F f equals fourteen point two divided by four point zero, which is three point five six newtons! Step three: find dynamic friction coefficient mu d! On a thirty-degree slope, normal force N equals m g cos thirty equals sixteen point nine nine newtons. Divide three point five six by sixteen point nine nine: mu d equals zero point two one!
+
+LUCAS: And notice one more quick link to momentum: remember E k also equals p squared over two m! So if a rubber band fires a ten-gram pellet at seven point one five metres per second—like Q8d—its momentum is zero point zero seven one five kg m/s, and p squared over two m gives zero point two five six joules, confirming one half m v squared cleanly!
+
+SOFIA: Recap: W net equals delta E k; on frictionless drops v equals root two g h; on rough slopes, potential energy lost minus kinetic energy gained equals friction force times slope length! Next episode: Power!

@@ -1,0 +1,17 @@
+LUCAS: Last time we met torque, tau equals F r sine theta, and saw why doorknobs sit far from the hinges. Today we put objects in complete balance—ROTATIONAL EQUILIBRIUM!
+
+SOFIA: Remember: an object can have ZERO net force acting on it and STILL spin wildly out of control—think of a couple, two equal and opposite fifteen-newton forces separated by zero point four zero metres, giving zero net force yet a six point zero newton-metre torque! So full static equilibrium requires TWO separate conditions:
+- Condition one (translational equilibrium): the vector sum of ALL forces is zero.
+- Condition two (rotational equilibrium): the sum of ALL torques about ANY axis is zero—clockwise torques equal anticlockwise torques!
+
+LUCAS: Here is the superpower hidden inside condition two: since total torque equals ZERO about EVERY possible pivot point, YOU get to choose the smartest pivot! Always pick your pivot RIGHT ON TOP of an unknown force! Any force passing straight through your pivot has r equals zero, giving ZERO torque and disappearing cleanly from your equation!
+
+SOFIA: Let's test this on a classic plank problem—like Q3 in our bank! A uniform plank of length four point zero metres and mass twenty kilograms rests horizontally on two supports, one at each end. A sixty-kilogram person stands one point zero metre from the left support. Find the upward force from each support!
+
+LUCAS: Step one: where does the plank's own weight act? Because the plank is UNIFORM, all twenty kilograms act right through its geometric centre—at two point zero metres from the left! Common mistake: forgetting the plank's weight or putting it at an end!
+
+SOFIA: Step two: choose the LEFT support as our pivot! Now the unknown left support force R left has zero lever arm and vanishes! Two downward forces pull clockwise about the left end: the person's weight at one point zero metre (`60 * 9.81 * 1.0 = 588.6 N m`), and the plank's weight at two point zero metres (`20 * 9.81 * 2.0 = 392.4 N m`). Total clockwise torque equals nine hundred and eighty one newton metres!
+
+LUCAS: Only the right support pushes anticlockwise at four point zero metres! Set R right times four point zero equal to nine hundred and eighty one: R right equals two hundred and forty five newtons! Step three: use vertical force balance (up equals down)! Total weight is eighty times nine point eight one, which is seven hundred and eighty five newtons. Subtract two hundred and forty five: R left equals five hundred and forty newtons! Sanity check: the person stands closer to the left end, so the left support carries more!
+
+SOFIA: Next episode: angular velocity omega, angular acceleration alpha, and linking linear and rotational motion!

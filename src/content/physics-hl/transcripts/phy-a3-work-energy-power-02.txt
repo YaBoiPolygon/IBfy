@@ -1,0 +1,17 @@
+LUCAS: Last time we met work done, W equals F s cos theta, and saw energy as the universe's bookkeeping currency. Today we unpack the three main mechanical energy stores you'll calculate in every mechanics paper: kinetic, gravitational potential, and elastic potential energy!
+
+SOFIA: Store one: kinetic energy, E k equals one half m v squared—the energy an object has because it's moving! Where does that formula come from? Accelerate mass m from rest with constant net force F over distance s. Work done is F s equals m a s. By SUVAT, v squared equals two a s, so a s equals one half v squared—giving E k equals one half m v squared! Notice kinetic energy is a scalar and grows with the SQUARE of speed: double your speed, quadruple your kinetic energy!
+
+LUCAS: Store two: gravitational potential energy near Earth's surface, delta E p equals m g delta h! Lift mass m straight up by vertical height delta h at steady speed: you pull with force m g along distance delta h, storing m g delta h of energy! Notice only VERTICAL height change delta h matters, never the horizontal distance!
+
+SOFIA: Store three: elastic potential energy stored in a stretched or compressed spring, E H equals one half k delta x squared! Stop and look at why that ONE HALF is there—it comes straight from a force–extension graph!
+
+LUCAS: As you stretch a Hooke's law spring from zero to delta x, the force starts at zero and rises linearly up to k times delta x! Total work done equals the AREA under the force–extension graph—a TRIANGLE! Area of a triangle equals one half times base (delta x) times height (k delta x), which equals one half k delta x squared! Classic Paper 2 mistake: forgetting the half or forgetting to square delta x!
+
+SOFIA: Let's test all three stores together on a toy spring launcher—like Q3 in our bank! A spring of spring constant eight hundred newtons per metre is compressed by zero point one zero metres and fires a zero point zero five zero kilogram ball straight up!
+
+LUCAS: Step one, elastic energy stored: E H equals one half times eight hundred times zero point one zero squared. Zero point zero one times four hundred equals FOUR point zero joules! Step two, launch speed as it leaves the spring: all four joules turn into kinetic energy! One half times zero point zero five zero v squared equals four point zero, so v squared equals one hundred and sixty, giving twelve point six metres per second! Step three, maximum height above launch: all four joules become m g h! Divide four point zero by zero point zero five zero times nine point eight one (zero point four nine zero five): eight point two metres!
+
+SOFIA: Now what if you stretch a RUBBER BAND instead of a metal spring—like Q8 in our bank?! A rubber band curves on a force–extension graph, so Hooke's law fails and there is NO single constant k—you CANNOT use one half k delta x squared! Instead, find the stored energy directly from the AREA under the force–extension graph by splitting it into trapezia (remembering to convert centimetres to metres FIRST so energy doesn't come out a hundred times too big!).
+
+LUCAS: Recap: E k equals one half m v squared; delta E p equals m g delta h; E H equals one half k delta x squared for Hooke's law springs (triangle area), or trapezium area under F–x for non-Hookean bands! Next episode: the work–energy theorem!

@@ -1,0 +1,25 @@
+SOFIA: Welcome to the Circular Motion Exam Lab! Today we clear out the five biggest misconceptions and unit traps that catch IB students on A.2 circular motion questions.
+
+LUCAS: Myth number one—the deadliest word in circular motion: "centrifugal force"! Suppose a passenger feels pressed against the car door while turning a sharp left roundabout, or water stays in a bucket spun overhead, or a car skids on an icy curve.
+
+SOFIA: NEVER write "centrifugal force throws it outwards" on an IB markscheme, and NEVER draw an outward arrow on a free-body diagram! In the road's frame of reference, NO outward force exists! The passenger's body simply wants to keep going straight by Newton's first law (inertia), and the door pushes INWARD on them to make them turn! On an icy road, friction is too weak to supply m v squared over r, so the car slides outward along a wider, straighter path simply because it isn't pushed inward enough!
+
+LUCAS: Trap number two: confusing constant SPEED with constant VELOCITY! A satellite in a circular orbit or a ball on a string at constant speed has ZERO change in speed—and yet its acceleration is NOT zero! Because velocity is a vector, continuously changing direction means velocity IS changing, so centripetal acceleration v squared over r points continuously towards the centre! Remember also: because centripetal force is perpendicular to velocity, it does ZERO work and never changes kinetic energy in uniform circular motion!
+
+SOFIA: Trap number three: rpm and radius traps! Whenever a question gives rotation rate in revolutions per minute (rpm), convert BOTH revolutions to radians (multiply by two pi) AND minutes to seconds (divide by sixty)! For example, three hundred rpm is three hundred times two pi over sixty equals ten pi radians per second! And for conical pendulums, remember radius r is L sine theta—the horizontal distance from the central vertical axis, NOT the full string length L!
+
+LUCAS: Trap number four: free-body diagrams on vertical loops! Examiners deduct marks immediately if you draw a fake arrow labelled "F c" or "centripetal force" alongside weight and tension! Draw ONLY the real physical forces:
+- At the top of an inside loop: weight arrow DOWN, normal force (or tension) arrow DOWN. Together they provide the centripetal force.
+- At the bottom of an inside loop: weight arrow DOWN, normal force (or tension) arrow UP—longer than weight so the net force points UP towards the centre!
+- On a flat bend: weight DOWN, normal force UP (equal lengths), static friction INWARD towards the centre of the turn!
+
+SOFIA: Trap number five: forgetting energy conservation between two heights in a vertical circle, or forgetting friction direction on banked tracks! Above the frictionless banking speed v squared equals r g tan theta, the car wants to slide UP the outside of the bank, so friction acts DOWN the slope. Below the design speed, the car tends to slide DOWN towards the inside, so friction acts UP the slope!
+
+LUCAS: Let's run our rapid-fire formula checklist for all of A.2 Circular Motion:
+- Omega equals two pi over T equals two pi f; linear speed v equals omega r.
+- Centripetal acceleration a equals v squared over r equals omega squared r equals four pi squared r over T squared.
+- Centripetal force F equals m v squared over r equals m omega squared r, always pointing strictly towards the centre.
+- Minimum speed at the top of a loop of radius r is square root of g r.
+- Frictionless banking satisfies tan theta equals v squared over r g.
+
+SOFIA: Keep real forces only on your diagrams, watch your radians and horizontal radii, and you're completely ready for the Circular Motion question bank! Next playlist: Work, Energy and Power!

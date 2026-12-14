@@ -1,0 +1,24 @@
+LUCAS: Last time we saw why moving in a circle at constant speed still means accelerating towards the centre—velocity keeps turning! Today we put angles, radians, and all the circular motion formulas into one clean toolkit.
+
+SOFIA: First, forget degrees whenever you touch rotational speeds or arc lengths! In circular motion, physicists measure angles in RADIANS. Why? One radian is the angle where the arc length along the edge equals one radius r! Since a full circle has circumference two pi r, one full revolution equals TWO PI radians!
+
+LUCAS: That gives us angular speed omega—the angle swept out per second, in radians per second! If one full turn takes period T seconds (or happens at frequency f revolutions per second), then omega equals two pi divided by T, which equals two pi times f!
+
+SOFIA: Now link angular speed omega straight to linear speed v around the rim! In one period T, you travel circumference two pi r, so v equals two pi r over T. Since two pi over T IS omega, v equals omega times r!
+
+LUCAS: Watch how cleanly that stops a super common Paper 1 trap! Suppose a wheel of radius zero point three zero metres turns at five point zero revolutions per second. What's the speed of a point on its rim?
+
+SOFIA: Don't just multiply frequency five point zero times radius zero point three zero to get one point five—that drops the two pi! First convert frequency to angular speed: omega equals two pi times five point zero, which is thirty one point four radians per second. Then v equals omega r: thirty one point four times zero point three zero equals nine point four metres per second!
+
+LUCAS: Next, let's collect all three forms of centripetal acceleration and centripetal force, because exams switch between v and omega constantly!
+- Form one, using linear speed v: centripetal acceleration a equals v squared over r, and centripetal force F equals m v squared over r!
+- Form two, plug v equals omega r right into v squared over r: a equals omega squared times r, and F equals m omega squared r!
+- Form three, using frequency f or period T: a equals four pi squared f squared r, or four pi squared r over T squared!
+
+SOFIA: Pause and notice why having BOTH v squared over r AND omega squared r matters! Take two kids sitting on a spinning playground roundabout—one near the middle, one near the outer edge. Both share the SAME angular speed omega! So a equals omega squared r tells you immediately that the outer kid feels MORE acceleration! Contrast that with two cars driving at the SAME linear speed v around tight versus wide bends: a equals v squared over r says the TIGHTER (smaller r) bend needs MORE centripetal force!
+
+LUCAS: Let's test ratio scaling—like Q5 in our bank! An object moves in a circle. Its speed v is DOUBLED, and the radius r is HALVED. By what factor does centripetal force F change?
+
+SOFIA: Look at F equals m v squared over r! Doubling v multiplies the top by TWO SQUARED, which is FOUR! Halving r divides the bottom by a half, which multiplies the whole fraction by TWO! Four times two equals a factor of EIGHT! Common Paper 1 error: forgetting the square on v and picking four instead!
+
+LUCAS: Recap: omega equals two pi f equals two pi over T; v equals omega r; centripetal acceleration is v squared over r or omega squared r pointing strictly inwards; always convert revolutions per second or rpm into radians per second! Next up: spotting WHICH real force provides the centripetal force!

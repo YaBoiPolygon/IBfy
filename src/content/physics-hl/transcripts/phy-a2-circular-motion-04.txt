@@ -1,0 +1,29 @@
+LUCAS: In horizontal circles, speed stays constant. Now tilt the circle upright—a roller coaster vertical loop, a bucket of water swung over your head, or a ball on a string! Today we conquer vertical circles!
+
+SOFIA: Two big things change in a vertical circle: first, gravity speeds the object up going down and slows it down going up, so speed v changes from bottom to top (conserving mechanical energy!). Second, weight m g is ALWAYS straight down—which means at the top it HELPS the centripetal force, while at the bottom it FIGHTS the centripetal force!
+
+LUCAS: Let's walk straight through a classic Paper 2 roller-coaster loop—like Q6 in our bank! A five hundred kilogram car travels around a vertical circular loop of radius eight point zero metres. At the very top of the loop, its speed is twelve metres per second. Ignore friction.
+
+SOFIA: Step one: draw the free-body diagram at the TOP of the loop! Weight m g points straight down (towards the centre!). Which way does the normal contact force N from the upside-down track push on the car's wheels? ALSO straight DOWN (towards the centre!), because the track sits ABOVE the car!
+
+LUCAS: Both forces point inwards toward the centre! So net centripetal force equals N plus m g! Set N plus m g equal to m v squared over r! Rearrange for normal force N: N equals m times bracket v squared over r minus g!
+
+SOFIA: Plug in our numbers: v squared over r is twelve squared over eight point zero, which is one hundred and forty four over eight equals eighteen metres per second squared! Subtract g (nine point eight one): eight point one nine! Multiply by five hundred kg: N equals four thousand one hundred newtons downwards!
+
+LUCAS: Common mistake alert: NEVER write N equals m g plus m v squared over r at the top! At the top, gravity ALREADY pulls inward, so the track pushes LESS, not more!
+
+SOFIA: Step two: what is the MINIMUM speed at the top so the car barely stays in contact with the track without falling off? Contact is JUST lost when normal force N drops to ZERO!
+
+LUCAS: Set N equals zero in our top-of-loop equation: m g equals m v squared over r! Mass cancels! v min squared equals g r, so v min equals square root of g r! Here, square root of nine point eight one times eight point zero equals square root of seventy eight point five, which is eight point nine metres per second! Since twelve is faster than eight point nine, the riders stay safely pressed against the rails!
+
+SOFIA: Step three: now let the car plunge all the way down to the BOTTOM of the loop! How much vertical height did it drop from top to bottom? Carefull—NOT one radius r, ONE FULL DIAMETER two r! That's sixteen metres!
+
+LUCAS: Use energy conservation from top to bottom: one half m v bottom squared equals one half m v top squared plus m g times two r! Cancel mass and multiply by two: v bottom squared equals twelve squared plus two times nine point eight one times sixteen, which is one hundred and forty four plus three hundred and thirteen point nine equals four hundred and fifty seven point nine! Square root gives twenty one point four metres per second!
+
+SOFIA: Now find the normal force N at the BOTTOM of the loop! Draw the bottom free-body diagram: weight m g still points DOWN (away from the centre!), while the track pushes UP (towards the centre!). Net inward force is N minus m g!
+
+LUCAS: Set N minus m g equal to m v bottom squared over r! Rearranging adds g: N equals m times bracket g plus v bottom squared over r! Plug in: five hundred times bracket nine point eight one plus four fifty seven point nine over eight point zero equals thirty three thousand five hundred newtons (about thirty four kilonewtons)—nearly SEVEN TIMES the car's own weight! Riders feel six point eight g's pushing them into their seats!
+
+SOFIA: Quick bonus check: what about going OVER the top of a convex humpback bridge or hill? Here the track is BELOW the car, so N pushes UP (outward) while weight m g pushes DOWN (inward)! Net inward force is m g minus N equals m v squared over r, so N equals m times bracket g minus v squared over r—you feel lighter over the crest, and lose contact if v exceeds root g r!
+
+LUCAS: Recap: at the top of an inside loop, N plus m g equals m v squared over r with minimum speed root g r; at the bottom, N minus m g equals m v squared over r; use conservation of energy across height two r! Next episode: our Circular Motion Exam Lab!

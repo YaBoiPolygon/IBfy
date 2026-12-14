@@ -1,0 +1,15 @@
+SOFIA: Welcome back! In real machines—engines, electric motors, power stations—some input energy always leaks away as thermal energy, sound, or friction. Today we measure how good a machine is at doing its job: EFFICIENCY!
+
+LUCAS: Straight from the IB data booklet, efficiency eta equals useful WORK OUT divided by total WORK IN—or identically, useful POWER OUT divided by total POWER IN! Multiply by one hundred if the question asks for a percentage, or leave it as a decimal between zero and one (efficiency can NEVER exceed one hundred percent!).
+
+SOFIA: Watch out for the number one Paper 1 trap in efficiency questions—like Q5 in our bank! An electric motor lifts a twenty kilogram load vertically through three point zero metres at constant speed in four point zero seconds. Electrical power input to the motor is two hundred and fifty watts. Find its efficiency!
+
+LUCAS: Tempting blunder: calculate useful potential energy gained, m g h equals twenty times nine point eight one times three point zero equals five hundred and eighty nine joules—and then divide five hundred and eighty nine by two hundred and fifty watts! Never divide JOULES by WATTS! Compare energy to energy, OR power to power!
+
+SOFIA: Let's compare power to power cleanly! Useful output power equals m g h divided by time t: five hundred and eighty eight point six joules divided by four point zero seconds equals one hundred and forty seven watts! Now divide useful power by input power: one hundred and forty seven divided by two hundred and fifty equals zero point five nine—FIFTY NINE percent! (Or compare energies: total electrical energy in equals two hundred and fifty watts times four point zero seconds equals one thousand joules, and five eighty nine over one thousand equals fifty nine percent!)
+
+LUCAS: Also remember how multi-stage efficiencies multiply! Suppose a power plant boiler is eighty percent efficient, the steam turbine is forty percent efficient, and the generator is ninety five percent efficient. Overall efficiency isn't their average—it's their PRODUCT: zero point eight zero times zero point four zero times zero point nine five equals zero point three zero four, or thirty point four percent!
+
+SOFIA: And visually, examiners show those energy splits using SANKEY DIAGRAMS! Remember the strict drawing rule on a Sankey diagram: the WIDTH of every arrow is strictly proportional to the amount of energy or power! Total input enters from the left; useful output continues straight to the right; wasted energy (usually heat and sound) branches downward or upward—and at every split, the widths of all outgoing arrows MUST add up cleanly to the incoming arrow width!
+
+LUCAS: Recap: efficiency eta equals useful energy out over total energy in (or useful power out over total power in)—always match units! Multi-stage efficiencies multiply, and Sankey arrow widths scale strictly with energy or power. Next episode: Energy Density and Specific Energy of fuels!

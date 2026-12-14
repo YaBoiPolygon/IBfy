@@ -1,0 +1,22 @@
+LUCAS: Why do aeroplanes burn jet fuel instead of hauling giant lithium-ion batteries or tanks of compressed hydrogen? Today we look at two critical energy numbers in IB Physics A.3: SPECIFIC ENERGY and ENERGY DENSITY!
+
+SOFIA: Keep these two definitions razor-sharp because examiners love swapping them!
+- SPECIFIC ENERGY is the energy released per unit MASS of fuel—measured in joules per kilogram (or megajoules per kilogram)! Think: mass matters most for rockets, cars, and aeroplanes that have to carry their own fuel!
+- ENERGY DENSITY is the energy released per unit VOLUME of fuel—measured in joules per cubic metre (or megajoules per litre)! Think: volume matters most when fuel tank space is limited!
+
+LUCAS: Notice the simple bridge between them: energy density equals specific energy multiplied by density (mass per unit volume)! Let's compare everyday and nuclear fuels so the scale sticks in your head:
+- Wood: specific energy around sixteen megajoules per kilogram.
+- Coal: around twenty four to thirty megajoules per kilogram.
+- Petrol / diesel / jet fuel: around forty five megajoules per kilogram—and roughly thirty four megajoules per LITRE!
+- Hydrogen gas: massive specific energy (~one hundred and forty MJ/kg), terrible energy density unless compressed or liquefied, because gas takes up huge volume!
+- Uranium-235 nuclear fission: around EIGHTY MILLION megajoules per kilogram—millions of times denser than any chemical fuel!
+
+SOFIA: Now let's plug energy density and efficiency together into a real-world Paper 2 calculation—just like Q7b in our bank! Remember our car travelling at thirty metres per second against resistive force seven hundred and twenty newtons (`0.80 * 30^2`)! Its engine is twenty five percent efficient, and its petrol has an energy density of thirty four megajoules per litre. How many litres of fuel does it burn on a one hundred kilometre drive?
+
+LUCAS: Step one: find the useful mechanical WORK required over one hundred kilometres (`1.0e5 m`)! Don't mess around converting distance to time and multiplying by power—use W equals F times s directly! Seven hundred and twenty newtons times one hundred thousand metres equals seven point two times ten to the seven joules (seventy two megajoules of useful push)!
+
+SOFIA: Step two: account for the twenty five percent engine efficiency! Useful energy out is only one quarter of the fuel energy burned! So total chemical fuel energy needed equals seventy two megajoules DIVIDED by zero point two five, which is two hundred and eighty eight megajoules (`2.88e8 J`)!
+
+LUCAS: Step three: divide total fuel energy needed by the fuel's energy density of thirty four megajoules per litre! Two hundred and eighty eight divided by thirty four equals EIGHT POINT FIVE LITRES for one hundred kilometres! Compare that with cruising at twenty metres per second (where drag is only three hundred and twenty newtons): the exact same trip only burns three point eight litres!
+
+SOFIA: Recap: specific energy is joules per kilogram; energy density is joules per cubic metre (or MJ/L); for distance-based fuel problems, compute W equals F s directly, divide by efficiency, then divide by energy density! Last up: our Energy Exam Lab!

@@ -1,0 +1,25 @@
+SOFIA: Welcome back to Circular Motion! Here is the golden rule of circular-motion free-body diagrams: "centripetal force" is NOT a separate force you draw as an extra arrow! It's just the JOB description of whichever real physical force—friction, tension, gravity, or normal force—is pulling the object towards the centre!
+
+LUCAS: Let's tour the four classic IB setups and name the real force doing the turning every single time! Setup one: a car rounding a flat, horizontal bend—like Q3 in our bank! Take a twelve hundred kilogram car at fifteen metres per second on a flat bend of radius fifty metres.
+
+SOFIA: Step one, centripetal acceleration: a equals v squared over r, fifteen squared over fifty, which is two hundred and twenty five over fifty equals four point five metres per second squared! Step two, required centripetal force: m a equals twelve hundred times four point five equals five thousand four hundred newtons!
+
+LUCAS: What REAL force provides those five point four kilonewtons inwards? STATIC friction from the road on the tyres! Why static instead of dynamic? Because the tyres roll without skidding sideways—the rubber isn't sliding laterally across the tarmac!
+
+SOFIA: Wait: what minimum coefficient of static friction mu s does the road need? Maximum static friction is mu s N equals mu s m g. Set mu s m g greater than or equal to m v squared over r! Mass cancels! Mu s greater than or equal to v squared over r g, which is four point five over nine point eight one equals zero point four six! Hit black ice where mu s is only zero point one, and friction can't supply five point four kilonewtons—the car isn't "thrown outward" by any centrifugal force, it simply can't turn sharply enough and slides outward along a wider tangent!
+
+LUCAS: Setup two: a conical pendulum—like Q4! A zero point two zero kilogram ball on a zero point eight zero metre string swings in a horizontal circle, with the string tilted thirty degrees from the vertical!
+
+SOFIA: Two real forces act on the ball: weight m g straight down, and tension T angled along the string! Vertical equilibrium (no up-down motion): T cos thirty equals m g! So T equals zero point two zero times nine point eight one divided by cos thirty (zero point eight six six), giving two point two seven newtons!
+
+LUCAS: Horizontal motion (towards the centre!): the horizontal component of tension, T sine thirty, provides the centripetal force m v squared over r! DEADLY TRAP right here: what is the circle's radius r?! NOT zero point eight zero metres! The circle's centre sits directly below the top support, so radius r is the HORIZONTAL distance: L sine thirty equals zero point eight zero times zero point five equals zero point four zero metres!
+
+SOFIA: Plug in: T sine thirty (one point one three three N) equals zero point two zero v squared over zero point four zero! Solving gives v squared equals two point two seven, so speed v equals one point five metres per second, and period T equals two pi r over v equals one point seven seconds!
+
+LUCAS: Setup three: banked curves on a race track—like Q7! Why do race tracks tilt curves at an angle theta? So the horizontal component of the NORMAL force N sine theta helps push the car inwards around the bend, needing zero friction at the design speed!
+
+SOFIA: Let's derive the frictionless banking angle! Vertically: N cos theta equals m g. Horizontally inwards: N sine theta equals m v squared over r. Divide the second equation by the first! N cancels, mass cancels: tan theta equals v squared over r g! At twenty five metres per second on a one hundred and twenty metre curve, tan theta equals six twenty five over eleven seventy seven equals zero point five three one, giving twenty eight degrees!
+
+LUCAS: What if a thousand-kilogram car crawls around that twenty-eight-degree banked curve TOO SLOWLY—at fifteen metres per second instead of twenty five? Required centripetal force m v squared over r is smaller than N sine theta, so the car tends to slide DOWN the bank towards the inside! To stop it sliding down, friction acts UP the slope (slightly outwards)! Resolving vertically and horizontally gives f equals m g sine theta minus m v squared over r times cos theta equals two point nine kilonewtons up the slope!
+
+SOFIA: Recap: centripetal force is always provided by real forces—static friction on flat bends, T sine theta on conical pendulums (with r equals L sine theta!), and N sine theta on banked tracks! Next episode: vertical circles and roller-coaster loops!

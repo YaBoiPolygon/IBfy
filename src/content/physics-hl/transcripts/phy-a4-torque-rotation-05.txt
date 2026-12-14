@@ -1,0 +1,23 @@
+SOFIA: Welcome to the Torque & Rotational Motion Exam Lab! Today we solve the toughest Paper 2 statics problem in A.4: a horizontal beam pinned to a wall by a hinge and held up by an angled cable—like Q6 in our bank!
+
+LUCAS: Picture a uniform horizontal beam of length three point zero metres and mass twelve kilograms attached to a vertical wall by a hinge at the left end. A twenty-five kilogram load hangs from the right free end. A light cable attached to that same free end runs up to the wall above the hinge, making an angle of thirty five degrees with the beam!
+
+SOFIA: Part a: by taking torques about the hinge, show that cable tension T is about five hundred and thirty newtons! Let's trace every force carefully:
+- At the hinge: an unknown hinge reaction force—which has ZERO torque about the hinge!
+- Halfway along (`1.5 m`): the beam's weight (`12 * 9.81 = 117.7 N`), pulling clockwise!
+- At the far end (`3.0 m`): the hanging load's weight (`25 * 9.81 = 245.3 N`), ALSO pulling clockwise!
+- At the far end (`3.0 m`): cable tension T pulling UP and LEFT at thirty five degrees! Remember: split T into horizontal `T cos 35` (passes straight through the hinge—zero torque!) and vertical `T sine 35` (perpendicular to beam—pulls anticlockwise!).
+
+LUCAS: Set anticlockwise torque equal to clockwise torque: `T * sine 35 * 3.0 = 117.7 * 1.5 + 245.3 * 3.0`! Right side gives `176.6 + 735.8 = 912.3 N m`. Left side is `1.721 * T`. Divide nine hundred and twelve point three by one point seven two one: T equals five hundred and thirty newtons!
+
+SOFIA: Part b—here's the huge misconception! Find the magnitude AND direction of the force exerted by the HINGE on the beam! Never assume a hinge force is purely vertical or purely horizontal—find BOTH its horizontal component H and vertical component V from force balance!
+
+LUCAS: Horizontal equilibrium: the cable pulls LEFT toward the wall with `T cos 35 = 530.2 * 0.819 = 434 N`! Therefore the hinge MUST push RIGHT away from the wall with `H = 434 N`!
+
+SOFIA: Vertical equilibrium: total downward weight is `12 + 25 = 37 kg` times nine point eight one, which is `363.0 N`! The cable only lifts upward with `T sine 35 = 304.1 N`! So the hinge supplies the missing upward push: `V = 363.0 - 304.1 = 58.9 N` upwards!
+
+LUCAS: Recombine H and V using Pythagoras: magnitude F equals square root of `434^2 + 58.9^2`, giving `438 N` (`440 N` to two sig figs)! Direction angle above horizontal: inverse tan of `58.9 / 434`, which is `7.7 degrees` above horizontal, pointing away from the wall!
+
+SOFIA: And part c: if the cable is reattached HIGHER up the wall, angle theta increases, so sine theta increases—meaning a SMALLER tension T gives the exact same required torque!
+
+LUCAS: That wraps up Torque & Rotational Motion! Keep your pivots smart, never assume hinge forces only point one way, and check radians versus revolutions. You're ready for the A.4 Torque question bank!
