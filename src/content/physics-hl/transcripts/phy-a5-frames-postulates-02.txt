@@ -1,0 +1,15 @@
+SOFIA: Welcome back to IBfy! Last time we set up inertial reference frames on a smooth moving train. Today we write down the common-sense maths of Galilean relativity: how two observers translate positions, times, and velocities between frames S and S prime!
+
+LUCAS: Picture two inertial reference frames: S is the stationary station platform, and S prime is a train gliding along the plus x direction at steady speed v. To keep things clean, we start both stopwatches at zero right as the two origins pass each other (`t = t' = 0`).
+
+SOFIA: Now suppose a firecracker pops at position x and time t according to the platform S. Where is that event according to S prime on the train? In time t, the train has moved forward by distance v t—so from the train's origin, the firecracker sits closer by v t! That gives the Galilean transformation:
+- `x' = x - v t`
+- `t' = t` (in Galilean physics, time is universal and absolute—every clock ticks identically!).
+
+LUCAS: Watch out for the minus sign trap! Students often guess `x' = x + v t` because S prime moves in the plus x direction. Think physically: if the train drives forward at fifteen metres per second for twenty seconds (three hundred metres forward!), and a signal light stands at `x = 500 m`, how far ahead of the train is that light now? Five hundred minus three hundred equals TWO HUNDRED metres (`x' = 200 m`)!
+
+SOFIA: Let's run Q4's second event too! Event 2 happens at `x = 800 m`, `t = 30 s` in S. In S prime: `x' = 800 - 15 * 30 = 350 m`, `t' = 30 s`! Notice something subtle: in S, the two events are `800 - 500 = 300 m` apart; in S prime, they are only `350 - 200 = 150 m` apart! Why? Because the events happened ten seconds apart, NOT simultaneously, and the train moved one hundred and fifty metres during those ten seconds! Meanwhile, BOTH frames agree on the time interval (`10 s`)—and for a solid ruler whose ends are measured at the SAME time (`delta t = 0`), BOTH frames agree on its length too!
+
+LUCAS: Now differentiate `x' = x - v t` with respect to time to get Galilean velocity addition! If an object moves at velocity u in S, its velocity in S prime is `u' = u - v` (or flipping around: `u = u' + v`)! Test Q1: a train moves east at twenty five metres per second (`v = +25`), and a passenger walks toward the BACK of the train at one point five metres per second (`u' = -1.5`). Relative to the ground: `u = -1.5 + 25 = +23.5 m/s` east! Always give backward motion a minus sign!
+
+SOFIA: Recap: Galilean transformations are `x' = x - v t`, `t' = t`, and `u' = u - v`. Time is absolute, and velocities add linearly with signs. Next episode: what happens when Maxwell's equations for light collide head-on with Galileo!

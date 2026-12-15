@@ -1,0 +1,21 @@
+SOFIA: Welcome back! Suppose a spaceship flies away from Earth at zero point seven zero c and fires a probe forward at zero point five zero c relative to the ship. Galileo says Earth sees `0.70c + 0.50c = 1.20c`—faster than light, impossible! Today we learn Einstein's velocity addition formula that NEVER breaks the cosmic speed limit!
+
+LUCAS: Straight from the IB data booklet, when frame S prime moves at velocity v along plus x relative to S:
+- Going from S to S prime: `u' = (u - v) / (1 - u*v / c^2)`!
+- Going from S prime back to S (just flip `-` to `+`): `u = (u' + v) / (1 + u'*v / c^2)`!
+
+SOFIA: Let's test BOTH directions right now on Q6 in our bank! First, spacecraft A moves at `+0.70c` relative to Earth (`v = +0.70c`), and launches a probe forward at `u' = +0.50c` relative to A. How fast does Earth see the probe move?
+
+LUCAS: Use the `+` inverse formula: top line is `0.50c + 0.70c = 1.20c`. Bottom denominator is `1 + (0.50 * 0.70) = 1.35`! Divide `1.20c` by `1.35`: ZERO POINT EIGHT NINE c (`0.89c`)! Safely below light speed! Notice why Galileo works at car speeds: for `30 m/s`, `u' * v / c^2` is `10^-14`, making the denominator essentially `1`!
+
+SOFIA: Next, what if spacecraft A shines a LASER beam forward (`u' = c`)? Plug `u' = c` into the formula: top is `c + 0.70c = 1.70c`; bottom is `1 + (c * 0.70c) / c^2 = 1.70`! Divide `1.70c` by `1.70`: EXACTLY c! Einstein's second postulate pops right out of the maths!
+
+LUCAS: Now try the head-on approaching case—like Q2 AND Q6d! Two spacecraft approach each other. Suppose in Earth's frame, ship A moves at `+0.70c` (`v = +0.70c`) and ship B moves the OPPOSITE way at `u = -0.70c`! What is the speed of B relative to A?
+
+SOFIA: Step one: KEEP ALL SIGNS! Put `v = +0.70c` and `u = -0.70c` into `u' = (u - v) / (1 - uv/c^2)`:
+- Top line: `-0.70c - 0.70c = -1.40c`.
+- Bottom line: `1 - (-0.70)*(+0.70) = 1 + 0.49 = 1.49`!
+- Divide `-1.40c` by `1.49`: `-0.94c`! Speed is `0.94c`!
+And if both ships approach a station at `+0.50c` and `-0.50c` (`Q2`), top is `-1.0c`, bottom is `1 + 0.25 = 1.25`, giving `-0.80c` (speed `0.80c`, never `1.0c`)!
+
+LUCAS: Recap: use `u' = (u - v)/(1 - uv/c^2)` and `u = (u' + v)/(1 + u'v/c^2)`, write every velocity with its `+` or `-` sign relative to S before substituting, and every answer stays strictly at or below c! Next episode: why simultaneity is relative!

@@ -1,0 +1,15 @@
+LUCAS: Welcome to the A.5 Reference Frames Exam Strategy episode! Today we make sure you set up frame S and frame S prime cleanly every time, nail Galilean projectile problems, and know exactly when Galileo is good enough versus when Einstein takes over!
+
+SOFIA: Step one in EVERY frame problem: write down which frame is S (usually ground/lab/Earth) and which frame is S prime (moving at velocity v along plus x relative to S). Always state your positive direction! Remember: if S prime moves right at `+v`, then `x' = x - v t` and `u' = u - v` (subtract v going from S to S prime; add v going from S prime back to S!).
+
+LUCAS: Step two: check the Galilean projectile problem—like Q6 in our bank! A train glides along a flat horizontal track at a constant thirty metres per second. Inside, a passenger tosses a ball straight UP at eight point zero metres per second and catches it!
+
+SOFIA: Compare what BOTH observers see!
+- Inside the train (S prime): horizontal velocity is ZERO, so the ball goes straight UP and straight DOWN along a vertical line!
+- Standing on the ground (S): the ball ALREADY has the train's thirty metres per second horizontal velocity! Combining thirty horizontally and eight point zero vertically gives initial speed `sqrt(30^2 + 8.0^2) = 31 m/s` at angle `arctan(8.0 / 30) = 15 degrees` above horizontal, tracing a parabolic projectile arc!
+
+LUCAS: What about time of flight and why the passenger still catches it? Vertical acceleration `g = 9.81 m/s^2` downwards and vertical speed `8.0 m/s` are identical in both frames (`t' = t = 2 * 8.0 / 9.81 = 1.63 s`). During those one point six three seconds, the ball travels `30 * 1.63 = 49 m` horizontally—and the passenger rides the train the EXACT same forty nine metres, catching it effortlessly! Both frames obey Newton's laws identically!
+
+SOFIA: Step three: when is Galilean relativity accurate enough, and when does it fail? At everyday speeds—cars, planes, bullets, thirty metres per second—`v / c` is around `10^-7`, so the Lorentz factor gamma is `1.000000000000005`! Galileo is indistinguishable from Einstein! Once `v` hits a noticeable fraction of light speed (`0.1c` or faster, or involving light pulses), Galileo breaks and you MUST switch to Lorentz!
+
+LUCAS: Quick checklist: inertial means non-accelerating (no circular turns!); `x' = x - v t` has a minus sign; postulates are the two starting laws (same physics, same c), never length contraction; and physical outcomes like forces deflecting charges hold in every frame! Next playlist: Lorentz Transformations!

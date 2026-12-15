@@ -1,0 +1,19 @@
+LUCAS: Last time we met the Lorentz factor, gamma equals one over square root of one minus v squared over c squared—always one or bigger! Today we use gamma to upgrade Galileo's equations into Einstein's LORENTZ TRANSFORMATIONS!
+
+SOFIA: Remember Galileo: `x' = x - v t` and `t' = t`. To make the speed of light c identical in BOTH frame S and frame S prime (moving at plus v along x), Henrik Lorentz and Albert Einstein replaced both equations with:
+- `x' = gamma * (x - v t)`
+- `t' = gamma * (t - v x / c^2)`!
+
+LUCAS: STOP and stare at that second equation, `t' = gamma * (t - v x / c^2)`! Time isn't just stretched by gamma—it depends on POSITION x too! Notice the deadliest Paper 2 mistake: forgetting `- v x / c^2` and wrongly guessing `t' = gamma t`!
+
+SOFIA: Let's run a full Paper 2 calculation—like Q4 in our bank! Frame S prime moves at `+0.60c` along the plus x axis relative to S, with origins matching at `t = t' = 0`. An event happens in S at `x = 900 m` and `t = 4.0 microseconds`. Find gamma, x prime, and t prime!
+
+LUCAS: Step one: find gamma! One minus zero point six zero squared is one minus zero point three six, which is zero point six four. Square root of zero point six four is zero point eight zero. One divided by zero point eight zero equals ONE POINT TWO FIVE (`gamma = 1.25`)! Memorise the `0.6c -> 1.25` and `0.8c -> 1.67` (`5/3`) pairs—they appear constantly!
+
+SOFIA: Step two: find `x'`! First compute `v t`: `0.60 * 3.00e8 * 4.0e-6 = 720 m`. Subtract from `x = 900 m`: `900 - 720 = 180 m`. Multiply by `gamma = 1.25`: `x' = 1.25 * 180 = 225 m`!
+
+LUCAS: Step three: find `t'`! Compute `v x / c^2` carefully! Notice `v / c = 0.60`, so `v x / c^2` is simply `0.60 * 900 / 3.00e8`! Nine hundred divided by three times ten to the eight is `3.0 microseconds`, times zero point six zero gives `1.8 microseconds`! Now subtract from `t = 4.0 microseconds`: `4.0 - 1.8 = 2.2 microseconds`. Multiply by `gamma = 1.25`: `t' = 1.25 * 2.2 = 2.75 microseconds`!
+
+SOFIA: And what if you already know `(x', t')` in S prime and want to go BACKWARD to `(x, t)` in S? Since S moves at `-v` relative to S prime, simply flip the minus signs to PLUS: `x = gamma * (x' + v t')` and `t = gamma * (t' + v x' / c^2)`!
+
+LUCAS: Recap: `x' = gamma(x - vt)` and `t' = gamma(t - vx/c^2)`; never drop the `vx/c^2` term; and flip minus to plus for the inverse transformation! Next episode: relativistic velocity addition!

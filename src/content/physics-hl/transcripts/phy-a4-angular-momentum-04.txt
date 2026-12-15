@@ -1,0 +1,21 @@
+LUCAS: Last episode we saw how angular momentum stays constant when external torque is zero. Today we ask: what happens when an external torque DOES act for a short time delta t? You deliver an ANGULAR IMPULSE!
+
+SOFIA: Take Newton's second law for rotation in momentum form: resultant external torque tau equals rate of change of angular momentum, delta L over delta t! Multiply both sides by delta t: angular impulse equals tau times delta t, which equals delta L—change in angular momentum!
+
+LUCAS: Notice the units and graphs match linear impulse completely! Angular impulse is measured in newton metre seconds (identical to kg m squared per second), and on a graph of TORQUE against TIME, the AREA under the curve equals the total angular impulse delta L!
+
+SOFIA: Let's work straight through a classic Paper 2 roundabout problem—Q5 in our bank! A playground roundabout has moment of inertia two hundred and fifty kilogram metres squared and starts from rest. A parent pushes tangentially at radius one point five metres with a steady force of eighty newtons for four point zero seconds.
+
+LUCAS: Step one: find the torque! Tangent means ninety degrees, so tau equals F times r: eighty times one point five equals one hundred and twenty newton metres! Step two: angular impulse equals tau times delta t: one hundred and twenty times four point zero equals four hundred and eighty newton metre seconds!
+
+SOFIA: Step three: angular velocity right after the push! Starting from rest, angular momentum L equals four hundred and eighty! Divide by I (two hundred and fifty): omega equals four eighty over two fifty equals one point nine two radians per second!
+
+LUCAS: Now watch parts c and d combine angular impulse WITH conservation of angular momentum! Next, a thirty-kilogram child steps straight onto the rim at radius one point five metres with zero angular momentum of her own. Treat her as a point mass (`I = m r^2`)!
+
+SOFIA: No external torque about the axle during that step-on! New moment of inertia: two hundred and fifty plus thirty times one point five squared (`30 * 2.25 = 67.5`), giving three hundred and seventeen point five kg m squared! New omega: four hundred and eighty divided by three hundred and seventeen point five equals one point five one radians per second!
+
+LUCAS: Energy check with E k equals L squared over two I: before the child stepped on, four eighty squared over five hundred equals four hundred and sixty point eight joules. After: four eighty squared over six hundred and thirty five equals three hundred and sixty two point eight joules. Ninety eight joules were transferred to heat and sound by friction between the child's shoes and the roundabout!
+
+SOFIA: And remember Q7c from our dropped discs! When Disc A and Disc B slipped with constant internal frictional torque zero point one five newton metres until Disc B accelerated from zero to thirty radians per second: time taken equals delta L of B divided by torque: zero point zero two zero times thirty divided by zero point one five equals four point zero seconds—and during that time A turned eighty radians further than B, so friction work `0.15 * 80 = 12 J`, matching the lost kinetic energy!
+
+LUCAS: Recap: angular impulse equals tau delta t equals delta L equals area under a torque–time graph! Next episode: rolling without slipping down a ramp!

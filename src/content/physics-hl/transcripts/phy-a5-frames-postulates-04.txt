@@ -1,0 +1,17 @@
+SOFIA: In nineteen oh five, Albert Einstein solved the light paradox by throwing out the invisible aether and writing down just TWO postulates—the exact starting axioms of Special Relativity!
+
+LUCAS: Postulate one (the Principle of Relativity): the laws of physics are IDENTICAL in all inertial reference frames! Remember what an inertial frame is—like Q3 in our bank: any frame moving at CONSTANT velocity (not accelerating, not turning!). A smooth steady car, a steady train, or a coasting deep-space rocket are inertial frames; a rotating playground roundabout is NOT inertial because circular motion has centripetal acceleration!
+
+SOFIA: Postulate two (constancy of the speed of light): the speed of light in a vacuum, c, is the SAME for all inertial observers, completely independent of the motion of the light source or the observer!
+
+LUCAS: Common Paper 1 trap—like Q2 in our bank! Watch out for distractors like "Moving objects contract along their direction of motion" or "Moving clocks run slow"! Are length contraction and time dilation postulates? NO! Postulates are the TWO starting assumptions; time dilation and length contraction are CONSEQUENCES derived from those two postulates!
+
+SOFIA: Now let's see Postulate One perform genuine magic on electricity and magnetism—just like Q7 in our bank! Picture a long straight copper wire carrying a steady current in the lab. In the lab frame, positive metal ions sit stationary, electrons drift forward, and their densities match so the wire is electrically NEUTRAL! Outside the wire, a positive charge q moves parallel to the wire at the exact same drift speed v as the electrons—feeling a magnetic force `F = q v B` pushing it AWAY from the wire!
+
+LUCAS: Now jump into the rest frame of that moving positive charge! In THIS frame, `v = 0`, so the magnetic force `q v B` is STRICTLY ZERO! Wait—does the charge magically stop accelerating away from the wire?!
+
+SOFIA: Impossible! By Postulate One, the physical outcome—whether the charge flies away from the wire—must happen in EVERY inertial frame! How does relativity explain that push with zero magnetic force?
+
+LUCAS: Length contraction! In the charge's frame, the electrons are now at rest (their spacing expands back to rest length), while the positive metal ions are racing backwards (their spacing length-contracts closer together)! That makes positive charge per unit length exceed negative charge per unit length—so the wire now carries a NET POSITIVE ELECTRIC CHARGE, creating an outward ELECTRIC force that pushes the charge away with the exact physical outcome seen in the lab! Electricity and magnetism are two faces of one unified relativistic electromagnetic field!
+
+SOFIA: Next episode: our A.5 Frames & Postulates Exam Strategy clinic!

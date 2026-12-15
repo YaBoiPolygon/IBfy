@@ -1,0 +1,19 @@
+LUCAS: Galilean relativity worked flawlessly for cannonballs, trains, and planets for two hundred years. Then in the eighteen sixties, James Clerk Maxwell unified electricity and magnetism—and broke physics wide open!
+
+SOFIA: Maxwell's four equations predicted electromagnetic waves travelling through vacuum at one exact fixed speed: `c = 1 / sqrt(mu_0 * epsilon_0)`, which came out right at `3.00 * 10^8 m/s`—the speed of light!
+
+LUCAS: Wait—spot the gigantic problem hiding inside Maxwell's formula! Speed of sound depends on how fast air is blowing, and Galilean speeds always depend on who's measuring (`u' = u - v`). Yet Maxwell's formula `1 / sqrt(mu_0 * epsilon_0)` contains ONLY fundamental constants of vacuum—no mention of the source's speed, and no mention of the observer's speed!
+
+SOFIA: Let's test Galilean velocity addition on a fast spaceship—like Q5 in our bank! Suppose a spacecraft zooms away from Earth at zero point six zero c (`0.60c`) and shines a laser beam straight forward!
+
+LUCAS: What does Galileo predict an observer on Earth measures for that laser pulse? `u = u' + v = c + 0.60c = 1.6c`! One point six times the speed of light!
+
+SOFIA: And if Earth flew toward the laser at `0.60c`, Galileo predicts `1.6c`; flying away, `0.4c`. Physicists even invented an invisible medium called the "luminiferous aether" filling space, expecting Earth's orbit around the Sun to blow an "aether wind" that would shift light speed in different directions!
+
+LUCAS: In eighteen eighty seven, Michelson and Morley built an ultra-sensitive interferometer to detect that aether wind—and found ZERO difference! Light speed was ALWAYS `3.00 * 10^8 m/s` in every direction, regardless of Earth's orbital velocity or the source's motion!
+
+SOFIA: Look at the stark crisis physics faced in nineteen hundred:
+- Either Maxwell's equations only worked in one magic "aether rest frame" (violating the principle that inertial frames are equivalent),
+- OR Galilean transformations (`x' = x - v t`, `t' = t`) are ONLY a low-speed approximation and FAIL near light speed!
+
+LUCAS: Einstein chose option two—light ALWAYS travels at c for every inertial observer, which forced space and time themselves to bend via the Lorentz transformation! Next episode: Einstein's two deceptively simple postulates!

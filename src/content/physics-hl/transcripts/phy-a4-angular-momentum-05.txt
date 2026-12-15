@@ -1,0 +1,19 @@
+SOFIA: Picture a race down a ramp between a solid metal sphere and a thin hollow hoop of the EXACT same mass and radius, released from rest together! Who wins, and why? Today we solve rolling without slipping!
+
+LUCAS: First, what does "rolling without slipping" mean mathematically? Think of a bicycle wheel touching the tarmac: the bottom contact point is momentarily stationary relative to the ground! That locks the linear speed v of the centre of mass directly to the angular speed omega: v equals omega times R!
+
+SOFIA: And here is a gorgeous bonus fact for Paper 2: because the contact point doesn't slide across the ramp, the static friction force doing the spinning does ZERO net work! So total mechanical energy IS conserved as it rolls down vertical height h!
+
+LUCAS: Where does that gravitational potential energy M g h go? It has to be split TWO ways—translational kinetic energy of the centre of mass (one half M v squared) PLUS rotational kinetic energy of the spin (one half I omega squared)!
+
+SOFIA: Write that down cleanly: M g h equals one half M v squared, plus one half I omega squared! Substitute omega equals v over R so everything is in terms of v! Let's race the solid sphere (`I = 2/5 M R^2`) against the thin hoop (`I = M R^2`) down a vertical height of one point two metres—just like Q6 in our bank!
+
+LUCAS: Sphere first! Plug I equals two fifths M R squared and omega squared equals v squared over R squared into one half I omega squared: R squared cancels, leaving one half times two fifths M v squared, which is ONE FIFTH M v squared! Add translational kinetic energy (one half M v squared): one half plus one fifth equals SEVEN TENTHS M v squared!
+
+SOFIA: Set seven tenths M v squared equal to M g h! Mass M cancels AND radius R cancels! Rearranging gives v equals square root of ten g h over seven! Plug in h equals one point two metres: square root of ten times nine point eight one times one point two divided by seven gives FOUR point one metres per second! And notice the rotational share: one fifth divided by seven tenths equals TWO SEVENTHS (about twenty nine percent) of the sphere's total energy is in spin!
+
+LUCAS: Now run the thin hoop (`I = M R^2`)! Rotational energy is one half M R squared times v squared over R squared, which equals ONE HALF M v squared—a full HALF of its energy goes into spin! Total KE: one half plus one half equals ONE whole M v squared! Set M v squared equal to M g h: v equals square root of g h! For one point two metres, root of nine point eight one times one point two gives ONLY THREE point four metres per second!
+
+SOFIA: Why does the solid sphere beat the hoop every single time—even if the hoop is ten times heavier or bigger?! Because mass and radius BOTH cancel! Only the shape factor in I matters! The sphere puts a smaller fraction of energy into spin, leaving more energy for forward speed—winning in a time ratio of root ten sevenths, or one point two times faster!
+
+LUCAS: Recap: rolling without slipping obeys v equals omega R; mechanical energy splits into one half M v squared plus one half I omega squared; mass and radius cancel, so smaller I/(M R^2) always wins! Last episode: our A.4 Exam Strategy Clinic!

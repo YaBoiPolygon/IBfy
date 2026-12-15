@@ -1,0 +1,19 @@
+SOFIA: Welcome back to IBfy! Linear momentum is m v, and it's conserved whenever no external force acts. Today we meet its rotational twin: ANGULAR MOMENTUM, L equals I omega!
+
+LUCAS: Notice how every linear law maps across: momentum p equals m v becomes angular momentum L equals I omega, measured in kilogram metres squared per second (equivalent to newton metre seconds). And whenever the net EXTERNAL torque on a system is ZERO, total angular momentum L stays completely CONSTANT!
+
+SOFIA: Let's watch that explain the classic spinning ice skater—like Q3 in our bank! An ice skater spins freely on nearly frictionless ice and pulls her arms tightly inward. Her moment of inertia drops from three point six to one point two kilogram metres squared—a factor of THREE smaller! What happens to her angular velocity omega AND her rotational kinetic energy?
+
+LUCAS: Step one, angular momentum! Since ice friction gives zero external torque about her vertical spin axis, L equals I omega stays constant! If I drops by a factor of THREE, then omega MUST increase by a factor of THREE so I times omega doesn't change!
+
+SOFIA: Step two—here's the huge trap almost half of students fall into! Does her rotational kinetic energy stay constant too?! Let's check using E k equals L squared over two I (the rotational twin of p squared over two m)!
+
+LUCAS: Look at L squared over two I! L is constant, and I gets divided by three—so E k gets MULTIPLIED BY THREE! Wait: how can kinetic energy TRIPLE out of thin air?! It didn't! The skater's muscles did positive mechanical work pulling her arms inward against their outward inertia, pumping extra kinetic energy into the spin!
+
+SOFIA: Same conservation law governs two colliding rotating objects! Suppose Disc A (I equals zero point zero six zero kg m squared) spins freely at forty radians per second, and non-rotating Disc B (I equals zero point zero two zero) drops right onto the same axle—like Q7! Friction between them acts strictly INTERNALLY (equal and opposite torques on A and B), so net external torque is zero and L is conserved!
+
+LUCAS: Total L before: zero point zero six zero times forty equals two point four kilogram metres squared per second. Combined I after: zero point zero six zero plus zero point zero two zero equals zero point zero eight zero! Common final omega: two point four divided by zero point zero eight zero equals THIRTY radians per second!
+
+SOFIA: Check kinetic energy before and after: before was one half times zero point zero six zero times forty squared equals forty eight joules; after is one half times zero point zero eight zero times thirty squared equals thirty six joules! Twelve joules turned into heat and sound while the discs slipped—L conserved, kinetic energy NOT conserved!
+
+SOFIA: Recap: L equals I omega is conserved whenever external torque is zero; pulling mass inward drops I and raises omega and E k equals L squared over two I; dropping discs or stepping onto a roundabout conserves L while losing kinetic energy to friction! Next episode: angular impulse!

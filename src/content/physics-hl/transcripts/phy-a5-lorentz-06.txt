@@ -1,0 +1,16 @@
+LUCAS: Welcome to the A.5 Lorentz Transformations Exam Strategy episode! Today we tighten up the exact habits that keep signs, primes, and powers of ten spotless on Paper 1 and Paper 2.
+
+SOFIA: Habit one: check `gamma` sanity immediately! Gamma equals `1 / sqrt(1 - v^2/c^2)`, so gamma is ALWAYS greater than or equal to ONE! In Q1, when `v = 0.80c`, `1 - 0.64 = 0.36`, square root is `0.60`—STOP! Don't pick `0.60`! You still have to divide ONE by `0.60`, giving `1.67`! Whenever you get a gamma smaller than `1`, you forgot the `1 /`!
+
+LUCAS: Habit two: keep frame labels S and S prime straight! Write at the top of your working:
+- `S = station / Earth`
+- `S' = rocket moving at v = +...c relative to S`.
+Whenever converting FROM S TO S prime, use MINUS signs (`x' = gamma(x - vt)`, `t' = gamma(t - vx/c^2)`, `u' = (u - v)/(1 - uv/c^2)`). Whenever converting FROM S prime TO S, flip to PLUS signs!
+
+SOFIA: Habit three: work in units of `c` for velocity addition (`u' = 0.50c`, `v = 0.70c`) so `c^2` cancels cleanly in `u*v / c^2`—you only ever multiply decimals like `0.50 * 0.70 = 0.35`! And for distances in kilometres and times in microseconds, remember the super handy constant: light travels `300 m` in `1 microsecond` (`c = 300 m/us` or `0.30 km/us`)! Check Q4 (`4.0 us * 300 m/us = 1200 m`) and Q7 (`10 us * 300 m/us = 3000 m`)—mental arithmetic in two seconds!
+
+LUCAS: Habit four: always verify your Lorentz transformation `(x', t')` using the spacetime interval! Compute `(c t)^2 - x^2` in S and `(c t')^2 - x'^2` in S prime—if they don't match to the last digit, you caught a sign slip or forgot `vx/c^2` BEFORE handing in your paper!
+
+SOFIA: Habit five: for simultaneity and causality (`Q3` and `Q5`), always define `delta x = x_2 - x_1` and `delta t = t_2 - t_1` in the EXACT same event order (`2 - 1`). If `delta t' < 0`, event 2 happened FIRST in S prime; and remember order only flips for spacelike events (`|delta x| > c |delta t|`), never for causal timelike events!
+
+LUCAS: Keep `gamma >= 1`, watch your signs on S vs S', remember `300 m per microsecond`, and double-check with the spacetime interval. You're ready for the Lorentz Transformations question bank! Next topic: Length Contraction & Time Dilation!

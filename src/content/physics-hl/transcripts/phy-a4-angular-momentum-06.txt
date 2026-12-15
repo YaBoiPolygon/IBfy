@@ -1,0 +1,18 @@
+LUCAS: Welcome to the A.4 Angular Momentum Exam Strategy episode! The hardest Paper 1 and Paper 2 questions in rotational dynamics all hinge on one question: which conservation law applies—angular momentum, or kinetic energy, or both?
+
+SOFIA: Let's lay out the crystal-clear decision tree so you NEVER guess wrong:
+- Ask question one: is the net EXTERNAL torque zero? If YES, angular momentum L equals I omega is ALWAYS conserved!
+- Ask question two: does any muscle, internal motor, or sliding friction do work inside the system?
+  - If an ice skater pulls her arms in, muscles do positive work → L conserved, kinetic energy INCREASES (`E_k = L^2 / 2I`)!
+  - If two objects stick or rub together (child stepping onto a roundabout, disc dropped onto a spinning disc, clay landing on a turntable) → sliding friction turns mechanical energy into heat → L conserved, kinetic energy DECREASES!
+  - If a smooth rigid body rolls without slipping down a ramp → static friction does zero work, external gravity acts → mechanical energy (`Mgh = 1/2 M v^2 + 1/2 I omega^2`) IS conserved, while L around the centre increases because friction supplies a torque!
+
+LUCAS: Let's also drill the two easiest Paper 1 formula questions so you grab full marks in seconds:
+- First: rotational kinetic energy E k equals one half I omega squared (Q2!). With I equals zero point eight zero kg m squared and omega equals fifty radians per second: one half times zero point eight zero times fifty squared equals zero point four zero times two thousand five hundred equals ONE THOUSAND joules! Remember BOTH the one half AND squaring omega!
+- Second: point-mass moment of inertia I equals sum of m r squared (Q1!). Always measure r perpendicular from the spin axis, and ALWAYS square r!
+
+SOFIA: Finally, remember every rotational formula mirrors a linear formula you already know:
+- s, v, a, m, F, p=mv, J=Ft, Ek=1/2 mv^2
+- become theta, omega, alpha, I, tau, L=I omega, angular impulse = tau t, Ek=1/2 I omega^2 = L^2 / 2I!
+
+LUCAS: Check whether external torque is zero before touching L, check whether muscles or sliding friction act before touching E k, and always verify your units are radians and kilograms metres squared. That completes all of A.4 Rotational Dynamics—next stop, Einstein's Special Relativity in A.5!

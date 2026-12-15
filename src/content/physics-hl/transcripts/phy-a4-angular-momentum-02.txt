@@ -1,0 +1,21 @@
+LUCAS: Last time we met moment of inertia, I equals sum of m r squared—measuring how hard an object resists changes to its spin. Today we connect that directly to torque with Newton's second law for rotation: tau equals I alpha!
+
+SOFIA: Look at how clean the parallel is! In linear motion, resultant force F equals m a. In rotational motion, resultant torque tau equals I alpha! Mass m becomes moment of inertia I, force F becomes torque tau, and linear acceleration a becomes angular acceleration alpha!
+
+LUCAS: Quick warm-up on calculating I first—like Q1 in our bank! Two small zero point five zero kilogram spheres sit at opposite ends of a light rod, each zero point two zero metres from the central axis. What is the total moment of inertia?
+
+SOFIA: Sum m r squared for both spheres: two times zero point five zero times zero point two zero squared! Zero point two zero squared is zero point zero four, times zero point five zero is zero point zero two, times two gives zero point zero four zero kilogram metres squared! Never forget to square r, and never count only one sphere!
+
+LUCAS: Now let's put tau equals I alpha to work on a real spinning wheel—like Q4 in our bank! A uniform disc of mass two point zero kilograms and radius zero point one five metres rotates freely on a frictionless central axle. Its moment of inertia is one half M R squared. A light string wrapped round the rim pulls with constant tension six point zero newtons from rest!
+
+SOFIA: Step one: find I! One half times two point zero times zero point one five squared gives zero point zero two two five kilogram metres squared.
+
+LUCAS: Step two: find torque tau! Tension pulls tangentially at the rim (ninety degrees to the radius!), so tau equals F times R: six point zero times zero point one five equals zero point nine zero newton metres! Common mistake: dividing tau by mass M instead of I!
+
+SOFIA: Step three: angular acceleration alpha equals tau over I: zero point nine zero divided by zero point zero two two five equals forty radians per second squared! Step four: how long to spin up from rest to one hundred radians per second? Time t equals one hundred divided by forty equals two point five seconds!
+
+LUCAS: Step five: how many metres of string unwind in two point five seconds, and does the work done equal the rotational kinetic energy gained? Angle turned: delta theta equals one half alpha t squared, which is one half times forty times two point five squared equals one hundred and twenty five radians! String length s equals R times delta theta: zero point one five times one hundred and twenty five equals eighteen point seven five—about nineteen metres!
+
+SOFIA: Work done by tension: F times s equals six point zero times eighteen point seven five equals one hundred and twelve point five joules (about one hundred and thirteen joules)! Rotational kinetic energy gained: one half I omega squared equals one half times zero point zero two two five times one hundred squared, which is ALSO one hundred and twelve point five joules! Energy balances to the decimal!
+
+LUCAS: Recap: tau equals I alpha, always use I (not mass M!), s equals R delta theta, and work done by a torque equals tau delta theta equals rotational kinetic energy gained! Next episode: angular momentum and the spinning skater!

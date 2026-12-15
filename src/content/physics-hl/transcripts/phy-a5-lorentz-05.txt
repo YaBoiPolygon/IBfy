@@ -1,0 +1,18 @@
+SOFIA: Moving observers disagree on time intervals `delta t`, disagree on distances `delta x`, and even disagree on whether two events happened at the same time. Is there ANYTHING in space and time that every observer agrees on?!
+
+LUCAS: YES! The SPACETIME INTERVAL, `delta s`! Define `(delta s)^2 = (c * delta t)^2 - (delta x)^2`! Plug in the Lorentz transformations for `x'` and `t'`, expand the brackets, and every gamma and `v` cancels out completely, leaving: `(c * delta t')^2 - (delta x')^2 = (c * delta t)^2 - (delta x)^2`! It is an INVARIANT—identical in EVERY inertial frame!
+
+SOFIA: Look closely at that MINUS sign! Classic Paper 2 trap: adding `(c*delta t)^2 + (delta x)^2` instead of SUBTRACTING! Let's verify invariance right on Q4's numbers (`x = 900 m`, `t = 4.0 us`, `v = 0.60c`, where we got `x' = 225 m`, `t' = 2.75 us`):
+- In S: `c t = 3.00e8 * 4.0e-6 = 1200 m`. Then `1200^2 - 900^2 = 1,440,000 - 810,000 = 630,000 m^2`!
+- In S prime: `c t' = 3.00e8 * 2.75e-6 = 825 m`. Then `825^2 - 225^2 = 680,625 - 50,625 = 630,000 m^2`! Exact match!
+
+LUCAS: Notice the sign of `(delta s)^2` sorts ALL pairs of events into three causal families—and EVERY frame agrees on which family they belong to:
+- **Timelike** (`(c*delta t)^2 > (delta x)^2`, so `(delta s)^2 > 0`): light travels FARTHER than `delta x` in time `delta t`, so a massive particle slower than light CAN travel from Event 1 to Event 2! Event 1 CAN cause Event 2, and ALL observers agree Event 1 comes first!
+- **Lightlike** (`(c*delta t)^2 = (delta x)^2`, `(delta s)^2 = 0`): connected strictly by a light beam!
+- **Spacelike** (`(c*delta t)^2 < (delta x)^2`, `(delta s)^2 < 0`): even light couldn't bridge `delta x` in time `delta t`! No causal link is possible, and different observers can disagree on which event happened first!
+
+SOFIA: Watch how cleanly the spacetime interval solves Q7 in our bank! Event 1 is particle emission at `x = 0, t = 0`; Event 2 is detection at `x = 1.8 km` (`1800 m`), `t = 10 microseconds`. First: `c * delta t = 3000 m > 1800 m` → timelike, so E1 CAN cause E2! Second: `(delta s)^2 = 3000^2 - 1800^2 = 5.76e6 m^2`, so `delta s = 2400 m`!
+
+LUCAS: Third: in which frame do BOTH events happen at the SAME PLACE (`delta x' = 0`)? The particle's own rest frame, moving at `v = 1800 / 10e-6 = 1.8e8 m/s = 0.60c`! Fourth: what is the time interval in THAT frame (`delta x' = 0`)? Since `(c * delta t')^2 - 0 = (delta s)^2`, `delta t' = 2400 / 3.00e8 = 8.0 microseconds`—which is literally the **proper time** (`10 us / gamma(0.60) = 10 / 1.25 = 8.0 us`)!
+
+SOFIA: Recap: `(delta s)^2 = (c*delta t)^2 - (delta x)^2` is invariant across all frames; positive means timelike/causal (order fixed for all); negative means spacelike; and in the frame where `delta x' = 0`, `delta s / c` equals the proper time! Next episode: our A.5 Lorentz Exam Strategy!

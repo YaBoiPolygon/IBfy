@@ -1,0 +1,19 @@
+LUCAS: Two lightning bolts strike the front and back of a railway platform at the EXACT SAME INSTANT according to someone standing on the platform. Must a passenger zooming past on a relativistic rocket agree that they happened at the same time?!
+
+SOFIA: NO! One of the weirdest, deepest consequences of Special Relativity is that SIMULTANEITY IS RELATIVE! Two events happening at the same time in frame S (`delta t = 0`) at DIFFERENT places (`delta x != 0`) happen at DIFFERENT times in moving frame S prime!
+
+LUCAS: Look straight at the Lorentz time-difference formula in your data booklet: `delta t' = gamma * (delta t - v * delta x / c^2)`! Even if `delta t = 0` in frame S, as long as `delta x` is non-zero, `delta t'` equals `-gamma * v * delta x / c^2` — NOT zero!
+
+SOFIA: Let's run a full Paper 2 lightning example—just like Q5 in our bank! In frame S, lightning strike 1 hits `x = 0` and strike 2 hits `x = 3.0 km` (`3000 m`) simultaneously (`delta t = 0`). A rocket flies along the track in the `+x` direction at `v = 0.50c`. Find `delta t'` and which strike happened FIRST in the rocket's frame!
+
+LUCAS: Step one: compute gamma for `0.50c`: `1 / sqrt(1 - 0.25) = 1 / sqrt(0.75) = 1.155`.
+Step two: define `delta x` and `delta t'` consistently as **Event 2 minus Event 1**! So `delta x = 3000 - 0 = +3000 m`, and `delta t = 0`.
+Step three: plug in! `delta t' = 1.155 * (0 - 0.50 * 3000 / 3.00e8)`. Inside the bracket: `1500 / 3.00e8 = 5.0 microseconds`. Multiply by `-1.155`: `delta t' = -5.8 microseconds`!
+
+SOFIA: Stop and read that minus sign carefully! Since `delta t' = t'_2 - t'_1` is NEGATIVE (`-5.8 microseconds`), `t'_2` is SMALLER than `t'_1`! That means **Strike 2 (at x = 3.0 km, AHEAD of the rocket)** happened `5.8 microseconds` FIRST in the rocket's frame! Great memory intuition: you're flying toward the front strike's light, so the front strike happens earlier in your frame!
+
+LUCAS: Wait—if different observers disagree on which strike happened first, does that break cause and effect (causality)?! Could the effect happen BEFORE its cause?!
+
+SOFIA: NEVER! Check how far light can travel in `0` seconds between simultaneous strikes: `0 m`! Light would need `3000 / 3.00e8 = 10 microseconds` to cross between them, so neither strike could possibly have caused the other—they are SPACELIKE separated! Relativity ONLY lets observers flip the order of events that CANNOT causally affect each other! When one event CAN cause another (`|delta x| <= c |delta t|`), EVERY observer in the universe agrees Event 1 came before Event 2!
+
+LUCAS: Recap: simultaneous events at different locations (`delta t = 0`, `delta x != 0`) are NOT simultaneous in moving frames (`delta t' = -gamma v delta x / c^2`); the event ahead in the direction of motion occurs earlier; and causality is never violated! Next episode: the spacetime interval!
