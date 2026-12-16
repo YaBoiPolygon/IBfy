@@ -1,0 +1,45 @@
+SOFIA: Welcome back to IBfy Physics HL. I am Sofia.
+
+LUCAS: And I am Lucas. Today we are looking at one of the most famous real-world experiments in all of relativity: cosmic-ray muons hitting Earth's atmosphere, and why we need length contraction to explain what happens from the muon's own point of view.
+
+SOFIA: Quick refresher on what muons are. High-energy cosmic rays slam into nitrogen and oxygen nuclei about ten kilometres up in the upper atmosphere and create unstable particles called muons. In a laboratory at rest, muons have a very short mean lifetime—only about two point two microseconds before they decay into electrons and neutrinos.
+
+LUCAS: Right. Now suppose a muon is travelling downward toward Earth's surface at zero point nine nine five times the speed of light, which is ninety-nine point five percent of c. If you did classical physics without relativity, how far could a muon travel in two point two microseconds?
+
+SOFIA: Well, speed times time is roughly three times ten to the eight metres per second times two point two times ten to the minus six seconds, which is only about six hundred and sixty metres! Even if you take a generous handful of lifetimes, almost none of them should ever survive a ten-kilometre plunge down to sea level.
+
+LUCAS: And yet, when we put muon detectors on mountaintops and at sea level, huge numbers of muons arrive! So how do two different observers explain this miracle?
+
+SOFIA: Let's start in Earth's reference frame. To us standing on the ground, the atmosphere is ten kilometres thick—that is the proper length of the journey, because the top of the atmosphere and the ground are at rest relative to us. How long does it take the muon to cover ten kilometres at zero point nine nine five c?
+
+LUCAS: Let's calculate it: ten thousand metres divided by zero point nine nine five times three point zero zero times ten to the eight metres per second equals thirty-three point five microseconds. Now, in Earth's frame, the muon is moving at zero point nine nine five c, so what is gamma?
+
+SOFIA: Let's work out gamma carefully. Zero point nine nine five squared is zero point nine nine zero zero two five. One minus that is zero point zero zero nine nine seven five. The square root of zero point zero zero nine nine seven five is roughly zero point zero nine nine eight seven. And one divided by that gives gamma equals ten point zero!
+
+LUCAS: A nice clean factor of ten! So from Earth's point of view, the muon's internal clock is time-dilated by a factor of ten. Thirty-three point five microseconds on our watches corresponds to only thirty-three point five divided by ten, or three point three five microseconds of proper time on the muon's own clock! Three point three five microseconds is only around one and a half lifetimes, so plenty of muons survive to hit the ground.
+
+SOFIA: Awesome. Now flip the perspective! Put yourself in the muon's rest frame. From the muon's point of view, it is sitting completely still, and its internal clock is ticking completely normally—no time dilation for its own decay! So if it only lives for around three point three five microseconds before decaying, how on Earth can it reach the ground?
+
+LUCAS: Because in the muon's frame, the Earth and its entire atmosphere are rushing upward toward the muon at zero point nine nine five c! So the thickness of the atmosphere is length-contracted!
+
+SOFIA: Let's calculate the contracted thickness of the atmosphere in the muon's frame. We take the proper length of ten kilometres, or ten thousand metres, and divide by gamma equals ten point zero. That gives one thousand metres—just one point zero kilometre!
+
+LUCAS: And how long does it take a one-kilometre-thick atmosphere rushing at zero point nine nine five c to pass the stationary muon? One thousand metres divided by zero point nine nine five times three point zero zero times ten to the eight gives three point three five microseconds!
+
+SOFIA: Look at that number: three point three five microseconds! Both frames agree completely on the physical outcome—the exact same fraction of muons reach sea level—and both frames agree that three point three five microseconds elapse on the muon's clock during the trip. Earth explains it with time dilation of the muon's clock; the muon explains it with length contraction of the atmosphere.
+
+LUCAS: Let's also look at an IB Paper Two style calculation with pions, because pions work the exact same way in particle accelerator tubes, and they love testing exponential decay alongside relativity! Suppose pions with a rest mean lifetime tau of twenty-six nanoseconds are sent down a thirty-metre evacuated tube in a lab at zero point nine eight c.
+
+SOFIA: First, find gamma for zero point nine eight c. Zero point nine eight squared is zero point nine six zero four. One minus that is zero point zero three nine six. Square root is zero point one nine nine, and one over zero point one nine nine is five point zero three.
+
+LUCAS: In the pion's rest frame, how long is the thirty-metre tube? Contracted! Thirty metres divided by five point zero three equals five point nine six, or six point zero metres.
+
+SOFIA: And how long does that six-metre tube take to pass the pion at zero point nine eight c? Five point nine six divided by zero point nine eight times three times ten to the eight equals twenty point three nanoseconds. Wait—could we also have found twenty point three nanoseconds from the lab frame?
+
+LUCAS: Yes! In the lab frame, the pion takes thirty metres divided by zero point nine eight c, which is one hundred and two nanoseconds. Divide one hundred and two nanoseconds by gamma equals five point zero three, and you get twenty point three nanoseconds! Both ways give the exact same proper time for the pion.
+
+SOFIA: Now here is the crucial IB trap on decay: the formula in the data booklet for mean lifetime tau is N equals N zero times e to the minus t over tau, NOT one half to the power of t over half-life! Mean lifetime tau is not the half-life! Let's check the fraction N over N zero that survive the twenty point three nanosecond trip.
+
+LUCAS: With relativity, t is twenty point three nanoseconds and tau is twenty-six nanoseconds, so N over N zero is e to the minus twenty point three over twenty-six, which is e to the minus zero point seven eight, giving zero point four six—forty-six percent survive! Without relativity, you would plug in one hundred and two nanoseconds, getting e to the minus one hundred and two over twenty-six, which is zero point zero two zero—only two percent!
+
+SOFIA: And one final warning before we wrap up: never apply both length contraction and time dilation inside the same reference frame! In Earth's frame, the atmosphere is proper length and the muon clock is dilated. In the muon's frame, the clock is proper time and the atmosphere is contracted. Mixing both in one frame double-counts gamma and ruins the answer. Next time, we tackle the famous ladder-and-barn paradox!

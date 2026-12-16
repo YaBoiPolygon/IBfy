@@ -1,0 +1,29 @@
+SOFIA: Welcome back to IBfy Physics HL. I am Sofia.
+
+LUCAS: And I am Lucas. This is the fifth and final episode of our Conduction, Convection and Radiation playlist, and today we are doing real stellar detective work: combining apparent brightness, luminosity, Stefan–Boltzmann, and Wien's law to deduce the radius of a star from light-years away!
+
+SOFIA: Think about how wild that is. We cannot fly a tape measure to a star that is trillions of kilometres away. All we can capture with a telescope on Earth is its light! Let's see the three things astronomers measure directly: the peak wavelength lambda max of its spectrum, its distance d from Earth, and its apparent brightness b.
+
+LUCAS: Wait—let's define apparent brightness b carefully, because students mix up luminosity and brightness all the time! Luminosity L is the TOTAL power radiated by the star in all directions, measured in watts. Apparent brightness b—also called intensity I—is the power received PER SQUARE METRE at a distance d from the star, measured in watts per square metre!
+
+SOFIA: Picture the star at the centre of a giant imaginary sphere of radius d, where d is the distance from the star to Earth. All of the star's luminosity L spreads out evenly over the surface area of that sphere, which is four pi d squared! So the apparent brightness b at Earth is simply b equals L divided by four pi d squared!
+
+LUCAS: Let's test that with our own Sun first! Earlier we found the Sun's luminosity is three point nine times ten to the twenty-six watts. The Earth-Sun distance d is one point five zero times ten to the eleven metres. What is the solar intensity—the solar constant—at the top of Earth's atmosphere?
+
+SOFIA: Plug into b equals L over four pi d squared: three point nine times ten to the twenty-six divided by four pi times open-parenthesis one point five zero times ten to the eleven close-parenthesis squared. One point five squared is two point two five, times ten to the twenty-two, times four pi is about two point eight three times ten to the twenty-three square metres. Divide three point nine times ten to the twenty-six by two point eight three times ten to the twenty-three, and you get one thousand three hundred and eighty—roughly one point four times ten to the three watts per square metre!
+
+LUCAS: Very close to the measured solar constant of one thousand three hundred and sixty watts per square metre! And watch out for two classic Paper Two questions here: first, never accidentally plug the radius of the Sun into d! In b equals L over four pi d squared, d is the distance to the OBSERVER, whereas in L equals sigma four pi R squared T to the fourth, R is the radius of the STAR!
+
+SOFIA: Second classic question: why is the solar intensity measured on the GROUND at Earth's surface less than one point four kilowatts per square metre? Because clouds and the atmosphere reflect some radiation back to space, gases in the atmosphere absorb or scatter part of it, and unless the Sun is directly overhead, the ground is tilted at an angle so the same beam spreads over a larger area!
+
+LUCAS: Now let's chain all three laws together in a full eight-mark Paper Two stellar detective problem! Astronomers observe a star whose spectrum peaks at two hundred and ninety nanometres, whose apparent brightness at Earth is one point two times ten to the minus eight watts per square metre, and whose distance from Earth is two point five times ten to the seventeen metres. We want to find its temperature, its luminosity in solar luminosities, and its radius in solar radii!
+
+SOFIA: Step one: Wien's law gives surface temperature T! Two point nine zero times ten to the minus three divided by two hundred and ninety times ten to the minus nine metres equals one point zero times ten to the four kelvin—ten thousand kelvin!
+
+LUCAS: Step two: inverse-square law gives luminosity L! Rearrange b equals L over four pi d squared to get L equals four pi d squared b. Plug in: four pi times open-parenthesis two point five times ten to the seventeen close-parenthesis squared, times one point two times ten to the minus eight. Two point five squared is six point two five, times four pi is about seventy-eight point five, times one point two is about ninety-four point two, and ten to the thirty-four times ten to the minus eight is ten to the twenty-six—giving nine point four times ten to the twenty-seven watts! Divide by the Sun's luminosity of three point eight three times ten to the twenty-six watts, and this star is about twenty-five solar luminosities!
+
+SOFIA: Step three: Stefan–Boltzmann gives radius R! From L equals sigma times four pi R squared times T to the fourth, solve for R: R equals the square root of open-parenthesis L divided by four pi sigma T to the fourth close-parenthesis. Plug in L equals nine point four times ten to the twenty-seven, sigma equals five point six seven times ten to the minus eight, and T equals ten thousand to the fourth—which is ten to the sixteen! Don't forget to raise ten thousand to the fourth power! That gives R equals one point one five times ten to the nine metres. Divide by the Sun's radius of six point nine six times ten to the eight metres, and this star is about one point seven solar radii!
+
+LUCAS: And for that final one-mark question at the end: "State one assumption made in your calculation." You can state that the star radiates as an ideal black body, OR that no light is absorbed or scattered by interstellar dust on its way to Earth!
+
+SOFIA: What a satisfying finish to Conduction, Convection and Radiation! You now have thermal conductivity in series walls, Stefan–Boltzmann, Wien's displacement law, and apparent brightness all locked in. Next up in Theme B: the Greenhouse Effect!

@@ -1,0 +1,31 @@
+SOFIA: Welcome back to IBfy Physics HL. I am Sofia.
+
+LUCAS: And I am Lucas. This is the fifth and final episode of our Length Contraction playlist, and today we are doing pure exam strategy: how to always pair proper time with proper length cleanly, avoid the classic gamma traps, and nail Paper One and Paper Two relativity problems.
+
+SOFIA: Let's start with the number one question students ask on Paper Two: "Wait, which observer has the proper length, and which observer has the proper time? Why aren't they always the same person?"
+
+LUCAS: Oh, that is such an important distinction! They are almost NEVER the same person! Let's use our spacecraft-and-station example from episode two to see why. Suppose a spacecraft of proper length L zero equals one hundred and twenty metres flies past a space station at zero point seven five c, and we time how long it takes the entire ship to pass a single beacon on the station.
+
+SOFIA: Ask two separate questions. Question one: which frame is the OBJECT at rest in? The object whose length we care about is the spacecraft. It is at rest in the crew's frame, so the crew measures the proper length, L zero equals one hundred and twenty metres. The station measures the contracted length, L equals L zero over gamma, which was seventy-nine point four metres.
+
+LUCAS: Question two: which frame do the TWO EVENTS happen at the SAME PLACE in? Event one is the nose passing the beacon. Event two is the tail passing the beacon. Both events happen at the beacon, which is fixed to the station! So the station clock measures the proper time, delta t zero! Meanwhile, in the crew's frame, the beacon moves from nose to tail—two different places—so the crew measures the dilated time, delta t equals gamma delta t zero!
+
+SOFIA: Look at that contrast: the crew has the proper length of the ship, while the station has the proper time of passing the beacon! You check proper length by asking "whose ruler is at rest relative to the distance being measured?" and you check proper time by asking "whose clock sits at both events?"
+
+LUCAS: And check the consistency between the two frames! In the station frame, the station sees a contracted ship of length L zero over gamma pass a fixed beacon, so delta t zero equals open-parenthesis L zero over gamma close-parenthesis divided by v. In the crew frame, the crew sees a moving beacon cover the full proper length L zero, so delta t equals L zero divided by v. Comparing those two equations immediately shows delta t equals gamma delta t zero!
+
+SOFIA: Now let's run through the top four IB exam mistakes on length contraction so you never fall into them. Mistake number one: multiplying L zero by gamma instead of dividing by gamma. Always check your number: a moving object must measure SHORTER than its rest length.
+
+LUCAS: Mistake number two: contracting perpendicular dimensions. If a cube or a square plate moves past you along the x-axis, only its x-dimension shrinks by gamma. Its y and z dimensions stay completely unchanged!
+
+SOFIA: Mistake number three: applying both length contraction and time dilation in the same reference frame. In the muon problem, if you are working in Earth's frame, use the full ten-kilometre proper thickness of the atmosphere and dilate the muon's lifetime. If you are working in the muon's frame, use the muon's proper lifetime and contract the atmosphere's thickness. Never do both at once.
+
+LUCAS: Mistake number four: confusing mean lifetime tau with half-life in particle decay questions! If an IB question gives you the mean lifetime tau—like twenty-six nanoseconds for pions—the survival fraction is N over N zero equals e to the minus t over tau. Do not put a factor of zero point five or natural log of two in there unless they specifically give you a half-life!
+
+SOFIA: Let's do a quick Paper One mental-math speed trick before we finish. You will save tons of time if you memorize the three common Lorentz factor pairs. Zero point six zero c gives gamma equals one point two five, or five quarters. Zero point eight zero c gives gamma equals one point six seven, or five thirds. And zero point nine nine five c gives gamma equals ten point zero.
+
+LUCAS: Let's check what happens to L at zero point six zero c: you divide by five quarters, which is multiplying by zero point eight zero! At zero point eight zero c, you divide by five thirds, which is multiplying by zero point six zero! Seeing that symmetry between zero point six and zero point eight makes Paper One multiple choice almost instant.
+
+SOFIA: Let's wrap up the whole playlist. Length contraction is given by L equals L zero over gamma, where L zero is the proper length measured in the object's rest frame, and moving lengths require simultaneous endpoint measurements. Only dimensions parallel to the velocity contract. Muons reaching Earth and pions surviving accelerator tubes look like time dilation from the lab and length contraction from the particle, and both frames agree on the exact same proper time and survival fraction. And the ladder-and-barn paradox is resolved by the relativity of simultaneity, which makes the exit door close and reopen before the entrance door closes in the ladder's frame.
+
+LUCAS: You are completely ready for the length contraction question bank. Up next, we will put all of relativity onto paper with spacetime diagrams!

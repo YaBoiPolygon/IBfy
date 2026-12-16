@@ -1,0 +1,37 @@
+SOFIA: Welcome back to IBfy Physics HL. I am Sofia.
+
+LUCAS: And I am Lucas. In the first episode of Conduction, Convection and Radiation, we compared the three thermal transfer mechanisms qualitatively, including why conduction and convection cannot cross a vacuum while radiation can. Today, we put numbers on conduction using the thermal conductivity equation!
+
+SOFIA: Think about touching a metal spoon and a wooden spoon sitting side by side in the exact same room at twenty degrees Celsius. Why does the metal spoon feel freezing cold while the wooden spoon feels neutral?
+
+LUCAS: Because metal has a thermal conductivity k hundreds of times higher than wood! Even though both spoons are at the exact same temperature, the metal conducts heat out of your warm fingertips much faster, so your skin's temperature sensors drop rapidly and signal "cold"!
+
+SOFIA: Let's write down the steady-state conduction rate equation from the IB data booklet: delta Q over delta t equals k A times delta T over delta x. Let's check every symbol and unit! Delta Q over delta t is the rate of thermal energy transfer—in other words, the power P in watts, or joules per second.
+
+LUCAS: k is the thermal conductivity of the material in watts per metre per kelvin. A is the cross-sectional area perpendicular to the heat flow, in square metres. Delta T is the temperature difference between the hot face and the cold face, in kelvin or degrees Celsius. And delta x is the thickness of the slab—the distance the heat has to travel—in metres!
+
+SOFIA: Look at how intuitive that formula is: heat flows faster if the material conducts well, if the area is larger, or if the temperature difference is steeper—and heat flows SLOWER if the wall is thicker!
+
+LUCAS: Let's do a straightforward Paper Two calculation with a single-glazed glass window. Suppose a window has area one point two square metres and thickness four point zero millimetres. Glass has a thermal conductivity of zero point eight zero watts per metre per kelvin. Inside is eighteen degrees Celsius, and outside is six point zero degrees Celsius. What is the rate of heat transfer, and how much energy escapes in one hour?
+
+SOFIA: Catch the unit trap right away! Thickness delta x is four point zero millimetres—you MUST convert that to metres: four point zero times ten to the minus three metres! Leaving it as four point zero makes your answer a thousand times too small!
+
+LUCAS: Now find delta T: eighteen minus six point zero equals twelve kelvin. Plug everything into k A delta T over delta x: zero point eight zero times one point two times twelve, all divided by four point zero times ten to the minus three. Zero point eight times one point two is zero point nine six; times twelve is eleven point five two; divided by zero point zero zero four equals two thousand eight hundred and eighty watts, or two point nine kilowatts!
+
+SOFIA: And how much energy escapes in one hour? Convert one hour to three thousand six hundred seconds, then multiply: two thousand eight hundred and eighty watts times three thousand six hundred seconds equals one point zero four times ten to the seven joules—over ten megajoules through one window in an hour!
+
+LUCAS: That is why we replace single glazing with double glazing: two panes of glass with a sealed layer of trapped air in between! Air has a thermal conductivity roughly thirty times smaller than glass, and because the gap is narrow and sealed, big convection currents cannot circulate inside it. Adding that poor-conducting air layer slashes the rate of heat loss!
+
+SOFIA: Now let's level up to a harder Paper Two problem: two layers in SERIES! Suppose a house wall of area ten square metres has an inner layer of brick, thickness zero point one zero metres and k equals zero point seven zero, glued to an outer layer of insulating foam, thickness zero point zero five zero metres and k equals zero point zero four zero. Inside is twenty degrees Celsius, outside is zero degrees Celsius, and temperatures are steady.
+
+LUCAS: First question: why does the rate of energy transfer P through the brick HAVE to equal the rate through the foam?
+
+SOFIA: Because the wall is in a steady state! The temperatures are not changing, so no energy is piling up at the boundary between the brick and the foam. Every joule per second entering the brick from the room must leave the brick and enter the foam!
+
+LUCAS: Now, how do we find that steady power P and the boundary temperature T b? Write delta T equals P times delta x over k A for EACH layer separately! For the brick: twenty minus T b equals P times zero point one zero divided by zero point seven zero times ten, which is zero point zero one four three P. For the foam: T b minus zero equals P times zero point zero five zero divided by zero point zero four zero times ten, which is zero point one two five P!
+
+SOFIA: Add the two equations together—and watch T b cancel right out! Twenty equals open-parenthesis zero point zero one four three plus zero point one two five close-parenthesis P, which is zero point one three nine three P. Divide twenty by zero point one three nine three, and you get P equals one hundred and forty-four watts!
+
+LUCAS: Now plug P equals one hundred and forty-four back into the foam equation to find the boundary temperature T b: zero point one two five times one hundred and forty-four equals eighteen degrees Celsius! Look at that: out of a twenty-degree drop across the whole wall, eighteen degrees of the drop happens across the thin five-centimetre foam layer, and only two degrees across the ten-centimetre brick! Never calculate each layer with the full twenty-degree difference and add them—they share the temperature difference in series!
+
+SOFIA: Next time, we leave contact conduction behind and enter the physics of glowing hot objects: black bodies and the Stefan–Boltzmann law!

@@ -1,0 +1,27 @@
+SOFIA: Welcome back to IBfy Physics HL. I am Sofia.
+
+LUCAS: And I am Lucas. This is the fifth and final episode of our Thermal Energy playlist, and today we are doing an exam-trap sweep: Kelvin versus Celsius, ideal gas kinetic energy, units, and heat losses in experiments.
+
+SOFIA: Let's start with the single biggest trap in all of Thermal Physics: forgetting to convert degrees Celsius to Kelvin! Let's be crystal clear about when you MUST convert and when you don't have to.
+
+LUCAS: Anytime a formula uses absolute temperature T—not a difference delta T—you MUST convert degrees Celsius to Kelvin by adding two hundred and seventy-three! That includes the average kinetic energy of an ideal gas molecule, E k bar equals three halves k B T, and the ideal gas law p V equals n R T!
+
+SOFIA: Let's test this! Suppose a Paper One question asks: "What is the average translational kinetic energy of an ideal gas molecule at twenty-seven degrees Celsius?" What is the guaranteed trap option?
+
+LUCAS: Plugging twenty-seven straight into three halves times one point three eight times ten to the minus twenty-three times twenty-seven! That gives about five point six times ten to the minus twenty-two joules—wrong by more than a factor of ten! Instead, twenty-seven degrees Celsius plus two hundred and seventy-three equals three hundred kelvin!
+
+SOFIA: Now plug three hundred kelvin into three halves k B T: one point five times one point three eight times ten to the minus twenty-three times three hundred equals six point two one times ten to the minus twenty-one joules! Notice that room-temperature molecular kinetic energies are always around six times ten to the minus twenty-one joules—if you get ten to the minus twenty-two, you almost certainly forgot to convert to Kelvin!
+
+LUCAS: Now, when do you NOT need to convert to Kelvin? Whenever you are taking a temperature DIFFERENCE, delta T, like in Q equals m c delta T! Why? Because the Celsius and Kelvin scales have the exact same step size: twenty degrees to eighty degrees is a change of sixty degrees Celsius, and two hundred and ninety-three kelvin to three hundred and fifty-three kelvin is STILL a change of sixty kelvin! Subtracting two temperatures cancels the two hundred and seventy-three!
+
+SOFIA: Just be careful if a question mixes them—for example, giving specific heat capacity in joules per kilogram per kelvin while giving temperatures in Celsius. That is totally fine for delta T, because one kelvin change equals one Celsius change.
+
+LUCAS: What about units for mass, power, and time? Always convert grams to kilograms before using Q equals m c delta T or Q equals m L, unless c or L is explicitly given per gram! Convert kilowatts to watts by multiplying by one thousand, and convert minutes or hours to seconds before multiplying by power!
+
+SOFIA: Let's also check one classic experimental error question for Paper Two: when you measure specific heat capacity c or latent heat L using an electric immersion heater in an open beaker, some thermal energy escapes to the surroundings. Does that heat loss make your calculated value of c or L TOO HIGH or TOO LOW?
+
+LUCAS: Walk through the formula! You calculate energy supplied as Q equals I V t or P t, and then compute c equals Q divided by m delta T. Because some of that electrical energy escaped into the room, the temperature rise delta T you measure is SMALLER than it should be! Dividing by a smaller delta T makes your calculated c TOO HIGH! Same for latent heat: less mass m boils away, so dividing Q by a smaller mass m makes your calculated L TOO HIGH!
+
+SOFIA: Let's recap the entire Thermal Energy playlist. Internal energy is total random molecular kinetic energy plus intermolecular potential energy. Temperature in Kelvin is proportional to average translational kinetic energy via E k bar equals three halves k B T. Heating without a phase change obeys Q equals m c delta T, while phase changes occur at constant temperature and constant average kinetic energy via Q equals m L, increasing potential energy as bonds weaken or break. Vaporization requires far more energy than melting because molecular spacing jumps by a cube-root density factor of roughly twelve in steam. And in calorimetry, always check if phase changes complete, include warming of the melted phase, convert absolute temperatures to Kelvin, and watch your SI units.
+
+LUCAS: Up next in Theme B: how that thermal energy actually moves from place to place via conduction, convection, and radiation!

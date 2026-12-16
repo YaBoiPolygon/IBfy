@@ -1,0 +1,33 @@
+SOFIA: Welcome back to IBfy Physics HL. I am Sofia.
+
+LUCAS: And I am Lucas. Today we are talking about thermal radiation, black bodies, and one of the most powerful equations in astrophysics and climate physics: the Stefan–Boltzmann law!
+
+SOFIA: Every single object in the universe with a temperature above absolute zero is constantly emitting electromagnetic radiation because its charged particles are jiggling around thermally. You are glowing right now in the infrared, a hot stove burner glows dull red, and the Sun glows brilliant white!
+
+LUCAS: Now, to make the physics clean, physicists define an idealized object called a black body. Wait—why is it called a "black" body if the Sun and white-hot stars are modelled as black bodies?
+
+SOFIA: Great question! A black body is defined as a perfect ABSORBER of all incident electromagnetic radiation—it reflects zero percent, so at room temperature it looks completely black. By thermodynamics, a perfect absorber is also a perfect EMITTER: at any given temperature T, a black body emits the maximum possible thermal radiation at every wavelength, depending ONLY on its temperature and surface area, not on what material it is made of!
+
+LUCAS: Real objects aren't quite perfect, so we introduce emissivity e—a number between zero and one, where one is an ideal black body and zero is a perfect mirror. The Stefan–Boltzmann law says the total power P—or luminosity L for a star—radiated by an object is P equals e sigma A T to the fourth! For a black body, e equals one, so L equals sigma A T to the fourth!
+
+SOFIA: Let's check the units and constants carefully! Sigma is the Stefan–Boltzmann constant, five point six seven times ten to the minus eight watts per square metre per kelvin to the fourth, which is right in your IB data booklet. A is the total surface area of the emitter in square metres—for a sphere of radius R, A equals four pi R squared! And T MUST be absolute temperature in KELVIN!
+
+LUCAS: Look at that exponent on T: T to the FOURTH power! Not T, not T squared—T to the FOURTH! That fourth power makes radiation extraordinarily sensitive to temperature. If you double an object's Kelvin temperature, its radiated power jumps by two to the fourth, which is SIXTEEN times!
+
+SOFIA: Let's test this with a classic Paper One ratio question! Suppose Star X has twice the surface temperature of Star Y and half the radius of Star Y. Both behave as black bodies. What is the ratio of their luminosities, L X divided by L Y?
+
+LUCAS: Remember L equals sigma times four pi R squared times T to the fourth! So L is proportional to R squared times T to the fourth! Plug in the scale factors: R X over R Y is one half, and you MUST square that—giving one quarter! T X over T Y is two, and you raise that to the fourth power—giving sixteen! One quarter times sixteen equals FOUR!
+
+SOFIA: Notice the classic trap: forgetting to square the radius ratio! If you accidentally used one half times sixteen, you would get eight—one of the guaranteed multiple-choice distractors!
+
+LUCAS: Now let's calculate the luminosity of our actual Sun from scratch! The Sun has radius six point nine six times ten to the eight metres and surface temperature five thousand eight hundred kelvin. Treat it as a black body with emissivity one.
+
+SOFIA: Plug into L equals sigma times four pi R squared times T to the fourth: five point six seven times ten to the minus eight, times four pi, times open-parenthesis six point nine six times ten to the eight close-parenthesis squared, times five thousand eight hundred to the fourth power.
+
+LUCAS: Let's check the powers of ten mentally so you know your calculator didn't betray you! Six point nine six squared is about forty-eight, times ten to the sixteen, times four pi is about six times ten to the eighteen square metres. Five thousand eight hundred to the fourth is about one point one three times ten to the fifteen. Multiply by five point six seven times ten to the minus eight: five point six seven times six times one point one three is roughly thirty-eight point five, and the powers of ten are minus eight plus eighteen plus fifteen, which is twenty-five! So thirty-eight point five times ten to the twenty-five, or three point nine times ten to the twenty-six watts!
+
+SOFIA: Three point nine times ten to the twenty-six watts—right on the nose for the measured solar luminosity of three point eight three times ten to the twenty-six watts!
+
+LUCAS: One quick sanity check for Paper Two: what if an object is sitting in a room at temperature T surroundings? Then it radiates power sigma A T to the fourth, AND it absorbs radiation from the room at sigma A T surroundings to the fourth, so net power lost is e sigma A open-parenthesis T to the fourth minus T surroundings to the fourth close-parenthesis. For a star in empty space, T surroundings is negligible, so we just use sigma A T to the fourth.
+
+SOFIA: Let's recap: a black body is a perfect absorber and emitter, luminosity obeys L equals sigma times four pi R squared times T to the fourth with T strictly in Kelvin, and doubling temperature multiplies power by sixteen. Next time, we look at the colour of that glow with Wien's displacement law!

@@ -1,0 +1,49 @@
+SOFIA: Welcome back to IBfy Physics HL. I am Sofia.
+
+LUCAS: And I am Lucas. Today we are continuing our dive into Theme A, Relativity, and specifically subtopic A point five: length contraction. In the first episode we saw that moving objects shrink along their direction of motion, and today we are going to pin down what proper length actually means and how you even measure the length of a moving object in the first place.
+
+SOFIA: Let's start with a simple thought experiment. Suppose you are holding a metre stick at your desk. To measure its length, you line up a tape measure with both ends and read off zero and one hundred centimetres. Does it matter if you read the two ends at slightly different times?
+
+LUCAS: No, because the stick is sitting still next to you! Whether you look at the left end at noon and the right end five minutes later, the stick hasn't moved.
+
+SOFIA: Exactly. Now suppose that same rod is hurtling past you at zero point six zero times the speed of light, or sixty percent of c. If you note where the front end is at noon, and then wait a microsecond to note where the back end is, the back end will have zoomed forward during that microsecond. You would get a completely bogus measurement.
+
+LUCAS: So to measure the length of a moving object fairly, you have to record the positions of both ends at the exact same time in your reference frame. Simultaneous measurement in the observer's frame is the whole definition of length for a moving object.
+
+SOFIA: Right! And that brings us to proper length, written as L zero. Proper length is the length of an object measured in the reference frame where that object is at rest. It is always the longest possible length anyone can measure for that object.
+
+LUCAS: Let's double check a super common exam question about who measures proper length. Suppose a passenger is sitting inside a high-speed train, and an observer is standing on the station platform. Who measures the proper length of the train, and who measures the proper length of the platform?
+
+SOFIA: Well, the train is at rest relative to the passenger, so the passenger measures the proper length of the train. Meanwhile, the platform is at rest relative to the observer standing on it, so the platform observer measures the proper length of the platform!
+
+LUCAS: And what does each person see for the other object? The platform observer sees the moving train contracted, shorter than its proper length. And the passenger inside the train sees the moving platform rushing past and contracted, shorter than its proper length.
+
+SOFIA: Yes! That symmetry is pure special relativity. Neither observer is wrong; each one measures proper length for the thing that is stationary in their own frame, and contracted length for the thing moving past them.
+
+LUCAS: Now let's bring in the equation: L equals L zero divided by gamma, where gamma is the Lorentz factor, one over the square root of one minus v squared over c squared. Remember, gamma is always greater than or equal to one, so dividing L zero by gamma always gives a smaller number.
+
+SOFIA: Let's test this with a classic calculation. A rod has a proper length L zero of two point zero metres, and it moves along its length at zero point six zero c relative to a laboratory. What length do lab observers measure?
+
+LUCAS: First, find gamma for zero point six zero c. Zero point six squared is zero point three six. One minus zero point three six is zero point six four. The square root of zero point six four is zero point eight zero. And one divided by zero point eight zero is one point two five. That is a classic Pythagorean triple, three-four-five, so it is worth remembering that zero point six c gives gamma equals one point two five.
+
+SOFIA: And zero point eight c gives gamma equals five thirds, or one point six seven. Now, to get the contracted length L, we divide L zero by gamma: two point zero metres divided by one point two five equals one point six metres.
+
+LUCAS: Notice the classic trap here: multiplying by gamma instead of dividing! If you accidentally did two point zero times one point two five, you would get two point five metres, which is longer than the proper length. Always sanity-check your answer: moving objects must look shorter, never longer.
+
+SOFIA: Wait—what about dimensions perpendicular to the motion? Suppose instead of a thin rod, we have a square metal plate, and it flies past you parallel to two of its edges. Does the whole square shrink into a smaller square?
+
+LUCAS: No! Length contraction happens strictly along the direction of relative motion. The edges parallel to the velocity shrink by a factor of gamma, while the edges perpendicular to the velocity stay at their full proper length. So a moving square turns into a rectangle, narrower along the direction it is travelling, with the same height perpendicular to the motion.
+
+SOFIA: That is a brilliant detail to keep in mind for multiple-choice questions. Let's also do one more worked example combining length contraction and time, because Paper Two loves pairing them. Suppose a spacecraft has a proper length of one hundred and twenty metres and passes a space station at zero point seven five c. How long does the station crew measure the spacecraft to be, and how long does it take the spacecraft to pass a single point on the station?
+
+LUCAS: Let's crunch gamma for zero point seven five c. Zero point seven five squared is zero point five six two five. One minus that is zero point four three seven five. Take the square root and divide one by it, and you get gamma equals one point five one two.
+
+SOFIA: Divide the proper length, one hundred and twenty metres, by one point five one two, and the station measures the spacecraft's length as seventy-nine point four metres.
+
+LUCAS: Now, how long does it take the nose-to-tail of that seventy-nine point four metre ship to pass a single antenna on the station, as measured by the station clock? Distance divided by speed! Seventy-nine point four metres divided by zero point seven five times three point zero zero times ten to the eight metres per second gives zero point three five three microseconds, or three point five three times ten to the minus seven seconds.
+
+SOFIA: And is that zero point three five three microseconds proper time or dilated time?
+
+LUCAS: Think carefully! Both events—the nose passing the antenna, and the tail passing the antenna—happen at the exact same location in the station frame, right at that antenna! So the station clock measures the proper time interval, delta t zero! Meanwhile, for the crew on the ship, the antenna travels the full one hundred and twenty metres of their ship at zero point seven five c, which takes one hundred and twenty divided by zero point seven five c, or zero point five three three microseconds—which is gamma times zero point three five three microseconds!
+
+SOFIA: Everything fits together seamlessly. Let's recap: proper length L zero is measured in the object's rest frame, moving objects require simultaneous endpoint measurements and shrink only along the direction of motion via L equals L zero over gamma, and you should always check that your contracted length is smaller than L zero. Next time, we will see how muons in the atmosphere prove length contraction in real life.

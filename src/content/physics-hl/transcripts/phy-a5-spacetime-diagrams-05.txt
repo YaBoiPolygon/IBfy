@@ -1,0 +1,29 @@
+SOFIA: Welcome back to IBfy Physics HL. I am Sofia.
+
+LUCAS: And I am Lucas. Today is the fifth and final episode of our Spacetime Diagrams playlist, and we are tying together light cones, causality, the twin paradox, and the essential exam habits for Paper One and Paper Two.
+
+SOFIA: Let's start with causality and light cones. On a spacetime diagram with the origin O at x equals zero, c t equals zero, the two forty-five-degree diagonals—x equals c t and x equals minus c t—divide the entire plane into regions. Anything inside the upper forty-five-degree cone, where c t is greater than the absolute value of x, is inside O's future light cone.
+
+LUCAS: Let's check what that means physically! If an event P is inside the future light cone—for example, P at x equals two point zero light-years and c t equals five point zero light-years—then the interval is timelike: open-parenthesis c delta t close-parenthesis squared is greater than open-parenthesis delta x close-parenthesis squared. A signal travelling slower than light, or a spaceship at zero point four zero c, can travel from O to P! That means event O CAN cause event P, and every observer in the universe agrees that O happens before P!
+
+SOFIA: What if an event Q is OUTSIDE the light cone, say at x equals four point zero light-years and c t equals three point zero light-years? Here, the distance four point zero is larger than three point zero, so even a light beam starting at O cannot reach Q in time!
+
+LUCAS: That is called a spacelike interval: the absolute value of delta x is greater than c times the absolute value of delta t. Since nothing can travel faster than light, event O CANNOT cause event Q, and Q cannot cause O! And here is a classic Paper One question: can different inertial observers disagree about the time order of two spacelike-separated events?
+
+SOFIA: YES! Because you can always find a tilted x prime axis that makes Q happen before O, or at the same time as O, or after O! And does that break causality? No! Because neither event could cause the other anyway! Causality is only protected—and order is invariant—for timelike and lightlike intervals, where one event is inside or on the other's light cone!
+
+LUCAS: Now let's put the famous Twin Paradox onto a spacetime diagram! Twin A stays at rest on Earth. Twin B hops on a spaceship, flies out six point zero light-years at zero point six zero c, turns around, and flies home at zero point six zero c. How old is each twin when they reunite?
+
+SOFIA: Let's draw Twin A first. Twin A stays at x equals zero the whole time, so Twin A's worldline is just straight up the vertical c t axis! How long does the round trip take on Earth's clock? Six point zero light-years out at zero point six zero c takes ten point zero years, and six point zero light-years back takes another ten point zero years. Total Earth time for Twin A: twenty point zero years!
+
+LUCAS: Now draw Twin B! Twin B's worldline tilts to the right at slope c over v—angle inverse tangent of zero point six zero from vertical—out to x equals six point zero light-years, c t equals ten point zero years. Then at the turnaround, Twin B bends sharply back to the left, returning to x equals zero at c t equals twenty point zero years!
+
+SOFIA: Let's find Twin B's proper time on each leg! At zero point six zero c, gamma is one point two five. So ten point zero Earth years divided by one point two five is eight point zero years on the outward leg, and another eight point zero years on the return leg. You can also use the spacetime interval: square root of ten squared minus six squared equals square root of sixty-four, which is eight point zero years per leg! Total proper time for Twin B: eight plus eight equals sixteen point zero years!
+
+LUCAS: Wait—why isn't it symmetric? Why can't Twin B say "I saw Twin A move away and come back, so Twin A should be sixteen and I should be twenty"? Look at the diagram! Twin A's worldline is a single straight line—Twin A stayed in ONE inertial frame the whole time. Twin B's worldline has a sharp BEND at the turnaround! Twin B had to accelerate and switch from the outgoing inertial frame to the incoming inertial frame!
+
+SOFIA: And on a spacetime diagram, you can even see why! Draw Twin B's tilted lines of simultaneity just before and just after the turnaround: before turning around, Twin B's line of simultaneity tilts upward to the right, intersecting Earth at c t equals six point four years; right after turning around, it tilts upward to the left, jumping up to c t equals thirteen point six years on Earth! Twin B skips over Earth time during the frame switch, whereas a straight worldline between two events always maximizes proper time!
+
+LUCAS: Let's finish with a rapid Paper One and Paper Two checklist for spacetime diagrams: first, check which axis is c t and which is x—IB diagrams put c t vertical and x horizontal, so a stationary object has a VERTICAL worldline, not horizontal! Second, light rays are always at forty-five degrees. Third, moving frame axes tilt by tangent of theta equals v over c toward the forty-five-degree light line. Fourth, project parallel to the other axis to read coordinates and simultaneity. Fifth, only timelike or lightlike intervals can have cause-and-effect, and a bent worldline means acceleration and less elapsed proper time.
+
+SOFIA: That wraps up Theme A Relativity! Next up, we move into Theme B, Thermal Physics, starting with thermal energy, specific heat capacity, and latent heat.

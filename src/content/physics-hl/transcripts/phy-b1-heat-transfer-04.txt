@@ -1,0 +1,33 @@
+SOFIA: Welcome back to IBfy Physics HL. I am Sofia.
+
+LUCAS: And I am Lucas. Last episode we saw how the Stefan–Boltzmann law tells us the TOTAL power emitted by a glowing black body across all wavelengths. Today we ask a different question: WHICH wavelength does it emit the most of? In other words, what colour does a hot object look? That brings us to Wien's displacement law!
+
+SOFIA: Picture a blacksmith heating a bar of iron in a forge. At room temperature, it radiates weakly in the far infrared—invisible to our eyes. Heat it to a thousand kelvin, and it glows cherry red. Heat it to three thousand kelvin, and it glows bright orange-yellow. Heat a star to ten thousand kelvin, and it blazes blue-white!
+
+LUCAS: Look at that progression: as temperature goes UP, the peak wavelength shifts toward SHORTER wavelengths—from infrared, to red, to yellow, to blue, and even into the ultraviolet! That is why it is called Wien's displacement law: the peak of the black-body spectrum is displaced to shorter wavelengths as temperature rises.
+
+SOFIA: And the equation in the IB data booklet is wonderfully simple: lambda max times T equals two point nine zero times ten to the minus three metre-kelvin!
+
+LUCAS: Let's pause on the symbol lambda max—that trips students up sometimes! Does lambda max mean the MAXIMUM wavelength emitted by the object?
+
+SOFIA: No! A black body emits a continuous spectrum stretching across huge ranges of wavelengths. Lambda max means the wavelength at which the emitted INTENSITY is at its MAXIMUM—the peak of the intensity-versus-wavelength curve!
+
+LUCAS: And look at the units on the constant: two point nine zero times ten to the minus three METRE-KELVIN! That tells you two crucial unit rules right away: temperature T MUST be in Kelvin, and lambda max comes out in METRES!
+
+SOFIA: Let's test this with our Sun! The Sun's surface temperature is five thousand eight hundred kelvin. What is the peak wavelength lambda max of sunlight?
+
+LUCAS: Lambda max equals two point nine zero times ten to the minus three divided by five thousand eight hundred. Two point nine divided by five point eight is zero point five! And ten to the minus three divided by ten to the three is ten to the minus six! So zero point five times ten to the minus six metres, which is five point zero times ten to the minus seven metres—or five hundred nanometres!
+
+SOFIA: Five hundred nanometres is right in the middle of the visible spectrum, around blue-green! No wonder human eyes evolved to be most sensitive right around five hundred to five hundred and fifty nanometres—that is where our Sun pumps out the most light!
+
+LUCAS: Now let's go the other way, like an astronomer pointing a spectroscope at a distant hot star! Suppose astronomers measure a star's black-body spectrum and find its peak intensity is at two hundred and ninety nanometres, in the ultraviolet. What is the surface temperature of that star?
+
+SOFIA: Catch the unit trap right away! Two hundred and ninety nanometres MUST be converted to metres before dividing! Nano means ten to the minus nine, so two hundred and ninety nanometres is two hundred and ninety times ten to the minus nine metres, or two point nine zero times ten to the minus seven metres!
+
+LUCAS: Plug that into T equals two point nine zero times ten to the minus three divided by two point nine zero times ten to the minus seven: the two point nine zeroes cancel cleanly, and ten to the minus three over ten to the minus seven is ten to the four—so ten thousand kelvin!
+
+SOFIA: Ten thousand kelvin—nearly twice as hot as the Sun, so it looks fiercely blue-white! Notice what happens if you forget to convert nanometres to metres: you would divide by two hundred and ninety and get ten to the minus five kelvin, which is colder than deep space and obviously impossible! Always check whether your star temperature lands in a sensible range, usually between two thousand and thirty thousand kelvin.
+
+LUCAS: What about Earth itself? Earth's average surface temperature is around two hundred and eighty-eight kelvin, about fifteen degrees Celsius. Plug two hundred and eighty-eight kelvin into Wien's law: two point nine times ten to the minus three divided by two hundred and eighty-eight is roughly one point zero times ten to the minus five metres—ten micrometres, right in the thermal infrared! That is why incoming sunlight is short-wave visible light, while outgoing Earth radiation is long-wave infrared—the core mechanism behind the greenhouse effect coming up in subtopic B point two!
+
+SOFIA: Let's recap: Wien's displacement law says lambda max T equals two point nine zero times ten to the minus three metre-kelvin, where lambda max is the peak-intensity wavelength in metres and T is surface temperature in Kelvin. Hotter stars peak at shorter, bluer wavelengths; cooler objects peak in the infrared. Next time, we chain Stefan–Boltzmann, Wien's law, and the inverse-square law together to measure the sizes of distant stars!

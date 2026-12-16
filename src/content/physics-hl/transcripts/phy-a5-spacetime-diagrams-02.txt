@@ -1,0 +1,33 @@
+SOFIA: Welcome back to IBfy Physics HL. I am Sofia.
+
+LUCAS: And I am Lucas. In the first episode of our Spacetime Diagrams playlist, we set up the basic Minkowski diagram for a single rest frame S: space x on the horizontal axis, time expressed as c t on the vertical axis, and light beams zooming along forty-five-degree diagonals. Today, we are going to drop a second, moving reference frame S prime right onto the exact same piece of paper!
+
+SOFIA: This is where spacetime diagrams really earn their keep. Instead of doing algebra with Lorentz transformations every time, you can literally draw the axes of a moving spaceship frame S prime on top of Earth's S axes and read physics straight off the graph.
+
+LUCAS: Let's build the moving time axis, c t prime, first. Suppose frame S prime is a spaceship moving along the positive x-axis at constant speed v relative to Earth frame S. What is the c t prime axis?
+
+SOFIA: Think about what defines the vertical axis of any coordinate system: it is the line where the space coordinate is zero! So the c t prime axis is simply the set of all events where x prime equals zero—which is the worldline of the spaceship's origin!
+
+LUCAS: Right! Since the spaceship starts at the origin and moves at speed v, its position at time t is x equals v t. Let's rewrite that using c t instead of t: divide x by c t, and you get x over c t equals v over c! Wait—be super careful about which angle that is!
+
+SOFIA: Oh, yes! Since c t is on the VERTICAL axis and x is on the HORIZONTAL axis, the c t prime axis tilts to the right of the vertical c t axis by an angle theta, where tangent of theta equals opposite over adjacent, which is x over c t, equal to v over c!
+
+LUCAS: Let's double check that! Tangent of theta equals v over c—NOT sine of theta, and NOT cosine of theta! A classic Paper One multiple-choice trap asks for the angle between the c t and c t prime axes for a frame moving at zero point five zero c, and puts inverse sine of zero point five zero, which is thirty degrees, as a distractor!
+
+SOFIA: Let's compute the real angle for zero point five zero c: tangent of theta equals zero point five zero, so theta equals inverse tangent of zero point five zero, which is twenty-six point six degrees! Always use tan theta equals v over c.
+
+LUCAS: And what happens as the spaceship goes faster and faster, approaching the speed of light? As v approaches c, v over c approaches one, so theta approaches inverse tangent of one, which is forty-five degrees—the light cone! Since nothing with mass can reach c, the c t prime axis always stays steeper than forty-five degrees.
+
+SOFIA: Now for the second half of frame S prime: where does the moving space axis, x prime, go? It is NOT perpendicular to c t prime on our paper! Instead, it tilts UPWARD from the horizontal x-axis by the exact same angle theta!
+
+LUCAS: Wait—why does it tilt upward instead of staying horizontal or tilting down? Think about the speed of light! The postulate of special relativity says light travels at c in BOTH frame S and frame S prime. On a spacetime diagram, a light ray has x equals c t, a forty-five-degree line. For that same forty-five-degree line to also satisfy x prime equals c t prime, the light ray MUST bisect the angle between the x prime axis and the c t prime axis!
+
+SOFIA: That gives a super easy visual rule: the c t prime axis tilts inward toward the forty-five-degree light line by angle theta from the vertical, and the x prime axis tilts inward toward the same forty-five-degree light line by angle theta from the horizontal! They close together like a pair of scissors around the forty-five-degree light ray!
+
+LUCAS: And just to confirm with the Lorentz transformation: the x prime axis is the line where t prime equals zero. From c t prime equals gamma times open-parenthesis c t minus v x over c close-parenthesis, setting c t prime to zero gives c t equals open-parenthesis v over c close-parenthesis times x. So on our c t-versus-x graph, the x prime axis is a straight line through the origin with gradient v over c—which is indeed angle theta above the horizontal x-axis!
+
+SOFIA: Let's test this with a quick coordinate check! Suppose frame S prime moves at zero point six zero c relative to S. What angle do its axes make with S? Tangent of theta equals zero point six zero, so theta is roughly thirty-one degrees. And what is the gradient of the x prime axis? Zero point six zero!
+
+LUCAS: What if frame S prime is moving to the LEFT instead, with velocity minus v? Then both axes tilt the other way: c t prime tilts to the left of the vertical c t axis, and x prime tilts below the horizontal x-axis, closing like scissors around the negative-x light line at minus forty-five degrees!
+
+SOFIA: Let's recap how to draw a moving frame S prime moving at plus v: first draw your orthogonal c t and x axes for S, plus the forty-five-degree light line. Then draw c t prime tilted by theta equals inverse tangent of v over c to the right of the vertical axis, and draw x prime tilted by the same angle theta above the horizontal axis. In the next episode, we will use these tilted axes to read off coordinates and see which events happen simultaneously!

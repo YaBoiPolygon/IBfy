@@ -1,0 +1,39 @@
+SOFIA: Welcome back to IBfy Physics HL. I am Sofia.
+
+LUCAS: And I am Lucas. Today we are solving one of the greatest head-scratchers in special relativity: the ladder and the barn paradox. It shows up in IB Paper Two all the time, and once you see how simultaneity resolves it, you will never get tricked by it again.
+
+SOFIA: Here is the setup. Suppose we have a ladder whose proper length is ten metres, and a barn whose proper length is eight point zero metres. Normally, a ten-metre ladder cannot fit inside an eight-metre barn.
+
+LUCAS: Unless you run really fast with the ladder! Suppose a runner carries the ten-metre ladder toward the barn at zero point six zero c. First, let's check gamma at zero point six zero c: we already know that one over the square root of one minus zero point six squared is one point two five.
+
+SOFIA: In the barn's reference frame, the barn is at rest, so the barn is eight point zero metres long. The ladder is moving at zero point six zero c, so its length is contracted to ten divided by one point two five, which is eight point zero metres! Wait—if it is moving at zero point six zero c, it shrinks to eight point zero metres, which means it just barely fits inside the eight-metre barn!
+
+LUCAS: Right! So the farmer stands ready with two doors—an entrance door and an exit door—and slams both doors shut simultaneously in the barn's frame for an instant while the eight-metre ladder is completely inside! Then opens the exit door so the ladder keeps going.
+
+SOFIA: Hold on! Here comes the paradox. What does the runner holding the ladder see? In the ladder's reference frame, the ladder is at rest, so the ladder is still ten metres long! Meanwhile, the barn is rushing toward the ladder at zero point six zero c, so the barn is length-contracted!
+
+LUCAS: Let's calculate the barn's contracted length in the ladder's frame: eight point zero metres divided by one point two five equals six point four metres!
+
+SOFIA: Wait a second! How can a ten-metre ladder fit inside a six point four metre barn with both doors closed at the same time?! Shouldn't the ladder smash through the closed doors?!
+
+LUCAS: Aha! Look at the wording I used: "with both doors closed at the same time." Whose "same time"? They were closed simultaneously in the BARN frame! Remember the relativity of simultaneity from subtopic A point five! Events that happen at the same time in one frame, at different positions, do NOT happen at the same time in a moving frame!
+
+SOFIA: Let's prove this using the Lorentz transformation for time! In the barn frame, the two door-closing events happen simultaneously, so delta t equals zero. And they happen at opposite ends of the barn, so delta x equals eight point zero metres. Let's plug those into delta t prime equals gamma times open-parenthesis delta t minus v delta x over c squared close-parenthesis.
+
+LUCAS: Let's do the arithmetic step by step. Gamma is one point two five. Delta t is zero. Minus v delta x over c squared is minus zero point six zero c times eight point zero metres, divided by c squared. One c cancels, leaving minus four point eight metres divided by c. Multiply by gamma equals one point two five, and we get minus six point zero metres divided by c.
+
+SOFIA: Divide minus six point zero metres by three point zero zero times ten to the eight metres per second, and you get delta t prime equals minus two point zero times ten to the minus eight seconds, or minus twenty nanoseconds!
+
+LUCAS: That minus sign is everything! In the ladder's frame, the exit door—which is at positive x—closes TWENTY nanoseconds BEFORE the entrance door closes! Let's trace what happens during those twenty nanoseconds!
+
+SOFIA: At the moment the exit door closes and opens again, the front of the ten-metre ladder is just reaching the exit door. Where is the back of the ladder? Well, the barn is only six point four metres long in the ladder's frame, so three point six metres of the ladder are still sticking out behind the entrance door!
+
+LUCAS: And now, how far does the barn move past the ladder during the twenty nanoseconds before the entrance door closes? Distance equals speed times time: zero point six zero times three point zero zero times ten to the eight metres per second, times twenty times ten to the minus nine seconds. Zero point six times three is one point eight, times twenty is thirty-six, times ten to the minus one—that is three point six metres!
+
+SOFIA: Six point four metres plus three point six metres equals ten point zero metres! By the time the entrance door finally slams shut in the ladder's frame, the back end of the ladder has just cleared the entrance door, while the front end has already passed through the exit door, which already closed and reopened twenty nanoseconds earlier! No collision, no contradiction!
+
+LUCAS: That number matching—six point four plus three point six equals ten point zero—is pure magic. If an IB question ever asks you to explain the ladder-and-barn paradox in words, you need three clear points. First, in the barn frame the ladder is contracted, so the two doors close simultaneously while it is inside. Second, in the ladder frame the ladder is longer than the contracted barn, so the ladder never fits inside all at once. Third, because of the relativity of simultaneity, the exit door closes and reopens before the entrance door closes, so the ladder passes straight through without hitting either door.
+
+SOFIA: And if you also have to calculate the time difference between the doors closing in the ladder frame, remember delta t prime equals gamma times open-parenthesis delta t minus v delta x over c squared close-parenthesis, with delta t equal to zero and delta x equal to the barn's proper length.
+
+LUCAS: Let's recap: the ladder-and-barn puzzle is not a real paradox because "fitting inside with both doors closed" relies on simultaneity, and simultaneity is relative. In the next and final episode of this playlist, we will pull all of A point five together with an exam strategy guide for pairing proper time and proper length.

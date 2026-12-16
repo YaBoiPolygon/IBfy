@@ -1,0 +1,37 @@
+SOFIA: Welcome back to IBfy Physics HL. I am Sofia.
+
+LUCAS: And I am Lucas. Now that we know how to draw the tilted c t prime and x prime axes of a moving frame S prime, today we are going to learn how to actually read coordinates and simultaneity off those tilted axes.
+
+SOFIA: Let's be careful here, because tilted axes do NOT work like regular rectangular graph paper! In normal Cartesian coordinates, to find the x-coordinate of a point, you drop a vertical line straight down to the x-axis. On a skewed Minkowski diagram, how do you find the x prime and c t prime coordinates of an event P?
+
+LUCAS: You project PARALLEL to the other axis! Let's say that slowly because it is the single most important rule for reading spacetime diagrams. To find the x prime coordinate of an event, you draw a line from that event PARALLEL to the c t prime axis until it hits the x prime axis. And to find the c t prime coordinate, you draw a line from that event PARALLEL to the x prime axis until it hits the c t prime axis!
+
+SOFIA: Why? Because every point along a line parallel to the c t prime axis has the exact same x prime value! And every point along a line parallel to the x prime axis has the exact same c t prime value! That makes lines parallel to the x prime axis lines of constant time in frame S prime—in other words, lines of simultaneity!
+
+LUCAS: Yes! Let's check that! In frame S, two events are simultaneous if they lie on the same horizontal line, parallel to the x-axis, because that means they have the same c t value. In frame S prime, two events are simultaneous if they lie on the same line PARALLEL to the tilted x prime axis, because that means they have the same c t prime value!
+
+SOFIA: Let's test this with a concrete IB calculation! Suppose frame S prime moves at zero point six zero c relative to frame S, so gamma is one point two five. Event A is at the origin, x equals zero, c t equals zero. Event B is at x equals five point zero metres and c t equals three point zero metres in frame S. Are A and B simultaneous in frame S?
+
+LUCAS: No! In frame S, event A happens at c t equals zero, and event B happens later at c t equals three point zero metres.
+
+SOFIA: Now let's find the coordinates of event B in frame S prime using the Lorentz transformations: x prime equals gamma times open-parenthesis x minus v t close-parenthesis, and c t prime equals gamma times open-parenthesis c t minus v x over c close-parenthesis.
+
+LUCAS: Let's plug in the numbers! For c t prime: gamma is one point two five, c t is three point zero, and v x over c is zero point six zero times five point zero, which is ALSO three point zero! So three point zero minus three point zero equals zero! Thus c t prime equals zero!
+
+SOFIA: Wait a second! Event A is at the origin, so c t prime for A is zero. And event B has c t prime equal to zero as well! That means in frame S prime, events A and B are SIMULTANEOUS! Let's check where B sits on the diagram: x equals five point zero and c t equals three point zero has a ratio c t over x of three over five, which is zero point six zero—the exact gradient of the tilted x prime axis! So event B lies right on the x prime axis!
+
+LUCAS: Let's also find x prime for event B: x prime equals gamma times open-parenthesis x minus v t close-parenthesis. Notice v t is open-parenthesis v over c close-parenthesis times c t, which is zero point six zero times three point zero, or one point eight metres. Five point zero minus one point eight is three point two metres. Multiply by gamma equals one point two five, and x prime equals four point zero metres!
+
+SOFIA: Check the invariant spacetime interval to be hundred percent sure! In frame S: open-parenthesis c t close-parenthesis squared minus x squared is three squared minus five squared, which is nine minus twenty-five, equal to minus sixteen square metres. In frame S prime: zero squared minus four squared is also minus sixteen square metres! Exact match!
+
+LUCAS: Now let's connect this back to the ladder and the barn, or any two events separated in space. Suppose two firecrackers explode simultaneously in frame S, so they lie on a horizontal line. Firecracker two is further to the right than firecracker one. Which one explodes first in frame S prime, which is moving to the right?
+
+SOFIA: Draw lines through both firecrackers parallel to the tilted x prime axis, and trace them back to the c t prime axis! Because the x prime axis slopes UPWARD to the right, a line through firecracker two on the right hits the c t prime axis LOWER down than the line through firecracker one on the left! Lower on the c t prime axis means an EARLIER time in S prime!
+
+LUCAS: That matches the rule of thumb we learned earlier: for a frame moving in the positive direction, the forward event happens earlier! On the spacetime diagram, you can literally see it with your own eyes just by drawing lines parallel to the tilted x prime axis!
+
+SOFIA: Let's also check what happens if an event lies on the c t prime axis itself. Suppose a ship moves at zero point four zero c from the origin O, and event P is at x equals two point zero light-years and c t equals five point zero light-years. Check x over c t: two point zero divided by five point zero is zero point four zero! So event P lies right on the ship's worldline, the c t prime axis!
+
+LUCAS: And since it is on the ship's worldline, x prime equals zero, and its c t prime coordinate is simply the proper time measured on the ship's clock: square root of five squared minus two squared equals square root of twenty-one, which is about four point six years!
+
+SOFIA: Let's recap: read coordinates off skewed axes by projecting parallel to the OTHER axis. Lines parallel to the x prime axis connect events that are simultaneous in S prime. Checking whether c t over x equals v over c tells you immediately if an event lies on the x prime axis, and checking x over c t equals v over c tells you if it lies on the c t prime axis. Next time, we will see how time dilation and length contraction appear geometrically on the diagram!

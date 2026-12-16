@@ -1,0 +1,33 @@
+SOFIA: Welcome back to IBfy Physics HL. I am Sofia.
+
+LUCAS: And I am Lucas. Today we are going to see how the two flagship effects of special relativity—time dilation and length contraction—show up visually on a spacetime diagram, including one tricky detail about the scale of the tilted axes that catches almost everyone off guard!
+
+SOFIA: Let's start with that scale detail! On a normal spacetime diagram, one second—or one light-second—along the vertical c t axis has a length of, say, one centimetre on your ruler. When you draw the tilted c t prime axis, is one second of proper time t prime ALSO one centimetre along the tilted axis?
+
+LUCAS: NO! That is a huge insight. On Euclidean graph paper, a tilted line from the origin to the point x equals v t and c t equals c t has Euclidean ruler length square root of open-parenthesis c t close-parenthesis squared plus open-parenthesis v t close-parenthesis squared! Meanwhile, the invariant spacetime interval gives proper time c t prime equal to square root of open-parenthesis c t close-parenthesis squared minus open-parenthesis v t close-parenthesis squared!
+
+SOFIA: Let's test that with numbers! Suppose frame S prime moves at zero point eight zero c, so gamma equals five thirds, and a clock sitting at the origin of S prime ticks t prime equals six point zero seconds. Where is that event in frame S?
+
+LUCAS: In frame S, the clock is time-dilated: t equals gamma t prime, which is five thirds times six point zero, equal to ten point zero seconds! So c t equals ten light-seconds. And how far has the clock moved in frame S? x equals v t equals zero point eight zero c times ten seconds, which is eight point zero light-seconds!
+
+SOFIA: Let's check the spacetime interval: ten squared minus eight squared is one hundred minus sixty-four, which is thirty-six square light-seconds—whose square root is indeed six point zero light-seconds! Now look at where the point eight comma ten sits on the diagram: the tick mark for six seconds on the tilted c t prime axis is WAY further from the origin on paper than six units on the vertical c t axis!
+
+LUCAS: Geometrically, the curve of constant proper time one unit is the hyperbola open-parenthesis c t close-parenthesis squared minus x squared equals one! As the c t prime axis tilts closer to the forty-five-degree light line, it intersects that hyperbola further and further out from the origin! So the tick marks along the tilted c t prime and x prime axes are stretched wider on paper than the tick marks on the S axes!
+
+SOFIA: Now let's see time dilation directly on the diagram! Take that event at x equals eight point zero light-seconds, c t equals ten light-seconds, where the moving clock reads six point zero seconds. Draw a horizontal line straight across to the vertical c t axis—that tells you when it happens in frame S: ten seconds! Ten is greater than six, so S sees the moving clock running slow!
+
+LUCAS: And what about from S prime's point of view? Take a clock sitting still on the vertical c t axis at t equals six point zero seconds. Draw a line from that point PARALLEL to the tilted x prime axis over to the c t prime axis. Because the x prime axis tilts UPWARD, that line intersects the c t prime axis HIGHER up—at t prime equals ten point zero seconds! So S prime sees S's clock running slow too! The diagram shows the complete symmetry of time dilation!
+
+SOFIA: Wait—let's squeeze one more cool detail out of that zero point eight zero c example! Suppose at the instant the S prime clock reads six point zero seconds—at x equals eight point zero light-seconds, c t equals ten light-seconds—it flashes a light pulse back toward the origin of S. When does that light pulse reach the origin of S?
+
+LUCAS: Easy! Light travels at c, so covering a distance of eight point zero light-seconds takes eight point zero seconds in frame S! Since the pulse was emitted at t equals ten point zero seconds, it reaches the origin of S at ten point zero plus eight point zero equals eighteen point zero seconds! On the diagram, you just draw a forty-five-degree line going down-right-to-left from eight comma ten back to the c t axis, and it lands right at eighteen!
+
+SOFIA: Now let's see length contraction on a spacetime diagram! Suppose a rod of proper length L zero sits at rest in frame S, from x equals zero to x equals L zero. What does its worldsheet look like on the diagram?
+
+LUCAS: One end stays at x equals zero, which is the c t axis. The other end stays at x equals L zero, which is a vertical line straight up from L zero! So the rod sweeps out a vertical strip between those two lines.
+
+SOFIA: Now, how does the moving observer S prime measure the length of that rod? Remember episode one of Length Contraction: you have to measure BOTH ends simultaneously in YOUR own frame! On the diagram, simultaneous in S prime means along the tilted x prime axis!
+
+LUCAS: Follow the tilted x prime axis from the origin until it hits the vertical worldline of the rod's right end at x equals L zero. Remember, the tick marks along the tilted x prime axis are stretched out on paper! When you read the x prime value of that intersection using the stretched x prime scale—or using the hyperbola x squared minus open-parenthesis c t close-parenthesis squared equals one—you get x prime equals L zero divided by gamma! Length contraction right off the graph!
+
+SOFIA: Let's recap: because the invariant interval has a minus sign, unit ticks along the tilted c t prime and x prime axes sit on hyperbolas and are spaced wider on paper than S's ticks. Reading time dilation uses lines parallel to x or x prime, and reading length contraction means slicing the object's worldsheet along the observer's own simultaneity line. Next time, we finish spacetime diagrams with causality, the twin paradox, and exam tips!

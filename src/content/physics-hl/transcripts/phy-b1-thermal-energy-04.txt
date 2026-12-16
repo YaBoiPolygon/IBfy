@@ -1,0 +1,37 @@
+SOFIA: Welcome back to IBfy Physics HL. I am Sofia.
+
+LUCAS: And I am Lucas. Today we are tackling one of the most rewarding—and most trap-filled—calculations in Thermal Physics: the method of mixtures, or calorimetry! This is where you drop hot metal or cold ice into water and find the final equilibrium temperature.
+
+SOFIA: The golden rule of calorimetry is pure conservation of energy: assuming an insulated container with no heat lost to or gained from the surroundings, the thermal energy lost by the hotter object equals the thermal energy gained by the colder object!
+
+LUCAS: And the cleanest way to set up any method-of-mixtures equation so you never mess up a minus sign is to write EVERY temperature change as a positive magnitude: high temperature minus low temperature! Let's trace a tricky multi-stage example with ice!
+
+SOFIA: Suppose we drop zero point zero four zero kilograms of ice at minus ten degrees Celsius into zero point three zero kilograms of liquid water at twenty-five degrees Celsius inside a well-insulated cup. We are given specific heat capacity of ice as two thousand one hundred joules per kilogram per kelvin, specific heat capacity of water as four thousand two hundred, and specific latent heat of fusion of ice as three point three four times ten to the five joules per kilogram. What is the final temperature of the mixture?
+
+LUCAS: Hold on! Before you blindly write one giant algebra equation assuming all the ice melts, you MUST do a sanity check first! What if there isn't enough heat in the warm water to melt all the ice, and the mixture stops at zero degrees Celsius with ice cubes still floating in it?
+
+SOFIA: Let's check! Step one: how much energy does it take to warm the ice from minus ten degrees Celsius up to zero degrees Celsius? Q one equals m ice times c ice times delta T, which is zero point zero four zero times two thousand one hundred times ten, giving eight hundred and forty joules.
+
+LUCAS: Step two: how much energy does it take to melt all zero point zero four zero kilograms of ice at zero degrees Celsius? Q two equals m ice times L f, which is zero point zero four zero times three point three four times ten to the five, giving thirteen thousand three hundred and sixty joules!
+
+SOFIA: Add those together: warming the ice to zero and melting it completely takes eight hundred and forty plus thirteen thousand three hundred and sixty equals fourteen thousand two hundred joules!
+
+LUCAS: Now check how much energy the warm water can give up just by cooling from twenty-five degrees Celsius down to zero degrees Celsius: Q available equals zero point three zero times four thousand two hundred times twenty-five, which equals thirty-one thousand five hundred joules!
+
+SOFIA: Thirty-one thousand five hundred is way bigger than fourteen thousand two hundred! That proves 100 percent that ALL the ice melts, and the final equilibrium temperature T will be somewhere above zero degrees Celsius!
+
+LUCAS: Now—and here is the NUMBER ONE mistake students make on ice-in-water problems! Once that zero point zero four zero kilograms of ice melts into liquid water at zero degrees Celsius, it doesn't just sit at zero! It ALSO has to warm up from zero degrees Celsius to the final temperature T, using the specific heat capacity of LIQUID WATER, four thousand two hundred!
+
+SOFIA: Yes! Let's write out the full energy-gained side for the ice: eight hundred and forty joules to reach zero, plus thirteen thousand three hundred and sixty joules to melt, PLUS zero point zero four zero times four thousand two hundred times open-parenthesis T minus zero close-parenthesis to warm the melted water up to T! That last term simplifies to one hundred and sixty-eight times T.
+
+LUCAS: And on the energy-lost side, the zero point three zero kilograms of warm water cools from twenty-five down to T: zero point three zero times four thousand two hundred times open-parenthesis twenty-five minus T close-parenthesis, which is one thousand two hundred and sixty times open-parenthesis twenty-five minus T close-parenthesis, or thirty-one thousand five hundred minus one thousand two hundred and sixty T!
+
+SOFIA: Set energy gained equal to energy lost: fourteen thousand two hundred plus one hundred and sixty-eight T equals thirty-one thousand five hundred minus one thousand two hundred and sixty T. Move all T terms to the left: one hundred and sixty-eight plus one thousand two hundred and sixty equals one thousand four hundred and twenty-eight T! Move numbers to the right: thirty-one thousand five hundred minus fourteen thousand two hundred equals seventeen thousand three hundred!
+
+LUCAS: Divide seventeen thousand three hundred by one thousand four hundred and twenty-eight, and you get T equals twelve point one degrees Celsius! Always check that your answer lies strictly between the starting temperatures—between minus ten and twenty-five—and above zero since we proved all the ice melted. Twelve point one passes!
+
+SOFIA: Now for a classic Paper Two follow-up question: suppose the cup is NOT massless and ideal—suppose the cup itself has a non-negligible heat capacity and starts at twenty-five degrees Celsius alongside the water. Would the real final temperature be higher or lower than twelve point one degrees Celsius?
+
+LUCAS: Think physically! The cup starts warm at twenty-five degrees Celsius, so as the water cools, the cup ALSO cools down and releases extra thermal energy into the mixture! More energy available to warm the melted ice means the final temperature will be HIGHER than twelve point one degrees Celsius!
+
+SOFIA: Let's recap: in calorimetry, always check whether a phase change completes before solving for T, write all temperature changes as positive differences, never forget to warm the newly melted water from zero up to T, and think physically about whether container heat capacity or room heat leaks push T up or down. Next time, we finish subtopic B point one with a rapid-fire guide to Kelvin traps, units, and exam tips!

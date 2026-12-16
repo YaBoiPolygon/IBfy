@@ -1,0 +1,31 @@
+SOFIA: Welcome back to IBfy Physics HL. I am Sofia.
+
+LUCAS: And I am Lucas. Last episode we saw how a substance warms up along the sloped sections of a heating curve using Q equals m c delta T. Today, we zoom in on the flat horizontal plateaus: phase changes and specific latent heat!
+
+SOFIA: Here is a question that shows up on almost every IB Physics paper: if you heat a block of ice, or a solid metal, at its melting point, you keep pumping thermal energy in with a heater, yet the thermometer reading stops rising! Where does all that energy go?
+
+LUCAS: Remember what internal energy is! Internal energy U is the SUM of the random translational kinetic energy of the molecules AND the intermolecular potential energy of the bonds between them! Temperature measures ONLY the average translational kinetic energy!
+
+SOFIA: So during a plateau—when a solid is melting or a liquid is boiling at constant temperature—the average kinetic energy of the molecules stays CONSTANT! Instead, all the energy you supply goes into breaking or weakening the intermolecular bonds, which increases the average intermolecular potential energy! Since potential energy goes up and kinetic energy stays flat, total internal energy still increases!
+
+LUCAS: Wait—be careful about the wording between melting and boiling! When a solid melts into a liquid, are all intermolecular bonds completely broken?
+
+SOFIA: No! That is a subtle IB markscheme point. In a liquid, molecules are still packed very close together and still attract each other—they just slide past one another freely. So during melting, the rigid lattice bonds are WEAKENED, not completely broken! During boiling into a gas, on the other hand, the molecules are pulled far apart, so the intermolecular forces are overcome almost completely!
+
+LUCAS: And we can actually prove how huge that difference is using density! At one hundred degrees Celsius and atmospheric pressure, liquid water has a density of one thousand kilograms per cubic metre, whereas steam has a density of only zero point five nine kilograms per cubic metre! Let's estimate the ratio of average molecular spacing in steam compared to liquid water!
+
+SOFIA: Great Paper Two question! Volume per molecule is proportional to one over density, and average spacing d is the cube root of volume per molecule! Don't forget the cube root—three dimensions! So d steam divided by d water is the cube root of open-parenthesis one thousand divided by zero point five nine close-parenthesis. One thousand over zero point five nine is roughly one thousand six hundred and ninety-five, and the cube root of that is about twelve!
+
+LUCAS: Molecules in steam are roughly twelve times further apart than in liquid water! Since intermolecular forces drop off steeply with distance, pulling molecules twelve times further apart takes vastly more energy than just loosening a crystal lattice so molecules can slide around. That is why specific latent heat of vaporization, L v, is always much larger than specific latent heat of fusion, L f! For water, L f is three point three four times ten to the five joules per kilogram, while L v is two point two six times ten to the six—nearly seven times bigger!
+
+SOFIA: Now let's use the latent heat equation: Q equals m L, where m is the mass that actually changes phase, and L is the specific latent heat in joules per kilogram. Let's go back to our two point two kilowatt kettle from last episode! Once the water hits one hundred degrees Celsius, suppose the kettle keeps boiling for sixty seconds. How much water boils away into steam?
+
+LUCAS: Energy supplied in sixty seconds is power times time: two thousand two hundred watts times sixty seconds equals one hundred and thirty-two thousand joules. Set that equal to m times L v: m equals one hundred and thirty-two thousand divided by two point two six times ten to the six joules per kilogram, which gives zero point zero five eight kilograms—about fifty-eight grams of steam!
+
+SOFIA: Let's also finish our one hundred and fifty watt solid-melting example from last episode! Remember our zero point two five kilogram solid melted at eighty degrees Celsius over a flat plateau lasting four hundred seconds. What is its specific latent heat of fusion L f?
+
+LUCAS: Energy supplied during the plateau is one hundred and fifty watts times four hundred seconds, which is sixty thousand joules. Divide by the mass zero point two five kilograms, and L f equals sixty thousand divided by zero point two five, giving two hundred and forty thousand joules per kilogram, or two point four times ten to the five joules per kilogram!
+
+SOFIA: And remember: at one hundred degrees Celsius, water and steam at the same temperature have the exact same average molecular kinetic energy—which equals three halves k B T, or about seven point seven times ten to the minus twenty-one joules at three hundred and seventy-three kelvin—but the steam has a MUCH higher internal energy because of its huge intermolecular potential energy!
+
+LUCAS: Let's recap: on a heating curve plateau, temperature and average kinetic energy stay constant while intermolecular potential energy and total internal energy rise; Q equals m L gives the phase-change energy; and vaporization takes far more energy than melting because molecules separate by roughly a factor of twelve in spacing. Next time, we put heating and phase changes together in calorimetry and the method of mixtures!

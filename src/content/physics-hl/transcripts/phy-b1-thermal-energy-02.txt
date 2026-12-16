@@ -1,0 +1,35 @@
+SOFIA: Welcome back to IBfy Physics HL. I am Sofia.
+
+LUCAS: And I am Lucas. Today we are moving into Theme B, Thermal Physics, starting with subtopic B point one: Thermal Energy. In episode one we unpacked temperature, internal energy, and the kinetic theory of matter. Now let's talk about what happens when you actually pump heat into a substance: specific heat capacity!
+
+SOFIA: Think about a sunny day at the beach. The Sun shines down equally on the dry sand and the ocean water right next to it. Yet by noon, the sand burns your bare feet while the ocean feels cool and refreshing! Why?
+
+LUCAS: Because water has a huge specific heat capacity—four thousand two hundred joules per kilogram per kelvin—whereas dry sand has a specific heat capacity around eight hundred joules per kilogram per kelvin! That means one kilogram of water needs more than five times as much energy as one kilogram of sand just to warm up by one kelvin!
+
+SOFIA: Let's pin down the definition and the equation: Q equals m c delta T. Here Q is the thermal energy transferred in joules, m is the mass in kilograms, c is the specific heat capacity in joules per kilogram per kelvin, and delta T is the temperature change in kelvin—or degrees Celsius, since a change of one degree Celsius is the exact same step size as one kelvin!
+
+LUCAS: Good catch! Delta T can be in Celsius or kelvin, as long as it is a temperature DIFFERENCE, whereas formulas using absolute temperature T—like average kinetic energy—MUST be in kelvin! We will hammer that home in episode five.
+
+SOFIA: Let's test Q equals m c delta T with a quick Paper One ratio question. Suppose block X and block Y have the exact same mass, and we supply the exact same amount of thermal energy Q to both, with no phase change. If the specific heat capacity of X is twice the specific heat capacity of Y, what is the ratio delta T X divided by delta T Y?
+
+LUCAS: Since Q and m are identical, delta T equals Q divided by m c, which means delta T is inversely proportional to c! If c X is twice c Y, then X warms up HALF as much as Y, so delta T X over delta T Y equals one half, or zero point five!
+
+SOFIA: Now let's do a realistic Paper Two calculation with an electric kettle. Suppose a two point two kilowatt kettle contains zero point eight zero kilograms of water at eighteen degrees Celsius, and we take the specific heat capacity of water as four thousand two hundred joules per kilogram per kelvin. Assuming no heat loss to the surroundings, how much energy is needed to bring the water to its boiling point of one hundred degrees Celsius, and how long does it take?
+
+LUCAS: First, convert two point two kilowatts to watts: two thousand two hundred watts, or two thousand two hundred joules per second. Second, find delta T: one hundred minus eighteen equals eighty-two kelvin.
+
+SOFIA: Plug into Q equals m c delta T: zero point eight zero kilograms times four thousand two hundred times eighty-two equals two hundred and seventy-five thousand five hundred and twenty joules, or two point eight times ten to the five joules to two significant figures.
+
+LUCAS: Now use power equals energy divided by time, so time equals Q divided by P: two hundred and seventy-five thousand five hundred and twenty divided by two thousand two hundred equals one hundred and twenty-five seconds—just over two minutes!
+
+SOFIA: Notice how in real life it takes slightly longer, because some energy heats the plastic or metal body of the kettle and some escapes to the air. Let's also check what specific heat capacity looks like on a heating graph where you plot temperature against time for a constant-power heater!
+
+LUCAS: Since Q equals P times t, we have P t equals m c delta T, which rearranges to delta T over t equals P divided by m c. Look at that: the GRADIENT of a temperature-versus-time graph is P divided by m c! So a steeper slope means a SMALLER specific heat capacity, and a gentler slope means a LARGER specific heat capacity!
+
+SOFIA: Let's test that! Suppose a heater rated at one hundred and fifty watts warms zero point two five kilograms of a solid from twenty degrees Celsius to eighty degrees Celsius in one hundred and twenty seconds. What is the specific heat capacity of the solid?
+
+LUCAS: Total energy supplied is P times t: one hundred and fifty watts times one hundred and twenty seconds equals eighteen thousand joules. Temperature rise delta T is eighty minus twenty equals sixty kelvin. Divide eighteen thousand joules by zero point two five kilograms times sixty kelvin—that is eighteen thousand divided by fifteen, which gives one thousand two hundred joules per kilogram per kelvin!
+
+SOFIA: And then after it melts into a liquid, suppose the same one hundred and fifty watt heater warms the zero point two five kilograms of liquid from eighty to one hundred and ten degrees Celsius in fifty seconds. Let's find the liquid's specific heat capacity: energy is one hundred and fifty times fifty, which is seven thousand five hundred joules. Delta T is thirty kelvin. Divide seven thousand five hundred by zero point two five times thirty—seven thousand five hundred divided by seven point five—and you get one thousand joules per kilogram per kelvin!
+
+LUCAS: Let's recap: specific heat capacity measures how much energy one kilogram needs to rise by one kelvin via Q equals m c delta T, water's huge c keeps oceans mild compared to sand, and on a constant-power heating curve, a steeper slope means a smaller specific heat capacity. Next time, we look at the flat plateaus on that heating curve: latent heat!
