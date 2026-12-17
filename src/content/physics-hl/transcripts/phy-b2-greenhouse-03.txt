@@ -1,0 +1,39 @@
+SOFIA: Welcome back to IBfy Physics HL. I am Sofia.
+
+LUCAS: And I am Lucas. Today we are tackling one of the most frequently tested derivations in IB Physics Theme B: why the average solar intensity falling on Earth is S divided by four, where S is the solar constant!
+
+SOFIA: Let's start with what the solar constant S actually is. At the top of Earth's atmosphere, facing the Sun head-on at Earth's average orbital distance of one point five zero times ten to the eleven metres, the intensity of sunlight is S equals one thousand three hundred and sixty-one watts per square metre.
+
+LUCAS: Wait—if S is one thousand three hundred and sixty-one watts per square metre, why don't we just set sigma T to the fourth equal to one minus alpha times S when we calculate Earth's equilibrium temperature?
+
+SOFIA: Because not every square metre of Earth faces the Sun head-on at high noon! Half the Earth is in total darkness at night, and even on the daytime side, places near the sunrise terminator, sunset terminator, or poles are tilted at grazing angles to the sunlight!
+
+LUCAS: Right! And here is the number-one mistake students make: they think, "Oh, only half the Earth is lit at a time, so I should divide S by TWO!" Why is dividing by two WRONG?
+
+SOFIA: Let's do the exact geometry proof—the two-mark explanation examiners love! Stand far away at the Sun and look back at Earth. What shape does Earth's shadow look like? A flat circular DISC of radius R!
+
+LUCAS: Yes! The cross-sectional area of Earth that actually intercepts the parallel beam of sunlight is the area of that flat circle: pi R squared! So the TOTAL solar power hitting Earth is S times pi R squared!
+
+SOFIA: Now, as Earth spins, that intercepted power S pi R squared gets shared over the ENTIRE spherical surface of the Earth, whose surface area is four pi R squared!
+
+LUCAS: Divide total intercepted power by total spherical surface area: open-parenthesis S times pi R squared close-parenthesis divided by open-parenthesis four pi R squared close-parenthesis. The pi R squared cancels cleanly, leaving S divided by FOUR!
+
+SOFIA: That's it! That two-sentence argument—intercepted over a disc of area pi R squared, spread over a sphere of area four pi R squared—gets full marks every single time! And notice it also explains why the daytime hemisphere of area two pi R squared doesn't give S over two: the daytime hemisphere is curved, not flat, so most of it is tilted away from the Sun.
+
+LUCAS: Now let's use S over four to calculate what Earth's equilibrium temperature WOULD be if we had NO atmosphere at all! Take S equals one thousand three hundred and sixty-one watts per square metre, and Earth's mean albedo alpha equals zero point three zero.
+
+SOFIA: Step one: find the mean absorbed intensity! Mean incident intensity is one thousand three hundred and sixty-one divided by four, which is three hundred and forty point two five watts per square metre. Since thirty percent is reflected, seventy percent—one minus zero point three zero equals zero point seven zero—is absorbed. Zero point seven zero times three hundred and forty point two five gives two hundred and thirty-eight watts per square metre!
+
+LUCAS: Step two: in thermal equilibrium, the power Earth emits equals the power it absorbs! Assuming Earth radiates as a black body, emitted intensity is sigma T to the fourth. Set sigma T to the fourth equal to two hundred and thirty-eight watts per square metre!
+
+SOFIA: Solve for T: divide two hundred and thirty-eight by five point six seven times ten to the minus eight, which gives about four point two zero times ten to the nine, and take the fourth root! On your calculator, you can raise it to the power zero point two five, or hit square root twice! You get T equals two hundred and fifty-five kelvin—which is minus eighteen degrees Celsius!
+
+LUCAS: Brrr! Earth's actual average surface temperature is around two hundred and eighty-eight kelvin, or plus fifteen degrees Celsius! That thirty-three kelvin warming from two hundred and fifty-five to two hundred and eighty-eight kelvin is the natural greenhouse effect keeping our oceans liquid!
+
+SOFIA: Before we wrap up, let's check how this exact same math works for Mars! Suppose Mars orbits at one point five two times the Earth-Sun distance, and has albedo zero point two five. How do we find the solar constant S at Mars?
+
+LUCAS: Inverse-square law! Intensity drops as one over d squared—do NOT divide by one point five two, divide by one point five two SQUARED! One thousand three hundred and sixty-one divided by one point five two squared equals five hundred and eighty-nine watts per square metre!
+
+SOFIA: Then multiply by open-parenthesis one minus zero point two five close-parenthesis divided by four: zero point seven five times five hundred and eighty-nine divided by four equals one hundred and ten watts per square metre absorbed. Take the fourth root of one hundred and ten divided by five point six seven times ten to the minus eight, and Mars's equilibrium temperature without an atmosphere is two hundred and ten kelvin!
+
+LUCAS: And here is a wild real-world twist: Mars's measured surface temperature is right around two hundred and ten kelvin, even though its atmosphere is ninety-five percent carbon dioxide! Why? Because Mars's atmosphere is super thin—surface pressure is less than one percent of Earth's—so there are very few CO2 molecules per square metre to absorb infrared! What matters is the total amount of greenhouse gas, not its percentage! Next time, we look at the molecular physics of why greenhouse gases absorb infrared in the first place.

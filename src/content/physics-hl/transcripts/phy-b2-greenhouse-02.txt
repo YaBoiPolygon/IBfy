@@ -1,0 +1,33 @@
+SOFIA: Welcome back to IBfy Physics HL. I am Sofia.
+
+LUCAS: And I am Lucas. Today we are continuing subtopic B point two: the Greenhouse Effect and Earth's Energy Balance. In episode one we saw how a planet reaches an equilibrium temperature where incoming energy equals outgoing energy. Today we zoom in on two crucial dimensionless numbers that control that balance: albedo and emissivity.
+
+SOFIA: Let's start with albedo, written with the Greek letter alpha. What is albedo? Simply put, it is the fraction—or percentage—of incoming solar radiation that a surface scatters or reflects straight back into space without absorbing it!
+
+LUCAS: Notice the definition: albedo equals reflected or scattered power divided by total incident power. Because it is power divided by power, or intensity divided by intensity, albedo has NO units! It is just a number between zero and one.
+
+SOFIA: Let's test this with a quick Paper One calculation. Suppose radiation of intensity eight hundred watts per square metre hits a surface, and two hundred and forty watts per square metre is reflected. What is the albedo of the surface?
+
+LUCAS: Divide reflected by incident: two hundred and forty divided by eight hundred equals zero point three zero! And watch out for the classic distractor: zero point seven zero. Zero point seven zero is the fraction ABSORBED, one minus alpha, NOT the albedo!
+
+SOFIA: Look at how dramatically albedo varies across Earth's surface. Fresh white snow or thick cloud tops have an albedo around zero point eight to zero point nine—they bounce almost all sunlight right back to space. Dark ocean water, on the other hand, has an albedo around zero point zero six to zero point one—it swallows almost everything!
+
+LUCAS: Averaged across the whole Earth—mixing bright clouds, polar ice caps, deserts, forests, and dark oceans—Earth's mean planetary albedo is about zero point three zero! That means thirty percent of incoming sunlight bounces right back out, and seventy percent, or one minus alpha equals zero point seven zero, is absorbed!
+
+SOFIA: Wait—that actually drives one of the most important positive feedback loops in climate science: the ice-albedo feedback! If Earth warms up and sea ice melts, bright high-albedo ice is replaced by dark low-albedo ocean water. The ocean absorbs MORE sunlight, which warms Earth even further and melts even more ice!
+
+LUCAS: Now let's switch to the second ratio: emissivity, written with the letter e. While albedo describes how much incoming light a surface REFLECTS, emissivity describes how well a surface EMITS thermal radiation compared to an ideal black body at the exact same temperature!
+
+SOFIA: Let's recall the Stefan–Boltzmann law with emissivity included: P equals e sigma A T to the fourth, where P is radiated power in watts, sigma is five point six seven times ten to the minus eight, A is surface area in square metres, and T is absolute temperature in Kelvin.
+
+LUCAS: Like albedo, emissivity e is dimensionless and sits between zero and one. An ideal black body has e equals one—it emits the maximum possible radiation at temperature T. Real surfaces, or a layer of atmosphere, have e less than one.
+
+SOFIA: Let's run a quick calculation for Paper One! Suppose a surface has area two point zero square metres, emissivity zero point six zero, and temperature three hundred kelvin. What power does it radiate?
+
+LUCAS: Plug into P equals e sigma A T to the fourth: zero point six zero times five point six seven times ten to the minus eight times two point zero times three hundred to the fourth. Three hundred to the fourth is eight point one times ten to the nine. Multiply two point zero times five point six seven times ten to the minus eight times eight point one times ten to the nine—that gives about nine hundred and eighteen watts, which would be the black-body answer if e were one! Then multiply by emissivity zero point six zero, and you get five hundred and fifty-one watts—about five hundred and fifty watts!
+
+SOFIA: Notice how nine hundred and twenty watts is always sitting there as a multiple-choice trap for students who forget to multiply by e!
+
+LUCAS: And here is one more cool connection from thermodynamics called Kirchhoff's law of thermal radiation: at any given wavelength, a good emitter is also a good absorber! So if a greenhouse gas layer in the atmosphere has emissivity e equals zero point seven eight in the infrared, it ALSO absorbs seventy-eight percent of the infrared radiation passing through it! Meanwhile, in the visible wavelengths of sunlight, its emissivity and absorptivity are close to zero—it is transparent!
+
+SOFIA: Let's recap: albedo alpha is reflected intensity divided by incident intensity, so one minus alpha is absorbed; Earth's mean albedo is zero point three zero. Emissivity e is the ratio of power emitted by a real surface to that of a black body at the same temperature, appearing in P equals e sigma A T to the fourth. Next time, we will see why the solar constant gets divided by four when we calculate Earth's temperature!

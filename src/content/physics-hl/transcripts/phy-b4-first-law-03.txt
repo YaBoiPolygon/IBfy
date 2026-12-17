@@ -1,0 +1,27 @@
+SOFIA: Welcome back to IBfy Physics HL. I am Sofia.
+
+LUCAS: And I am Lucas. Today we are lining up the four famous thermodynamic processes in IB Physics—isovolumetric, isobaric, isothermal, and adiabatic—and seeing what stays constant in each, how the First Law simplifies, and what each curve looks like on a p–V diagram!
+
+SOFIA: Process number one: ISOVOLUMETRIC, also called isochoric—constant VOLUME! On a p–V graph, constant volume is a straight VERTICAL line! Think of heating or cooling gas inside a rigid steel tank.
+
+LUCAS: Since volume does not change, delta V equals zero, which means the area under the vertical line is zero—so WORK W equals ZERO! Plug W equals zero into Q equals delta U plus W, and the First Law simplifies to Q equals delta U! Every joule of heat you add goes straight into raising internal energy and temperature!
+
+SOFIA: Process number two: ISOBARIC—constant PRESSURE! On a p–V graph, constant pressure is a straight HORIZONTAL line! As we saw last episode, work is simply W equals p delta V, temperature changes proportionally to volume via Charles's law, and Q equals delta U plus p delta V—all three quantities Q, delta U, and W are non-zero!
+
+LUCAS: Process number three: ISOTHERMAL—constant TEMPERATURE! Remember Boyle's law: at constant T, p times V is constant, so on a p–V graph an isotherm is a smooth hyperbola, p proportional to one over V!
+
+SOFIA: And what happens to internal energy in an isothermal process of an ideal gas? Since the internal energy U of an ideal gas depends ONLY on temperature T, constant temperature means delta T equals zero, which means DELTA U EQUALS ZERO!
+
+LUCAS: Plug delta U equals zero into Q equals delta U plus W, and the First Law becomes Q equals W! That is a favourite Paper One question: in an isothermal expansion, the gas does positive work W pushing the piston out, and it absorbs the EXACT same amount of thermal energy Q from its surroundings to keep its temperature from dropping! Meanwhile, pressure falls as volume rises.
+
+SOFIA: Process number four: ADIABATIC—NO thermal energy exchange with the surroundings, so Q EQUALS ZERO! An adiabatic process happens either inside a perfectly insulated container, OR so fast—like pumping a bike tire or a sound wave—that heat has no time to flow in or out!
+
+LUCAS: Plug Q equals zero into Q equals delta U plus W, and we get zero equals delta U plus W, or W equals minus delta U! Look at what that means physically: in an adiabatic EXPANSION, the gas does positive work W, and since no heat enters, it has to pay for that work out of its OWN internal energy—so delta U is negative and the gas COOLS DOWN! In an adiabatic COMPRESSION, work is done ON the gas, so delta U is positive and the gas HEATS UP!
+
+SOFIA: Now, let's compare an ISOTHERMAL curve and an ADIABATIC curve starting from the EXACT same initial state on a p–V diagram! Suppose a gas EXPANDS until its volume doubles—once isothermally, once adiabatically. Which curve lies higher?
+
+LUCAS: Think physically! In the isothermal expansion, heat flows in to hold temperature constant, so pressure halves: p proportional to one over V. In the adiabatic expansion, temperature DROPS, so pressure falls EVEN FASTER! Therefore, for an EXPANSION, the adiabatic curve is STEEPER and lies BELOW the isotherm! Since work is the area under the curve, the isothermal expansion does MORE work than the adiabatic expansion!
+
+SOFIA: Now flip it! What if you COMPRESS the gas from the same starting point? In an adiabatic compression, the gas heats up, so pressure shoots up HIGHER than in an isothermal compression! So going to the LEFT on the p–V graph, the adiabatic curve STILL has the steeper slope, which puts it ABOVE the isotherm! Watch out for that classic Paper Two sketch trap: the adiabat is ALWAYS steeper than the isotherm—below it to the right (expansion), and above it to the left (compression)!
+
+LUCAS: Let's recap the four processes in one breath: isovolumetric has W equals zero so Q equals delta U; isobaric has W equals p delta V; isothermal has delta U equals zero so Q equals W; and adiabatic has Q equals zero so W equals minus delta U, with a steeper curve than an isotherm. Next time, we put exact numbers on adiabatic changes using p V to the five thirds!

@@ -1,0 +1,27 @@
+SOFIA: Welcome back to IBfy Physics HL. I am Sofia.
+
+LUCAS: And I am Lucas. Last episode we saw qualitatively why an adiabatic curve is steeper than an isotherm on a p–V diagram. Today we bring in the exact equation from the IB data booklet for a monatomic ideal gas undergoing an adiabatic change: p times V to the power five thirds equals a constant!
+
+SOFIA: Let's pause and admire that exponent: five thirds, or one point six seven! Why five thirds? It is the ratio of molar heat capacities C p over C v for a monatomic ideal gas—five halves R divided by three halves R equals five thirds! Because p V to the five thirds is constant, whenever you halve the volume adiabatically, pressure doesn't just double—it jumps by TWO to the power five thirds!
+
+LUCAS: Let's check that number! Two to the power five thirds—that is the cube root of two to the fifth, or the cube root of thirty-two—which equals THREE POINT TWO! Compare that to an isothermal compression to half the volume, where pressure only doubles to two point zero! Why does pressure jump to three point two times instead of two point zero? Because the adiabatic compression ALSO heats the gas up!
+
+SOFIA: Let's do a full eight-mark Paper Two adiabatic compression problem! A monatomic ideal gas starts at pressure one point zero times ten to the five pascals, temperature three hundred kelvin, and volume four point zero times ten to the minus four cubic metres. It is compressed adiabatically to one point zero times ten to the minus four cubic metres—one quarter of its initial volume!
+
+LUCAS: Part (a): find the final pressure! Use p two equals p one times open-parenthesis V one over V two close-parenthesis to the five thirds. V one over V two is four point zero divided by one point zero, which is four! Four to the power five thirds equals one point zero one times ten to the one—roughly ten point zero eight! Multiply by one point zero times ten to the five pascals, and p two equals one point zero one times ten to the six pascals!
+
+SOFIA: Part (b): find the final temperature! Once you have p one, V one, T one, and p two, V two, the easiest way is the combined gas law, p V over T equals constant! T two equals T one times open-parenthesis p two V two close-parenthesis divided by open-parenthesis p one V one close-parenthesis. Let's check p V: p one V one is one point zero times ten to the five times four point zero times ten to the minus four, which is forty joules. p two V two is one point zero one times ten to the six times one point zero times ten to the minus four, which is one hundred point eight joules. Multiply three hundred kelvin by one hundred point eight over forty, and T two equals seven hundred and fifty-six kelvin—about seven hundred and sixty kelvin! That is hot enough to ignite diesel fuel!
+
+LUCAS: Part (c): find the work done ON the gas during this adiabatic compression! Wait—can we use W equals p delta V here?
+
+SOFIA: NO! That is the number-one mistake on adiabatic problems! Pressure is changing continuously along the curve, so W equals p delta V is completely illegal! Instead, use the First Law! Since the process is adiabatic, Q equals zero, so W done by the gas equals minus delta U!
+
+LUCAS: And for a monatomic ideal gas, delta U equals three halves open-parenthesis p two V two minus p one V one close-parenthesis! We ALREADY computed p two V two equals one hundred point eight joules and p one V one equals forty joules! Subtract them: sixty point eight joules. Multiply by one point five: delta U equals PLUS NINETY-ONE joules! So work done BY the gas is minus ninety-one joules—meaning NINETY-ONE joules of work was done ON the gas!
+
+SOFIA: And part (d): why must a real compression be carried out QUICKLY to be approximately adiabatic? Because thermal energy transfer through cylinder walls takes time; if the compression is fast, there is negligible time for heat to escape to the surroundings, so Q is approximately zero!
+
+LUCAS: Before we wrap up, let's also derive the temperature-volume adiabatic equation, because Paper Two loves asking: "Show that T V to the two thirds is constant"! Take p V to the five thirds equals constant, and substitute p equals n R T over V from the ideal gas law. You get open-parenthesis n R T over V close-parenthesis times V to the five thirds equals n R times T times V to the power five thirds minus one, which is T times V to the TWO THIRDS! Since n R is constant, T V to the two thirds is constant!
+
+SOFIA: Test it on zero point five zero moles of monatomic gas at six hundred kelvin expanding adiabatically to double its volume! T two equals six hundred times two to the minus two thirds, which gives three hundred and seventy-eight kelvin! And work done by the gas equals minus delta U equals minus one point five times zero point five zero times eight point three one times open-parenthesis three hundred and seventy-eight minus six hundred close-parenthesis, giving plus one point four times ten to the three joules!
+
+LUCAS: Next time, we finish the First Law playlist with sign conventions and multi-step p–V table problems!

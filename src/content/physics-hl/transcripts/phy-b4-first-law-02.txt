@@ -1,0 +1,25 @@
+SOFIA: Welcome back to IBfy Physics HL. I am Sofia.
+
+LUCAS: And I am Lucas. Today we are continuing subtopic B point four, the First Law of Thermodynamics. In episode one we met the master energy-bookkeeping equation Q equals delta U plus W, where Q is thermal energy transferred INTO the gas, delta U is the change in internal energy, and W is the work done BY the gas on its surroundings. Today we look at how to actually calculate that work W from a pressure-volume graph!
+
+SOFIA: Picture a gas trapped inside a cylinder with a movable frictionless piston of cross-sectional area A. If the gas is at pressure p, what force does it push on the piston with? Force equals pressure times area: F equals p times A!
+
+LUCAS: Now suppose the gas expands at constant pressure, pushing the piston outward by a small distance delta x. Work equals force times distance, so W equals p times A times delta x! And what is area A times distance delta x? That is simply the increase in volume of the cylinder, delta V!
+
+SOFIA: So at constant pressure, work done by the gas is W equals p times delta V! Let's check the sign: when the gas EXPANDS, delta V is positive, so W is POSITIVE—the gas does positive work pushing the surroundings away. When the gas is COMPRESSED, delta V is negative, so W is NEGATIVE—which means positive work is done ON the gas by the surroundings!
+
+LUCAS: Now look at a pressure-versus-volume graph, with pressure p on the vertical axis and volume V on the horizontal axis! A constant-pressure expansion is a flat horizontal line from V one to V two at height p. What does p times delta V represent geometrically on that graph?
+
+SOFIA: Height p times width delta V—it is literally the AREA of the rectangle under the horizontal line! And here is the awesome generalization from calculus: even when pressure CHANGES during a process—along a sloped line or a curved isotherm—the work done by the gas is STILL equal to the AREA under the p–V curve!
+
+LUCAS: Let's test W equals p delta V on a classic Paper Two constant-pressure expansion! Suppose zero point two zero moles of a monatomic ideal gas expand at a constant pressure of one point zero times ten to the five pascals from a volume of two point zero times ten to the minus three cubic metres to three point zero times ten to the minus three cubic metres. First, what is the work done by the gas?
+
+SOFIA: Delta V is three point zero minus two point zero, times ten to the minus three, which is one point zero times ten to the minus three cubic metres. Multiply by pressure one point zero times ten to the five pascals: W equals one hundred joules!
+
+LUCAS: Now let's finish the whole energy budget for this expansion! What are the initial and final temperatures T one and T two? Use T equals p V over n R: T one equals one point zero times ten to the five times two point zero times ten to the minus three, divided by zero point two zero times eight point three one—two hundred divided by one point six six two, which gives one hundred and twenty kelvin! T two has fifty percent larger volume at the same pressure, so T two is one hundred and eighty kelvin!
+
+SOFIA: What is the change in internal energy delta U? For a monatomic ideal gas, delta U equals three halves n R delta T—or even faster, three halves delta open-parenthesis p V close-parenthesis! Since p delta V is one hundred joules, three halves times one hundred equals PLUS ONE HUNDRED AND FIFTY joules!
+
+LUCAS: Now use the First Law: Q equals delta U plus W equals one hundred and fifty plus one hundred equals TWO HUNDRED AND FIFTY joules! Notice the common mistake here: assuming Q equals W because "the gas is ideal"! No! Q equals W ONLY when temperature is constant! In a constant-pressure expansion, temperature rises, so you have to supply energy BOTH to do expansion work AND to raise the gas's internal energy!
+
+SOFIA: Let's recap: W equals p delta V for constant pressure, and more generally W is the area under any p–V curve—positive for expansion, negative for compression—and in a constant-pressure expansion of a monatomic gas, delta U is three halves p delta V, so Q equals five halves p delta V! Next time, we compare all four classic thermodynamic processes side by side.

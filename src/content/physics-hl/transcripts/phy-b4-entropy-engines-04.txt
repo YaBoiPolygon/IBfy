@@ -1,0 +1,25 @@
+SOFIA: Welcome back to IBfy Physics HL. I am Sofia.
+
+LUCAS: And I am Lucas. Today we are looking at how humans turn thermal energy into useful mechanical work using heat engines and cyclic processes on p–V diagrams!
+
+SOFIA: Every heat engine—from a steam turbine in a power plant to a car engine—works in a repeating cycle between two thermal reservoirs: a HOT reservoir at temperature T h, and a COLD reservoir at temperature T c. In each cycle, the engine absorbs thermal energy Q h from the hot reservoir, converts part of it into useful work W, and dumps the leftover waste heat Q c into the cold reservoir!
+
+LUCAS: Because the engine returns to its exact starting state at the end of every cycle, what is the net change in internal energy, delta U cycle, over one full cycle? ZERO! Internal energy is a state function, so if p and V return to their starting values, T and U return to their starting values too!
+
+SOFIA: Apply the First Law to one full cycle: Q net equals delta U plus W net, with delta U equals zero, so W net equals Q net equals Q h minus Q c! And how do we define the thermal efficiency eta of any heat engine? Useful work out divided by total heat put IN: eta equals W divided by Q h, which also equals one minus Q c over Q h!
+
+LUCAS: Let's test this on a quick Paper Two power-plant style question! In each cycle, a heat engine takes in two point four kilojoules from a hot reservoir at eight hundred kelvin and releases one point six kilojoules to a cold reservoir at three hundred kelvin, completing twenty-five cycles per second.
+
+SOFIA: Easy! Work per cycle: W equals Q h minus Q c equals two point four minus one point six equals zero point eight zero kilojoules. Efficiency: eta equals W over Q h equals zero point eight zero divided by two point four equals zero point three three, or thirty-three percent! Useful output power: work per cycle times cycles per second equals eight hundred joules times twenty-five per second equals twenty thousand watts, or twenty kilowatts!
+
+LUCAS: Now let's look at a cyclic process drawn as a closed loop on a p–V diagram! Suppose a monatomic ideal gas runs CLOCKWISE around a rectangle A to B to C to D back to A! State A is at pressure two point zero times ten to the five pascals, volume one point zero times ten to the minus three cubic metres. A to B expands isobarically to volume three point zero times ten to the minus three. B to C drops isovolumetrically to pressure one point zero times ten to the five. C to D compresses isobarically back to one point zero times ten to the minus three. And D to A heats isovolumetrically back up to two point zero times ten to the five!
+
+SOFIA: First, how do you find the NET work done by the gas in one full clockwise cycle? From A to B, work is the big rectangle under the top line; from C to D, work is negative—the smaller rectangle under the bottom line. Subtracting them leaves the AREA ENCLOSED by the rectangle! Width is two point zero times ten to the minus three cubic metres, height is one point zero times ten to the five pascals, so net work equals PLUS TWO HUNDRED joules! (Clockwise loop means positive net work out; counterclockwise means net work done ON the gas!)
+
+LUCAS: Now here comes the BIGGEST trap in cycle efficiency questions! To find the efficiency of this rectangular engine, we have W net equals two hundred joules. What do we divide two hundred joules by?
+
+SOFIA: You MUST divide by Q IN—the SUM of ALL positive heat entering the gas during the cycle! Not net Q, and not just one leg! Let's check all four legs using p V values: A is two hundred joules, B is six hundred joules, C is three hundred joules, D is one hundred joules!
+
+LUCAS: Leg A to B (isobaric expansion): W is plus four hundred, delta U is one point five times open-parenthesis six hundred minus two hundred close-parenthesis equals plus six hundred, so Q is PLUS ONE THOUSAND joules IN! Leg B to C (isovolumetric cooling): W is zero, delta U is minus four hundred and fifty, so Q is minus four hundred and fifty OUT. Leg C to D (isobaric compression): W is minus two hundred, delta U is minus three hundred, so Q is minus five hundred OUT. Leg D to A (isovolumetric heating): W is zero, delta U is plus one hundred and fifty, so Q is PLUS ONE HUNDRED AND FIFTY joules IN!
+
+SOFIA: Total heat IN is one thousand plus one hundred and fifty equals ONE THOUSAND ONE HUNDRED AND FIFTY joules! Divide net work two hundred by one thousand one hundred and fifty, and the efficiency is ZERO POINT ONE SEVEN—only seventeen percent! Next time, we see why no engine between two temperatures can ever beat the Carnot limit!

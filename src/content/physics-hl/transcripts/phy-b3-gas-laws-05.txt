@@ -1,0 +1,27 @@
+SOFIA: Welcome back to IBfy Physics HL. I am Sofia.
+
+LUCAS: And I am Lucas. Today we connect the microscopic collision equation we just derived—p equals one third rho v-bar squared—with the macroscopic ideal gas law p V equals N k B T, and uncover one of the deepest truths in physics: temperature IS average molecular kinetic energy!
+
+SOFIA: Let's do the two-line algebra magic! Write p V equals one third N m v-bar squared, since density rho is N m over V. Now set that equal to p V equals N k B T: one third N m v-bar squared equals N k B T. Cancel N from both sides, and multiply both sides by three halves!
+
+LUCAS: On the left, three halves times one third is one half! So we get one half m v-bar squared equals three halves k B T! Look at the left-hand side: one half m v-bar squared is simply the average translational kinetic energy of a single gas molecule, E k bar!
+
+SOFIA: That means the average translational kinetic energy of an ideal gas molecule depends ONLY on the absolute temperature T in Kelvin! Not on the pressure, not on the volume, and not even on the mass of the molecule! At the same temperature, a tiny helium atom and a heavy argon atom have the exact same average kinetic energy—so the lighter helium atom just has to zoom around much faster!
+
+LUCAS: Let's check a super common Paper One ratio question on this! Suppose the root-mean-square speed v rms of the molecules in an ideal gas is DOUBLED. By what factor has the absolute temperature T changed?
+
+SOFIA: Look at the equation: one half m v rms squared equals three halves k B T, so T is proportional to v rms SQUARED! If you double v rms, temperature T goes up by two squared, which is a factor of FOUR! Not two, and not square root of two—four!
+
+LUCAS: Now let's run a complete Paper Two worked example with argon, a monatomic gas of molar mass forty grams per mole, at three hundred kelvin and pressure one point zero times ten to the five pascals! First, find the mass of one argon atom.
+
+SOFIA: Catch the unit trap right away! Molar mass is forty grams per mole, which MUST be converted to zero point zero four zero kilograms per mole! Leaving it as forty makes your speeds roughly thirty-two times too small! Divide zero point zero four zero by Avogadro's constant, six point zero two times ten to the twenty-three, and you get six point six four times ten to the minus twenty-six kilograms per atom.
+
+LUCAS: Second, calculate the root-mean-square speed of the argon atoms at three hundred kelvin! First find mean kinetic energy: three halves k B T equals one point five times one point three eight times ten to the minus twenty-three times three hundred, giving six point two one times ten to the minus twenty-one joules. Now set one half m v rms squared equal to six point two one times ten to the minus twenty-one: v rms equals the square root of open-parenthesis two times six point two one times ten to the minus twenty-one divided by six point six four times ten to the minus twenty-six close-parenthesis, which equals four hundred and thirty-two metres per second—about four hundred and thirty metres per second!
+
+SOFIA: Faster than the speed of sound! Third, use p equals one third rho v-bar squared to find the density of argon! Rearrange: rho equals three p divided by v rms squared, which is three times one point zero times ten to the five divided by four hundred and thirty-two squared—giving one point six kilograms per cubic metre! And you can even double-check that with p M over R T: one point zero times ten to the five times zero point zero four zero over eight point three one times three hundred also equals one point six kilograms per cubic metre!
+
+LUCAS: Finally, what is the INTERNAL ENERGY U of one point zero cubic metres of this argon? Remember our kinetic theory assumption: ideal gases have ZERO intermolecular potential energy! And for a MONATOMIC gas like argon, there is no rotation or vibration—only translational kinetic energy!
+
+SOFIA: So total internal energy U is simply N times E k bar, which is three halves N k B T—or, since N k B T equals p V, U equals THREE HALVES p V! Let's plug in: one point five times one point zero times ten to the five pascals times one point zero cubic metres equals one point five times ten to the five joules!
+
+LUCAS: That shortcut—U equals three halves n R T equals three halves p V for any monatomic ideal gas—is going to be our best friend in subtopic B point four, the First Law of Thermodynamics! Next time, we finish B point three by seeing where the ideal gas model breaks down for real gases.

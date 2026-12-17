@@ -1,0 +1,23 @@
+SOFIA: Welcome back to IBfy Physics HL. I am Sofia.
+
+LUCAS: And I am Lucas. This is the fifth and final episode of the First Law of Thermodynamics playlist, and today we are locking down sign conventions, the monatomic internal energy shortcut, and multi-stage p–V table problems so you never lose a mark to a flipped plus or minus sign.
+
+SOFIA: First, let's nail the IB sign convention for Q equals delta U plus W! In IB Physics, W is ALWAYS defined as work done BY the gas! So: expansion means delta V is positive, so W is POSITIVE. Compression means delta V is negative, so W is NEGATIVE.
+
+LUCAS: Watch the phrasing of exam questions like a hawk! If a question asks: "Calculate the work done BY the gas" during a compression, your answer MUST be negative—like minus ninety-one joules. If the question asks: "Calculate the work done ON the gas" during that exact same compression, it is asking for the positive magnitude of energy put into the gas—plus ninety-one joules! Always re-read whether it says "by" or "on"!
+
+SOFIA: Same care for Q and delta U: Q is positive when thermal energy enters the gas, negative when thermal energy leaves the gas. Delta U is positive when temperature rises, negative when temperature falls!
+
+LUCAS: Now let's practice the ultimate Paper Two skill: filling out a Q, delta U, W table for a multi-step process! Suppose a fixed amount of monatomic ideal gas goes from state A to state B, and then to state C. State A has pressure one point zero times ten to the five pascals and volume one point zero times ten to the minus three cubic metres, at temperature three hundred kelvin. State B has pressure three point zero times ten to the five pascals and volume one point zero times ten to the minus three cubic metres. State C has pressure three point zero times ten to the five pascals and volume two point five times ten to the minus three cubic metres.
+
+SOFIA: Step one: identify each process! From A to B, volume stays at one point zero times ten to the minus three—that is ISOVOLUMETRIC (or isochoric)! From B to C, pressure stays at three point zero times ten to the five—that is ISOBARIC!
+
+LUCAS: Step two: compute p times V at every corner A, B, and C! Why? Because for a monatomic ideal gas, U equals three halves p V! Computing p V at every state turns delta U into one-second subtraction! Let's do it: at A, p V is one point zero times ten to the five times one point zero times ten to the minus three equals ONE HUNDRED joules! At B, three point zero times one point zero equals THREE HUNDRED joules! At C, three point zero times two point five equals SEVEN HUNDRED AND FIFTY joules!
+
+SOFIA: Look how easy the table becomes now! For A to B (isovolumetric): volume doesn't change, so W equals ZERO! Delta U equals one point five times open-parenthesis three hundred minus one hundred close-parenthesis equals PLUS THREE HUNDRED joules! And Q equals delta U plus W equals THREE HUNDRED plus zero equals PLUS THREE HUNDRED joules!
+
+LUCAS: Now for B to C (isobaric): W equals p delta V equals three point zero times ten to the five times open-parenthesis two point five minus one point zero close-parenthesis times ten to the minus three, which is PLUS FOUR HUNDRED AND FIFTY joules! Delta U equals one point five times open-parenthesis seven hundred and fifty minus three hundred close-parenthesis equals PLUS SIX HUNDRED AND SEVENTY-FIVE joules! And Q equals delta U plus W equals six hundred and seventy-five plus four hundred and fifty equals PLUS ONE THOUSAND ONE HUNDRED AND TWENTY-FIVE joules!
+
+SOFIA: Notice the classic trap in B to C: thinking Q equals W! Temperature is rising massively during an isobaric expansion, so most of the heat actually goes into internal energy! Speaking of temperature, how do we find T at state C? Since T is proportional to p V, T C equals three hundred kelvin times open-parenthesis seven hundred and fifty divided by one hundred close-parenthesis, which equals two thousand two hundred and fifty kelvin!
+
+LUCAS: Let's recap the whole First Law playlist: Q equals delta U plus W with W positive for expansion; W is the area under the p–V curve; for monatomic ideal gases U equals three halves n R T equals three halves p V; each of the four processes—isovolumetric, isobaric, isothermal, adiabatic—zeros out or fixes a different term; and adiabats obey p V to the five thirds equals constant and T V to the two thirds equals constant. Up next: Entropy, the Second Law, and Heat Engines!

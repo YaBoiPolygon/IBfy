@@ -1,0 +1,27 @@
+SOFIA: Welcome back to IBfy Physics HL. I am Sofia.
+
+LUCAS: And I am Lucas. So far we have treated p V equals n R T as an experimental rule. Today we go inside the box with the kinetic model of an ideal gas to see how billions of tiny bouncing molecules actually CREATE pressure—and how that gives us the equation p equals one third rho v-bar squared!
+
+SOFIA: First, Paper Two loves asking: "State three assumptions of the kinetic model of an ideal gas." Let's make sure you can rattle off at least four or five crisp assumptions cleanly!
+
+LUCAS: Assumption one: the gas consists of a very large number of identical molecules moving randomly in all directions. Assumption two: the volume of the molecules themselves is negligible compared to the volume of the container. Assumption three: all collisions—both between molecules and with the container walls—are perfectly elastic, so no kinetic energy is lost.
+
+SOFIA: Assumption four: there are NO intermolecular forces between molecules except during the brief instant of a collision—which means ideal gases have zero intermolecular potential energy! And assumption five: the duration of each collision is negligible compared to the time between collisions, and Newton's laws of motion apply.
+
+LUCAS: Now, using those assumptions, how do we explain in words on Paper Two how a gas exerts pressure on the walls of its container?
+
+SOFIA: Trace the momentum of a single molecule! When a molecule of mass m hits a flat wall perpendicularly at speed v and rebounds elastically at speed v in the opposite direction, its velocity changes from plus v to minus v. That is a change in momentum of two m v!
+
+LUCAS: By Newton's second law, the wall must exert a force on the molecule to cause that rate of change of momentum. And by Newton's third law, the molecule exerts an equal and opposite force on the wall! Multiply that tiny impulse by the gigantic number of molecular collisions hitting the wall every second, and you get a steady average force! Divide total force by the wall's area, and you get pressure!
+
+SOFIA: Watch out for a classic wording trap when explaining why heating a sealed fixed-volume container increases pressure! Many students write: "The molecules move faster and collide with EACH OTHER more often." Does colliding with each other create pressure on the walls?
+
+LUCAS: NO! Only collisions with the WALLS create pressure on the walls! On Paper Two, you MUST state two things: first, higher temperature means molecules move faster, so each collision with a WALL produces a larger momentum change; and second, faster molecules hit the WALLS more frequently! Larger impulse per hit AND more hits per second means greater rate of change of momentum, hence greater force per unit area!
+
+SOFIA: Now let's see where the formula p equals one third rho times mean-square speed comes from! Consider a cube of side L containing N molecules, each of mass m. Pick one molecule moving with x-velocity v x. Each time it bounces off the right wall, its momentum changes by two m v x. How long until it comes back and hits that same right wall again? It has to travel across the box and back—distance two L—taking time delta t equals two L divided by v x!
+
+LUCAS: Divide momentum change by time between hits to get the average force from one molecule: two m v x divided by open-parenthesis two L over v x close-parenthesis equals m v x squared divided by L! Divide by wall area L squared to get pressure from one molecule: m v x squared divided by L cubed—and L cubed is just the volume V!
+
+SOFIA: Sum over all N molecules, and notice that because motion is random in 3D, the average of v x squared is one third of the total mean-square speed v-bar squared! Since N times m divided by V is total mass over volume, which is density rho, we arrive straight at p equals one third rho v-bar squared!
+
+LUCAS: Notice the bar over v squared: that is the MEAN of the squares of the speeds, NOT the square of the mean speed! Its square root is called the root-mean-square speed, v rms! Let's recap: memorize the kinetic model assumptions, explain pressure via momentum change at the walls and Newton's second and third laws, and remember p equals one third rho v-bar squared. Next time, we connect this directly to temperature and internal energy!

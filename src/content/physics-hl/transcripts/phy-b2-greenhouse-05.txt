@@ -1,0 +1,29 @@
+SOFIA: Welcome back to IBfy Physics HL. I am Sofia.
+
+LUCAS: And I am Lucas. Today is the fifth and final episode of our Greenhouse Effect playlist, and we are building a quantitative energy balance model of Earth's atmosphere—the exact kind of nine-mark Paper Two problem that ties the whole topic together!
+
+SOFIA: Let's picture a simple one-layer atmosphere model. We treat Earth's surface as a black body at two hundred and eighty-eight kelvin, absorbing a mean solar intensity of two hundred and thirty-eight watts per square metre. Above it sits a single uniform layer of atmosphere at temperature T a with emissivity e.
+
+LUCAS: Here are the rules of this one-layer model: the atmosphere is completely transparent to incoming visible sunlight, so all two hundred and thirty-eight watts per square metre reach the surface. For outgoing infrared, the atmosphere absorbs a fraction e of the surface's infrared, lets the remaining fraction open-parenthesis one minus e close-parenthesis pass straight out to space, and emits intensity e sigma T a to the fourth BOTH UPWARD to space AND DOWNWARD back to the surface!
+
+SOFIA: Watch out for that double emission! Because the atmospheric layer is a flat sheet with two faces—a top face and a bottom face—its total emission is TWO times e sigma T a to the fourth! Forgetting one of the two faces is the single most common error on this question!
+
+LUCAS: Let's walk through all four steps with the actual numbers! Step one: how much infrared intensity does Earth's surface at two hundred and eighty-eight kelvin emit? Use sigma T to the fourth: five point six seven times ten to the minus eight times two hundred and eighty-eight to the fourth power equals three hundred and ninety watts per square metre!
+
+SOFIA: Step two: do energy balance at the SURFACE! Energy entering the surface equals energy leaving the surface. Entering the surface: two hundred and thirty-eight watts per square metre from the Sun, PLUS the downward infrared I down from the atmosphere! Leaving the surface: three hundred and ninety watts per square metre! So two hundred and thirty-eight plus I down equals three hundred and ninety, which gives I down equals three hundred and ninety minus two hundred and thirty-eight, or ONE HUNDRED AND FIFTY-TWO watts per square metre!
+
+LUCAS: Step three: do energy balance at the TOP of the atmosphere! Total incoming absorbed solar intensity is two hundred and thirty-eight watts per square metre. What is leaving the top of the atmosphere to space? Two pieces: first, the surface infrared that punched straight through without being absorbed, which is open-parenthesis one minus e close-parenthesis times three hundred and ninety; and second, the upward emission from the atmosphere, which equals the downward emission—one hundred and fifty-two watts per square metre!
+
+SOFIA: Set outgoing equal to incoming: open-parenthesis one minus e close-parenthesis times three hundred and ninety plus one hundred and fifty-two equals two hundred and thirty-eight. Subtract one hundred and fifty-two from both sides: open-parenthesis one minus e close-parenthesis times three hundred and ninety equals eighty-six! Divide eighty-six by three hundred and ninety, and one minus e equals zero point two two—which means emissivity e equals ZERO POINT SEVEN EIGHT!
+
+LUCAS: Step four: find the effective temperature T a of that atmospheric layer! Since downward emission e sigma T a to the fourth equals one hundred and fifty-two watts per square metre, plug in e equals zero point seven eight: T a equals the fourth root of open-parenthesis one hundred and fifty-two divided by zero point seven eight times five point six seven times ten to the minus eight close-parenthesis, which gives TWO HUNDRED AND FORTY-TWO kelvin!
+
+SOFIA: Let's double check energy balance on the atmosphere itself! It absorbs zero point seven eight times three hundred and ninety equals three hundred and four watts per square metre from below, and it emits one hundred and fifty-two up plus one hundred and fifty-two down equals three hundred and four watts per square metre! Everything balances to the watt!
+
+LUCAS: Now, what happens in the ENHANCED greenhouse effect when human activities add more greenhouse gases like CO2 and methane to the atmosphere? Adding greenhouse gases INCREASES the atmosphere's infrared emissivity e!
+
+SOFIA: Follow the chain! If e goes up, the atmosphere absorbs MORE of Earth's outgoing infrared and re-radiates MORE infrared back down to the surface. Now the surface receives more energy than it emits, so its equilibrium temperature MUST rise until sigma T to the fourth catches up!
+
+LUCAS: And remember positive feedback loops can amplify that warming: warmer air holds more water vapour—which is itself a strong greenhouse gas—and warmer poles melt bright ice, lowering albedo and absorbing even more sunlight!
+
+SOFIA: Let's recap the whole Greenhouse playlist: albedo is reflected over incident power, emissivity scales black-body radiation in P equals e sigma A T to the fourth, mean solar intensity is S over four by comparing a disc pi R squared to a sphere four pi R squared, greenhouse gases absorb infrared by resonance via changing dipole moments and re-radiate in all directions, and energy-balance models let us solve for surface and atmospheric temperatures quantitatively. Next up: Gas Laws and the Kinetic Model!

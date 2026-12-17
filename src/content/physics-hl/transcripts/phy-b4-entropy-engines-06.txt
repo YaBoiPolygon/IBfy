@@ -1,0 +1,25 @@
+SOFIA: Welcome back to IBfy Physics HL. I am Sofia.
+
+LUCAS: And I am Lucas. This is the sixth and final episode of Entropy, the Second Law, and Heat Engines—and it also finishes off all of Theme B, Thermal Physics! Today we run heat engines in reverse to build refrigerators and heat pumps, and review the exact Second Law "explain" questions IB examiners love.
+
+SOFIA: Remember the Clausius statement of the Second Law from episode one: thermal energy CANNOT spontaneously transfer from a colder body to a hotter body! Wait—then how does the refrigerator in your kitchen move heat out of your cold milk and dump it into your warm kitchen?
+
+LUCAS: Key word: SPONTANEOUSLY! A fridge DOES move heat Q c out of the cold interior at T c and dumps Q h into the warm kitchen at T h—but only because you plug it into the wall and supply electrical WORK W! By energy conservation over one cycle, Q h equals Q c plus W, so the back of your fridge actually pumps MORE heat into your kitchen than it removes from inside!
+
+SOFIA: That is why leaving your refrigerator door open to cool down your apartment on a hot summer day actually heats the room UP! Because the motor adds extra electrical work W that all ends up as heat in the room!
+
+LUCAS: Now let's make sure you can distinguish the two famous statements of the Second Law on Paper One and Paper Two! First, the CLAUSIUS statement is about the DIRECTION of heat flow: thermal energy cannot spontaneously flow from a colder body to a hotter body. Second, the KELVIN–PLANCK statement is about HEAT ENGINES: no heat engine operating in a cycle can completely convert thermal energy into mechanical work—some energy must always be rejected to a cold reservoir!
+
+SOFIA: And third, the ENTROPY statement: the total entropy of an isolated system never decreases—delta S total is greater than or equal to zero! Every irreversible process increases the total entropy of the isolated system.
+
+LUCAS: Let's do a rapid-fire sweep of the five classic exam traps across B point four so you don't drop silly marks! Trap one: plugging degrees Celsius into Carnot efficiency eta equals one minus T c over T h, or into delta S equals delta Q over T! Always convert to Kelvin first!
+
+SOFIA: Trap two: forgetting that a closed-loop cycle has net delta U equals zero, so net W equals net Q—and if the loop runs clockwise on a p–V diagram, net work is positive; if counterclockwise, net work is negative.
+
+LUCAS: Trap three: calculating cycle efficiency by dividing W net by Q net—which always gives one!—or by only one heating leg. You MUST divide W net by Q IN, the sum of ALL positive heat inputs around the cycle!
+
+SOFIA: Trap four: claiming "entropy always increases" without saying "for an ISOLATED system." An individual part—like melting room air cooling down, or water freezing in a freezer—can lose entropy as long as the surroundings gain even more entropy!
+
+LUCAS: Trap five: confusing S equals k B ln Omega! Doubling the number of microstates Omega does NOT double the entropy S; it increases S by k B ln two, which is nine point six times ten to the minus twenty-four joules per kelvin!
+
+SOFIA: What a journey through Theme B! You now have thermal energy and calorimetry, conduction, Stefan–Boltzmann, Wien's law, greenhouse energy balance, gas laws, kinetic theory, the four First Law processes, entropy, and Carnot engines all mastered. Up next in IBfy Physics HL: Theme B point five, Current, Resistance, and Circuits!

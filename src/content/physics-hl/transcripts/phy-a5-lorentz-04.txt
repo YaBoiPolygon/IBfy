@@ -6,9 +6,7 @@ LUCAS: Look straight at the Lorentz time-difference formula in your data booklet
 
 SOFIA: Let's run a full Paper 2 lightning example—just like Q5 in our bank! In frame S, lightning strike 1 hits `x = 0` and strike 2 hits `x = 3.0 km` (`3000 m`) simultaneously (`delta t = 0`). A rocket flies along the track in the `+x` direction at `v = 0.50c`. Find `delta t'` and which strike happened FIRST in the rocket's frame!
 
-LUCAS: Step one: compute gamma for `0.50c`: `1 / sqrt(1 - 0.25) = 1 / sqrt(0.75) = 1.155`.
-Step two: define `delta x` and `delta t'` consistently as **Event 2 minus Event 1**! So `delta x = 3000 - 0 = +3000 m`, and `delta t = 0`.
-Step three: plug in! `delta t' = 1.155 * (0 - 0.50 * 3000 / 3.00e8)`. Inside the bracket: `1500 / 3.00e8 = 5.0 microseconds`. Multiply by `-1.155`: `delta t' = -5.8 microseconds`!
+LUCAS: Step one: compute gamma for `0.50c`: `1 / sqrt(1 - 0.25) = 1 / sqrt(0.75) = 1.155`. Step two: define `delta x` and `delta t'` consistently as **Event 2 minus Event 1**! So `delta x = 3000 - 0 = +3000 m`, and `delta t = 0`. Step three: plug in! `delta t' = 1.155 * (0 - 0.50 * 3000 / 3.00e8)`. Inside the bracket: `1500 / 3.00e8 = 5.0 microseconds`. Multiply by `-1.155`: `delta t' = -5.8 microseconds`!
 
 SOFIA: Stop and read that minus sign carefully! Since `delta t' = t'_2 - t'_1` is NEGATIVE (`-5.8 microseconds`), `t'_2` is SMALLER than `t'_1`! That means **Strike 2 (at x = 3.0 km, AHEAD of the rocket)** happened `5.8 microseconds` FIRST in the rocket's frame! Great memory intuition: you're flying toward the front strike's light, so the front strike happens earlier in your frame!
 

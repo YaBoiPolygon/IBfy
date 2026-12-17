@@ -1,0 +1,23 @@
+SOFIA: Welcome back to IBfy Physics HL. I am Sofia.
+
+LUCAS: And I am Lucas. This is the sixth and final episode of Gas Laws and the Kinetic Model, and today we are looking at where the ideal gas model breaks down: real gases versus ideal gases!
+
+SOFIA: Remember the assumptions we made in episode four: ideal gas molecules are dimensionless points with zero volume of their own, and there are zero intermolecular forces between them except during instantaneous elastic collisions. Under normal room conditions—say atmospheric pressure and room temperature—real gases like air, nitrogen, and helium behave remarkably close to ideal!
+
+LUCAS: Why? Because at normal pressure and temperature, the molecules are very far apart compared to their own size, and they are moving fast enough that weak intermolecular attractions barely nudge their paths.
+
+SOFIA: So when does a real gas start to MISBEHAVE and deviate from p V equals n R T? Under three linked conditions: HIGH PRESSURE, HIGH DENSITY, and LOW TEMPERATURE! Let's unpack why each assumption fails under those extremes.
+
+LUCAS: First, consider VERY HIGH PRESSURE or HIGH DENSITY. When you squeeze a gas to hundreds of atmospheres, you pack the molecules very close together. Suddenly, the actual physical volume occupied by the molecules themselves is NO LONGER negligible compared to the container volume! The free space left for molecules to roam is noticeably smaller than V, so the gas becomes harder to compress than p V equals n R T predicts.
+
+SOFIA: Second, because the molecules are packed so close together at high pressure—and moving more slowly at LOW TEMPERATURE—the weak attractive forces between molecules (like van der Waals or London dispersion forces) are NO LONGER negligible!
+
+LUCAS: Wait—how do those attractive forces affect the pressure on the walls? Think about a molecule just about to hit a wall: the molecules behind it pull it slightly backward, slowing it down right before impact! That reduces the pressure slightly compared to an ideal gas—and if you cool the gas down far enough at high pressure, those attractions win completely and the gas condenses into a liquid!
+
+SOFIA: Let's double check how IB Paper Two tests this! In our trapped-air flask experiment from episode two, part (d) asks: "The experiment is repeated with the air compressed to a very high pressure. Explain why the results may no longer fit the ideal gas model." For two clean marks, you state both failures: first, at high pressure (high density) the molecules are close together so the volume of the molecules themselves is no longer negligible compared to the container volume; and second, intermolecular attractive forces between the molecules are no longer negligible, so p V over T is no longer constant.
+
+LUCAS: And notice the flip side too: if an IB question asks under what conditions a real gas behaves MOST like an ideal gas, the answer is the exact opposite: LOW PRESSURE (low density) and HIGH TEMPERATURE! At low pressure, molecules are far apart so their own volume and attractions vanish; at high temperature, their kinetic energy is huge compared to any tiny intermolecular attraction!
+
+SOFIA: Let's recap the entire Gas Laws playlist. Mole calculations go through n equals m over M and N equals n N A. Boyle's, Charles's, and Gay-Lussac's laws combine into p V equals n R T and p V equals N k B T, always with SI pascals, cubic metres, and Kelvin. Extrapolating p-versus-Celsius to zero defines absolute zero at minus two hundred and seventy-three degrees Celsius. Pressure comes from molecular momentum changes at the walls, giving p equals one third rho v-bar squared and E k bar equals three halves k B T, with internal energy U equals three halves n R T equals three halves p V for a monatomic ideal gas. And real gases deviate from ideal behaviour at high pressure, high density, and low temperature when molecular volume and intermolecular attractions become significant.
+
+LUCAS: Up next in Theme B (AHL): the First Law of Thermodynamics—energy bookkeeping for gases!

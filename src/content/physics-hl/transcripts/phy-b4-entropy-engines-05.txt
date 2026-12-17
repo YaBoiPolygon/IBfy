@@ -1,0 +1,23 @@
+SOFIA: Welcome back to IBfy Physics HL. I am Sofia.
+
+LUCAS: And I am Lucas. Today we are looking at the absolute speed limit of thermodynamics: the Carnot cycle and the Carnot efficiency formula, eta Carnot equals one minus T c over T h!
+
+SOFIA: Back in the eighteen-twenties, a young French engineer named Sadi Carnot asked a brilliant question: if you eliminate every bit of friction, every heat leak, and every turbulence in an engine, can you reach one hundred percent efficiency? Or is there a fundamental ceiling set by nature itself?
+
+LUCAS: And the answer from the Second Law of Thermodynamics is a resounding NO—you can NEVER reach one hundred percent efficiency unless your cold reservoir is at absolute zero! Let's see why by looking at the four idealized, completely reversible stages of a Carnot cycle on a p–V diagram!
+
+SOFIA: Stage one: ISOTHERMAL EXPANSION at the high temperature T h, absorbing heat Q h reversibly from the hot reservoir. Stage two: ADIABATIC EXPANSION, where the gas cools down from T h to the cold temperature T c with zero heat exchange. Stage three: ISOTHERMAL COMPRESSION at T c, rejecting heat Q c reversibly to the cold reservoir. Stage four: ADIABATIC COMPRESSION back up from T c to T h!
+
+LUCAS: Why is that reversible Carnot cycle so special? Because all heat enters at ONE exact temperature T h, and all waste heat leaves at ONE exact temperature T c, with zero entropy generated anywhere! Total entropy change of the universe over one Carnot cycle is ZERO: Q h over T h equals Q c over T c!
+
+SOFIA: Rearrange Q h over T h equals Q c over T c to get Q c over Q h equals T c over T h! Plug that straight into our general efficiency formula eta equals one minus Q c over Q h, and out pops the Carnot efficiency: eta Carnot equals one minus T c over T h!
+
+LUCAS: Notice the NUMBER ONE trap on Carnot questions: T c and T h MUST BE IN KELVIN! Let's test a Paper One trap right now! A Carnot engine operates between three hundred and twenty-seven degrees Celsius and twenty-seven degrees Celsius. What is its efficiency?
+
+SOFIA: If you forget to convert to Kelvin and plug in one minus twenty-seven over three hundred and twenty-seven, you get zero point nine two—which is ALWAYS waiting as a distractor! Instead, convert both: three hundred and twenty-seven plus two hundred and seventy-three equals SIX HUNDRED kelvin, and twenty-seven plus two hundred and seventy-three equals THREE HUNDRED kelvin! One minus three hundred over six hundred equals ZERO POINT FIVE ZERO—fifty percent!
+
+LUCAS: And let's check our real engine from last episode working between eight hundred kelvin and three hundred kelvin! Its actual efficiency was zero point three three. What is the Carnot maximum efficiency? One minus three hundred over eight hundred equals zero point six two five, or sixty-two point five percent! Why is the real engine lower? Because real processes are irreversible—they suffer from friction, turbulent gas flow, and heat transfer across finite temperature differences!
+
+SOFIA: What about our rectangular cycle from last episode? State D was at one hundred and fifty kelvin (lowest) and state B was at nine hundred kelvin (highest), giving a Carnot efficiency of one minus one fifty over nine hundred equals zero point eight three—way higher than the rectangle's zero point one seven! Why? Because the rectangle absorbed heat at temperatures BELOW nine hundred kelvin and dumped heat at temperatures ABOVE one fifty kelvin, generating extra entropy!
+
+LUCAS: Let's recap: the Carnot cycle uses two isotherms and two adiabats, generates zero net entropy, sets the maximum possible efficiency eta Carnot equals one minus T c over T h with temperatures strictly in Kelvin, and no real engine can match or beat it. Next time, we wrap up Thermal Physics with fridges, heat pumps, and exam strategy!

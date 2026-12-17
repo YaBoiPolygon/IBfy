@@ -1,0 +1,31 @@
+SOFIA: Welcome back to IBfy Physics HL. I am Sofia.
+
+LUCAS: And I am Lucas. Today we are diving down to the molecular scale to answer a fundamental question: ninety-nine percent of Earth's atmosphere is nitrogen and oxygen, yet neither of them causes the greenhouse effect. Why do trace gases like carbon dioxide, water vapour, methane, and nitrous oxide warm the whole planet?
+
+SOFIA: Let's start with the two wavelengths involved, because that explains the one-way valve behavior of our atmosphere! Earlier, using Wien's law, we saw that the Sun's five thousand eight hundred kelvin surface emits radiation peaking at around five hundred nanometres—short-wavelength visible light!
+
+LUCAS: Earth's surface, at two hundred and eighty-eight kelvin, is nearly twenty times cooler! Using Wien's law again: two point nine zero times ten to the minus three divided by two hundred and eighty-eight gives one point zero times ten to the minus five metres—ten micrometres, which is long-wavelength thermal INFRARED radiation!
+
+SOFIA: Earth's atmosphere is mostly transparent to incoming visible sunlight, so that short-wave energy passes straight down and warms the ground and oceans. Then the warm Earth emits long-wavelength infrared radiation back upward toward space.
+
+LUCAS: Now here is where molecular physics takes over! Molecules are not rigid little billiard balls—their chemical bonds act like tiny springs, so atoms inside a molecule can stretch, bend, and vibrate at specific natural frequencies!
+
+SOFIA: And it turns out that the natural vibrational frequencies of greenhouse gas molecules—like water vapour H2O, carbon dioxide CO2, methane CH4, and dinitrogen monoxide N2O—match the exact frequencies of Earth's outgoing infrared radiation!
+
+LUCAS: Wait—what is the physics word for when a driving wave's frequency matches a system's natural frequency and transfers maximum energy? RESONANCE! Greenhouse gas molecules absorb outgoing infrared photons by RESONANCE, jumping into higher vibrational energy states!
+
+SOFIA: Right! Make sure you use the word "resonance" on IB Paper Two! Now, why don't nitrogen N2 and oxygen O2 absorb that infrared radiation, even though they make up ninety-nine percent of the air?
+
+LUCAS: Because of symmetry and electric charge distribution! To interact with an electromagnetic wave's oscillating electric field, a molecular vibration MUST change the molecule's electric dipole moment—the separation of positive and negative charge! A symmetric two-atom molecule like N2 or O2 has identical atoms at both ends. When the bond stretches, it stays completely symmetric, so its dipole moment stays zero! No oscillating dipole, no infrared absorption!
+
+SOFIA: Meanwhile, water vapour is bent, methane is tetrahedral, nitrous oxide is asymmetric, and even linear CO2 has asymmetric stretching and bending modes that bend the oxygen atoms sideways and create an oscillating dipole moment! That is why H2O, CO2, CH4, and N2O are the big four greenhouse gases, while N2 and O2 are NOT greenhouse gases!
+
+LUCAS: Now, once a CO2 or H2O molecule absorbs an infrared photon by resonance, does it hold onto that energy forever?
+
+SOFIA: No! Almost immediately, it re-emits an infrared photon—OR collides with neighbouring air molecules, warming the air—and the re-emitted infrared goes out in ALL random directions!
+
+LUCAS: Notice the crucial detail here, and avoid the classic Paper Two wording mistake! Do NOT say greenhouse gases "trap" or "reflect" heat like a mirror! They ABSORB outgoing infrared by resonance and RE-EMIT it isotropically in all directions!
+
+SOFIA: Half goes upward toward space, and roughly half goes back DOWNWARD toward Earth's surface! Because Earth's surface now receives BOTH incoming sunlight AND downward infrared from the atmosphere, its total energy input increases, so its temperature must rise until outgoing radiation restores energy balance!
+
+LUCAS: Let's recap the four key marking points for explaining the greenhouse effect on Paper Two: one, short-wavelength visible sunlight passes through the atmosphere and is absorbed by Earth's surface; two, Earth's warm surface emits long-wavelength infrared radiation; three, infrared frequencies match the natural vibrational frequencies of greenhouse gases like CO2, H2O, CH4, and N2O, which absorb them by resonance because their vibrations change their dipole moment; and four, they re-emit infrared in all directions, returning energy to the surface and raising its equilibrium temperature. Next time, we put numbers on this with a one-layer atmosphere model!

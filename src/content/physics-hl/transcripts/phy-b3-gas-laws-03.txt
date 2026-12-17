@@ -1,0 +1,29 @@
+SOFIA: Welcome back to IBfy Physics HL. I am Sofia.
+
+LUCAS: And I am Lucas. Last episode we saw Boyle's, Charles's, and Gay-Lussac's laws as three separate relationships. Today we combine them into the single master equation of thermal physics: p V equals n R T, and its microscopic twin p V equals N k B T!
+
+SOFIA: Notice how combining all three empirical laws gives p V over T equals a constant for any fixed amount of gas—often written as p one V one over T one equals p two V two over T two! When we include the amount of gas n in moles, that constant turns out to be n times R, where R is the universal molar gas constant, eight point three one joules per mole per kelvin!
+
+LUCAS: And if you prefer counting individual molecules N instead of moles n, remember N equals n times N A, Avogadro's constant! Since R divided by N A equals Boltzmann's constant k B, one point three eight times ten to the minus twenty-three joules per kelvin, p V equals n R T becomes p V equals N k B T! Both forms are in the IB data booklet, and picking the right one saves huge time!
+
+SOFIA: Let's stress the strict SI unit checklist for p V equals n R T and p V equals N k B T! Unlike ratio problems where units can cancel, here you are multiplying by R or k B, which are in pure SI units! So pressure p MUST be in pascals—never kilopascals or atmospheres! Volume V MUST be in cubic metres—never litres or cubic centimetres! And temperature T MUST be in Kelvin—never Celsius!
+
+LUCAS: Quick unit conversions to burn into your brain: one kilopascal is ten to the three pascals; one litre—or one cubic decimetre—is ten to the minus three cubic metres; and one cubic centimetre is ten to the minus six cubic metres!
+
+SOFIA: Let's test this on a full Paper Two cylinder problem! A steel cylinder of volume zero point zero five zero cubic metres contains oxygen at twenty degrees Celsius and pressure one point five times ten to the six pascals. Molar mass of oxygen is thirty-two grams per mole. First, how many moles of oxygen are in the cylinder?
+
+LUCAS: Step one: convert temperature to Kelvin! Twenty plus two hundred and seventy-three equals two hundred and ninety-three kelvin! Never plug twenty in—that makes n nearly fifteen times too big!
+
+SOFIA: Step two: rearrange for n: n equals p V over R T, which is one point five times ten to the six times zero point zero five zero, divided by eight point three one times two hundred and ninety-three. Numerator is seventy-five thousand; denominator is two thousand four hundred and thirty-five. Divide them, and you get thirty point eight—about thirty-one moles!
+
+LUCAS: Next question: what is the mass of oxygen in the cylinder, in kilograms? Use m equals n times M, where molar mass M MUST be in kilograms per mole! Thirty-two grams per mole is zero point zero three two kilograms per mole. Thirty point eight times zero point zero three two equals zero point nine nine kilograms!
+
+SOFIA: Now suppose someone opens the valve and lets some oxygen out until the pressure drops to one point two times ten to the six pascals at the same temperature. How much mass of oxygen was removed?
+
+LUCAS: Love this shortcut! Since volume V and temperature T did not change, n is directly proportional to p! The remaining fraction of gas is one point two over one point five, which is zero point eight zero—eighty percent remains! That means twenty percent was removed! Twenty percent of zero point nine eight six kilograms is zero point two zero kilograms removed!
+
+SOFIA: Let's also practice p V equals N k B T with our trapped-air flask from last episode! Volume is two point zero times ten to the minus four cubic metres, temperature is zero degrees Celsius—two hundred and seventy-three kelvin—and pressure is one hundred and one point zero kilopascals. How many air molecules N are inside?
+
+LUCAS: Convert kilopascals to pascals! One hundred and one point zero kilopascals is one point zero one zero times ten to the five pascals! Leaving it in kilopascals is the classic Paper Two trap here. Then N equals p V over k B T: one point zero one zero times ten to the five times two point zero times ten to the minus four, divided by one point three eight times ten to the minus twenty-three times two hundred and seventy-three. Numerator is twenty point two; denominator is three point seven seven times ten to the minus twenty-one; dividing gives five point four times ten to the twenty-one molecules!
+
+SOFIA: Let's recap: use p V equals n R T for moles and p V equals N k B T for molecules; always convert pressure to pascals, volume to cubic metres, molar mass to kilograms per mole, and temperature to Kelvin; and whenever V and T are fixed, n and mass are directly proportional to pressure! Next time, we go inside the box to derive pressure from bouncing molecules!

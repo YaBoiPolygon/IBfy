@@ -1,0 +1,25 @@
+SOFIA: Welcome back to IBfy Physics HL. I am Sofia.
+
+LUCAS: And I am Lucas. Last episode we met the microscopic statistical formula for entropy, S equals k B ln Omega. Today we switch to the macroscopic thermodynamic formula you use in Paper Two calculations: delta S equals delta Q over T!
+
+SOFIA: Let's check the units and rules right away! Delta Q is thermal energy transferred reversibly in joules—positive if energy enters the system, negative if energy leaves the system. T is the temperature at which the transfer happens, and it MUST be in KELVIN!
+
+LUCAS: Think about what happens if you forget to convert Celsius to Kelvin when ice melts at zero degrees Celsius! You would divide delta Q by zero and blow up your calculator! Zero degrees Celsius is two hundred and seventy-three kelvin!
+
+SOFIA: Let's work straight through that exact ice-melting Paper Two problem! Suppose zero point five zero kilograms of ice at zero degrees Celsius melts inside a large room whose air stays at a constant twenty degrees Celsius. Specific latent heat of fusion of ice is three point three four times ten to the five joules per kilogram. Let's find the entropy change of the ice, the entropy change of the room, and the total entropy change!
+
+LUCAS: Part (a): entropy change of the ice! First find the thermal energy Q absorbed by the ice: Q equals m L f equals zero point five zero times three point three four times ten to the five, which is one point six seven times ten to the five joules. Since the ice melts at a constant zero degrees Celsius—two hundred and seventy-three kelvin—delta S ice equals plus one point six seven times ten to the five divided by two hundred and seventy-three, giving PLUS six hundred and twelve joules per kelvin!
+
+SOFIA: Part (b): entropy change of the room air! The room loses that exact same one point six seven times ten to the five joules, so delta Q for the room is NEGATIVE! And the room is at twenty degrees Celsius, which is two hundred and ninety-three kelvin! Delta S room equals minus one point six seven times ten to the five divided by two hundred and ninety-three, giving MINUS five hundred and seventy joules per kelvin!
+
+LUCAS: Part (c): how is this consistent with the Second Law of Thermodynamics? Notice that the room's entropy DECREASED by five hundred and seventy joules per kelvin—and that is completely allowed, because the room by itself is NOT an isolated system! When you combine the ice and the room into ONE isolated system, total entropy change is plus six hundred and twelve minus five hundred and seventy equals PLUS FORTY-TWO joules per kelvin! Since total delta S is greater than zero, entropy of the isolated system increased, as required for an irreversible flow of heat across a finite temperature difference!
+
+SOFIA: Now, what if the temperature of a substance CHANGES while it absorbs or releases heat—like our one kilogram of eighty-degree water mixing with one kilogram of twenty-degree water? In IB Physics, we don't require integration—you can estimate delta S using the AVERAGE Kelvin temperature during the process!
+
+LUCAS: Let's check the numbers! Equal masses of water at eighty and twenty degrees Celsius meet at fifty degrees Celsius. Energy transferred is Q equals m c delta T equals one point zero times four thousand two hundred times thirty equals one point two six times ten to the five joules.
+
+SOFIA: For the hot water cooling from eighty to fifty degrees Celsius—that is three hundred and fifty-three kelvin down to three hundred and twenty-three kelvin—the average temperature is three hundred and thirty-eight kelvin! So delta S hot is roughly minus one point two six times ten to the five divided by three hundred and thirty-eight, which is minus three hundred and seventy-three joules per kelvin!
+
+LUCAS: For the cold water warming from twenty to fifty degrees Celsius—two hundred and ninety-three kelvin up to three hundred and twenty-three kelvin—the average temperature is three hundred and eight kelvin! So delta S cold is roughly plus one point two six times ten to the five divided by three hundred and eight, which is plus four hundred and nine joules per kelvin!
+
+SOFIA: Add them: four hundred and nine minus three hundred and seventy-three equals PLUS THIRTY-SIX joules per kelvin! Notice the general rule: whenever heat flows from hot to cold, the cold object ALWAYS gains more entropy than the hot object loses, because dividing the same Q by a smaller T gives a bigger magnitude! Next time, we put cyclic processes to work inside heat engines!

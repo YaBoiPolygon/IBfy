@@ -1,0 +1,27 @@
+SOFIA: Welcome back to IBfy Physics HL. I am Sofia.
+
+LUCAS: And I am Lucas. Today we are continuing subtopic B point three: Gas Laws and the Kinetic Model. In episode one we defined pressure, moles, and Avogadro's constant—remember, to go from grams to number of atoms, first divide mass by molar mass to get moles, then multiply by Avogadro's constant, six point zero two times ten to the twenty-three! Today we look at the three classic empirical gas laws discovered by compressing, heating, and cooling real gases in glass tubes.
+
+SOFIA: Let's take them one by one, keeping track of which variable is held constant in each experiment! First up is Boyle's law. Keep the mass of gas—so fixed number of moles n—and the TEMPERATURE T constant, and squeeze the volume V smaller. What happens to the pressure p?
+
+LUCAS: Pressure goes UP! Specifically, pressure is inversely proportional to volume: p is proportional to one over V, or p times V equals a constant, so p one V one equals p two V two! On a graph of p against V, that gives a smooth downward curve called an isotherm—and if you plot p against one over V, you get a straight line right through the origin!
+
+SOFIA: Let's do a quick Paper One Boyle's law check! Suppose a fixed mass of ideal gas at one hundred kilopascals occupies three point zero litres, and is compressed at constant temperature to one point two litres. What is its new pressure?
+
+LUCAS: Use p one V one equals p two V two: p two equals one hundred times three point zero divided by one point two, which is three hundred divided by one point two, giving two hundred and fifty kilopascals! Notice a nice shortcut here: since volume is on both sides of the equation, any volume units—litres, cubic centimetres, cubic metres—cancel out cleanly, as long as both sides use the SAME unit!
+
+SOFIA: Second law: Charles's law! This time, hold pressure p constant—for instance, a gas inside a cylinder with a frictionless piston open to the atmosphere—and heat the gas up. Volume expands linearly with temperature! Specifically, V is proportional to T in KELVIN, or V one over T one equals V two over T two!
+
+LUCAS: Third law: Gay-Lussac's law, sometimes called the pressure law! Hold volume V constant—like a rigid steel flask—and heat the gas up. Pressure rises linearly with temperature: p is proportional to T in KELVIN, or p one over T one equals p two over T two!
+
+SOFIA: Let's look at a super important Paper Two lab experiment on the pressure law! Suppose a student traps air inside a fixed-volume flask of two point zero times ten to the minus four cubic metres and measures pressure at zero, twenty-five, fifty, seventy-five, and one hundred degrees Celsius, getting pressures of one hundred and one point zero, one hundred and ten point two, one hundred and nineteen point five, one hundred and twenty-eight point seven, and one hundred and thirty-eight point zero kilopascals.
+
+LUCAS: Look at the steps in pressure for every twenty-five degree Celsius rise: nine point two, nine point three, nine point two, nine point three kilopascals! Nearly identical increases for equal temperature steps, which proves pressure increases linearly with Celsius temperature! Find the gradient: one hundred and thirty-eight point zero minus one hundred and one point zero, divided by one hundred degrees Celsius, gives zero point three seven kilopascals per degree Celsius!
+
+SOFIA: Now, how do you use that straight-line graph of pressure against Celsius temperature to estimate ABSOLUTE ZERO in degrees Celsius?
+
+LUCAS: Extrapolate the straight line backward until pressure hits zero! Using p equals one hundred and one point zero plus zero point three seven theta, set p equal to zero: theta equals minus one hundred and one point zero divided by zero point three seven, which gives minus two hundred and seventy-three degrees Celsius!
+
+SOFIA: That is why ALL gas law equations—Charles's law, Gay-Lussac's law, and the combined gas law—MUST use temperature in KELVIN! Because pressure only drops to zero at minus two hundred and seventy-three degrees Celsius, NOT at zero degrees Celsius! If you ever plug degrees Celsius into V over T or p over T, your ratios will be completely wrong!
+
+LUCAS: Let's recap: at constant n, Boyle's law says p V is constant at constant T; Charles's law says V over T is constant at constant p; Gay-Lussac's law says p over T is constant at constant V; and extrapolating p-versus-Celsius to zero pressure defines absolute zero at minus two hundred and seventy-three degrees Celsius, so T must always be in Kelvin. Next time, we combine all three laws into one master equation: p V equals n R T!
